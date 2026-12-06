@@ -1,0 +1,507 @@
+{
+ "id": "tolstoy-10",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 70,
+ "titleRu": "То́нкие ни́тки",
+ "titleEn": "Thin Threads",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "short adjectives",
+  "dative (glossed)"
+ ],
+ "summaryEn": "A man orders very thin thread from a spinner. She points at an empty space and says the thread is there but too thin to see. The fool is delighted and orders more.",
+ "moral": "Don't let pride or fear of looking foolish make you pay for nothing. A swindler can sell you an empty space if you are too embarrassed to admit you see nothing.",
+ "culture": [
+  {
+   "title": "Spinners in peasant life",
+   "text": "In old Russian villages, women spun flax, hemp and wool by hand into thread and then wove cloth at home. A пря́ха (spinner) was a common figure, and fine thread was a sign of skill. Today the word sounds old-fashioned, and people buy thread (ни́тки) in shops."
+  },
+  {
+   "title": "A fable like «The Emperor's New Clothes»",
+   "text": "This short басня (fable) has the same idea as Andersen's tale. A cheat sells something that does not exist, and people pretend to see it. Tolstoy wrote it for his village school reader, so the lesson is blunt. The man is simply called дура́к (fool)."
+  },
+  {
+   "title": "Ты between people",
+   "text": "The spinner says «тебе́» and «ви́дишь» to the customer, using the informal ты. In a village, and in fables, people speak this way to each other. Today a Russian would use вы with a stranger, so the ты here also hints at how directly she speaks."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Оди́н челове́к заказа́л пря́хе то́нкие ни́тки.",
+   "en": "A man ordered thin thread from a spinner.",
+   "literal": "One man ordered to-spinner thin threads.",
+   "note": "Оди́н челове́к means «a certain man», a common way to start a story. The person you order from is in the dative (пря́хе), which is not covered in the course yet. Ни́тки is plural in Russian, while English says «thread» in the singular.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "заказа́л",
+     "lemma": "заказа́ть",
+     "gloss": "ordered",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "пря́хе",
+     "lemma": "пря́ха",
+     "gloss": "from the spinner",
+     "gram": "noun, fem., dative sg",
+     "old": true
+    },
+    {
+     "t": "то́нкие",
+     "lemma": "то́нкий",
+     "gloss": "thin, fine",
+     "gram": "adjective, accusative pl."
+    },
+    {
+     "t": "ни́тки",
+     "lemma": "ни́тка",
+     "gloss": "threads",
+     "gram": "noun, fem., accusative pl."
+    }
+   ]
+  },
+  {
+   "ru": "Пря́ха спря́ла то́нкие ни́тки, но челове́к сказа́л: «Ни́тки не хороши́, мне нужны́ ни́тки са́мые то́нкие».",
+   "en": "The spinner spun thin thread, but the man said: «This thread is no good, I need the very thinnest thread.»",
+   "literal": "Spinner spun thin threads, but man said: «Threads not good, to-me needed threads most thin».",
+   "note": "Хороши́ and нужны́ are short-form adjectives in the plural and work like «are good» and «are needed». There is no verb «to be» in the present. «Мне нужны...» literally means «to me are needed...», which is how Russian says «I need». Са́мые то́нкие means «the thinnest».",
+   "tokens": [
+    {
+     "t": "Пря́ха",
+     "lemma": "пря́ха",
+     "gloss": "spinner (woman)",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "спря́ла",
+     "lemma": "спря́сть",
+     "gloss": "spun",
+     "gram": "verb, past, fem.",
+     "old": true
+    },
+    {
+     "t": "то́нкие",
+     "lemma": "то́нкий",
+     "gloss": "thin",
+     "gram": "adjective, accusative pl."
+    },
+    {
+     "t": "ни́тки",
+     "lemma": "ни́тка",
+     "gloss": "threads",
+     "gram": "noun, fem., accusative pl."
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "Ни́тки",
+     "lemma": "ни́тка",
+     "gloss": "threads",
+     "gram": "noun, fem., nominative pl."
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "хороши́",
+     "lemma": "хоро́ший",
+     "gloss": "good",
+     "gram": "short adjective, pl."
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "нужны́",
+     "lemma": "нужны́й",
+     "gloss": "needed",
+     "gram": "short adjective, pl."
+    },
+    {
+     "t": "ни́тки",
+     "lemma": "ни́тка",
+     "gloss": "threads",
+     "gram": "noun, fem., nominative pl."
+    },
+    {
+     "t": "са́мые",
+     "lemma": "са́мый",
+     "gloss": "most, the very",
+     "gram": "word forming the superlative, pl."
+    },
+    {
+     "t": "то́нкие",
+     "lemma": "то́нкий",
+     "gloss": "thin",
+     "gram": "adjective, nominative pl."
+    }
+   ]
+  },
+  {
+   "ru": "Пря́ха сказа́ла: «Е́сли тебе́ э́ти не тонки́, так вот тебе́ други́е», и она́ показа́ла на пусто́е ме́сто.",
+   "en": "The spinner said: «If these aren't thin enough for you, here is some other thread for you», and she pointed at an empty place.",
+   "literal": "Spinner said: «If to-you these not thin, so here to-you other», and she pointed on empty place.",
+   "note": "Тебе́ э́ти не тонки́ means «to you these are not thin», so the dative is used for who judges. Тонки́ is a short-form adjective with no verb «to be». Так here means «then», and вот means «here is». Показа́ть на + accusative means «to point at».",
+   "tokens": [
+    {
+     "t": "Пря́ха",
+     "lemma": "пря́ха",
+     "gloss": "spinner",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "Е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": null
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "э́ти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative pronoun, pl."
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "тонки́",
+     "lemma": "тонки́й",
+     "gloss": "thin",
+     "gram": "short adjective, pl."
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "then, so",
+     "gram": null
+    },
+    {
+     "t": "вот",
+     "lemma": "вот",
+     "gloss": "here is, here are",
+     "gram": null
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "for you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "други́е",
+     "lemma": "друго́й",
+     "gloss": "other ones",
+     "gram": "adjective, nominative pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "показа́ла",
+     "lemma": "показа́ть",
+     "gloss": "pointed, showed",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at, onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "пусто́е",
+     "lemma": "пусто́й",
+     "gloss": "empty",
+     "gram": "adjective, neuter, accusative sg"
+    },
+    {
+     "t": "ме́сто",
+     "lemma": "ме́сто",
+     "gloss": "place, space",
+     "gram": "noun, neuter, accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он сказа́л, что не ви́дит.",
+   "en": "He said that he didn't see anything.",
+   "literal": "He said that not sees.",
+   "note": "Russian keeps the present tense in reported speech. The man said «I don't see», so the verb stays ви́дит, while English moves it to the past. Ви́дит has no object, but English adds «anything».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ви́дит",
+     "lemma": "ви́деть",
+     "gloss": "sees",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Пря́ха сказа́ла: «Оттого́ и не ви́дишь, что о́чень тонки́; я и сама́ не ви́жу».",
+   "en": "The spinner said: «That's exactly why you can't see it, because it's very thin. I can't see it myself, either.»",
+   "literal": "Spinner said: «For-that and not see-you, that very thin; I and myself not see».",
+   "note": "Отто́го... что means «that is why... (because)». И adds emphasis here, like «that's exactly why». Тонки́ is a plural short adjective, but English says «it». Я и сама́ means «even I myself», with сама́ in the feminine.",
+   "tokens": [
+    {
+     "t": "Пря́ха",
+     "lemma": "пря́ха",
+     "gloss": "spinner",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "Оттого́",
+     "lemma": "отто́го",
+     "gloss": "that is why",
+     "gram": "adverb / conjunction (with что)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "indeed, exactly",
+     "gram": "particle"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ви́дишь",
+     "lemma": "ви́деть",
+     "gloss": "you see",
+     "gram": "verb, present, 2nd sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "because, that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "о́чень",
+     "lemma": "о́чень",
+     "gloss": "very",
+     "gram": "adverb"
+    },
+    {
+     "t": "тонки́",
+     "lemma": "тонки́й",
+     "gloss": "thin",
+     "gram": "short adjective, pl."
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even, also",
+     "gram": "particle"
+    },
+    {
+     "t": "сама́",
+     "lemma": "сам",
+     "gloss": "myself",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ви́жу",
+     "lemma": "ви́деть",
+     "gloss": "I see",
+     "gram": "verb, present, 1st sg"
+    }
+   ]
+  },
+  {
+   "ru": "Дура́к обра́довался и заказа́л себе́ ещё таки́х ни́ток, а за э́ти заплати́л де́ньги.",
+   "en": "The fool was delighted and ordered more of the same thread for himself, and he paid money for the first lot.",
+   "literal": "Fool rejoiced and ordered to-himself more such threads, and for these paid money.",
+   "note": "Таки́х ни́ток is genitive plural, used after ещё in the sense «more of such threads». Себе́ means «for himself». Обра́доваться is a perfective verb meaning «to become glad», so the fool reacts at once. А here means «and» or «and then».",
+   "tokens": [
+    {
+     "t": "Дура́к",
+     "lemma": "дура́к",
+     "gloss": "fool",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "обра́довался",
+     "lemma": "обра́доваться",
+     "gloss": "was delighted",
+     "gram": "verb, past, masc., reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "заказа́л",
+     "lemma": "заказа́ть",
+     "gloss": "ordered",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "for himself",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "more, again",
+     "gram": "adverb"
+    },
+    {
+     "t": "таки́х",
+     "lemma": "тако́й",
+     "gloss": "such, of the same kind",
+     "gram": "pronoun, genitive pl."
+    },
+    {
+     "t": "ни́ток",
+     "lemma": "ни́тка",
+     "gloss": "threads",
+     "gram": "noun, fem., genitive pl."
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "э́ти",
+     "lemma": "э́тот",
+     "gloss": "these (ones)",
+     "gram": "demonstrative pronoun, accusative pl."
+    },
+    {
+     "t": "заплати́л",
+     "lemma": "заплати́ть",
+     "gloss": "paid",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "де́ньги",
+     "lemma": "де́ньги",
+     "gloss": "money",
+     "gram": "noun, plural only, accusative"
+    }
+   ]
+  }
+ ]
+}

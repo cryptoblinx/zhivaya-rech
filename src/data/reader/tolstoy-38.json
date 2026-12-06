@@ -1,0 +1,303 @@
+{
+ "id": "tolstoy-38",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 38,
+ "titleRu": "Стрекоза́ и муравьи́",
+ "titleEn": "The Dragonfly and the Ants",
+ "level": 3,
+ "summaryEn": "In autumn the ants are drying their wet wheat. A hungry dragonfly asks them for food, but they send her away because she sang and played all summer instead of working.",
+ "moral": "Do not waste the good times. If you play all summer and do not prepare, you will have nothing when winter comes.",
+ "culture": [
+  {
+   "title": "The fable (басня)",
+   "text": "A басня is a short story with animal characters that stand for human types, and it ends with a lesson. Russian children learn famous fables at school, especially those of Ivan Krylov. Krylov wrote his own well-known version of this story, in which the ant says «Ты всё пела? Это дело: так поди же, попляши!» (“You sang all the time? Fine, now go and dance!”). Tolstoy's version is much shorter."
+  },
+  {
+   "title": "Winter and preparation",
+   "text": "Russian winters are long and very cold, so preparing food in summer and autumn was a matter of survival, especially for peasant families. Storing, drying and preserving food is still a strong tradition. Many Russians spend the summer making jam, pickles and other preserves, and they grow vegetables at their дача (country house). Seen this way, the ants are not simply cruel. They are the sensible ones in the story."
+  },
+  {
+   "title": "Work first, play later",
+   "text": "A well-known Russian saying is «Делу время, потехе час» (“There is a time for work and an hour for fun”). It expresses the same idea as this fable: duty comes first. English speakers may know it as “make hay while the sun shines”."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "О́сенью у муравьёв подмо́кла пшени́ца: они́ её суши́ли.",
+   "en": "In autumn the ants' wheat got damp, so they were drying it.",
+   "literal": "In-autumn at ants got-damp wheat: they it were-drying.",
+   "note": "Russian has no verb 'to have' here. «у муравьёв» means 'at the ants', that is, 'the ants have / the ants' own'. The subject «пшеница» comes after the verb. The colon works like 'so' or 'that is why'. Tolstoy wrote «муравьев» and «ее» without ё, which is the old spelling.",
+   "tokens": [
+    {
+     "t": "О́сенью",
+     "lemma": "о́сень",
+     "gloss": "in autumn",
+     "gram": "noun, fem., instrumental sg, used as an adverb of time"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at; (belonging to)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "муравьёв",
+     "lemma": "мураве́й",
+     "gloss": "ants",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "подмо́кла",
+     "lemma": "подмо́кнуть",
+     "gloss": "got damp",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "пшени́ца",
+     "lemma": "пшени́ца",
+     "gloss": "wheat",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it, her",
+     "gram": "pronoun, accusative sg (refers to feminine «пшеница»)"
+    },
+    {
+     "t": "суши́ли",
+     "lemma": "суши́ть",
+     "gloss": "were drying",
+     "gram": "verb, past, pl., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Голо́дная стрекоза́ попроси́ла у них ко́рму.",
+   "en": "The hungry dragonfly asked them for some food.",
+   "literal": "Hungry dragonfly asked at them of-food.",
+   "note": "The verb «просить» takes «у» + genitive for the person you ask, and the genitive for the thing you ask for. Here «корму́» is genitive (partitive), meaning 'some food'. «Корм» is normally food for animals and birds.",
+   "tokens": [
+    {
+     "t": "Голо́дная",
+     "lemma": "голо́дный",
+     "gloss": "hungry",
+     "gram": "adjective, fem., nominative sg"
+    },
+    {
+     "t": "стрекоза́",
+     "lemma": "стрекоза́",
+     "gloss": "dragonfly",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "попроси́ла",
+     "lemma": "попроси́ть",
+     "gloss": "asked (for)",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (н- added after a preposition)"
+    },
+    {
+     "t": "ко́рму",
+     "lemma": "корм",
+     "gloss": "food, feed",
+     "gram": "noun, masc., genitive sg (partitive -у)"
+    }
+   ]
+  },
+  {
+   "ru": "Муравьи́ сказа́ли: «Что ж ты ле́том не собрала́ ко́рму?»",
+   "en": "The ants said: “Why didn't you gather any food in summer?”",
+   "literal": "Ants said: “What [emphasis] you in-summer not gathered of-food?”",
+   "note": "«Что ж» (= «что же») is a colloquial 'so why / well, why'. After a negative verb Russian often uses the genitive for the object: «не собрала корму» rather than the accusative. «Ты» is the informal 'you'. The ants speak bluntly to her.",
+   "tokens": [
+    {
+     "t": "Муравьи́",
+     "lemma": "мураве́й",
+     "gloss": "ants",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "сказа́ли",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "why (here); what",
+     "gram": "question word, used like 'why' in this phrase"
+    },
+    {
+     "t": "ж",
+     "lemma": "же",
+     "gloss": "(emphasis) 'then, so'",
+     "gram": "particle, short form of «же»"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you (informal)",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "ле́том",
+     "lemma": "ле́то",
+     "gloss": "in summer",
+     "gram": "noun, neut., instrumental sg, used as an adverb of time"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negative particle"
+    },
+    {
+     "t": "собрала́",
+     "lemma": "собра́ть",
+     "gloss": "gathered, collected",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ко́рму",
+     "lemma": "корм",
+     "gloss": "food",
+     "gram": "noun, masc., genitive sg (after a negated verb)"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ сказа́ла: «Недосу́г бы́ло: пе́сни пе́ла».",
+   "en": "She said: “I had no time, I was singing songs.”",
+   "literal": "She said: “No-leisure was: songs sang.”",
+   "note": "«Недосуг» is an old-fashioned word meaning 'there is no free time'. «Мне недосуг» = 'I have no time'. The person (мне) is left out here. Modern Russian would say «Было некогда». «Пела» is imperfective: she was in the middle of singing, or kept singing.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Недосу́г",
+     "lemma": "недосу́г",
+     "gloss": "no time, no leisure",
+     "gram": "predicate word (no subject)",
+     "old": true
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter (impersonal)"
+    },
+    {
+     "t": "пе́сни",
+     "lemma": "пе́сня",
+     "gloss": "songs",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "пе́ла",
+     "lemma": "петь",
+     "gloss": "sang, was singing",
+     "gram": "verb, past, fem., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ засмея́лись и говоря́т: «Е́сли ле́том игра́ла, зимо́й пляши́».",
+   "en": "They burst out laughing and said: “If you played in summer, then dance in winter.”",
+   "literal": "They laughed-out and say: “If in-summer played, in-winter dance.”",
+   "note": "Tolstoy switches from past «засмеялись» to present «говорят» to make the scene more lively (the 'historical present'). In English we keep the past: 'said'. «Играла» means 'you played' (the ants are speaking to one dragonfly, feminine). «Пляши́» is the imperative (command) of «плясать» and is sarcastic here: 'then dance!'. There is no word 'then' in the Russian.",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "засмея́лись",
+     "lemma": "засмея́ться",
+     "gloss": "burst out laughing",
+     "gram": "verb, past, pl., perfective, reflexive (-ся)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говоря́т",
+     "lemma": "говори́ть",
+     "gloss": "say",
+     "gram": "verb, present, 3rd pl., 2nd conjugation (used for a past event)"
+    },
+    {
+     "t": "Е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ле́том",
+     "lemma": "ле́то",
+     "gloss": "in summer",
+     "gram": "noun, neut., instrumental sg, used as an adverb of time"
+    },
+    {
+     "t": "игра́ла",
+     "lemma": "игра́ть",
+     "gloss": "played",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "зимо́й",
+     "lemma": "зима́",
+     "gloss": "in winter",
+     "gram": "noun, fem., instrumental sg, used as an adverb of time"
+    },
+    {
+     "t": "пляши́",
+     "lemma": "пляса́ть",
+     "gloss": "dance!",
+     "gram": "verb, imperative, sg. (informal)"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense (masculine, feminine and plural forms)",
+  "Specifying the season: осенью, летом, зимой",
+  "Object pronoun её and accusative",
+  "Genitive after у (у муравьёв, у них)"
+ ]
+}

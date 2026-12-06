@@ -1,0 +1,1762 @@
+{
+ "id": "tolstoy-39",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Сказка",
+ "words": 258,
+ "titleRu": "Мышь-де́вочка",
+ "titleEn": "The Mouse Girl",
+ "level": 2,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "verbs of motion (пошёл к…)",
+  "comparative сильнее",
+  "direct speech"
+ ],
+ "summaryEn": "A man saves a mouse and a wish turns it into a girl. She wants to marry whoever is strongest in the world, so he asks the sun, the clouds, the wind and the mountains in turn. In the end the strongest is a rat, and the girl turns back into a mouse to marry it.",
+ "moral": "Everyone and everything has its own place and nature, and you are happiest when you stay true to it. The strongest one turns out to be the rat, a creature of the same kind as the girl.",
+ "culture": [
+  {
+   "title": "Tolstoy's tales for children",
+   "text": "Tolstoy wrote short stories and retold folk tales for peasant children in his “Азбука” (ABC book) in the 1870s. He used simple, direct language so that children learning to read could follow the stories. This tale of a chain of 'who is stronger' has close relatives in folk traditions elsewhere, including Asia, and Tolstoy retold it in plain Russian."
+  },
+  {
+   "title": "«Выйти замуж» and «жениться»",
+   "text": "Russian uses two different expressions for marriage. A woman «выходит замуж за» someone, literally 'goes out behind' a husband. A man «женится на» a woman, literally 'marries onto' her. The grammar reflects traditional roles, and this is why the story keeps using замуж for the girl and жениться for the sun, clouds, wind and mountains."
+  },
+  {
+   "title": "Peasant life in the story",
+   "text": "In Tolstoy's time most readers were village children. Birds like the raven, rats and mice, and the sun, clouds and wind were familiar parts of their daily world. A man without children, as in the opening, was thought to be missing something important in life, which explains his wish for a daughter."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Оди́н челове́к шёл по́дле реки́ и увида́л, что во́рон несёт мышь.",
+   "en": "A man was walking beside a river and saw a raven carrying a mouse.",
+   "literal": "One man walked beside river and saw, that raven carries mouse.",
+   "note": "Russian keeps the present tense inside the reported clause (воро́н несёт 'a raven is carrying'), where English would shift to 'was carrying'. Оди́н челове́к works like the English 'a certain man', a typical way to start a tale.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "шёл",
+     "lemma": "идти́",
+     "gloss": "was walking",
+     "gram": "verb, past, masc. (one direction)"
+    },
+    {
+     "t": "по́дле",
+     "lemma": "по́дле",
+     "gloss": "beside, next to",
+     "gram": "preposition + genitive",
+     "old": true
+    },
+    {
+     "t": "реки́",
+     "lemma": "река́",
+     "gloss": "river",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "увида́л",
+     "lemma": "увида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "во́рон",
+     "lemma": "воро́н",
+     "gloss": "raven",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "несёт",
+     "lemma": "нести́",
+     "gloss": "is carrying",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он бро́сил в него́ ка́мень, и во́рон вы́пустил мышь; мышь упа́ла в во́ду.",
+   "en": "He threw a stone at it, and the raven let go of the mouse; the mouse fell into the water.",
+   "literal": "He threw at him stone, and raven let-go mouse; mouse fell into water.",
+   "note": "Even though a bird is not a person, Russian uses него́ (him) for the raven because воро́н is a masculine noun. В + accusative (в во́ду) shows motion 'into'.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "бро́сил",
+     "lemma": "бро́сить",
+     "gloss": "threw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "at, into",
+     "gram": null
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him, it",
+     "gram": "pronoun, accusative (after preposition)"
+    },
+    {
+     "t": "ка́мень",
+     "lemma": "ка́мень",
+     "gloss": "stone",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "во́рон",
+     "lemma": "воро́н",
+     "gloss": "raven",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "вы́пустил",
+     "lemma": "вы́пустить",
+     "gloss": "let go of, released",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "упа́ла",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": null
+    },
+    {
+     "t": "во́ду",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к доста́л её из воды́ и принёс домо́й.",
+   "en": "The man took her out of the water and brought her home.",
+   "literal": "Man took-out her from water and brought home.",
+   "note": "Мышь is feminine, so the mouse is её (her), not 'it'. Домо́й means 'home' with motion (to home), while до́ма means 'at home'.",
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "доста́л",
+     "lemma": "доста́ть",
+     "gloss": "took out, fished out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "воды́",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "принёс",
+     "lemma": "принести́",
+     "gloss": "brought",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (going home)",
+     "gram": "adverb of direction"
+    }
+   ]
+  },
+  {
+   "ru": "У него́ не бы́ло дете́й, и он сказа́л: «Ах! е́сли б э́та мышь сде́лалась де́вочкой!»",
+   "en": "He had no children, and he said: “Ah! If only this mouse would turn into a girl!”",
+   "literal": "At him not was children, and he said: Ah! if would this mouse became girl!",
+   "note": "«У него не было детей» is the Russian way to say 'he had no children': у + genitive, and after a negation the object goes into the genitive (дете́й). «Если б» is the short form of «если бы», which expresses a wish, 'if only'. Сделаться takes the instrumental (девочкой) for what someone becomes.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by (у него = he has)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural, genitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ах",
+     "lemma": "ах",
+     "gloss": "ah",
+     "gram": "interjection"
+    },
+    {
+     "t": "е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "б",
+     "lemma": "бы",
+     "gloss": "would (wish particle)",
+     "gram": "particle, short form of бы",
+     "old": true
+    },
+    {
+     "t": "э́та",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, fem., nominative"
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сде́лалась",
+     "lemma": "сде́латься",
+     "gloss": "became",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "де́вочкой",
+     "lemma": "де́вочка",
+     "gloss": "a girl",
+     "gram": "noun, fem., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "И мышь сде́лалась де́вочкой.",
+   "en": "And the mouse became a girl.",
+   "literal": "And mouse became girl.",
+   "note": "Мышь is a feminine noun that ends in a soft sign, so the verb has the feminine ending -ась. Де́вочкой is instrumental, the case used for what something becomes.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сде́лалась",
+     "lemma": "сде́латься",
+     "gloss": "became",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "де́вочкой",
+     "lemma": "де́вочка",
+     "gloss": "a girl",
+     "gram": "noun, fem., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ де́вочка вы́росла, челове́к спроси́л её: «За кого́ ты хо́чешь за́муж?»",
+   "en": "When the girl grew up, the man asked her: “Whom do you want to marry?”",
+   "literal": "When girl grew-up, man asked her: For whom you want married?",
+   "note": "«За кого замуж?» is a short idiom: за́муж means 'into marriage' (for a woman), and the verb 'to go' is left out, so 'to marry whom?'. Compare the full form вы́йти за́муж за + accusative.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "де́вочка",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "вы́росла",
+     "lemma": "вы́расти",
+     "gloss": "grew up",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "спроси́л",
+     "lemma": "спроси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "За",
+     "lemma": "за",
+     "gloss": "for, behind",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "кого́",
+     "lemma": "кто",
+     "gloss": "whom",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "хо́чешь",
+     "lemma": "хоте́ть",
+     "gloss": "you want",
+     "gram": "verb, present, 2nd sg"
+    },
+    {
+     "t": "за́муж",
+     "lemma": "за́муж",
+     "gloss": "into marriage (of a woman)",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Де́вочка сказа́ла: «Хочу́ вы́йти за того́, кто сильне́е всех на све́те».",
+   "en": "The girl said: “I want to marry the one who is the strongest in the world.”",
+   "literal": "Girl said: Want to-go-out for that-one, who stronger than-all on world.",
+   "note": "Сильне́е всех, 'stronger than everyone', is how Russian says 'the strongest'. There is no 'is': кто сильне́е = who (is) stronger. На све́те means 'in the world'. Выйти (за́муж) за + accusative means 'to marry (a man)'.",
+   "tokens": [
+    {
+     "t": "Де́вочка",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Хочу́",
+     "lemma": "хоте́ть",
+     "gloss": "I want",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "вы́йти",
+     "lemma": "вы́йти",
+     "gloss": "to go out; to marry (with за́муж)",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, behind",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "того́",
+     "lemma": "тот",
+     "gloss": "that one, the one",
+     "gram": "demonstrative, masc., accusative"
+    },
+    {
+     "t": "кто",
+     "lemma": "кто",
+     "gloss": "who",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all, than everyone",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, in",
+     "gram": null
+    },
+    {
+     "t": "све́те",
+     "lemma": "свет",
+     "gloss": "world",
+     "gram": "noun, masc., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к пошёл к со́лнцу и сказа́л: «Со́лнце! моя́ де́вочка хо́чет вы́йти за́муж за того́, кто сильне́е всех на све́те.",
+   "en": "The man went to the sun and said: “Sun! My girl wants to marry the one who is the strongest in the world.",
+   "literal": "Man went to sun and said: Sun! my girl wants to-go-out married for that-one, who stronger than-all on world.",
+   "note": "К + dative shows movement towards a person or thing (к со́лнцу). The л in со́лнце is silent when spoken: it sounds like «со́нце». Пошёл is the perfective past of идти́ and means 'set off, went'.",
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "со́лнцу",
+     "lemma": "со́лнце",
+     "gloss": "sun",
+     "gram": "noun, neuter, dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Со́лнце",
+     "lemma": "со́лнце",
+     "gloss": "Sun! (addressing it)",
+     "gram": "noun, neuter, nominative sg"
+    },
+    {
+     "t": "моя́",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., nominative"
+    },
+    {
+     "t": "де́вочка",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "хо́чет",
+     "lemma": "хоте́ть",
+     "gloss": "wants",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "вы́йти",
+     "lemma": "вы́йти",
+     "gloss": "to go out; to marry (with за́муж)",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "за́муж",
+     "lemma": "за́муж",
+     "gloss": "into marriage (of a woman)",
+     "gram": "adverb"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, behind",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "того́",
+     "lemma": "тот",
+     "gloss": "the one",
+     "gram": "demonstrative, masc., accusative"
+    },
+    {
+     "t": "кто",
+     "lemma": "кто",
+     "gloss": "who",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, in",
+     "gram": null
+    },
+    {
+     "t": "све́те",
+     "lemma": "свет",
+     "gloss": "world",
+     "gram": "noun, masc., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ты сильне́е всех; жени́сь на мое́й де́вочке».",
+   "en": "You are the strongest; marry my girl.”",
+   "literal": "You stronger than-all; marry on my girl.",
+   "note": "Жени́ться на + prepositional is used when a man marries a woman. There is no verb 'to be' in «Ты сильнее всех».",
+   "tokens": [
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "жени́сь",
+     "lemma": "жени́ться",
+     "gloss": "marry (a woman)",
+     "gram": "verb, imperative, sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on (жениться на = marry)",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мое́й",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., prepositional"
+    },
+    {
+     "t": "де́вочке",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Со́лнце сказа́ло: «Я не сильне́е всех: ту́чи заслоня́ют меня́».",
+   "en": "The sun said: “I am not the strongest: the clouds cover me.”",
+   "literal": "Sun said: I not stronger than-all: clouds cover me.",
+   "note": "Со́лнце is neuter, so the past tense verb has the ending -о (сказа́ло).",
+   "tokens": [
+    {
+     "t": "Со́лнце",
+     "lemma": "со́лнце",
+     "gloss": "sun",
+     "gram": "noun, neuter, nominative sg"
+    },
+    {
+     "t": "сказа́ло",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "заслоня́ют",
+     "lemma": "заслоня́ть",
+     "gloss": "cover, block out",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к пошёл к ту́чам и сказа́л: «Ту́чи! вы сильне́е всех; жени́тесь на мое́й де́вочке».",
+   "en": "The man went to the clouds and said: “Clouds! You are the strongest; marry my girl.”",
+   "literal": "Man went to clouds and said: Clouds! you stronger than-all; marry on my girl.",
+   "note": "К ту́чам: к takes the dative plural (-ам). Жени́тесь is the plural (polite or group) imperative.",
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ту́чам",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., dative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "Clouds!",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "вы",
+     "lemma": "вы",
+     "gloss": "you (plural)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "жени́тесь",
+     "lemma": "жени́ться",
+     "gloss": "marry",
+     "gram": "verb, imperative, pl"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on (жениться на = marry)",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мое́й",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., prepositional"
+    },
+    {
+     "t": "де́вочке",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ту́чи сказа́ли: «Нет, мы не сильне́е всех, ве́тер гоня́ет нас».",
+   "en": "The clouds said: “No, we are not the strongest, the wind drives us.”",
+   "literal": "Clouds said: No, we not stronger than-all, wind chases us.",
+   "note": "Гонять (imperfective) describes repeated or ongoing driving about, here the wind pushing clouds around.",
+   "tokens": [
+    {
+     "t": "Ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "сказа́ли",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "ве́тер",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "гоня́ет",
+     "lemma": "гона́ть",
+     "gloss": "drives about, chases",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "нас",
+     "lemma": "мы",
+     "gloss": "us",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к пошёл к ве́тру и сказа́л: «Ве́тер! ты сильне́е всех; жени́сь на мое́й де́вочке».",
+   "en": "The man went to the wind and said: “Wind! You are the strongest; marry my girl.”",
+   "literal": "Man went to wind and said: Wind! you stronger than-all; marry on my girl.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ве́тру",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ве́тер",
+     "lemma": "ве́тер",
+     "gloss": "Wind!",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "жени́сь",
+     "lemma": "жени́ться",
+     "gloss": "marry",
+     "gram": "verb, imperative, sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on (жениться на = marry)",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мое́й",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., prepositional"
+    },
+    {
+     "t": "де́вочке",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ве́тер сказа́л: «Я не сильне́е всех: го́ры остана́вливают меня́».",
+   "en": "The wind said: “I am not the strongest: the mountains stop me.”",
+   "literal": "Wind said: I not stronger than-all: mountains stop me.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Ве́тер",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "го́ры",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "остана́вливают",
+     "lemma": "остана́вливать",
+     "gloss": "stop",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к пошёл к гора́м и сказа́л: «Го́ры! жени́тесь на мое́й де́вочке; вы сильне́е всех».",
+   "en": "The man went to the mountains and said: “Mountains! Marry my girl; you are the strongest.”",
+   "literal": "Man went to mountains and said: Mountains! marry on my girl; you stronger than-all.",
+   "note": "Гора́ has the stress on the ending in the singular (гора́), but in the nominative plural the stress moves to the stem (го́ры), and in the dative plural it is on the ending (гора́м).",
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "гора́м",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., dative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Го́ры",
+     "lemma": "гора́",
+     "gloss": "Mountains!",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "жени́тесь",
+     "lemma": "жени́ться",
+     "gloss": "marry",
+     "gram": "verb, imperative, pl"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on (жениться на = marry)",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мое́й",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., prepositional"
+    },
+    {
+     "t": "де́вочке",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "вы",
+     "lemma": "вы",
+     "gloss": "you (plural)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Го́ры сказа́ли: «Сильне́е нас кры́са: она́ грызёт нас».",
+   "en": "The mountains said: “The rat is stronger than we are: it gnaws at us.”",
+   "literal": "Mountains said: Stronger than-us rat: she gnaws us.",
+   "note": "Here the comparison is made with the genitive (сильне́е нас = stronger than us) instead of 'чем'. The word order puts the new information, the rat, last for emphasis. Кры́са is feminine, so она́ (she) is used for the rat.",
+   "tokens": [
+    {
+     "t": "Го́ры",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "сказа́ли",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "Сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "нас",
+     "lemma": "мы",
+     "gloss": "than us",
+     "gram": "pronoun, genitive (comparison)"
+    },
+    {
+     "t": "кры́са",
+     "lemma": "кры́са",
+     "gloss": "rat",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she, it",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "грызёт",
+     "lemma": "грызть",
+     "gloss": "gnaws",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "нас",
+     "lemma": "мы",
+     "gloss": "us",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ челове́к пошёл к кры́се и сказа́л: «Кры́са! ты сильне́е всех; жени́сь на мое́й де́вочке».",
+   "en": "Then the man went to the rat and said: “Rat! You are the strongest; marry my girl.”",
+   "literal": "Then man went to rat and said: Rat! you stronger than-all; marry on my girl.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "кры́се",
+     "lemma": "кры́са",
+     "gloss": "rat",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Кры́са",
+     "lemma": "кры́са",
+     "gloss": "Rat!",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "жени́сь",
+     "lemma": "жени́ться",
+     "gloss": "marry",
+     "gram": "verb, imperative, sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on (жениться на = marry)",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мое́й",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., prepositional"
+    },
+    {
+     "t": "де́вочке",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Кры́са согласи́лась.",
+   "en": "The rat agreed.",
+   "literal": "Rat agreed.",
+   "note": "Согласи́ться is perfective and means 'to give one's consent', a single completed act.",
+   "tokens": [
+    {
+     "t": "Кры́са",
+     "lemma": "кры́са",
+     "gloss": "rat",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "согласи́лась",
+     "lemma": "согласи́ться",
+     "gloss": "agreed",
+     "gram": "verb, past, fem., perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к верну́лся к де́вочке и сказа́л: «Кры́са сильне́е всех: она́ грызёт го́ры, го́ры остана́вливают ве́тер, ве́тер го́нит ту́чи, а ту́чи заслоня́ют со́лнце, и кры́са хо́чет жени́ться на тебе́».",
+   "en": "The man returned to the girl and said: “The rat is the strongest: it gnaws the mountains, the mountains stop the wind, the wind drives the clouds, and the clouds cover the sun, and the rat wants to marry you.”",
+   "literal": "Man returned to girl and said: Rat stronger than-all: she gnaws mountains, mountains stop wind, wind drives clouds, and clouds cover sun, and rat wants to-marry on you.",
+   "note": "Inanimate nouns have the same form in nominative and accusative, so you must use word order and meaning to see who does what: го́ры остана́вливают ве́тер = the mountains stop the wind. Жени́ться на + prepositional: на тебе́ = 'marry you'. Гони́т (from гнать) is a different verb from гоня́ет in an earlier sentence: it describes one direction of driving.",
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "верну́лся",
+     "lemma": "верну́ться",
+     "gloss": "returned",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "де́вочке",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Кры́са",
+     "lemma": "кры́са",
+     "gloss": "rat",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сильне́е",
+     "lemma": "си́льный",
+     "gloss": "stronger",
+     "gram": "comparative"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "than all",
+     "gram": "pronoun, plural, genitive"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she, it",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "грызёт",
+     "lemma": "грызть",
+     "gloss": "gnaws",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "го́ры",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "го́ры",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "остана́вливают",
+     "lemma": "остана́вливать",
+     "gloss": "stop",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "ве́тер",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "ве́тер",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "го́нит",
+     "lemma": "гнать",
+     "gloss": "drives",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "заслоня́ют",
+     "lemma": "заслоня́ть",
+     "gloss": "cover, block out",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "со́лнце",
+     "lemma": "со́лнце",
+     "gloss": "sun",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "кры́са",
+     "lemma": "кры́са",
+     "gloss": "rat",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "хо́чет",
+     "lemma": "хоте́ть",
+     "gloss": "wants",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "жени́ться",
+     "lemma": "жени́ться",
+     "gloss": "to marry (a woman)",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on (жениться на = marry)",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, prepositional"
+    }
+   ]
+  },
+  {
+   "ru": "Но де́вочка сказа́ла: «Ах! что мне тепе́рь де́лать! как же я вы́йду за́муж за кры́су?»",
+   "en": "But the girl said: “Ah! What am I to do now? How can I marry a rat?”",
+   "literal": "But girl said: Ah! what to-me now to-do! how indeed I will-go-out married for rat?",
+   "note": "«Что мне делать?» is a dative + infinitive construction meaning 'what am I to do?', with no verb 'to be'. Вы́йду is a perfective future form (вы́йти): 'I will marry'. The particle же adds emotional emphasis, here 'how on earth'.",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "де́вочка",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Ах",
+     "lemma": "ах",
+     "gloss": "ah",
+     "gram": "interjection"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "(for) me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "де́лать",
+     "lemma": "де́лать",
+     "gloss": "to do",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "then, indeed (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вы́йду",
+     "lemma": "вы́йти",
+     "gloss": "will go out; will marry (with за́муж)",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "за́муж",
+     "lemma": "за́муж",
+     "gloss": "into marriage (of a woman)",
+     "gram": "adverb"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, behind",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "кры́су",
+     "lemma": "кры́са",
+     "gloss": "rat",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ челове́к сказа́л: «Ах! е́сли б моя́ де́вочка сде́лалась опя́ть мы́шью!»",
+   "en": "Then the man said: “Ah! If only my girl would become a mouse again!”",
+   "literal": "Then man said: Ah! if would my girl became again mouse!",
+   "note": "Same wish pattern as before: «если б» + past tense = 'if only'. Мы́шью is the instrumental of мышь, used after сделаться for what someone becomes.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ах",
+     "lemma": "ах",
+     "gloss": "ah",
+     "gram": "interjection"
+    },
+    {
+     "t": "е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "б",
+     "lemma": "бы",
+     "gloss": "would (wish particle)",
+     "gram": "particle, short form of бы",
+     "old": true
+    },
+    {
+     "t": "моя́",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., nominative"
+    },
+    {
+     "t": "де́вочка",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сде́лалась",
+     "lemma": "сде́латься",
+     "gloss": "became",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "мы́шью",
+     "lemma": "мышь",
+     "gloss": "a mouse",
+     "gram": "noun, fem., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Из де́вочки сде́лалась мышь, и мышь вы́шла за́муж за кры́су.",
+   "en": "The girl turned into a mouse, and the mouse married the rat.",
+   "literal": "From girl became mouse, and mouse went-out married for rat.",
+   "note": "Из де́вочки сде́лалась мышь, literally 'out of the girl a mouse came to be', is a common pattern for transformations. Вы́шла за́муж за кры́су: a woman marries a man with вы́йти за́муж за + accusative.",
+   "tokens": [
+    {
+     "t": "Из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "де́вочки",
+     "lemma": "де́вочка",
+     "gloss": "girl",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "сде́лалась",
+     "lemma": "сде́латься",
+     "gloss": "became, came to be",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "вы́шла",
+     "lemma": "вы́йти",
+     "gloss": "went out; married (with за́муж)",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "за́муж",
+     "lemma": "за́муж",
+     "gloss": "into marriage (of a woman)",
+     "gram": "adverb"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, behind",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "кры́су",
+     "lemma": "кры́са",
+     "gloss": "rat",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  }
+ ]
+}

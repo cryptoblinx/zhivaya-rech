@@ -1,0 +1,2007 @@
+{
+ "id": "tolstoy-54",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "",
+ "words": 286,
+ "titleRu": "Расска́з мужика́ о том, за что́ он ста́ршего бра́та своего́ лю́бит",
+ "titleEn": "A Peasant's Story of Why He Loves His Elder Brother",
+ "level": 3,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "verbs of motion (идти́ / пойти́)",
+  "dative with на́до and impersonal verbs",
+  "accusative with за and в"
+ ],
+ "summaryEn": "A peasant tells how his elder brother took his place as a soldier when the lot fell on him, just a week after his wedding. At the muster the brother sent him home, and the narrator would give his life for him.",
+ "moral": "Real love is shown by sacrifice, and a person who has been spared by another's sacrifice never forgets it.",
+ "culture": [
+  {
+   "title": "Conscription and the lot",
+   "text": "In Tolstoy's time peasant families dreaded the army. Before the reform of 1874 a recruit served 25 years and rarely came home, and even after it service lasted several years. That is why the mother wails and the wife cries when the lot falls on Petr. A man taking another's place was an act of enormous love."
+  },
+  {
+   "title": "The Russian stove (печь)",
+   "text": "The big brick stove was the centre of a peasant house. It heated the room, baked bread and cooked food, and the broad shelf on top was the warmest place to sleep. Lying on the stove and staying silent shows Nikolai's heavy thoughts, and his coming down to the table shows he has decided."
+  },
+  {
+   "title": "Авось: a Russian way of hoping",
+   "text": "Авось means roughly «maybe it'll turn out all right». It is a famous word in the Russian character, mixing hope, fatalism and trust in luck. Nikolai uses it to calm his mother: «Авось не пропаду́», or «Perhaps I won't be lost»."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Я и так бра́та люблю́, а бо́льше за то, что он за меня́ в солда́ты пошёл.",
+   "en": "I love my brother anyway, but I love him most because he went for a soldier in my place.",
+   "literal": "I even so brother love, and more for that, that he for me into soldiers went.",
+   "note": "«за меня́» means «in my place». «Пойти́ в солда́ты» means «to join the army» (literally «to go into soldiers»).",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, 1st person, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even, already",
+     "gram": null
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "even so, as it is",
+     "gram": "adverb"
+    },
+    {
+     "t": "бра́та",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "люблю́",
+     "lemma": "люби́ть",
+     "gloss": "I love",
+     "gram": "verb, present, 1st sg, 2nd conj."
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "бо́льше",
+     "lemma": "бо́льше",
+     "gloss": "more, most",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, because of",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that (thing)",
+     "gram": "pronoun, neuter, accusative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, 3rd masc., nominative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, in place of",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": null
+    },
+    {
+     "t": "солда́ты",
+     "lemma": "солда́т",
+     "gloss": "soldiers",
+     "gram": "noun, masc., plural accusative"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective of идти́"
+    }
+   ]
+  },
+  {
+   "ru": "Вот как бы́ло де́ло: ста́ли броса́ть же́ребий.",
+   "en": "Here is how it happened: they started drawing lots.",
+   "literal": "Here how was the matter: began to-throw lot.",
+   "note": "«Ста́ли броса́ть» has no subject in Russian and means «they started to throw». «Броса́ть жере́бий» means «to draw lots».",
+   "tokens": [
+    {
+     "t": "Вот",
+     "lemma": "вот",
+     "gloss": "here (is)",
+     "gram": "particle"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": null
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "де́ло",
+     "lemma": "де́ло",
+     "gloss": "matter, business",
+     "gram": "noun, neuter, nominative sg"
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "ста́ть",
+     "gloss": "began",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "броса́ть",
+     "lemma": "броса́ть",
+     "gloss": "to throw, to cast",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "же́ребий",
+     "lemma": "жере́бий",
+     "gloss": "lot (as in drawing lots)",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Же́ребий пал на меня́, мне на́до бы́ло идти́ в солда́ты, а я тогда́ неде́лю как жени́лся.",
+   "en": "The lot fell on me, I had to go for a soldier, and I had been married only a week.",
+   "literal": "Lot fell on me, to-me necessary was to-go into soldiers, and I then week as married.",
+   "note": "«Мне на́до бы́ло идти́» means «I had to go» (person in the dative plus «на́до»). «Неде́лю как жени́лся» means «it was a week since I married». The original text printed «на́до бы́ли», which is a slip, so it is corrected to «бы́ло» here.",
+   "tokens": [
+    {
+     "t": "Же́ребий",
+     "lemma": "жере́бий",
+     "gloss": "the lot",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "пал",
+     "lemma": "пасть",
+     "gloss": "fell",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "на́до",
+     "lemma": "на́до",
+     "gloss": "it is necessary",
+     "gram": "predicate word"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "идти́",
+     "lemma": "идти́",
+     "gloss": "to go (on foot)",
+     "gram": "verb, infinitive, motion"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": null
+    },
+    {
+     "t": "солда́ты",
+     "lemma": "солда́т",
+     "gloss": "soldiers",
+     "gram": "noun, masc., plural accusative"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тогда́",
+     "lemma": "тогда́",
+     "gloss": "at that time",
+     "gram": "adverb"
+    },
+    {
+     "t": "неде́лю",
+     "lemma": "неде́ля",
+     "gloss": "a week",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "since",
+     "gram": null
+    },
+    {
+     "t": "жени́лся",
+     "lemma": "жени́ться",
+     "gloss": "got married (of a man)",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Не хоте́лось мне от молодо́й жены́ уходи́ть.",
+   "en": "I did not want to leave my young wife.",
+   "literal": "Not wanted-itself to-me from young wife to-leave.",
+   "note": "This is an impersonal construction: «мне хоте́лось» means «I felt like». «Не хоте́лось» means «I didn't feel like». «От … жены́» is genitive (a case not yet covered).",
+   "tokens": [
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "хоте́лось",
+     "lemma": "хоте́ться",
+     "gloss": "felt like, wanted",
+     "gram": "verb, past, neuter, impersonal"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "молодо́й",
+     "lemma": "молодо́й",
+     "gloss": "young",
+     "gram": "adjective, fem., genitive sg"
+    },
+    {
+     "t": "жены́",
+     "lemma": "жена́",
+     "gloss": "wife",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "уходи́ть",
+     "lemma": "уходи́ть",
+     "gloss": "to leave, to go away",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́тушка ста́ла выть и говори́т: «Как Петру́шке идти́, он мо́лод».",
+   "en": "Mother began to wail and said: «How can Petrushka go? He is young.»",
+   "literal": "Mother began to-wail and says: How to-Petrushka to-go, he young.",
+   "note": "The narrator switches to the present («говори́т») to make the story more vivid. «Как Петру́шке идти́» is a rhetorical question: «How can Petrushka possibly go?» «Мо́лод» is the short form of the adjective, with no «to be».",
+   "tokens": [
+    {
+     "t": "Ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "mother (affectionate, peasant speech)",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "ста́ть",
+     "gloss": "began",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "выть",
+     "lemma": "выть",
+     "gloss": "to wail, to howl",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "how (can)",
+     "gram": null
+    },
+    {
+     "t": "Петру́шке",
+     "lemma": "Петру́шка",
+     "gloss": "to Petrushka (pet name for Petr)",
+     "gram": "noun, dative sg"
+    },
+    {
+     "t": "идти́",
+     "lemma": "идти́",
+     "gloss": "to go",
+     "gram": "verb, infinitive, motion"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun"
+    },
+    {
+     "t": "мо́лод",
+     "lemma": "мо́лод",
+     "gloss": "is young",
+     "gram": "short adjective, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Де́лать бы́ло не́чего, ста́ли меня́ собира́ть.",
+   "en": "There was nothing to be done, so they began to get me ready.",
+   "literal": "To-do was nothing, began me to-gather.",
+   "note": "«Де́лать бы́ло не́чего» is a set phrase meaning «there was nothing to be done». «Собира́ть» here means «to get someone ready for a journey».",
+   "tokens": [
+    {
+     "t": "Де́лать",
+     "lemma": "де́лать",
+     "gloss": "to do",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "не́чего",
+     "lemma": "не́чего",
+     "gloss": "nothing (to)",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "ста́ть",
+     "gloss": "began",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "собира́ть",
+     "lemma": "собира́ть",
+     "gloss": "to get ready, to pack off",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Сши́ла мне жена́ руба́хи, собрала́ мне де́нег, и наза́втра на́до бы́ло идти́ на ста́вку в го́род.",
+   "en": "My wife sewed me shirts and gathered some money for me, and the next day I had to go to the town for the muster.",
+   "literal": "Sewed to-me wife shirts, gathered to-me of-money, and next-day necessary was to-go on muster in town.",
+   "note": "The verb comes first for emphasis, which is common in storytelling. «Ста́вка» here is the recruitment muster, where men were examined and accepted into the army. «Де́нег» is genitive plural: «some money».",
+   "tokens": [
+    {
+     "t": "Сши́ла",
+     "lemma": "сшить",
+     "gloss": "sewed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "жена́",
+     "lemma": "жена́",
+     "gloss": "wife",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "руба́хи",
+     "lemma": "руба́ха",
+     "gloss": "shirts",
+     "gram": "noun, fem., plural accusative"
+    },
+    {
+     "t": "собрала́",
+     "lemma": "собра́ть",
+     "gloss": "gathered, collected",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "де́нег",
+     "lemma": "де́ньги",
+     "gloss": "of money, some money",
+     "gram": "noun, genitive plural"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "наза́втра",
+     "lemma": "наза́втра",
+     "gloss": "the next day",
+     "gram": "adverb"
+    },
+    {
+     "t": "на́до",
+     "lemma": "на́до",
+     "gloss": "necessary",
+     "gram": "predicate word"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "идти́",
+     "lemma": "идти́",
+     "gloss": "to go",
+     "gram": "verb, infinitive, motion"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "to, for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ста́вку",
+     "lemma": "ста́вка",
+     "gloss": "muster (for recruits)",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": null
+    },
+    {
+     "t": "го́род",
+     "lemma": "го́род",
+     "gloss": "town, city",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́тушка убива́лась — пла́кала, а я как поду́маю, что идти́ на́до, так се́рдце сожмётся, то́чно на смерть иду́.",
+   "en": "Mother grieved and wept, and whenever I thought that I had to go, my heart would clench, as if I were going to my death.",
+   "literal": "Mother grieved-herself — wept, and I as I-think that to-go necessary, so heart will-clench, as-if on death I-go.",
+   "note": "«Как поду́маю … так се́рдце сожмётся» means «every time I think …, then my heart clenches». The perfective future is used here for a repeated action. «Убива́ться» means «to grieve inconsolably».",
+   "tokens": [
+    {
+     "t": "Ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "убива́лась",
+     "lemma": "убива́ться",
+     "gloss": "grieved, was inconsolable",
+     "gram": "verb, past, fem., reflexive"
+    },
+    {
+     "t": "пла́кала",
+     "lemma": "пла́кать",
+     "gloss": "wept",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "whenever, as soon as",
+     "gram": null
+    },
+    {
+     "t": "поду́маю",
+     "lemma": "поду́мать",
+     "gloss": "I think, I happen to think",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "идти́",
+     "lemma": "идти́",
+     "gloss": "to go",
+     "gram": "verb, infinitive, motion"
+    },
+    {
+     "t": "на́до",
+     "lemma": "на́до",
+     "gloss": "it is necessary",
+     "gram": "predicate word"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "then",
+     "gram": null
+    },
+    {
+     "t": "се́рдце",
+     "lemma": "се́рдце",
+     "gloss": "heart",
+     "gram": "noun, neuter, nominative sg"
+    },
+    {
+     "t": "сожмётся",
+     "lemma": "сжа́ться",
+     "gloss": "will clench, will tighten",
+     "gram": "verb, future, 3rd sg, perfective, reflexive"
+    },
+    {
+     "t": "то́чно",
+     "lemma": "то́чно",
+     "gloss": "as if, just like",
+     "gram": "conjunction"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "to, for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "смерть",
+     "lemma": "смерть",
+     "gloss": "death",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "иду́",
+     "lemma": "идти́",
+     "gloss": "I am going",
+     "gram": "verb, present, 1st sg"
+    }
+   ]
+  },
+  {
+   "ru": "Собра́лись мы ввечеру́ все у́жинать.",
+   "en": "In the evening we all gathered to have supper.",
+   "literal": "Gathered-themselves we in-the-evening all to-sup.",
+   "note": "«Ввечеру́» is an old form of «ве́чером». «Ужи́нать» is the verb for eating supper.",
+   "tokens": [
+    {
+     "t": "Собра́лись",
+     "lemma": "собра́ться",
+     "gloss": "gathered",
+     "gram": "verb, past, plural, reflexive"
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ввечеру́",
+     "lemma": "ввечеру́",
+     "gloss": "in the evening",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "все",
+     "lemma": "все",
+     "gloss": "all",
+     "gram": "pronoun, plural"
+    },
+    {
+     "t": "у́жинать",
+     "lemma": "ужи́нать",
+     "gloss": "to have supper",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Никому́ и есть не хоте́лось.",
+   "en": "Nobody even felt like eating.",
+   "literal": "To-nobody even to-eat not wanted-itself.",
+   "note": "Another impersonal construction: the person is in the dative («никому́») and the verb is neuter («не хоте́лось»). Here «и» means «even».",
+   "tokens": [
+    {
+     "t": "Никому́",
+     "lemma": "никто́",
+     "gloss": "to nobody",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even",
+     "gram": "particle"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "to eat",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "хоте́лось",
+     "lemma": "хоте́ться",
+     "gloss": "felt like",
+     "gram": "verb, past, neuter, impersonal"
+    }
+   ]
+  },
+  {
+   "ru": "Ста́рший брат, Никола́й, лежа́л на печи́ и всё молча́л.",
+   "en": "My elder brother Nikolai lay on the stove and kept silent the whole time.",
+   "literal": "Elder brother, Nikolai, lay on stove and all was-silent.",
+   "note": "«На печи́» is prepositional (location, answering ГДЕ). «Всё» before a verb means «all the time, continuously».",
+   "tokens": [
+    {
+     "t": "Ста́рший",
+     "lemma": "ста́рший",
+     "gloss": "elder, older",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "брат",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "Никола́й",
+     "lemma": "Никола́й",
+     "gloss": "Nikolai",
+     "gram": "noun, masc., name"
+    },
+    {
+     "t": "лежа́л",
+     "lemma": "лежа́ть",
+     "gloss": "lay, was lying",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "печи́",
+     "lemma": "печь",
+     "gloss": "stove",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all the time",
+     "gram": "adverb"
+    },
+    {
+     "t": "молча́л",
+     "lemma": "молча́ть",
+     "gloss": "was silent",
+     "gram": "verb, past, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Молода́йка моя́ вы́ла.",
+   "en": "My young wife wailed.",
+   "literal": "Young-wife my wailed.",
+   "note": "«Молода́йка» is a dialect word for a newly married young woman. «Вы́ла» is the same verb as «выть» earlier: a loud, keening cry.",
+   "tokens": [
+    {
+     "t": "Молода́йка",
+     "lemma": "молода́йка",
+     "gloss": "young wife, young bride",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "моя́",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive pronoun, fem."
+    },
+    {
+     "t": "вы́ла",
+     "lemma": "выть",
+     "gloss": "wailed",
+     "gram": "verb, past, fem."
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц сиде́л серди́тый.",
+   "en": "Father sat there angry.",
+   "literal": "Father sat angry.",
+   "note": "«Серди́тый» is in the nominative, as it describes how he sat. English uses an adverb or «angrily» here.",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сиде́л",
+     "lemma": "сиде́ть",
+     "gloss": "sat",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "серди́тый",
+     "lemma": "серди́тый",
+     "gloss": "angry",
+     "gram": "adjective, masc., nominative"
+    }
+   ]
+  },
+  {
+   "ru": "Как ма́тушка постанови́ла на стол ка́шу, так никто́ её и не тро́нул.",
+   "en": "When Mother put the porridge on the table, nobody touched it.",
+   "literal": "As mother put on table porridge, so nobody it and not touched.",
+   "note": "«Как … так» means «as soon as … then». «Постанови́ть» is a dialect word for «поста́вить» (to put or set down). Porridge (ка́ша) was the basic peasant dish.",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "when, as soon as",
+     "gram": null
+    },
+    {
+     "t": "ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "постанови́ла",
+     "lemma": "постанови́ть",
+     "gloss": "put, set down (dialect for поста́вила)",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "стол",
+     "lemma": "стол",
+     "gloss": "table",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "ка́шу",
+     "lemma": "ка́ша",
+     "gloss": "porridge",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "then",
+     "gram": null
+    },
+    {
+     "t": "никто́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it, her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "тро́нул",
+     "lemma": "тро́нуть",
+     "gloss": "touched",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́тушка ста́ла звать Никола́я с пе́чи у́жинать.",
+   "en": "Mother began to call Nikolai down from the stove to eat supper.",
+   "literal": "Mother began to-call Nikolai from stove to-sup.",
+   "note": "«С пе́чи» means «from (off) the stove», the opposite of «на печи́». The infinitive «ужи́нать» expresses purpose: «to have supper».",
+   "tokens": [
+    {
+     "t": "Ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "ста́ть",
+     "gloss": "began",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "звать",
+     "lemma": "звать",
+     "gloss": "to call",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "Никола́я",
+     "lemma": "Никола́й",
+     "gloss": "Nikolai",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "пе́чи",
+     "lemma": "печь",
+     "gloss": "stove",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "у́жинать",
+     "lemma": "ужи́нать",
+     "gloss": "to have supper",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Он сошёл, перекрести́лся, сел у стола́, да и говори́т: «Не убива́йся, ма́тушка.",
+   "en": "He came down, crossed himself, sat down at the table and said: «Don't grieve, Mother.",
+   "literal": "He came-down, crossed-himself, sat by table, and and says: not grieve, mother.",
+   "note": "«Да и говори́т» is colloquial and means «and then says». «Не убива́йся» is a negative imperative, which uses the imperfective. Russians cross themselves before a meal or an important decision.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun"
+    },
+    {
+     "t": "сошёл",
+     "lemma": "сойти́",
+     "gloss": "came down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "перекрести́лся",
+     "lemma": "перекрести́ться",
+     "gloss": "crossed himself",
+     "gram": "verb, past, masc., reflexive"
+    },
+    {
+     "t": "сел",
+     "lemma": "сесть",
+     "gloss": "sat down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "стола́",
+     "lemma": "стол",
+     "gloss": "table",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction, colloquial"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and then",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "убива́йся",
+     "lemma": "убива́ться",
+     "gloss": "grieve (command)",
+     "gram": "verb, imperative, reflexive"
+    },
+    {
+     "t": "ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "mother (addressing her)",
+     "gram": "noun, fem., nominative used as address",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я пойду́ за Петру́шку в солда́ты, я ста́рше его́.",
+   "en": "I will go for a soldier in Petrushka's place; I am older than he is.",
+   "literal": "I will-go for Petrushka into soldiers, I older him.",
+   "note": "«Ста́рше его́» means «older than him» (comparative plus genitive). «Пойду́» is the perfective future of «идти́».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "пойду́",
+     "lemma": "пойти́",
+     "gloss": "I will go",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, in place of",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "Петру́шку",
+     "lemma": "Петру́шка",
+     "gloss": "Petrushka",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": null
+    },
+    {
+     "t": "солда́ты",
+     "lemma": "солда́т",
+     "gloss": "soldiers",
+     "gram": "noun, masc., plural accusative"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "ста́рше",
+     "lemma": "ста́рше",
+     "gloss": "older",
+     "gram": "adjective, comparative"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "than him",
+     "gram": "pronoun, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Аво́сь не пропаду́.",
+   "en": "Perhaps I won't be lost.",
+   "literal": "Maybe not I-will-perish.",
+   "note": "«Аво́сь» means «maybe, with a bit of luck». It is a very Russian word of hope and trust in fortune. «Пропаду́» is perfective future: «I will perish or be lost».",
+   "tokens": [
+    {
+     "t": "Аво́сь",
+     "lemma": "аво́сь",
+     "gloss": "perhaps, with luck",
+     "gram": "particle"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "пропаду́",
+     "lemma": "пропа́сть",
+     "gloss": "I will perish, I will be lost",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Отслужу́, да и приду́ домо́й.",
+   "en": "I'll serve my time and come home.",
+   "literal": "I-will-serve-out, and and I-will-come home.",
+   "note": "Both verbs are perfective future, for completed actions. «Да и» again means «and then».",
+   "tokens": [
+    {
+     "t": "Отслужу́",
+     "lemma": "отслужи́ть",
+     "gloss": "I will serve out my time",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction, colloquial"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and then",
+     "gram": null
+    },
+    {
+     "t": "приду́",
+     "lemma": "прийти́",
+     "gloss": "I will come",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "А ты, Пётр, без меня́ поко́й ба́тюшку с ма́тушкой и жену́ мою́ не обижа́й».",
+   "en": "And you, Pyotr, while I'm away, look after Father and Mother, and don't wrong my wife.»",
+   "literal": "And you, Pyotr, without me care-for father with mother and wife my not offend.",
+   "note": "«Поко́й» here is an old imperative of «поко́ить» (to look after, to give peace to), not the noun «поко́й» (peace). «Без меня́» is genitive: «without me». «Не оби́жай» is a negative imperative: «don't hurt».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you (informal)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "Пётр",
+     "lemma": "Пётр",
+     "gloss": "Pyotr (Petr)",
+     "gram": "noun, masc., name, used as address"
+    },
+    {
+     "t": "без",
+     "lemma": "без",
+     "gloss": "without",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "поко́й",
+     "lemma": "поко́ить",
+     "gloss": "care for, give peace to",
+     "gram": "verb, imperative",
+     "old": true
+    },
+    {
+     "t": "ба́тюшку",
+     "lemma": "ба́тюшка",
+     "gloss": "father (affectionate, peasant speech)",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ма́тушкой",
+     "lemma": "ма́тушка",
+     "gloss": "mother",
+     "gram": "noun, fem., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "жену́",
+     "lemma": "жена́",
+     "gloss": "wife",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "мою́",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive pronoun, fem., accusative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "обижа́й",
+     "lemma": "оби́жать",
+     "gloss": "offend, wrong",
+     "gram": "verb, imperative, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Я обра́довался, ма́тушка то́же переста́ла убива́ться; ста́ли собира́ть Никола́я.",
+   "en": "I was overjoyed, and Mother also stopped grieving; they began to get Nikolai ready.",
+   "literal": "I rejoiced, mother also stopped to-grieve; began to-gather Nikolai.",
+   "note": "After «переста́ть» (to stop) use an imperfective infinitive: «перестала́ убива́ться». The shocking part is that the narrator is glad, and he confesses it.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "обра́довался",
+     "lemma": "обра́доваться",
+     "gloss": "was glad, rejoiced",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    },
+    {
+     "t": "то́же",
+     "lemma": "то́же",
+     "gloss": "also",
+     "gram": "adverb"
+    },
+    {
+     "t": "переста́ла",
+     "lemma": "переста́ть",
+     "gloss": "stopped",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "убива́ться",
+     "lemma": "убива́ться",
+     "gloss": "to grieve",
+     "gram": "verb, infinitive, reflexive"
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "ста́ть",
+     "gloss": "began",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "собира́ть",
+     "lemma": "собира́ть",
+     "gloss": "to get ready",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "Никола́я",
+     "lemma": "Никола́й",
+     "gloss": "Nikolai",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Поутру́, когда́ я просну́лся, как поразду́мал, что за меня́ брат идёт, ста́ло мне то́шно.",
+   "en": "In the morning, when I woke up and thought it over, that my brother was going in my place, I felt sick at heart.",
+   "literal": "At-morning, when I woke-up, as I-thought-over that for me brother goes, became to-me sick.",
+   "note": "«Поутру́» is an old word for «у́тром». «Как поразду́мал» means «as soon as I thought it over». «Ста́ло мне то́шно» is impersonal: «I felt wretched». «Идёт» is present: he is on his way to serve.",
+   "tokens": [
+    {
+     "t": "Поутру́",
+     "lemma": "поутру́",
+     "gloss": "in the morning",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "просну́лся",
+     "lemma": "просну́ться",
+     "gloss": "woke up",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "as soon as",
+     "gram": null
+    },
+    {
+     "t": "поразду́мал",
+     "lemma": "поразду́мать",
+     "gloss": "thought it over",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, in place of",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "брат",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "идёт",
+     "lemma": "идти́",
+     "gloss": "is going",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "ста́ло",
+     "lemma": "ста́ть",
+     "gloss": "became",
+     "gram": "verb, past, neuter, impersonal"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "то́шно",
+     "lemma": "то́шно",
+     "gloss": "sick at heart, wretched",
+     "gram": "predicate adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Я и говорю́: «Не ходи́, Никола́й, мой черёд, я и пойду́».",
+   "en": "So I say: «Don't go, Nikolai, it's my turn, and I'll be the one to go.»",
+   "literal": "I and say: not go, Nikolai, my turn, I and will-go.",
+   "note": "«Я и говорю́» means «so I said» (the present tense again makes it vivid). «Не ходи́» is a negative imperative, imperfective. «Черёд» is an old or colloquial word for «о́чередь» (turn). «Я и пойду́» means «it is I who will go».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "so, and",
+     "gram": null
+    },
+    {
+     "t": "говорю́",
+     "lemma": "говори́ть",
+     "gloss": "say",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ходи́",
+     "lemma": "ходи́ть",
+     "gloss": "go (command)",
+     "gram": "verb, imperative, motion"
+    },
+    {
+     "t": "Никола́й",
+     "lemma": "Никола́й",
+     "gloss": "Nikolai",
+     "gram": "noun, masc., name, used as address"
+    },
+    {
+     "t": "мой",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive pronoun, masc."
+    },
+    {
+     "t": "черёд",
+     "lemma": "черёд",
+     "gloss": "turn",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(emphasis) the one who",
+     "gram": "particle"
+    },
+    {
+     "t": "пойду́",
+     "lemma": "пойти́",
+     "gloss": "will go",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А он молчи́т и собира́ется.",
+   "en": "But he stays silent and gets ready.",
+   "literal": "And he is-silent and gathers-himself.",
+   "note": "«Собира́ться» (reflexive) means «to get oneself ready», in contrast to «собира́ть» (to get someone else ready).",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun"
+    },
+    {
+     "t": "молчи́т",
+     "lemma": "молча́ть",
+     "gloss": "is silent",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "собира́ется",
+     "lemma": "собира́ться",
+     "gloss": "gets ready",
+     "gram": "verb, present, 3rd sg, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "И я собира́юсь.",
+   "en": "And I get ready too.",
+   "literal": "And I gather-myself.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and, also",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "собира́юсь",
+     "lemma": "собира́ться",
+     "gloss": "get ready",
+     "gram": "verb, present, 1st sg, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Пошли́ мы о́ба в го́род на ста́вку.",
+   "en": "We both went to the town for the muster.",
+   "literal": "Went we both to town on muster.",
+   "note": "«Пошли́» is the perfective past of «идти́», and means «set off on foot». «В го́род» (accusative) answers КУДА.",
+   "tokens": [
+    {
+     "t": "Пошли́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun"
+    },
+    {
+     "t": "о́ба",
+     "lemma": "о́ба",
+     "gloss": "both",
+     "gram": "numeral, masc."
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": null
+    },
+    {
+     "t": "го́род",
+     "lemma": "го́род",
+     "gloss": "town",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "for, to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ста́вку",
+     "lemma": "ста́вка",
+     "gloss": "muster",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Он стано́вится, и я становлю́сь.",
+   "en": "He takes his place in line, and I take mine.",
+   "literal": "He stands-himself, and I stand-myself.",
+   "note": "«Станови́ться» here means «to take one's place in the line» for inspection. It has the consonant alternation в → вл in the «я» form.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun"
+    },
+    {
+     "t": "стано́вится",
+     "lemma": "станови́ться",
+     "gloss": "takes his place, steps up",
+     "gram": "verb, present, 3rd sg, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "становлю́сь",
+     "lemma": "станови́ться",
+     "gloss": "take my place",
+     "gram": "verb, present, 1st sg, reflexive, consonant alternation"
+    }
+   ]
+  },
+  {
+   "ru": "О́ба мы ребя́та хоро́шие, стои́м — ждём, не бракуют нас.",
+   "en": "We are both fine lads; we stand and wait, and they don't reject us.",
+   "literal": "Both we lads good, stand — wait, not reject us.",
+   "note": "There is no verb «to be»: «о́ба мы ребя́та хоро́шие» means «we are both fine lads». «Бракова́ть» means «to reject as unfit». The unspoken «they» are the army doctors and officials. Being healthy, both brothers would be accepted.",
+   "tokens": [
+    {
+     "t": "О́ба",
+     "lemma": "о́ба",
+     "gloss": "both",
+     "gram": "numeral, masc."
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun"
+    },
+    {
+     "t": "ребя́та",
+     "lemma": "ребя́та",
+     "gloss": "lads, fellows",
+     "gram": "noun, plural"
+    },
+    {
+     "t": "хоро́шие",
+     "lemma": "хоро́ший",
+     "gloss": "good, fine",
+     "gram": "adjective, plural"
+    },
+    {
+     "t": "стои́м",
+     "lemma": "стоя́ть",
+     "gloss": "we stand",
+     "gram": "verb, present, 1st pl"
+    },
+    {
+     "t": "ждём",
+     "lemma": "ждать",
+     "gloss": "we wait",
+     "gram": "verb, present, 1st pl"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "бракуют",
+     "lemma": "бракова́ть",
+     "gloss": "reject as unfit",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "нас",
+     "lemma": "мы",
+     "gloss": "us",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Ста́рший брат посмотре́л на меня́ — усмехну́лся и говори́т: «Бу́дет, Пётр, ступа́й домо́й.",
+   "en": "My elder brother looked at me, gave a faint smile and said: «Enough, Pyotr, go home.",
+   "literal": "Elder brother looked at me — smiled-slightly and says: Enough, Pyotr, step home.",
+   "note": "«Бу́дет» as an exclamation means «enough!». «Ступа́й» is an informal imperative meaning «go, off you go». «Посмотре́ть на» takes the accusative («на меня́»).",
+   "tokens": [
+    {
+     "t": "Ста́рший",
+     "lemma": "ста́рший",
+     "gloss": "elder",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "брат",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "посмотре́л",
+     "lemma": "посмотре́ть",
+     "gloss": "looked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "усмехну́лся",
+     "lemma": "усмехну́ться",
+     "gloss": "smiled faintly, smirked",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Бу́дет",
+     "lemma": "быть",
+     "gloss": "enough!",
+     "gram": "verb, future 3rd sg, used as exclamation"
+    },
+    {
+     "t": "Пётр",
+     "lemma": "Пётр",
+     "gloss": "Pyotr",
+     "gram": "noun, masc., name, used as address"
+    },
+    {
+     "t": "ступа́й",
+     "lemma": "ступа́ть",
+     "gloss": "go, off you go",
+     "gram": "verb, imperative"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Да не скуча́йте по мне, я свое́й охо́той иду́».",
+   "en": "And don't pine for me; I'm going of my own free will.»",
+   "literal": "And not miss for me, I own will go.",
+   "note": "«Скуча́ть по» plus dative means «to miss, to long for». «Свое́й охо́той» (instrumental) means «of my own free will». Here «охо́та» keeps its old meaning of «wish», not «hunting». The plural «скуча́йте» addresses the whole family.",
+   "tokens": [
+    {
+     "t": "Да",
+     "lemma": "да",
+     "gloss": "and, but",
+     "gram": "conjunction, colloquial"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "скуча́йте",
+     "lemma": "скуча́ть",
+     "gloss": "miss, pine (command, plural)",
+     "gram": "verb, imperative, plural"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "for (missing someone)",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "свое́й",
+     "lemma": "свой",
+     "gloss": "my own",
+     "gram": "possessive pronoun, fem., instrumental"
+    },
+    {
+     "t": "охо́той",
+     "lemma": "охо́та",
+     "gloss": "willingly, of my own wish",
+     "gram": "noun, fem., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "иду́",
+     "lemma": "идти́",
+     "gloss": "I am going",
+     "gram": "verb, present, 1st sg"
+    }
+   ]
+  },
+  {
+   "ru": "Запла́кал я и пошёл домо́й.",
+   "en": "I burst into tears and went home.",
+   "literal": "Began-to-cry I and went home.",
+   "note": "«Запла́кал» is perfective, with the prefix за- marking the start of crying. The verb comes first for emphasis.",
+   "tokens": [
+    {
+     "t": "Запла́кал",
+     "lemma": "запла́кать",
+     "gloss": "burst into tears",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "А тепе́рь как вспо́мню про бра́та, ка́жется бы жизнь за него́ отда́л.",
+   "en": "And now, whenever I remember my brother, it seems I would give my life for him.",
+   "literal": "And now as I-remember about brother, seems would life for him gave.",
+   "note": "«Как вспо́мню» is the perfective future and means «whenever I remember». «Отда́л бы» (past plus «бы») means «would give», and here «бы» is separated from the verb. «Про» plus accusative means «about».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "whenever, as soon as",
+     "gram": null
+    },
+    {
+     "t": "вспо́мню",
+     "lemma": "вспо́мнить",
+     "gloss": "I remember",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "про",
+     "lemma": "про",
+     "gloss": "about",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "бра́та",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "ка́жется",
+     "lemma": "каза́ться",
+     "gloss": "it seems",
+     "gram": "verb, present, 3rd sg, reflexive"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "conditional particle"
+    },
+    {
+     "t": "жизнь",
+     "lemma": "жизнь",
+     "gloss": "life",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative (after preposition)"
+    },
+    {
+     "t": "отда́л",
+     "lemma": "отда́ть",
+     "gloss": "gave",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "id": "tolstoy-28",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 77,
+ "titleRu": "Соба́ка, пету́х и лиси́ца",
+ "titleEn": "The Dog, the Rooster and the Fox",
+ "level": 3,
+ "summaryEn": "A dog and a rooster travel together and spend the night by a tree. When a fox tries to flatter the rooster into coming down, he sends her to wake the 'caretaker', who is really the dog.",
+ "moral": "Cunning can be beaten by a quicker mind, and true friends protect each other. Flattery often hides a trap.",
+ "culture": [
+  {
+   "title": "Animal fables",
+   "text": "Russian fables (басни) usually give animals fixed characters. The fox (лиса́ or лиси́ца) is clever and deceitful, the dog is loyal, and the rooster is proud but wary. Russian children grew up knowing these types, so the story needs little explanation. Tolstoy wrote this one for his «А́збука» (ABC book), a reader for village schoolchildren."
+  },
+  {
+   "title": "The дво́рник",
+   "text": "A дво́рник was a yard-keeper or caretaker who looked after a courtyard or building, kept the gate, and often reported on the residents. The role was common in Russian cities and estates and survived into the 20th century. The rooster uses the word as a trick. The fox thinks a man is sleeping among the roots, so she goes off to find him."
+  },
+  {
+   "title": "Old and dialect words",
+   "text": "Tolstoy deliberately used simple, rural speech. Words like ввечеру́ (in the evening), про́меж (among, between) and забреха́ла (started barking) sound old-fashioned or dialectal today. Modern Russian would say ве́чером, ме́жду and зала́яла."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Соба́ка и пету́х пошли́ стра́нствовать.",
+   "en": "A dog and a rooster went off wandering.",
+   "literal": "Dog and rooster went to-wander.",
+   "note": "Russian has no articles, so «соба́ка» and «пету́х» can mean 'a dog' or 'the dog'. «Пошли́» is the plural past of «пойти́» (to set off on foot).",
+   "tokens": [
+    {
+     "t": "Соба́ка",
+     "lemma": "соба́ка",
+     "gloss": "dog",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пету́х",
+     "lemma": "пету́х",
+     "gloss": "rooster",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошли́",
+     "lemma": "пойти́",
+     "gloss": "set off, went",
+     "gram": "verb, perfective past, plural"
+    },
+    {
+     "t": "стра́нствовать",
+     "lemma": "стра́нствовать",
+     "gloss": "to wander, to travel about",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Ввечеру́ пету́х усну́л на де́реве, а соба́ка пристро́илась у того́ же де́рева, проме́ж коре́ньев.",
+   "en": "In the evening the rooster fell asleep in the tree, and the dog settled down by the same tree, among the roots.",
+   "literal": "In-evening rooster fell-asleep on tree, and dog settled-herself by that same tree, among roots.",
+   "note": "«На де́реве» is the prepositional case (location: in/on the tree). «У того́ же де́рева» is the genitive after «у» (by the same tree). «Пристро́илась» has «-ся», meaning 'made herself comfortable'.",
+   "tokens": [
+    {
+     "t": "Ввечеру́",
+     "lemma": "ввечеру́",
+     "gloss": "in the evening",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "пету́х",
+     "lemma": "пету́х",
+     "gloss": "rooster",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "усну́л",
+     "lemma": "усну́ть",
+     "gloss": "fell asleep",
+     "gram": "verb, perfective past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, in",
+     "gram": "preposition"
+    },
+    {
+     "t": "де́реве",
+     "lemma": "де́рево",
+     "gloss": "tree",
+     "gram": "noun, neut., prepositional sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while (contrast)",
+     "gram": null
+    },
+    {
+     "t": "соба́ка",
+     "lemma": "соба́ка",
+     "gloss": "dog",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "пристро́илась",
+     "lemma": "пристро́иться",
+     "gloss": "settled down, found a place",
+     "gram": "verb, perfective past, fem., reflexive"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "by, next to",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "того́",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, genitive masc./neut. sg"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "the very, the same",
+     "gram": "emphatic particle"
+    },
+    {
+     "t": "де́рева",
+     "lemma": "де́рево",
+     "gloss": "tree",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "проме́ж",
+     "lemma": "про́меж",
+     "gloss": "among, between",
+     "gram": "preposition + genitive",
+     "old": true
+    },
+    {
+     "t": "коре́ньев",
+     "lemma": "ко́рень",
+     "gloss": "roots",
+     "gram": "noun, masc., genitive pl",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Как пришло́ вре́мя, пету́х запе́л.",
+   "en": "When the time came, the rooster crowed.",
+   "literal": "When came time, rooster began-to-sing.",
+   "note": "«Как» here means 'when'. «Пришло́» is neuter because «вре́мя» is neuter. «Запе́л» (за- + петь) means 'began to sing/crow'.",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "when, as",
+     "gram": "conjunction"
+    },
+    {
+     "t": "пришло́",
+     "lemma": "прийти́",
+     "gloss": "came, arrived",
+     "gram": "verb, perfective past, neut."
+    },
+    {
+     "t": "вре́мя",
+     "lemma": "вре́мя",
+     "gloss": "time",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "пету́х",
+     "lemma": "пету́х",
+     "gloss": "rooster",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "запе́л",
+     "lemma": "запе́ть",
+     "gloss": "started crowing",
+     "gram": "verb, perfective past, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Лиси́ца услыха́ла петуха́, прибежа́ла и ста́ла сни́зу проси́ть, что́бы он сошёл к ней, бу́дто ей хо́чется оказа́ть почте́нье ему́ за то, что у него́ го́лос хорош.",
+   "en": "The fox heard the rooster, came running, and from below began to ask him to come down to her, as if she wanted to show him respect because he had such a fine voice.",
+   "literal": "Fox heard rooster, ran-up and began from-below to-ask, so-that he come-down to her, as-if to-her wants to-show respect to-him for that, that at him voice good.",
+   "note": "«Услыха́ть» takes the accusative here, and «петуха́» looks like the genitive because animate masculine nouns use the genitive form for the accusative. «Что́бы он сошёл» is a purpose or wish clause using the past form, which in Russian does not mean past time. «У него́ го́лос хорош» is the «у … есть» pattern ('he has a good voice'), and «хорош» is a short adjective with no 'is'.",
+   "tokens": [
+    {
+     "t": "Лиси́ца",
+     "lemma": "лиси́ца",
+     "gloss": "fox (vixen)",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "услыха́ла",
+     "lemma": "услыха́ть",
+     "gloss": "heard",
+     "gram": "verb, perfective past, fem.",
+     "old": true
+    },
+    {
+     "t": "петуха́",
+     "lemma": "пету́х",
+     "gloss": "rooster",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "прибежа́ла",
+     "lemma": "прибежа́ть",
+     "gloss": "came running",
+     "gram": "verb, perfective past, fem."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, perfective past, fem."
+    },
+    {
+     "t": "сни́зу",
+     "lemma": "сни́зу",
+     "gloss": "from below",
+     "gram": "adverb"
+    },
+    {
+     "t": "проси́ть",
+     "lemma": "проси́ть",
+     "gloss": "to ask, to beg",
+     "gram": "verb, imperfective infinitive"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сошёл",
+     "lemma": "сойти́",
+     "gloss": "come down",
+     "gram": "verb, perfective past, masc. (after чтобы)"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ней",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, dative (after preposition)"
+    },
+    {
+     "t": "бу́дто",
+     "lemma": "бу́дто",
+     "gloss": "as if, supposedly",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "to her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "хо́чется",
+     "lemma": "хоте́ться",
+     "gloss": "feels like, wants",
+     "gram": "verb, present, 3rd sg, impersonal"
+    },
+    {
+     "t": "оказа́ть",
+     "lemma": "оказа́ть",
+     "gloss": "to show, to render",
+     "gram": "verb, perfective infinitive"
+    },
+    {
+     "t": "почте́нье",
+     "lemma": "почте́ние",
+     "gloss": "respect, honour",
+     "gram": "noun, neut., accusative sg",
+     "old": true
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that",
+     "gram": "pronoun, accusative neut."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "го́лос",
+     "lemma": "го́лос",
+     "gloss": "voice",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "хоро́ш",
+     "lemma": "хоро́ший",
+     "gloss": "good, fine",
+     "gram": "adjective, short form, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Пету́х сказа́л: «На́до пре́жде разбуди́ть дво́рника, он спит проме́ж коре́ньев.",
+   "en": "The rooster said: “First we must wake the caretaker; he is sleeping among the roots.",
+   "literal": "Rooster said: “Necessary first to-wake caretaker, he sleeps among roots.",
+   "note": "«На́до» + infinitive means 'it is necessary to…'. There is no subject, so the English 'we must' is added. «Дво́рника» is accusative of an animate masculine noun, which looks like the genitive.",
+   "tokens": [
+    {
+     "t": "Пету́х",
+     "lemma": "пету́х",
+     "gloss": "rooster",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, perfective past, masc."
+    },
+    {
+     "t": "На́до",
+     "lemma": "на́до",
+     "gloss": "it is necessary",
+     "gram": "predicative word"
+    },
+    {
+     "t": "пре́жде",
+     "lemma": "пре́жде",
+     "gloss": "first, beforehand",
+     "gram": "adverb"
+    },
+    {
+     "t": "разбуди́ть",
+     "lemma": "разбуди́ть",
+     "gloss": "to wake up",
+     "gram": "verb, perfective infinitive"
+    },
+    {
+     "t": "дво́рника",
+     "lemma": "дво́рник",
+     "gloss": "caretaker, yard-keeper",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "спит",
+     "lemma": "спать",
+     "gloss": "sleeps",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "проме́ж",
+     "lemma": "про́меж",
+     "gloss": "among, between",
+     "gram": "preposition + genitive",
+     "old": true
+    },
+    {
+     "t": "коре́ньев",
+     "lemma": "ко́рень",
+     "gloss": "roots",
+     "gram": "noun, masc., genitive pl",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Пусть отопрёт, тогда́ я сойду́».",
+   "en": "Let him unlock the gate, and then I will come down.”",
+   "literal": "Let (he) unlock, then I will-come-down.”",
+   "note": "«Пусть» + 3rd person means 'let him/her…'. The object is left out: 'unlock (the gate/door)'. «Сойду́» is perfective, so it is a future form meaning 'I will come down'.",
+   "tokens": [
+    {
+     "t": "Пусть",
+     "lemma": "пусть",
+     "gloss": "let (him)",
+     "gram": "particle (3rd-person command)"
+    },
+    {
+     "t": "отопрёт",
+     "lemma": "отпере́ть",
+     "gloss": "unlock, open",
+     "gram": "verb, perfective, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сойду́",
+     "lemma": "сойти́",
+     "gloss": "will come down",
+     "gram": "verb, perfective future, 1st sg"
+    }
+   ]
+  },
+  {
+   "ru": "Лиси́ца ста́ла иска́ть дво́рника и забреха́ла.",
+   "en": "The fox began to look for the caretaker and started barking.",
+   "literal": "Fox began to-look-for caretaker and started-barking.",
+   "note": "In «забреха́ла» the second «за-» is the 'start' prefix, so it means 'burst into barking'. The word is rural, from «брехать» (modern: «ла́ять»). It is unclear whether it is the fox or the dog who barks. In the original, the dog's barking is what catches the fox.",
+   "tokens": [
+    {
+     "t": "Лиси́ца",
+     "lemma": "лиси́ца",
+     "gloss": "fox",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, perfective past, fem."
+    },
+    {
+     "t": "иска́ть",
+     "lemma": "иска́ть",
+     "gloss": "to look for",
+     "gram": "verb, imperfective infinitive"
+    },
+    {
+     "t": "дво́рника",
+     "lemma": "дво́рник",
+     "gloss": "caretaker",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "забреха́ла",
+     "lemma": "забреха́ть",
+     "gloss": "started barking",
+     "gram": "verb, perfective past, fem.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Соба́ка жи́во вскочи́ла и задуши́ла лиси́цу.",
+   "en": "The dog quickly leapt up and strangled the fox.",
+   "literal": "Dog briskly jumped-up and strangled fox.",
+   "note": "«Жи́во» is an old use meaning 'briskly, quickly', not 'alive'. «Лиси́цу» is the accusative of a feminine noun (-а → -у). Both verbs are perfective past, for quick completed actions.",
+   "tokens": [
+    {
+     "t": "Соба́ка",
+     "lemma": "соба́ка",
+     "gloss": "dog",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "жи́во",
+     "lemma": "жи́во",
+     "gloss": "briskly, quickly",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "вскочи́ла",
+     "lemma": "вскочи́ть",
+     "gloss": "leapt up",
+     "gram": "verb, perfective past, fem."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "задуши́ла",
+     "lemma": "задуши́ть",
+     "gloss": "strangled",
+     "gram": "verb, perfective past, fem."
+    },
+    {
+     "t": "лиси́цу",
+     "lemma": "лиси́ца",
+     "gloss": "fox",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense (masculine, feminine, plural)",
+  "Accusative of animate nouns",
+  "Prepositional of nouns (на дереве)",
+  "Genitive after prepositions (промеж корений)"
+ ]
+}

@@ -1,0 +1,1517 @@
+{
+ "vocab": [
+  {
+   "ru": "ста́рый",
+   "en": "old",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "но́вый",
+   "en": "new",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "молодо́й",
+   "en": "young",
+   "pos": "adjective",
+   "gram": "hard, stressed ending",
+   "page": 185
+  },
+  {
+   "ru": "совреме́нный",
+   "en": "modern",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "интере́сный",
+   "en": "interesting",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "ску́чный",
+   "en": "boring",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "дли́нный",
+   "en": "long",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "тёмный",
+   "en": "dark",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "све́тлый",
+   "en": "light",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "солёный",
+   "en": "salty",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "вку́сный",
+   "en": "tasty",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "тёплый",
+   "en": "warm",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "холо́дный",
+   "en": "cold",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "ка́ждый",
+   "en": "each, every",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "бе́лый",
+   "en": "white",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "кра́сный",
+   "en": "red",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "шу́мный",
+   "en": "bustling, noisy",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "свобо́дный",
+   "en": "free",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "делово́й",
+   "en": "business",
+   "pos": "adjective",
+   "gram": "hard, stressed ending",
+   "page": 185
+  },
+  {
+   "ru": "выходно́й",
+   "en": "day off",
+   "pos": "adjective",
+   "gram": "hard, stressed ending",
+   "page": 185
+  },
+  {
+   "ru": "дешёвый",
+   "en": "cheap",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "краси́вый",
+   "en": "beautiful",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "бы́стрый",
+   "en": "fast, quick",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "ме́дленный",
+   "en": "slow",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "весёлый",
+   "en": "cheerful, funny",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "гру́стный",
+   "en": "sad",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "прия́тный",
+   "en": "pleasant",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "тру́дный",
+   "en": "difficult",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "бе́дный",
+   "en": "poor",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "бога́тый",
+   "en": "rich",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "пе́рвый",
+   "en": "first",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 185
+  },
+  {
+   "ru": "после́дний",
+   "en": "last",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "дома́шний",
+   "en": "home",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "си́ний",
+   "en": "blue",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "зи́мний",
+   "en": "winter",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "весе́нний",
+   "en": "spring",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "ле́тний",
+   "en": "summer",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "осе́нний",
+   "en": "autumn",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "ра́нний",
+   "en": "early",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "по́здний",
+   "en": "later",
+   "pos": "adjective",
+   "gram": "soft",
+   "page": 185
+  },
+  {
+   "ru": "ру́сский",
+   "en": "Russian",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "англи́йский",
+   "en": "English",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "италья́нский",
+   "en": "Italian",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "францу́зский",
+   "en": "French",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "неме́цкий",
+   "en": "German",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "америка́нский",
+   "en": "American",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "европе́йский",
+   "en": "European",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "экономи́ческий",
+   "en": "economic",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "ма́ленький",
+   "en": "small",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "лёгкий",
+   "en": "easy",
+   "pos": "adjective",
+   "gram": "hard, after г",
+   "page": 186
+  },
+  {
+   "ru": "жа́ркий",
+   "en": "hot",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "ти́хий",
+   "en": "quiet",
+   "pos": "adjective",
+   "gram": "hard, after х",
+   "page": 186
+  },
+  {
+   "ru": "гро́мкий",
+   "en": "loud",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "кре́пкий",
+   "en": "strong",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "плохо́й",
+   "en": "bad",
+   "pos": "adjective",
+   "gram": "hard, stressed ending, after х",
+   "page": 186
+  },
+  {
+   "ru": "друго́й",
+   "en": "other, different, another",
+   "pos": "adjective",
+   "gram": "hard, stressed ending, after г",
+   "page": 186
+  },
+  {
+   "ru": "дорого́й",
+   "en": "expensive",
+   "pos": "adjective",
+   "gram": "hard, stressed ending, after г",
+   "page": 186
+  },
+  {
+   "ru": "сла́дкий",
+   "en": "sweet",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "го́рький",
+   "en": "bitter",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "сухо́й",
+   "en": "dry",
+   "pos": "adjective",
+   "gram": "hard, stressed ending, after х",
+   "page": 186
+  },
+  {
+   "ru": "коро́ткий",
+   "en": "short",
+   "pos": "adjective",
+   "gram": "hard, after к",
+   "page": 186
+  },
+  {
+   "ru": "горя́чий",
+   "en": "hot",
+   "pos": "adjective",
+   "gram": "soft, after ч",
+   "page": 187
+  },
+  {
+   "ru": "сле́дующий",
+   "en": "next",
+   "pos": "adjective",
+   "gram": "soft, after щ",
+   "page": 187
+  },
+  {
+   "ru": "ста́рший",
+   "en": "older",
+   "pos": "adjective",
+   "gram": "soft, after ш",
+   "page": 187
+  },
+  {
+   "ru": "мла́дший",
+   "en": "younger",
+   "pos": "adjective",
+   "gram": "soft, after ш",
+   "page": 187
+  },
+  {
+   "ru": "све́жий",
+   "en": "fresh",
+   "pos": "adjective",
+   "gram": "soft, after ж",
+   "page": 187
+  },
+  {
+   "ru": "хоро́ший",
+   "en": "good",
+   "pos": "adjective",
+   "gram": "soft, after ш",
+   "page": 187
+  },
+  {
+   "ru": "рабо́чий",
+   "en": "working",
+   "pos": "adjective",
+   "gram": "soft, after ч",
+   "page": 187
+  },
+  {
+   "ru": "настоя́щий",
+   "en": "real",
+   "pos": "adjective",
+   "gram": "soft, after щ",
+   "page": 187
+  },
+  {
+   "ru": "большо́й",
+   "en": "big",
+   "pos": "adjective",
+   "gram": "must be memorized (большо́й, больша́я, большо́е, больши́е)",
+   "page": 188
+  },
+  {
+   "ru": "чужо́й",
+   "en": "alien, other people's, foreign",
+   "pos": "adjective",
+   "gram": "must be memorized (чужо́й, чужа́я, чужо́е, чужи́е)",
+   "page": 188
+  },
+  {
+   "ru": "ва́жный",
+   "en": "important",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 191
+  },
+  {
+   "ru": "зелёный",
+   "en": "green",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 192
+  },
+  {
+   "ru": "чёрный",
+   "en": "black",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 192
+  },
+  {
+   "ru": "иностра́нный",
+   "en": "foreign",
+   "pos": "adjective",
+   "gram": "hard",
+   "page": 192
+  },
+  {
+   "ru": "каково́й",
+   "en": "which, what kind of",
+   "pos": "other",
+   "gram": null,
+   "page": 184
+  },
+  {
+   "ru": "како́й",
+   "en": "what, which (question to an adjective)",
+   "pos": "pronoun",
+   "gram": "какой, какая, какое, какие",
+   "page": 184
+  },
+  {
+   "ru": "мочь",
+   "en": "to be able, can (depending on circumstances)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я могу́, ты мо́жешь, они́ мо́гут; он мог, она́ могла́)",
+   "page": 196
+  },
+  {
+   "ru": "уме́ть",
+   "en": "to know how to, can (acquired skill)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я уме́ю, ты уме́ешь, они́ уме́ют)",
+   "page": 196
+  },
+  {
+   "ru": "е́здить",
+   "en": "to go, travel by transport (regularly / round trip)",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я е́зжу, ты е́здишь, они́ е́здят)",
+   "page": 200
+  },
+  {
+   "ru": "е́хать",
+   "en": "to go, travel by transport (now / planned)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я е́ду, ты е́дешь, они́ е́дут)",
+   "page": 200
+  },
+  {
+   "ru": "ходи́ть",
+   "en": "to go on foot (regularly / round trip)",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я хожу́, ты хо́дишь)",
+   "page": 200
+  },
+  {
+   "ru": "идти́",
+   "en": "to go on foot (now / planned)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я иду́, ты идёшь)",
+   "page": 200
+  },
+  {
+   "ru": "води́ть маши́ну",
+   "en": "to drive a car",
+   "pos": "phrase",
+   "gram": null,
+   "page": 197
+  },
+  {
+   "ru": "игра́ть",
+   "en": "to play",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я игра́ю, ты игра́ешь)",
+   "page": 197
+  },
+  {
+   "ru": "гото́вить",
+   "en": "to cook",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я гото́влю, ты гото́вишь)",
+   "page": 197
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to vacation",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отдыха́ю, ты отдыха́ешь)",
+   "page": 190
+  },
+  {
+   "ru": "ждать",
+   "en": "to wait for, to expect",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я жду, ты ждёшь)",
+   "page": 192
+  },
+  {
+   "ru": "понима́ть",
+   "en": "to understand",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я понима́ю, ты понима́ешь)",
+   "page": 197
+  },
+  {
+   "ru": "спать",
+   "en": "to sleep",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я сплю, ты спишь)",
+   "page": 198
+  },
+  {
+   "ru": "хоте́ть",
+   "en": "to want",
+   "pos": "verb",
+   "gram": "irregular (я хочу́, ты хо́чешь)",
+   "page": 197
+  },
+  {
+   "ru": "у́жинать",
+   "en": "to have dinner",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я ужи́наю, ты ужи́наешь)",
+   "page": 192
+  },
+  {
+   "ru": "плати́ть",
+   "en": "to pay",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я плачу́, ты пла́тишь)",
+   "page": 193
+  },
+  {
+   "ru": "покупа́ть",
+   "en": "to buy",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я покупа́ю, ты покупа́ешь)",
+   "page": 193
+  },
+  {
+   "ru": "го́род",
+   "en": "city",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 190
+  },
+  {
+   "ru": "страна́",
+   "en": "country",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 185
+  },
+  {
+   "ru": "пого́да",
+   "en": "weather",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 190
+  },
+  {
+   "ru": "вопро́с",
+   "en": "question",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 187
+  },
+  {
+   "ru": "реше́ние",
+   "en": "decision",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 187
+  },
+  {
+   "ru": "собы́тие",
+   "en": "event",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 192
+  },
+  {
+   "ru": "ребёнок",
+   "en": "child, baby",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 192
+  },
+  {
+   "ru": "но́вости",
+   "en": "news",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 186
+  },
+  {
+   "ru": "часы́",
+   "en": "watch, clock",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 194
+  },
+  {
+   "ru": "очки́",
+   "en": "glasses",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 187
+  },
+  {
+   "ru": "во́лосы",
+   "en": "hair",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 194
+  },
+  {
+   "ru": "глаза́",
+   "en": "eyes",
+   "pos": "noun",
+   "gram": "pl. (sg. глаз)",
+   "page": 194
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 197
+  },
+  {
+   "ru": "трениро́вка",
+   "en": "training session, workout",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 197
+  },
+  {
+   "ru": "экску́рсия",
+   "en": "excursion",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 197
+  },
+  {
+   "ru": "права́",
+   "en": "driving licence",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 197
+  },
+  {
+   "ru": "ку́рсы",
+   "en": "courses, lessons",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 197
+  },
+  {
+   "ru": "командиро́вка",
+   "en": "business trip",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 200
+  },
+  {
+   "ru": "о́тпуск",
+   "en": "holiday, leave from work",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 201
+  },
+  {
+   "ru": "да́ча",
+   "en": "summer cottage, dacha",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 201
+  },
+  {
+   "ru": "мо́ре",
+   "en": "sea",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 201
+  },
+  {
+   "ru": "гастро́ли",
+   "en": "tour (of a theatre)",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 201
+  },
+  {
+   "ru": "ча́сто",
+   "en": "often",
+   "pos": "adverb",
+   "gram": null,
+   "page": 200
+  },
+  {
+   "ru": "ре́дко",
+   "en": "rarely",
+   "pos": "adverb",
+   "gram": null,
+   "page": 200
+  },
+  {
+   "ru": "иногда́",
+   "en": "sometimes",
+   "pos": "adverb",
+   "gram": null,
+   "page": 200
+  },
+  {
+   "ru": "всегда́",
+   "en": "always",
+   "pos": "adverb",
+   "gram": null,
+   "page": 200
+  },
+  {
+   "ru": "никогда́",
+   "en": "never",
+   "pos": "adverb",
+   "gram": null,
+   "page": 200
+  },
+  {
+   "ru": "ско́ро",
+   "en": "soon",
+   "pos": "adverb",
+   "gram": null,
+   "page": 200
+  },
+  {
+   "ru": "обра́тно",
+   "en": "back",
+   "pos": "adverb",
+   "gram": null,
+   "page": 202
+  },
+  {
+   "ru": "ра́ньше",
+   "en": "earlier, in the past",
+   "pos": "adverb",
+   "gram": null,
+   "page": 197
+  },
+  {
+   "ru": "сли́шком",
+   "en": "too (much)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 190
+  },
+  {
+   "ru": "домо́й",
+   "en": "(to) home",
+   "pos": "adverb",
+   "gram": null,
+   "page": 201
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Пари́ж – о́чень краси́вый го́род.",
+   "en": "Paris is a very beautiful city.",
+   "page": 190
+  },
+  {
+   "ru": "Вчера́ у меня́ был тру́дный день.",
+   "en": "Yesterday I had a hard day.",
+   "page": 190
+  },
+  {
+   "ru": "Сего́дня на у́лице хоро́шая пого́да.",
+   "en": "Today the weather is nice.",
+   "page": 190
+  },
+  {
+   "ru": "Здесь стро́ят но́вый торго́вый центр.",
+   "en": "A new shopping centre is being built here.",
+   "page": 190
+  },
+  {
+   "ru": "Почему́ ты не пьёшь чай? — Он сли́шком горя́чий.",
+   "en": "Why don't you drink tea? — It's too hot.",
+   "page": 190
+  },
+  {
+   "ru": "Когда́ у тебя́ бу́дет сле́дующий экза́мен? — В суббо́ту.",
+   "en": "When will you have your next exam? — On Saturday.",
+   "page": 190
+  },
+  {
+   "ru": "В э́ти выходны́е дни я бу́ду рабо́тать, а в сле́дующие выходны́е я бу́ду отдыха́ть на да́че.",
+   "en": "This weekend I will work but the next weekend I will relax in my summer cottage.",
+   "page": 190
+  },
+  {
+   "ru": "В сле́дующий четве́рг мы идём в теа́тр на премье́ру.",
+   "en": "Next Thursday we are going to the theatre to see a premiere.",
+   "page": 190
+  },
+  {
+   "ru": "У нас есть друго́е реше́ние.",
+   "en": "We have a different decision.",
+   "page": 190
+  },
+  {
+   "ru": "Мама, я хочу́ друго́й телефо́н.",
+   "en": "Mum, I want to have a new phone.",
+   "page": 190
+  },
+  {
+   "ru": "У вас до́ма есть горя́чая вода́? — Нет, то́лько холо́дная.",
+   "en": "Do you have hot water at home? — No, we have only cold water.",
+   "page": 191
+  },
+  {
+   "ru": "Сего́дня жа́ркий день!",
+   "en": "It's a hot day today!",
+   "page": 191
+  },
+  {
+   "ru": "Ты смотре́л америка́нский фильм «Чужо́й»? — Нет. А о чём э́тот фильм?",
+   "en": "Have you seen an American film “Alien”? — No. What is it about?",
+   "page": 191
+  },
+  {
+   "ru": "Како́й чай ты бу́дешь, чёрный и́ли зелёный? — Зелёный, пожа́луйста.",
+   "en": "What tea would you like to drink, black or green? — Green tea, please.",
+   "page": 192
+  },
+  {
+   "ru": "Каки́е иностра́нные языки́ Вы зна́ете? — Неме́цкий и испа́нский.",
+   "en": "What foreign languages do you know? — German and Spanish.",
+   "page": 192
+  },
+  {
+   "ru": "Како́е вино́ ты лю́бишь, сла́дкое и́ли сухо́е? — Я люблю́ сухо́е.",
+   "en": "What wine do you like, sweet or dry? — I like dry wine.",
+   "page": 192
+  },
+  {
+   "ru": "Бе́лое и́ли кра́сное? — Кра́сное.",
+   "en": "White or red? — Red.",
+   "page": 192
+  },
+  {
+   "ru": "Ты не зна́ешь, кака́я за́втра бу́дет пого́да? — Я смотре́ла в интерне́те, за́втра бу́дет о́чень хоро́шая пого́да!",
+   "en": "Do you know what the weather will be like tomorrow? — I've surfed the Internet, tomorrow the weather should be very good!",
+   "page": 192
+  },
+  {
+   "ru": "Како́е пи́во ты лю́бишь бо́льше, тёмное и́ли све́тлое? — Тёмное. А ты? — Све́тлое.",
+   "en": "What beer do you like more, dark or light? — Dark. And you? — Light.",
+   "page": 192
+  },
+  {
+   "ru": "У них ско́ро бу́дет ребёнок.",
+   "en": "They will have a baby soon.",
+   "page": 192
+  },
+  {
+   "ru": "Э́то большо́е собы́тие в их жи́зни.",
+   "en": "It's a great event in their life.",
+   "page": 192
+  },
+  {
+   "ru": "Они́ ждут де́вочку.",
+   "en": "They are expecting a girl.",
+   "page": 192
+  },
+  {
+   "ru": "Ты бу́дешь у́жинать? — Извини́, нет. Я о́чень хочу́ спать. У меня́ сего́дня был дли́нный и тру́дный день.",
+   "en": "Are you going to have dinner? — Sorry, I'm not. I'm too tired. I had a long and hard day today.",
+   "page": 192
+  },
+  {
+   "ru": "Говоря́т, Евро́пу ждёт о́чень холо́дная зима́.",
+   "en": "There is talk that Europe will have a very cold winter.",
+   "page": 192
+  },
+  {
+   "ru": "Вы её зна́ете? — Нет! Я пе́рвый раз её ви́жу!",
+   "en": "Do you know her? — No, I see her for the first time!",
+   "page": 193
+  },
+  {
+   "ru": "Когда́ ты после́дний раз плати́л за интерне́т? — Не по́мню.",
+   "en": "When did you pay for the internet last time? — I don't remember.",
+   "page": 193
+  },
+  {
+   "ru": "Э́то о́чень дорого́й магази́н. Я никогда́ не покупа́ю здесь оде́жду и о́бувь.",
+   "en": "It's a very expensive shop. I never buy clothes and shoes here.",
+   "page": 193
+  },
+  {
+   "ru": "Когда́ у тебя́ бу́дет сле́дующий выходно́й? — В э́тот четве́рг. — А что сего́дня? — Сего́дня вто́рник.",
+   "en": "When will you have your next day off? — This Thursday. — And what day is today? — Today is Tuesday.",
+   "page": 193
+  },
+  {
+   "ru": "Де́ти ждут Но́вый год!",
+   "en": "The children are looking forward to New Year!",
+   "page": 193
+  },
+  {
+   "ru": "Говоря́т, нас ждёт холо́дное ле́то.",
+   "en": "They say we will have a cold summer.",
+   "page": 193
+  },
+  {
+   "ru": "Како́й журна́л ты чита́ешь? — Я чита́ю «Космополи́тен».",
+   "en": "What magazine are you reading? — I am reading “Cosmopolitan”.",
+   "page": 193
+  },
+  {
+   "ru": "У тебя́ есть маши́на? — Да, есть. — А кака́я у тебя́ маши́на? — У меня́ но́вая «Лада-Калина».",
+   "en": "Do you have a car? — Yes, I do. — And what kind of car do you have? — I have a new Lada Kalina.",
+   "page": 194
+  },
+  {
+   "ru": "У тебя́ есть часы́? — Да, есть.",
+   "en": "Do you have a watch? — Yes, I do.",
+   "page": 194
+  },
+  {
+   "ru": "Я ви́жу, у тебя́ но́вые часы́?! Дороги́е?",
+   "en": "I see, you have a new watch?! Is it expensive?",
+   "page": 194
+  },
+  {
+   "ru": "Я ви́жу, у вас больша́я семья́!",
+   "en": "I see, you have a big family!",
+   "page": 194
+  },
+  {
+   "ru": "Како́й у тебя́ телефо́н? — У меня́ «Samsung», после́дняя моде́ль.",
+   "en": "What phone do you have? — I have a Samsung, the latest model.",
+   "page": 194
+  },
+  {
+   "ru": "У тебя́ сего́дня есть свобо́дное вре́мя? — Да, есть. А что ты хо́чешь?",
+   "en": "Do you have free time today? — Yes, I do. Do you want anything?",
+   "page": 194
+  },
+  {
+   "ru": "Ты идёшь в институ́т сего́дня? — Нет. У меня́ сего́дня свобо́дный день.",
+   "en": "Are you going to the institute today? — No. I have a day off.",
+   "page": 194
+  },
+  {
+   "ru": "Ната́ша о́чень краси́вая де́вушка.",
+   "en": "Natasha is a very beautiful girl.",
+   "page": 194
+  },
+  {
+   "ru": "У неё дли́нные тёмные во́лосы и больши́е зелёные глаза́.",
+   "en": "She has long dark hair and big green eyes.",
+   "page": 194
+  },
+  {
+   "ru": "Извини́, но у меня́ плохи́е но́вости для тебя́.",
+   "en": "Sorry, but I have bad news for you.",
+   "page": 195
+  },
+  {
+   "ru": "Нет. Сего́дня у меня́ после́дний день здесь.",
+   "en": "No. Today is my last day here.",
+   "page": 195
+  },
+  {
+   "ru": "Здесь хо́лодно. ↔ Говоря́т, нас ждёт холо́дное ле́то.",
+   "en": "It's cold here. ↔ They say we will have a cold summer.",
+   "page": 195
+  },
+  {
+   "ru": "Э́то ва́жное реше́ние. Э́то о́чень ва́жно!",
+   "en": "This is an important decision. This is very important!",
+   "page": 195
+  },
+  {
+   "ru": "Мой сын уже́ уме́ет ходи́ть.",
+   "en": "My son already can walk.",
+   "page": 197
+  },
+  {
+   "ru": "Мой сын уже́ уме́ет говори́ть.",
+   "en": "My son already can speak.",
+   "page": 197
+  },
+  {
+   "ru": "Мой сын уже́ уме́ет чита́ть.",
+   "en": "My son already can read.",
+   "page": 197
+  },
+  {
+   "ru": "Я уме́ю води́ть маши́ну.",
+   "en": "I can drive a car.",
+   "page": 197
+  },
+  {
+   "ru": "Ты идёшь за́втра на трениро́вку? — Нет. За́втра я не могу́. У меня́ за́втра бу́дет встре́ча.",
+   "en": "Are you going to training tomorrow? — No. Tomorrow I can't. I will have a meeting tomorrow.",
+   "page": 197
+  },
+  {
+   "ru": "Ты уме́ешь игра́ть в билья́рд? — Да, уме́ю. Но игра́ю не о́чень хорошо́.",
+   "en": "Can you play billiards? — Yes, I can, but I don't play well.",
+   "page": 197
+  },
+  {
+   "ru": "Ты за́втра идёшь игра́ть в билья́рд? — Нет, я не могу́. За́втра ве́чером у меня́ бу́дет встре́ча.",
+   "en": "Are you going to play billiards tomorrow? — No, I can't. I am having a meeting tomorrow evening.",
+   "page": 197
+  },
+  {
+   "ru": "Не понима́ю, как ты мо́жешь спать, когда́ рабо́тает телеви́зор!",
+   "en": "I can't understand how you manage to sleep when the TV is switched on.",
+   "page": 197
+  },
+  {
+   "ru": "Анто́н и Ве́ра бы́ли вчера́ на экску́рсии? — Нет, вчера́ они́ не могли́. У них вчера́ был экза́мен.",
+   "en": "Were Anton and Vera at the excursion yesterday? — No, they couldn't yesterday. Yesterday they had an exam.",
+   "page": 197
+  },
+  {
+   "ru": "Ра́ньше моя́ жена́ не уме́ла гото́вить, а сейча́с гото́вит хорошо́.",
+   "en": "In the past my wife couldn't cook but now she cooks well.",
+   "page": 197
+  },
+  {
+   "ru": "Ви́ктор, ты уме́ешь води́ть маши́ну? — Да, уме́ю. — А права́ у тебя́ есть? — Нет, но ско́ро бу́дут. Я сейча́с хожу́ на ку́рсы.",
+   "en": "Victor, can you drive? — Yes, I can. — Do you have a driving licence? — No, but I will have soon. I am attending driving lessons now.",
+   "page": 197
+  },
+  {
+   "ru": "Я не могу́ сего́дня води́ть маши́ну, потому́ что у́тром пил пи́во.",
+   "en": "I can't drive a car today because I drank beer in the morning.",
+   "page": 198
+  },
+  {
+   "ru": "Я не могу́ чита́ть. Здесь тёмно, и я пло́хо ви́жу.",
+   "en": "I can't read. It's dark here and I don't see well.",
+   "page": 198
+  },
+  {
+   "ru": "Я никогда́ не сплю днём. Е́сли я сплю днём, я не могу́ спать но́чью.",
+   "en": "I never sleep during the day. If I sleep during the day, I can't sleep at night.",
+   "page": 198
+  },
+  {
+   "ru": "У нас до́ма живёт попуга́й. Он уме́ет говори́ть.",
+   "en": "A parrot lives in our home. It can talk.",
+   "page": 198
+  },
+  {
+   "ru": "Где ты был? — Я е́здил в Москву́.",
+   "en": "Where were you? — I went to Moscow.",
+   "page": 200
+  },
+  {
+   "ru": "Я ча́сто е́зжу в Москву́ в командиро́вки.",
+   "en": "I often go to Moscow on business trips.",
+   "page": 200
+  },
+  {
+   "ru": "Приве́т! Ты то́же е́дешь в Москву́?",
+   "en": "Hi! Are you going to Moscow too?",
+   "page": 200
+  },
+  {
+   "ru": "Ско́ро я е́ду в Москву́ в командиро́вку.",
+   "en": "Soon I am going to Moscow on a business trip.",
+   "page": 200
+  },
+  {
+   "ru": "Вчера́ я ходи́л на рабо́ту.",
+   "en": "Yesterday I was at my work.",
+   "page": 200
+  },
+  {
+   "ru": "За́втра я иду́ на рабо́ту.",
+   "en": "Tomorrow I am going to my work.",
+   "page": 200
+  },
+  {
+   "ru": "Где вы бы́ли вчера́ ве́чером? — Мы ходи́ли в теа́тр.",
+   "en": "Where were you yesterday evening? — We went to the theatre.",
+   "page": 201
+  },
+  {
+   "ru": "Где вы отдыха́ли? — Мы е́здили на мо́ре в Ита́лию.",
+   "en": "Where did you vacation? — We went to the seaside in Italy.",
+   "page": 201
+  },
+  {
+   "ru": "Мы ча́сто хо́дим в теа́тр.",
+   "en": "We often go to the theatre.",
+   "page": 201
+  },
+  {
+   "ru": "Мы ча́сто е́здим в о́тпуск в Ита́лию.",
+   "en": "We often go on holiday to Italy.",
+   "page": 201
+  },
+  {
+   "ru": "Приве́т! Вы куда́ идёте? — Мы идём в теа́тр на о́перу.",
+   "en": "Hi! Where are you going? — We are going to the theatre to see an opera.",
+   "page": 201
+  },
+  {
+   "ru": "Не зна́л, что ты то́же е́дешь в Рим? — Да.",
+   "en": "I didn't know you were also going to Rome. — Yes.",
+   "page": 201
+  },
+  {
+   "ru": "Что бу́дете де́лать в суббо́ту? — Ве́чером мы идём в клуб.",
+   "en": "What will you do on Saturday? — In the evening we are going to a club.",
+   "page": 201
+  },
+  {
+   "ru": "В ма́е у меня́ бу́дет о́тпуск. Я е́ду в Испа́нию на мо́ре.",
+   "en": "In May I will have a holiday. I am going to Spain to the seaside.",
+   "page": 201
+  },
+  {
+   "ru": "Ты ещё до́лго бу́дешь на рабо́те? — Нет, я уже́ ско́ро иду́ домо́й.",
+   "en": "Will you be at work for a long time yet? — No, I am going home soon.",
+   "page": 201
+  },
+  {
+   "ru": "То́мас, ты ещё до́лго бу́дешь в Москве́? — Нет, я уже́ ско́ро е́ду домо́й в Герма́нию.",
+   "en": "Thomas, will you be in Moscow for a long time yet? — No, I am going home to Germany soon.",
+   "page": 201
+  },
+  {
+   "ru": "Мой муж ча́сто е́здит в командиро́вки.",
+   "en": "My husband often goes on business trips.",
+   "page": 201
+  },
+  {
+   "ru": "Я живу́ в Жене́ве, а рабо́таю в Цю́рихе. Ка́ждый день я е́зжу на рабо́ту в Цю́рих.",
+   "en": "I live in Geneva but work in Zurich. Every day I travel to work in Zurich.",
+   "page": 201
+  },
+  {
+   "ru": "Ле́том наш теа́тр обы́чно е́здит на гастро́ли в Аме́рику.",
+   "en": "In summer our theatre usually goes on tour to America.",
+   "page": 201
+  },
+  {
+   "ru": "Что ты де́лала в выходны́е? — Я е́здила на да́чу.",
+   "en": "What did you do at the weekend? — I went to the dacha.",
+   "page": 201
+  },
+  {
+   "ru": "Что вы бу́дете де́лать в выходны́е? — В пя́тницу мы е́дем в Москву́. — А когда́ обра́тно? — Обра́тно в воскресе́нье.",
+   "en": "What will you do at the weekend? — On Friday we are going to Moscow. — And when back? — Back on Sunday.",
+   "page": 202
+  },
+  {
+   "ru": "Ты ещё до́лго бу́дешь в Пари́же? — Нет. Я уже́ ско́ро е́ду домо́й в Мю́нхен.",
+   "en": "Will you be in Paris for a long time yet? — No. I am going home to Munich soon.",
+   "page": 202
+  }
+ ],
+ "topics": [
+  {
+   "code": "9.1",
+   "summary": [
+    "Adjectives change by gender, number and case; here only the nominative is studied. Questions: како́й? (m.), кака́я? (f.), како́е? (n.), каки́е? (pl.).",
+    "There are two main types of endings, hard and soft. Look at the masculine form (the dictionary form) to tell which one.",
+    "Hard: -ый / -о́й → -ая, -ое, -ые (но́вый, молодо́й). Soft: -ий → -яя, -ее, -ие (после́дний).",
+    "After к, г, х the letter ы is never written, so the masculine and plural take -ий / -ие: ру́сский, ру́сские (the rest follows the hard type).",
+    "After ж, ш, ч, щ the letter я is never written: feminine is -ая (све́жая, хоро́шая); the other forms follow the soft type.",
+    "Learn большо́й and чужо́й by heart: большо́й, больша́я, большо́е, больши́е.",
+    "Adjectives always go with a noun; adverbs (Здесь хо́лодно) can stand alone. The verb есть is dropped when only the quality matters: У тебя́ есть маши́на? — У меня́ но́вая маши́на."
+   ],
+   "table": {
+    "headers": [
+     "",
+     "m. (како́й?)",
+     "f. (кака́я?)",
+     "n. (како́е?)",
+     "pl. (каки́е?)"
+    ],
+    "rows": [
+     [
+      "Hard",
+      "-ый / -о́й: но́вый, молодо́й",
+      "-ая: но́вая, молода́я",
+      "-ое: но́вое, молодо́е",
+      "-ые: но́вые, молоды́е"
+     ],
+     [
+      "к, г, х + и",
+      "ру́сский",
+      "ру́сская",
+      "ру́сское",
+      "ру́сские"
+     ],
+     [
+      "Soft",
+      "-ий: после́дний",
+      "-яя: после́дняя",
+      "-ее: после́днее",
+      "-ие: после́дние"
+     ],
+     [
+      "ж, ш, ч, щ + а",
+      "све́жий",
+      "све́жая",
+      "све́жее",
+      "све́жие"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "холо́дный день, холо́дная зима́, холо́дное ле́то, холо́дные дни",
+     "en": "cold day, cold winter, cold summer, cold days"
+    },
+    {
+     "ru": "си́ний каранда́ш, си́няя ру́чка, си́нее мо́ре, си́ние карандаши́",
+     "en": "blue pencil, blue pen, blue sea, blue pencils"
+    },
+    {
+     "ru": "тру́дный вопро́с, лёгкая рабо́та, дешёвое вино́, дороги́е очки́",
+     "en": "difficult question, easy work, cheap wine, expensive glasses"
+    },
+    {
+     "ru": "рабо́чий день, рабо́чая неде́ля, рабо́чее реше́ние, рабо́чие дни",
+     "en": "working day, working week, working decision, working days"
+    },
+    {
+     "ru": "большо́й дом, больша́я кварти́ра, большо́е письмо́, больши́е дела́",
+     "en": "big house, big flat, big letter, big affairs"
+    }
+   ]
+  },
+  {
+   "code": "9.2",
+   "summary": [
+    "МОЧЬ and УМЕТЬ are both translated into English as “can”, but in Russian they differ.",
+    "УМЕТЬ is for acquired skills: something a person has learned and knows how to do (“to know how”): Мой сын уже́ уме́ет чита́ть.",
+    "МОЧЬ shows ability or inability depending on objective circumstances or the situation: За́втра я не могу́. У меня́ встре́ча.",
+    "УМЕТЬ is a regular 1st-conjugation verb (я уме́ю, ты уме́ешь); past: он уме́л, она́ уме́ла, они́ уме́ли.",
+    "МОЧЬ is irregular (я могу́, ты мо́жешь, … они́ мо́гут); past: он мог, она́ могла́, они́ могли́."
+   ],
+   "table": {
+    "headers": [
+     "",
+     "УМЕ́ТЬ (present)",
+     "МОЧЬ (present)",
+     "Past"
+    ],
+    "rows": [
+     [
+      "я",
+      "уме́ю",
+      "могу́",
+      "он уме́л / он мог"
+     ],
+     [
+      "ты",
+      "уме́ешь",
+      "мо́жешь",
+      "она́ уме́ла / она́ могла́"
+     ],
+     [
+      "он / она́",
+      "уме́ет",
+      "мо́жет",
+      "они́ уме́ли / они́ могли́"
+     ],
+     [
+      "мы",
+      "уме́ем",
+      "мо́жем",
+      ""
+     ],
+     [
+      "вы",
+      "уме́ете",
+      "мо́жете",
+      ""
+     ],
+     [
+      "они́",
+      "уме́ют",
+      "мо́гут",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Я уме́ю води́ть маши́ну.",
+     "en": "I can drive a car."
+    },
+    {
+     "ru": "Мой сын уже́ уме́ет ходи́ть.",
+     "en": "My son already can walk."
+    },
+    {
+     "ru": "Нет. За́втра я не могу́. У меня́ за́втра бу́дет встре́ча.",
+     "en": "No. Tomorrow I can't. I will have a meeting tomorrow."
+    },
+    {
+     "ru": "Ра́ньше моя́ жена́ не уме́ла гото́вить, а сейча́с гото́вит хорошо́.",
+     "en": "In the past my wife couldn't cook but now she cooks well."
+    },
+    {
+     "ru": "Я не могу́ чита́ть. Здесь тёмно, и я пло́хо ви́жу.",
+     "en": "I can't read. It's dark here and I don't see well."
+    }
+   ]
+  },
+  {
+   "code": "9.3",
+   "summary": [
+    "Sometimes English “to go” is translated by е́здить / е́хать: travelling by transport, usually for longer distances.",
+    "For travel to another country, city or the dacha use е́здить instead of ходи́ть and е́хать instead of идти́.",
+    "Within the city use ходи́ть / идти́ (even if you go by transport): Вчера́ я ходи́л на рабо́ту.",
+    "е́здить (2nd conj.; я е́зжу, д → ж) is for repeated actions (often, rarely, sometimes, always, never) and for completed round trips in the past: Я е́здил в Москву́.",
+    "е́хать (1st conj.) is for an action in progress now (Ты то́же е́дешь в Москву́?) and for plans in the future: Ско́ро я е́ду в Москву́. The future is expressed by the present form (not бу́ду е́хать)."
+   ],
+   "table": {
+    "headers": [
+     "Person",
+     "е́здить (past/habitual)",
+     "е́хать (now / plan)"
+    ],
+    "rows": [
+     [
+      "я",
+      "е́зжу (past: он е́здил)",
+      "еду́"
+     ],
+     [
+      "ты",
+      "е́здишь (past: она́ е́здила)",
+      "е́дешь"
+     ],
+     [
+      "он / она́",
+      "е́здит (past: они́ е́здили)",
+      "е́дет"
+     ],
+     [
+      "мы",
+      "е́здим",
+      "е́дем"
+     ],
+     [
+      "вы",
+      "е́здите",
+      "е́дете"
+     ],
+     [
+      "они́",
+      "е́здят",
+      "е́дут"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Где ты был? — Я е́здил в Москву́.",
+     "en": "Where were you? — I went to Moscow."
+    },
+    {
+     "ru": "Я ча́сто е́зжу в Москву́ в командиро́вки.",
+     "en": "I often go to Moscow on business trips."
+    },
+    {
+     "ru": "Приве́т! Ты то́же е́дешь в Москву́?",
+     "en": "Hi! Are you going to Moscow too?"
+    },
+    {
+     "ru": "Ско́ро я е́ду в Москву́ в командиро́вку.",
+     "en": "Soon I am going to Moscow on a business trip."
+    },
+    {
+     "ru": "Мы ча́сто е́здим в о́тпуск в Ита́лию.",
+     "en": "We often go on holiday to Italy."
+    }
+   ]
+  }
+ ]
+}

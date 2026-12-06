@@ -1,0 +1,517 @@
+{
+ "id": "tolstoy-44",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 69,
+ "titleRu": "Учёный сын",
+ "titleEn": "The Learned Son",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "past tense",
+  "accusative (direct object and direction)",
+  "imperative",
+  "impersonal «хотелось» with dative"
+ ],
+ "summaryEn": "A son comes home from the city and pretends to have forgotten what a rake is, so he won't have to help his father with the haymaking. He then steps on a rake, which hits him on the forehead, and he remembers at once.",
+ "moral": "Education is no reason to look down on simple work or to pretend ignorance to avoid it. The son is punished by the very thing he claimed not to know, and he still blames someone else for his own carelessness.",
+ "culture": [
+  {
+   "title": "Покос: haymaking time",
+   "text": "In a peasant village, the покос (hay mowing) was one of the busiest times of the summer, and every family member had to help. The hay fed the animals through the long winter, so refusing to work at this time was a serious matter. Tolstoy's young readers would see at once that the son is just being lazy."
+  },
+  {
+   "title": "Грабли and a famous idiom",
+   "text": "The Russian idiom «наступить на те же грабли» means to make the same mistake again, like stepping on the same rake twice. It comes from the image of a rake lying with its teeth up, whose handle swings up and hits you. Tolstoy's fable is a classic picture of this idea, and Russians often quote it in everyday speech."
+  },
+  {
+   "title": "Town and village in Tolstoy's time",
+   "text": "In the 1870s, educated people usually lived in the city, while most Russians were peasants who worked the land. A young man who came back from his studies could easily look down on «мужицкие слова», the peasants' speech and tools. Tolstoy, a landowner who admired peasant life, often mocked this snobbery."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Сын прие́хал из го́рода к отцу́ в дере́вню.",
+   "en": "The son came from the city to his father in the village.",
+   "literal": "Son arrived from city to father into village.",
+   "note": "Direction takes «в» + accusative (в деревню), and «к» + dative means «to (a person)». «Из города» uses the genitive after «из».",
+   "tokens": [
+    {
+     "t": "Сын",
+     "lemma": "сын",
+     "gloss": "son",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "прие́хал",
+     "lemma": "прие́хать",
+     "gloss": "arrived (by vehicle)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "го́рода",
+     "lemma": "го́род",
+     "gloss": "city",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards (a person)",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "отцу́",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into, to",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "дере́вню",
+     "lemma": "дере́вня",
+     "gloss": "village, countryside",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц сказа́л: «Но́нче поко́с, возьми́ гра́бли и пойдём, пособи́ мне».",
+   "en": "The father said: «Today is the haymaking. Take a rake and let's go, help me.»",
+   "literal": "Father said: «Nowadays mowing, take rakes and let's-go, help to-me.»",
+   "note": "No «to be» in the present: «Нынче покос» means «Today (there) is haymaking». «Пойдём» after a command means «let's go». «Грабли» is plural only in Russian.",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ны́нче",
+     "lemma": "ны́нче",
+     "gloss": "today, nowadays",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "поко́с",
+     "lemma": "поко́с",
+     "gloss": "haymaking, mowing time",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "возьми́",
+     "lemma": "взять",
+     "gloss": "take",
+     "gram": "verb, imperative, ты"
+    },
+    {
+     "t": "гра́бли",
+     "lemma": "гра́бли",
+     "gloss": "rake",
+     "gram": "noun, plural only, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пойдём",
+     "lemma": "пойти́",
+     "gloss": "let's go",
+     "gram": "verb, мы-form, perfective"
+    },
+    {
+     "t": "пособи́",
+     "lemma": "пособи́ть",
+     "gloss": "help",
+     "gram": "verb, imperative, ты",
+     "old": true
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me, to me",
+     "gram": "pronoun, dative"
+    }
+   ]
+  },
+  {
+   "ru": "А сы́ну не хоте́лось рабо́тать, он и говори́т:",
+   "en": "But the son did not feel like working, so he said:",
+   "literal": "And to-son not wanted-itself to-work, he and says:",
+   "note": "«Сыну не хотелось» is impersonal: the person is in the dative and the verb is neuter, like «the son didn't feel like it». «И говорит» uses the present tense for a vivid story.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "сы́ну",
+     "lemma": "сын",
+     "gloss": "to the son",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "хоте́лось",
+     "lemma": "хоте́ться",
+     "gloss": "felt like (wanted)",
+     "gram": "verb, past, neuter, impersonal"
+    },
+    {
+     "t": "рабо́тать",
+     "lemma": "рабо́тать",
+     "gloss": "to work",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and so",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Я учи́лся нау́кам, а все мужи́цкие слова́ забы́л; что тако́е гра́бли?»",
+   "en": "«I studied the sciences, and I have forgotten all the peasant words. What is a rake?»",
+   "literal": "«I studied to-sciences, and all peasant words forgot; what such rakes?»",
+   "note": "«Учиться» takes the dative here: «учиться наукам». «Что такое грабли?» is the standard way to ask «What is a rake?». «Мужицкий» is an old, slightly dismissive word for peasant.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "учи́лся",
+     "lemma": "учи́ться",
+     "gloss": "studied",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "нау́кам",
+     "lemma": "нау́ка",
+     "gloss": "sciences, learning",
+     "gram": "noun, fem., dative pl"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "adjective, accusative pl"
+    },
+    {
+     "t": "мужи́цкие",
+     "lemma": "мужи́цкий",
+     "gloss": "peasant (adj.)",
+     "gram": "adjective, accusative pl",
+     "old": true
+    },
+    {
+     "t": "слова́",
+     "lemma": "сло́во",
+     "gloss": "words",
+     "gram": "noun, neuter, accusative pl"
+    },
+    {
+     "t": "забы́л",
+     "lemma": "забы́ть",
+     "gloss": "forgot",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "question word"
+    },
+    {
+     "t": "тако́е",
+     "lemma": "тако́й",
+     "gloss": "such, (a) kind of",
+     "gram": "pronoun, neuter"
+    },
+    {
+     "t": "гра́бли",
+     "lemma": "гра́бли",
+     "gloss": "rake",
+     "gram": "noun, plural only, nominative"
+    }
+   ]
+  },
+  {
+   "ru": "То́лько он пошёл по двору́, наступи́л на гра́бли;",
+   "en": "No sooner had he walked across the yard than he stepped on a rake;",
+   "literal": "Only he went along yard, stepped onto rakes;",
+   "note": "«Только» at the start of a clause means «as soon as». «По двору» (dative) means «around, across the yard». «Наступить на» + accusative means «to step on».",
+   "tokens": [
+    {
+     "t": "То́лько",
+     "lemma": "то́лько",
+     "gloss": "as soon as, only",
+     "gram": "conjunction / adverb"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "set off, went",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along, around",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "двору́",
+     "lemma": "двор",
+     "gloss": "yard",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "наступи́л",
+     "lemma": "наступи́ть",
+     "gloss": "stepped",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "гра́бли",
+     "lemma": "гра́бли",
+     "gloss": "rake",
+     "gram": "noun, plural only, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "они́ его́ уда́рили в лоб.",
+   "en": "it hit him on the forehead.",
+   "literal": "they him hit in forehead.",
+   "note": "«Грабли» is plural in Russian, so the verb and pronoun are plural («они ударили»), but in English we say «it». «Его» is the accusative of «он».",
+   "tokens": [
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they (the rake)",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "уда́рили",
+     "lemma": "уда́рить",
+     "gloss": "hit",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in, on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "лоб",
+     "lemma": "лоб",
+     "gloss": "forehead",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ он и вспо́мнил, что тако́е гра́бли, хвати́лся за лоб и говори́т:",
+   "en": "Then he remembered what a rake is, clutched his forehead and said:",
+   "literal": "Then he and remembered, what such rakes, grabbed-himself for forehead and says:",
+   "note": "«И» here only adds emphasis, as in «then he did remember». «Хвататься за лоб» means to clutch at one's forehead. The old sense of «хватиться» here is different from its modern meaning, «to suddenly notice something is missing».",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "indeed (emphasis)",
+     "gram": null
+    },
+    {
+     "t": "вспо́мнил",
+     "lemma": "вспо́мнить",
+     "gloss": "remembered",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "question word"
+    },
+    {
+     "t": "тако́е",
+     "lemma": "тако́й",
+     "gloss": "such, (a) kind of",
+     "gram": "pronoun, neuter"
+    },
+    {
+     "t": "гра́бли",
+     "lemma": "гра́бли",
+     "gloss": "rake",
+     "gram": "noun, plural only, nominative"
+    },
+    {
+     "t": "хвати́лся",
+     "lemma": "хвати́ться",
+     "gloss": "clutched, grabbed at",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "(grab) at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "лоб",
+     "lemma": "лоб",
+     "gloss": "forehead",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«И что за дура́к тут гра́бли бро́сил!»",
+   "en": "«What kind of fool left a rake lying here!»",
+   "literal": "«And what for fool here rakes threw!»",
+   "note": "«Что за» + nominative means «what kind of» or «what a». «Бросил» literally means «threw», but here it means «dropped, left lying around». The joke is that the fool is the son himself.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and (adds emphasis)",
+     "gram": null
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "question word"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "(что за = what kind of)",
+     "gram": "set phrase"
+    },
+    {
+     "t": "дура́к",
+     "lemma": "дура́к",
+     "gloss": "fool",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "тут",
+     "lemma": "тут",
+     "gloss": "here",
+     "gram": "adverb"
+    },
+    {
+     "t": "гра́бли",
+     "lemma": "гра́бли",
+     "gloss": "rake",
+     "gram": "noun, plural only, accusative"
+    },
+    {
+     "t": "бро́сил",
+     "lemma": "бро́сить",
+     "gloss": "threw, left lying",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  }
+ ]
+}

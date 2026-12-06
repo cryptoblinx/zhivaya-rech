@@ -1,0 +1,1676 @@
+{
+ "vocab": [
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 206
+  },
+  {
+   "ru": "фина́л",
+   "en": "final",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 206
+  },
+  {
+   "ru": "игра́ть",
+   "en": "to play",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я игра́ю, ты игра́ешь)",
+   "page": 206
+  },
+  {
+   "ru": "вчера́",
+   "en": "yesterday",
+   "pos": "adverb",
+   "gram": null,
+   "page": 206
+  },
+  {
+   "ru": "сего́дня",
+   "en": "today",
+   "pos": "adverb",
+   "gram": null,
+   "page": 206
+  },
+  {
+   "ru": "за́втра",
+   "en": "tomorrow",
+   "pos": "adverb",
+   "gram": null,
+   "page": 207
+  },
+  {
+   "ru": "у́лица",
+   "en": "street",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 206
+  },
+  {
+   "ru": "со́лнце",
+   "en": "sun",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 206
+  },
+  {
+   "ru": "дождь",
+   "en": "rain",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 206
+  },
+  {
+   "ru": "экску́рсия",
+   "en": "excursion, tour",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 207
+  },
+  {
+   "ru": "о́фис",
+   "en": "office",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 207
+  },
+  {
+   "ru": "охра́нник",
+   "en": "security guard",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 207
+  },
+  {
+   "ru": "до́ма",
+   "en": "at home",
+   "pos": "adverb",
+   "gram": null,
+   "page": 207
+  },
+  {
+   "ru": "интерне́т",
+   "en": "internet",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 207
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 207
+  },
+  {
+   "ru": "ра́ньше",
+   "en": "earlier, before",
+   "pos": "adverb",
+   "gram": null,
+   "page": 207
+  },
+  {
+   "ru": "рестора́н",
+   "en": "restaurant",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 207
+  },
+  {
+   "ru": "торго́вый центр",
+   "en": "shopping centre",
+   "pos": "phrase",
+   "gram": null,
+   "page": 207
+  },
+  {
+   "ru": "аквапа́рк",
+   "en": "water park",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 207
+  },
+  {
+   "ru": "говори́ть",
+   "en": "to speak, to say",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я говорю́, ты говори́шь)",
+   "page": 207
+  },
+  {
+   "ru": "пого́да",
+   "en": "weather",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 207
+  },
+  {
+   "ru": "гото́вить",
+   "en": "to cook, to prepare",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я гото́влю, ты гото́вишь)",
+   "page": 207
+  },
+  {
+   "ru": "вку́сно",
+   "en": "tasty, deliciously",
+   "pos": "adverb",
+   "gram": null,
+   "page": 207
+  },
+  {
+   "ru": "зва́ть",
+   "en": "to call (by name)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я зову́, ты зовёшь)",
+   "page": 207
+  },
+  {
+   "ru": "стро́ить",
+   "en": "to build",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я стро́ю, ты стро́ишь)",
+   "page": 208
+  },
+  {
+   "ru": "совреме́нный",
+   "en": "modern",
+   "pos": "adjective",
+   "gram": null,
+   "page": 208
+  },
+  {
+   "ru": "стадио́н",
+   "en": "stadium",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 208
+  },
+  {
+   "ru": "худо́жник",
+   "en": "painter, artist",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 208
+  },
+  {
+   "ru": "карти́на",
+   "en": "painting, picture",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 208
+  },
+  {
+   "ru": "плати́ть",
+   "en": "to pay",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я плачу́, ты пла́тишь)",
+   "page": 208
+  },
+  {
+   "ru": "сто́ить",
+   "en": "to cost",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (он сто́ит, они́ сто́ят)",
+   "page": 208
+  },
+  {
+   "ru": "до́рого",
+   "en": "expensive, at a high price",
+   "pos": "adverb",
+   "gram": null,
+   "page": 208
+  },
+  {
+   "ru": "райо́н",
+   "en": "district, area",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 208
+  },
+  {
+   "ru": "кури́ть",
+   "en": "to smoke",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я курю́, ты ку́ришь)",
+   "page": 208
+  },
+  {
+   "ru": "театра́льный",
+   "en": "theatre (adj.)",
+   "pos": "adjective",
+   "gram": null,
+   "page": 208
+  },
+  {
+   "ru": "кри́тик",
+   "en": "critic",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 208
+  },
+  {
+   "ru": "реце́нзия",
+   "en": "review",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 208
+  },
+  {
+   "ru": "писа́ть",
+   "en": "to write",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я пишу́, ты пи́шешь)",
+   "page": 208
+  },
+  {
+   "ru": "хо́лодно",
+   "en": "cold (it is cold)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 208
+  },
+  {
+   "ru": "тепло́",
+   "en": "warm (it is warm)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 208
+  },
+  {
+   "ru": "жа́рко",
+   "en": "hot (it is hot)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 208
+  },
+  {
+   "ru": "ве́село",
+   "en": "fun, cheerfully",
+   "pos": "adverb",
+   "gram": null,
+   "page": 208
+  },
+  {
+   "ru": "клуб",
+   "en": "club",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 208
+  },
+  {
+   "ru": "дискоте́ка",
+   "en": "disco",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "о́тпуск",
+   "en": "holiday, leave (from work)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "опа́здывать",
+   "en": "to be late",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я опа́здываю, ты опа́здываешь)",
+   "page": 210
+  },
+  {
+   "ru": "рабо́та",
+   "en": "work, job",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "война́",
+   "en": "war",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "мечта́ть",
+   "en": "to dream (about)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я мечта́ю, ты мечта́ешь)",
+   "page": 210
+  },
+  {
+   "ru": "пое́здка",
+   "en": "trip",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "дире́ктор",
+   "en": "director, manager",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "спра́шивать",
+   "en": "to ask",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я спра́шиваю, ты спра́шиваешь)",
+   "page": 210
+  },
+  {
+   "ru": "лук",
+   "en": "onion",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "подру́га",
+   "en": "girlfriend, female friend",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "ме́сяц",
+   "en": "month",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "командиро́вка",
+   "en": "business trip",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "экза́мен",
+   "en": "exam",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "выходно́й день",
+   "en": "day off",
+   "pos": "phrase",
+   "gram": null,
+   "page": 210
+  },
+  {
+   "ru": "да́ча",
+   "en": "dacha, summer cottage",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "гита́ра",
+   "en": "guitar",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "фле́йта",
+   "en": "flute",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "скри́пка",
+   "en": "violin",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "виолонче́ль",
+   "en": "cello",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 211
+  },
+  {
+   "ru": "роя́ль",
+   "en": "piano (grand)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 211
+  },
+  {
+   "ru": "те́ннис",
+   "en": "tennis",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 211
+  },
+  {
+   "ru": "ка́рты",
+   "en": "cards",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 211
+  },
+  {
+   "ru": "билья́рд",
+   "en": "billiards",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "хокке́й",
+   "en": "hockey",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 211
+  },
+  {
+   "ru": "футбо́л",
+   "en": "football",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "вода́",
+   "en": "water",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "газ",
+   "en": "gas",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "у́жин",
+   "en": "dinner, supper",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "по́езд",
+   "en": "train",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "авто́бус",
+   "en": "bus",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "маши́на",
+   "en": "car",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 211
+  },
+  {
+   "ru": "велосипе́д",
+   "en": "bicycle",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 211
+  },
+  {
+   "ru": "мотоци́кл",
+   "en": "motorcycle",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 211
+  },
+  {
+   "ru": "трамва́й",
+   "en": "tram",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 211
+  },
+  {
+   "ru": "тролле́йбус",
+   "en": "trolleybus",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 211
+  },
+  {
+   "ru": "метро́",
+   "en": "metro, underground",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 211
+  },
+  {
+   "ru": "такси́",
+   "en": "taxi",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 211
+  },
+  {
+   "ru": "электри́чка",
+   "en": "suburban electric train",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 211
+  },
+  {
+   "ru": "е́здить",
+   "en": "to go (by transport, repeatedly / round trip)",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я е́зжу, ты е́здишь)",
+   "page": 211
+  },
+  {
+   "ru": "е́хать",
+   "en": "to go (by transport, one direction)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я е́ду, ты е́дешь)",
+   "page": 211
+  },
+  {
+   "ru": "ходи́ть",
+   "en": "to go on foot (repeatedly / round trip)",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я хожу́, ты хо́дишь)",
+   "page": 211
+  },
+  {
+   "ru": "идти́",
+   "en": "to go on foot (one direction)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я иду́, ты идёшь)",
+   "page": 211
+  },
+  {
+   "ru": "уме́ть",
+   "en": "to be able to, to know how to",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я уме́ю, ты уме́ешь)",
+   "page": 210
+  },
+  {
+   "ru": "мочь",
+   "en": "can, to be able to",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я могу́, ты мо́жешь)",
+   "page": 217
+  },
+  {
+   "ru": "май",
+   "en": "May",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "апре́ль",
+   "en": "April",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "ноя́брь",
+   "en": "November",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "среда́",
+   "en": "Wednesday",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 210
+  },
+  {
+   "ru": "четве́рг",
+   "en": "Thursday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 210
+  },
+  {
+   "ru": "уро́к",
+   "en": "lesson",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 216
+  },
+  {
+   "ru": "переры́в",
+   "en": "break",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 217
+  },
+  {
+   "ru": "ски́дка",
+   "en": "discount",
+   "pos": "noun",
+   "gram": "f. (usually pl. ски́дки)",
+   "page": 217
+  },
+  {
+   "ru": "трениро́вка",
+   "en": "training session",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 217
+  },
+  {
+   "ru": "клие́нт",
+   "en": "client, customer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 217
+  },
+  {
+   "ru": "бассе́йн",
+   "en": "swimming pool",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 217
+  },
+  {
+   "ru": "биле́т",
+   "en": "ticket",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 217
+  },
+  {
+   "ru": "дела́",
+   "en": "affairs, things, matters (pl.)",
+   "pos": "noun",
+   "gram": "pl. (sg. де́ло, n.)",
+   "page": 218
+  },
+  {
+   "ru": "врач",
+   "en": "doctor",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 219
+  },
+  {
+   "ru": "гость",
+   "en": "guest",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 220
+  },
+  {
+   "ru": "пробле́ма",
+   "en": "problem",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 218
+  },
+  {
+   "ru": "отли́чно",
+   "en": "excellent, perfect",
+   "pos": "adverb",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "норма́льно",
+   "en": "OK, normal",
+   "pos": "adverb",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "ничего́",
+   "en": "not bad, so-so",
+   "pos": "adverb",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "ужа́сно",
+   "en": "terrible",
+   "pos": "adverb",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "Так себе́.",
+   "en": "So-so.",
+   "pos": "phrase",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "Не о́чень.",
+   "en": "Not really well.",
+   "pos": "phrase",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "Всё хорошо́.",
+   "en": "Everything is fine.",
+   "pos": "phrase",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "Всё пло́хо.",
+   "en": "Everything is bad.",
+   "pos": "phrase",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "Как у тебя́ дела́?",
+   "en": "How are you? (how are things with you)",
+   "pos": "phrase",
+   "gram": null,
+   "page": 221
+  },
+  {
+   "ru": "роди́тели",
+   "en": "parents",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 222
+  },
+  {
+   "ru": "звони́ть",
+   "en": "to call, to phone",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я звоню́, ты звони́шь)",
+   "page": 222
+  },
+  {
+   "ru": "ви́деть",
+   "en": "to see",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я ви́жу, ты ви́дишь)",
+   "page": 221
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to be on holiday",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отдыха́ю, ты отдыха́ешь)",
+   "page": 210
+  },
+  {
+   "ru": "обе́дать",
+   "en": "to have lunch",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я обе́даю, ты обе́даешь)",
+   "page": 225
+  },
+  {
+   "ru": "кста́ти",
+   "en": "by the way",
+   "pos": "adverb",
+   "gram": null,
+   "page": 225
+  },
+  {
+   "ru": "лес",
+   "en": "forest",
+   "pos": "noun",
+   "gram": "m. (в лесу́)",
+   "page": 226
+  },
+  {
+   "ru": "гриб",
+   "en": "mushroom",
+   "pos": "noun",
+   "gram": "m. (pl. грибы́)",
+   "page": 226
+  },
+  {
+   "ru": "ра́но",
+   "en": "early, too early",
+   "pos": "adverb",
+   "gram": null,
+   "page": 226
+  },
+  {
+   "ru": "свобо́дное вре́мя",
+   "en": "free time",
+   "pos": "phrase",
+   "gram": null,
+   "page": 227
+  },
+  {
+   "ru": "гуля́ть",
+   "en": "to walk, to stroll",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я гуля́ю, ты гуля́ешь)",
+   "page": 227
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Моя́ сестра́ живёт в Герма́нии в Мю́нхене.",
+   "en": "My sister lives in Germany, in Munich.",
+   "page": 206
+  },
+  {
+   "ru": "В фина́ле игра́ют «Зени́т» и «Спарта́к».",
+   "en": "Zenit and Spartak are playing in the final.",
+   "page": 206
+  },
+  {
+   "ru": "Вчера́ на у́лице бы́ло со́лнце, а сего́дня идёт дождь.",
+   "en": "Yesterday it was sunny outside, and today it is raining.",
+   "page": 206
+  },
+  {
+   "ru": "Кто игра́л в фина́ле? — В фина́ле игра́ли «Зени́т» и «Спарта́к».",
+   "en": "Who played in the final? — Zenit and Spartak played in the final.",
+   "page": 206
+  },
+  {
+   "ru": "Кто игра́ет в фина́ле? — В фина́ле игра́ют «Зени́т» и «Спарта́к».",
+   "en": "Who is playing in the final? — Zenit and Spartak are playing in the final.",
+   "page": 206
+  },
+  {
+   "ru": "Кто бу́дет игра́ть в фина́ле? — В фина́ле бу́дут игра́ть «Зени́т» и «Спарта́к».",
+   "en": "Who will play in the final? — Zenit and Spartak will play in the final.",
+   "page": 206
+  },
+  {
+   "ru": "Кто был на экску́рсии? — На экску́рсии бы́ли Ива́н и Мари́на.",
+   "en": "Who was on the excursion? — Ivan and Marina were on the excursion.",
+   "page": 207
+  },
+  {
+   "ru": "Кто сейча́с в о́фисе? — Сейча́с в о́фисе то́лько охра́нник.",
+   "en": "Who is in the office now? — Only the security guard is in the office now.",
+   "page": 207
+  },
+  {
+   "ru": "Кто за́втра бу́дет до́ма? — За́втра до́ма бу́ду то́лько я.",
+   "en": "Who will be at home tomorrow? — Only I will be at home tomorrow.",
+   "page": 207
+  },
+  {
+   "ru": "Что вчера́ не рабо́тало? — Вчера́ не рабо́тал интерне́т.",
+   "en": "What wasn't working yesterday? — The internet wasn't working yesterday.",
+   "page": 207
+  },
+  {
+   "ru": "Что сейча́с не рабо́тает? — Сейча́с не рабо́тает интерне́т.",
+   "en": "What isn't working now? — The internet isn't working now.",
+   "page": 207
+  },
+  {
+   "ru": "Что за́втра не бу́дет рабо́тать? — За́втра не бу́дет рабо́тать интерне́т.",
+   "en": "What won't be working tomorrow? — The internet won't be working tomorrow.",
+   "page": 207
+  },
+  {
+   "ru": "Что здесь бы́ло ра́ньше? — Ра́ньше здесь был магази́н.",
+   "en": "What was here before? — There used to be a shop here.",
+   "page": 207
+  },
+  {
+   "ru": "Что здесь сейча́с? — Сейча́с здесь рестора́н.",
+   "en": "What is here now? — Now there is a restaurant here.",
+   "page": 207
+  },
+  {
+   "ru": "Что здесь бу́дет? — Здесь бу́дут торго́вый центр и аквапа́рк.",
+   "en": "What will be here? — A shopping centre and a water park will be here.",
+   "page": 207
+  },
+  {
+   "ru": "Говоря́т, что за́втра бу́дет хоро́шая пого́да.",
+   "en": "They say the weather will be good tomorrow.",
+   "page": 207
+  },
+  {
+   "ru": "Я ча́сто хожу́ в э́тот рестора́н. Здесь вку́сно гото́вят.",
+   "en": "I often go to this restaurant. They cook well here.",
+   "page": 207
+  },
+  {
+   "ru": "Меня́ зову́т Ива́н.",
+   "en": "They call me Ivan. (My name is Ivan.)",
+   "page": 207
+  },
+  {
+   "ru": "Когда́ я была́ ма́ленькая, меня́ зва́ли Мари́ша.",
+   "en": "When I was a child I was called Marisha.",
+   "page": 208
+  },
+  {
+   "ru": "Ско́ро здесь бу́дут стро́ить но́вый совреме́нный стадио́н.",
+   "en": "A new modern stadium will soon be built here.",
+   "page": 208
+  },
+  {
+   "ru": "Мой друг худо́жник. Ра́ньше за его́ карти́ны плати́ли ма́ло. А сейча́с его́ карти́ны сто́ят о́чень до́рого.",
+   "en": "My friend is a painter. Before, his paintings didn't cost much. But now his paintings are very expensive.",
+   "page": 208
+  },
+  {
+   "ru": "У нас в райо́не стро́ят но́вый торго́вый центр.",
+   "en": "A new shopping centre is being built in our district.",
+   "page": 208
+  },
+  {
+   "ru": "Извини́те, но у нас в рестора́не не ку́рят!",
+   "en": "Sorry, smoking is not allowed in our restaurant!",
+   "page": 208
+  },
+  {
+   "ru": "Мой брат театра́льный кри́тик. Он пи́шет реце́нзии и говори́т, что за э́то хорошо́ пла́тят.",
+   "en": "My brother is a theatre critic. He writes reviews and says that they pay well for it.",
+   "page": 208
+  },
+  {
+   "ru": "Вчера́ на у́лице бы́ло о́чень хо́лодно, а сего́дня тепло́.",
+   "en": "Yesterday it was very cold outside, and today it is warm.",
+   "page": 208
+  },
+  {
+   "ru": "За́втра на у́лице бу́дет жа́рко.",
+   "en": "Tomorrow it will be hot outside.",
+   "page": 208
+  },
+  {
+   "ru": "Мы ходи́ли в клуб. Там бы́ло ве́село.",
+   "en": "We went to the club. It was fun there.",
+   "page": 208
+  },
+  {
+   "ru": "Мы бы́ли в клу́бе на дискоте́ке.",
+   "en": "We were at the club, at a disco.",
+   "page": 210
+  },
+  {
+   "ru": "Мои́ друзья́ отдыха́ют в Ита́лии.",
+   "en": "My friends are on holiday in Italy.",
+   "page": 210
+  },
+  {
+   "ru": "Ты где? — Я сейча́с на рабо́те.",
+   "en": "Where are you? — I am at work now.",
+   "page": 210
+  },
+  {
+   "ru": "Мы ходи́ли в клуб на дискоте́ку.",
+   "en": "We went to the club, to a disco.",
+   "page": 210
+  },
+  {
+   "ru": "Я хочу́ в о́тпуск в Ита́лию.",
+   "en": "I want to go on holiday to Italy.",
+   "page": 210
+  },
+  {
+   "ru": "Я опа́здываю на рабо́ту.",
+   "en": "I am late for work.",
+   "page": 210
+  },
+  {
+   "ru": "О чём э́тот фильм? — О Петербу́рге.",
+   "en": "What is this film about? — About Petersburg.",
+   "page": 210
+  },
+  {
+   "ru": "О ком вы говори́те? — О Ната́ше.",
+   "en": "Who are you talking about? — About Natasha.",
+   "page": 210
+  },
+  {
+   "ru": "Он пи́шет кни́гу о войне́.",
+   "en": "He is writing a book about the war.",
+   "page": 210
+  },
+  {
+   "ru": "Я мечта́ю о пое́здке в Вене́цию.",
+   "en": "I dream about a trip to Venice.",
+   "page": 210
+  },
+  {
+   "ru": "Кого́ ты здесь зна́ешь? — Тебя́ и Све́ту.",
+   "en": "Whom do you know here? — You and Sveta.",
+   "page": 210
+  },
+  {
+   "ru": "Дире́ктор спра́шивает Мари́ну.",
+   "en": "The director is asking for Marina.",
+   "page": 210
+  },
+  {
+   "ru": "Я не люблю́ ры́бу и лук.",
+   "en": "I don't like fish and onion.",
+   "page": 210
+  },
+  {
+   "ru": "Его́ подру́гу зову́т Окса́на.",
+   "en": "His girlfriend's name is Oksana.",
+   "page": 210
+  },
+  {
+   "ru": "Когда́ у тебя́ бу́дет о́тпуск? — В ма́е.",
+   "en": "When will you have your holiday? — In May.",
+   "page": 210
+  },
+  {
+   "ru": "Он е́здил в командиро́вку в ноябре́.",
+   "en": "He went on a business trip in November.",
+   "page": 210
+  },
+  {
+   "ru": "В апре́ле у меня́ бу́дут экза́мены.",
+   "en": "In April I will have exams.",
+   "page": 210
+  },
+  {
+   "ru": "Когда́ вы ходи́ли в теа́тр? — В сре́ду.",
+   "en": "When did you go to the theatre? — On Wednesday.",
+   "page": 210
+  },
+  {
+   "ru": "В выходны́е дни я е́ду на да́чу.",
+   "en": "On my days off I go to the dacha.",
+   "page": 210
+  },
+  {
+   "ru": "В четве́рг у меня́ бу́дет встре́ча.",
+   "en": "On Thursday I will have a meeting.",
+   "page": 210
+  },
+  {
+   "ru": "Анто́н уме́ет игра́ть на гита́ре.",
+   "en": "Anton can play the guitar.",
+   "page": 210
+  },
+  {
+   "ru": "Ра́ньше я игра́ла на фле́йте.",
+   "en": "I used to play the flute.",
+   "page": 210
+  },
+  {
+   "ru": "На чём ты игра́ешь? — На скри́пке.",
+   "en": "What do you play? — The violin.",
+   "page": 210
+  },
+  {
+   "ru": "Я не уме́ю игра́ть в билья́рд.",
+   "en": "I can't play billiards.",
+   "page": 210
+  },
+  {
+   "ru": "Во что де́ти игра́ют? — В футбо́л.",
+   "en": "What are the children playing? — Football.",
+   "page": 210
+  },
+  {
+   "ru": "Мы игра́ли в «Монопо́лию».",
+   "en": "We played Monopoly.",
+   "page": 210
+  },
+  {
+   "ru": "Мы е́здили в Москву́ на по́езде.",
+   "en": "We went to Moscow by train.",
+   "page": 210
+  },
+  {
+   "ru": "Я е́ду в Но́вгород на авто́бусе.",
+   "en": "I am going to Novgorod by bus.",
+   "page": 210
+  },
+  {
+   "ru": "Ско́лько ты пла́тишь за во́ду и газ?",
+   "en": "How much do you pay for water and gas?",
+   "page": 210
+  },
+  {
+   "ru": "Спаси́бо за у́жин!",
+   "en": "Thank you for dinner!",
+   "page": 210
+  },
+  {
+   "ru": "Я не уме́ю е́здить на велосипе́де.",
+   "en": "I can't ride a bicycle.",
+   "page": 211
+  },
+  {
+   "ru": "На чём ты е́дешь в Москву́, на по́езде и́ли на маши́не? — На маши́не.",
+   "en": "What are you going to Moscow by, train or car? — By car.",
+   "page": 211
+  },
+  {
+   "ru": "Я ре́дко е́зжу на метро́.",
+   "en": "I rarely go by metro.",
+   "page": 211
+  },
+  {
+   "ru": "Где наш слова́рь? — Он у меня́ в ко́мнате.",
+   "en": "Where is our dictionary? — It is in my room.",
+   "page": 216
+  },
+  {
+   "ru": "У тебя́ сего́дня есть уро́к? — Да, есть.",
+   "en": "Do you have a lesson today? — Yes, I do.",
+   "page": 216
+  },
+  {
+   "ru": "Извини́, я не могу́ сейча́с говори́ть. У меня́ уро́к.",
+   "en": "Sorry, I can't speak now. I am having a lesson.",
+   "page": 216
+  },
+  {
+   "ru": "А где Никола́й? — У него́ о́тпуск. Он отдыха́ет на да́че.",
+   "en": "Where is Nicholas? — He is on holiday now. He is resting at his summer cottage.",
+   "page": 217
+  },
+  {
+   "ru": "Ты не ви́дел Мари́ну? — У неё трениро́вка. Ско́ро бу́дет.",
+   "en": "Have you seen Marina? — She is at training now. She will be back soon.",
+   "page": 217
+  },
+  {
+   "ru": "Извини́те! У нас переры́в.",
+   "en": "Sorry! We are having a break.",
+   "page": 217
+  },
+  {
+   "ru": "У нас в магази́не сего́дня ски́дки.",
+   "en": "We have discounts in our shop today.",
+   "page": 217
+  },
+  {
+   "ru": "Ты идёшь ве́чером в клуб? — Нет, не могу́. У меня́ биле́ты в теа́тр.",
+   "en": "Are you going to the club in the evening? — No, I can't. I have tickets to the theatre.",
+   "page": 217
+  },
+  {
+   "ru": "Ната́ша идёт в кафе́? — Нет, она́ не мо́жет. У неё бассе́йн.",
+   "en": "Is Natasha going to the café? — No, she can't. She is going to the swimming pool.",
+   "page": 217
+  },
+  {
+   "ru": "Дире́ктор на ме́сте? — Да. Но у него́ клие́нты.",
+   "en": "Is the director in his office? — Yes. But he has clients now.",
+   "page": 217
+  },
+  {
+   "ru": "Извини́, не могу́ говори́ть. У меня́ друзья́.",
+   "en": "Sorry, I can't speak now. I have friends with me.",
+   "page": 217
+  },
+  {
+   "ru": "Све́та, ты бу́дешь смотре́ть фильм? — Нет, не могу́. У меня́ дела́.",
+   "en": "Sveta, are you going to watch the film? — No, I can't. I'm busy today.",
+   "page": 218
+  },
+  {
+   "ru": "У меня́ есть сестра́.",
+   "en": "I have a sister.",
+   "page": 218
+  },
+  {
+   "ru": "У нас есть пробле́мы.",
+   "en": "We have problems (in general).",
+   "page": 218
+  },
+  {
+   "ru": "У меня́ (сейча́с) сестра́.",
+   "en": "I am with my sister (she is visiting me).",
+   "page": 218
+  },
+  {
+   "ru": "У нас пробле́мы.",
+   "en": "We are having problems (right now).",
+   "page": 218
+  },
+  {
+   "ru": "Извини́, не могу́ говори́ть. У меня́ клие́нты.",
+   "en": "Sorry, I can't speak. I am with my clients.",
+   "page": 218
+  },
+  {
+   "ru": "Ты сего́дня ходи́л на трениро́вку? — Нет. Сего́дня у́тром у меня́ бы́ли клие́нты.",
+   "en": "Have you been to training today? — No. I was with my clients this morning.",
+   "page": 218
+  },
+  {
+   "ru": "Ты за́втра у́тром идёшь на трениро́вку? — Нет, не могу́. За́втра у́тром у меня́ (бу́дут) клие́нты.",
+   "en": "Are you going to training tomorrow morning? — No, I can't. I am meeting my clients tomorrow morning.",
+   "page": 218
+  },
+  {
+   "ru": "Алло́! Анто́н, приве́т! Что де́лаешь? — У меня́ сейча́с друзья́. — А кто у тебя́? — У меня́ И́горь, Серге́й и Ви́ктор. Ты их по́мнишь?",
+   "en": "Hello! Anton, hi! What are you doing? — I have friends with me now. — And who is with you? — Igor, Sergey and Viktor. Do you remember them?",
+   "page": 219
+  },
+  {
+   "ru": "Извини́, не могу́ говори́ть! У меня́ сейча́с врач.",
+   "en": "Sorry, I can't speak! I have the doctor with me now.",
+   "page": 219
+  },
+  {
+   "ru": "У меня́ сейча́с клие́нты.",
+   "en": "I am with my clients now.",
+   "page": 219
+  },
+  {
+   "ru": "Как у тебя́ (иду́т) дела́?",
+   "en": "How are you? (How are things going for you?)",
+   "page": 221
+  },
+  {
+   "ru": "Приве́т! Как у тебя́ дела́? — Спаси́бо. Хорошо́. А у тебя́? — То́же всё хорошо́.",
+   "en": "Hi! How are you? — Thanks. Fine. And you? — Everything is fine with me too.",
+   "page": 221
+  },
+  {
+   "ru": "Как у тебя́ дела́ на рабо́те? — Не пло́хо.",
+   "en": "How is your work? — Not bad.",
+   "page": 221
+  },
+  {
+   "ru": "Вчера́ в клу́бе я ви́дел Ната́шу. — Как у неё дела́? — Говори́т, что у неё всё хорошо́.",
+   "en": "Yesterday in the club I saw Natasha. — How is she? — She says she is fine.",
+   "page": 221
+  },
+  {
+   "ru": "Де́ти, как у вас дела́ в шко́ле? — Отли́чно!",
+   "en": "Children, how are things going at school? — Excellent!",
+   "page": 221
+  },
+  {
+   "ru": "Когда́ после́дний раз ты ви́дел Све́ту? Не зна́ешь, как у неё дела́?",
+   "en": "When did you last see Sveta? Do you know by chance how she is?",
+   "page": 221
+  },
+  {
+   "ru": "Сего́дня звони́ли твои́ роди́тели. — Как у них дела́? — Говоря́т, что всё хорошо́. Спра́шивали, как у тебя́ дела́ на рабо́те.",
+   "en": "Your parents called today. — How are they? — They say everything is fine. They asked how things are going for you at work.",
+   "page": 222
+  },
+  {
+   "ru": "Где сейча́с твой брат? Как у него́ дела́? — Он сейча́с в Жене́ве, вчера́ звони́л, говори́т, что у него́ всё хорошо́.",
+   "en": "Where is your brother now? How is he? — He is in Geneva now. He called yesterday and said that everything is fine.",
+   "page": 222
+  },
+  {
+   "ru": "Ты не зна́ешь, э́то хоро́ший рестора́н? — Да, о́чень хоро́ший. Я ча́сто хожу́ сюда́ обе́дать. Вку́сно и недо́рого. Кста́ти, там о́чень вку́сно гото́вят ры́бу.",
+   "en": "Do you know if this is a good restaurant? — Yes, a very good one. I often have lunch here. It's tasty and not expensive. By the way, the fish is very tasty there.",
+   "page": 225
+  },
+  {
+   "ru": "Отли́чно! А я о́чень люблю́ ры́бу, но не уме́ю её гото́вить.",
+   "en": "Excellent! I like fish very much, but I can't cook it.",
+   "page": 225
+  },
+  {
+   "ru": "Что вы де́лали в выходны́е дни? — Мы е́здили на да́чу.",
+   "en": "What did you do on the weekend? — We went to the dacha.",
+   "page": 225
+  },
+  {
+   "ru": "В лес? А э́то не опа́сно?",
+   "en": "In the forest? Isn't that dangerous?",
+   "page": 226
+  },
+  {
+   "ru": "В лесу́ уже́ есть грибы́? — Нет! Ещё ра́но. Сейча́с то́лько ию́нь.",
+   "en": "Are there mushrooms in the forest already? — No! It's too early. It's only June.",
+   "page": 226
+  },
+  {
+   "ru": "Говоря́т, ты ско́ро е́дешь рабо́тать в Росси́ю? — Да.",
+   "en": "They say you are going to work in Russia soon? — Yes.",
+   "page": 226
+  },
+  {
+   "ru": "Я был в Росси́и. Там тру́дно жить, е́сли ты не уме́ешь чита́ть и говори́ть по-ру́сски.",
+   "en": "I was in Russia. It's hard to live there if you can't read and speak Russian.",
+   "page": 226
+  },
+  {
+   "ru": "Я хожу́ в институ́т на ку́рсы.",
+   "en": "I go to courses at an institute.",
+   "page": 227
+  },
+  {
+   "ru": "Не зна́ю. За мои́ уро́ки пла́тит на́ша компа́ния.",
+   "en": "I don't know. Our company pays for my lessons.",
+   "page": 227
+  },
+  {
+   "ru": "Когда́ у меня́ есть свобо́дное вре́мя, я ча́сто гуля́ю в це́нтре.",
+   "en": "When I have free time, I often walk in the centre.",
+   "page": 227
+  },
+  {
+   "ru": "Что ты де́лала вчера́ ве́чером? — Я смотре́ла фильм «Сла́дкий ноя́брь».",
+   "en": "What did you do yesterday evening? — I was watching the film “Sweet November”.",
+   "page": 227
+  },
+  {
+   "ru": "А кто там игра́ет? — Там игра́ют Киа́ну Ри́вз и Шарли́з Те́рон.",
+   "en": "And who acts there? — Keanu Reeves and Charlize Theron act there.",
+   "page": 227
+  },
+  {
+   "ru": "О чём э́тот фильм? — О любви́, о жи́зни и сме́рти.",
+   "en": "What is this film about? — About love, life and death.",
+   "page": 228
+  }
+ ],
+ "topics": [
+  {
+   "code": "10.1",
+   "summary": [
+    "Word order in a Russian sentence is not fixed: a word's function is shown by its form (case ending), not by its place.",
+    "A subject is always a noun or pronoun in the nominative case (Кто? Что?), and it determines the verb form.",
+    "After КТО the verb is masculine singular (он): Кто игра́л? Кто игра́ет?",
+    "After ЧТО the verb is neuter singular (оно): Что не рабо́тало? Что здесь бы́ло?",
+    "Indefinite-personal sentences have no subject; the verb is 3rd person plural (они): Говоря́т, … / Здесь гото́вят. Used more often than in English, where English uses the passive.",
+    "Impersonal sentences have no subject; the verb is neuter singular (бы́ло, бу́дет) plus an adverb. There is no verb «быть» in the present tense."
+   ],
+   "table": {
+    "headers": [
+     "Sentence type",
+     "Verb form",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Subject = nominative",
+      "agrees with the subject",
+      "Моя́ сестра́ живёт в Мю́нхене."
+     ],
+     [
+      "КТО + verb",
+      "masculine singular (он)",
+      "Кто игра́л в фина́ле?"
+     ],
+     [
+      "ЧТО + verb",
+      "neuter singular (оно)",
+      "Что здесь бы́ло ра́ньше?"
+     ],
+     [
+      "Indefinite-personal (no subject)",
+      "3rd person plural (они)",
+      "Здесь вку́сно гото́вят."
+     ],
+     [
+      "Impersonal (no subject)",
+      "бы́ло / бу́дет + adverb",
+      "За́втра на у́лице бу́дет жа́рко."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "В фина́ле игра́ют «Зени́т» и «Спарта́к».",
+     "en": "Zenit and Spartak are playing in the final."
+    },
+    {
+     "ru": "Кто игра́л в фина́ле? — В фина́ле игра́ли «Зени́т» и «Спарта́к».",
+     "en": "Who played in the final? — Zenit and Spartak played in the final."
+    },
+    {
+     "ru": "Что здесь бы́ло ра́ньше? — Ра́ньше здесь был магази́н.",
+     "en": "What was here before? — There used to be a shop here."
+    },
+    {
+     "ru": "Меня́ зову́т Ива́н.",
+     "en": "They call me Ivan. (My name is Ivan.)"
+    },
+    {
+     "ru": "Мы ходи́ли в клуб. Там бы́ло ве́село.",
+     "en": "We went to the club. It was fun there."
+    }
+   ]
+  },
+  {
+   "code": "10.2",
+   "summary": [
+    "Place: ГДЕ? — в / на + prepositional; КУДА? — в / на + accusative.",
+    "О ЧЁМ? О КОМ? — о + prepositional. An object (КОГО? ЧТО?) is in the accusative.",
+    "КОГДА?: в + prepositional for months (в ма́е); в + accusative for days of the week (в сре́ду).",
+    "ИГРАТЬ: в + accusative for games (в футбо́л, в «Монопо́лию»); на + prepositional for musical instruments (на гита́ре).",
+    "ЕЗДИТЬ/ЕХАТЬ + на чём? — на + prepositional for transport (на по́езде, на авто́бусе). Some words never change: метро́, такси́.",
+    "ПЛАТИТЬ / СПАСИБО + за что? — за + accusative (за во́ду, за у́жин).",
+    "Inside a city use ИДТИ/ХОДИТЬ; don't combine the aim of the movement and the type of transport in one sentence."
+   ],
+   "table": {
+    "headers": [
+     "Question",
+     "Prepositional",
+     "Accusative"
+    ],
+    "rows": [
+     [
+      "ГДЕ? / КУДА?",
+      "Мы бы́ли в клу́бе на дискоте́ке.",
+      "Мы ходи́ли в клуб на дискоте́ку."
+     ],
+     [
+      "О ЧЁМ? О КОМ? / Object",
+      "О чём э́тот фильм? — О Петербу́рге.",
+      "Кого́ ты здесь зна́ешь? — Тебя́ и Све́ту."
+     ],
+     [
+      "КОГДА?",
+      "в + month: в ма́е, в ноябре́",
+      "в + day: в сре́ду, в четве́рг"
+     ],
+     [
+      "ИГРАТЬ",
+      "на чём? на гита́ре, на скри́пке",
+      "во что? в футбо́л, в билья́рд"
+     ],
+     [
+      "ЕЗДИТЬ/ЕХАТЬ",
+      "на чём? на по́езде, на авто́бусе",
+      "—"
+     ],
+     [
+      "ПЛАТИТЬ / СПАСИБО",
+      "—",
+      "за что? за во́ду и газ, за у́жин"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Я мечта́ю о пое́здке в Вене́цию.",
+     "en": "I dream about a trip to Venice."
+    },
+    {
+     "ru": "Когда́ у тебя́ бу́дет о́тпуск? — В ма́е.",
+     "en": "When will you have your holiday? — In May."
+    },
+    {
+     "ru": "На чём ты игра́ешь? — На скри́пке.",
+     "en": "What do you play? — The violin."
+    },
+    {
+     "ru": "Во что де́ти игра́ют? — В футбо́л.",
+     "en": "What are the children playing? — Football."
+    },
+    {
+     "ru": "Я е́ду в Но́вгород на авто́бусе.",
+     "en": "I am going to Novgorod by bus."
+    },
+    {
+     "ru": "Спаси́бо за у́жин!",
+     "en": "Thank you for dinner!"
+    }
+   ]
+  },
+  {
+   "code": "10.3",
+   "summary": [
+    "«У меня́ есть + subject» says that something exists in general: У меня́ есть сестра́.",
+    "«У меня́ + subject» (without есть) says an event is happening now or in the near future, in the sense «I am busy with this»: У меня́ уро́к.",
+    "The construction without есть has normal past and future forms: у меня́ бы́ли клие́нты, у меня́ (бу́дут) клие́нты.",
+    "At this level use it only with pronouns (у меня́, у тебя́, у него́…), not with nouns, because after «у» you need the genitive, which comes later.",
+    "Personal pronouns look the same in the accusative and genitive, so this is possible for now. The same applies to «для».",
+    "In «у меня́ …» sentences do not add a possessive pronoun: it is clear whose clients they are."
+   ],
+   "table": {
+    "headers": [
+     "Construction",
+     "Meaning",
+     "Example"
+    ],
+    "rows": [
+     [
+      "У меня́ есть + subject",
+      "something exists in general",
+      "У меня́ есть сестра́."
+     ],
+     [
+      "У меня́ + subject",
+      "event now / soon: «I am busy»",
+      "У меня́ сейча́с клие́нты."
+     ],
+     [
+      "У меня́ бы́ли + subject",
+      "past of the busy-context",
+      "Сего́дня у́тром у меня́ бы́ли клие́нты."
+     ],
+     [
+      "У меня́ (бу́дут) + subject",
+      "future of the busy-context",
+      "За́втра у́тром у меня́ (бу́дут) клие́нты."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "У тебя́ сего́дня есть уро́к? — Да, есть.",
+     "en": "Do you have a lesson today? — Yes, I do."
+    },
+    {
+     "ru": "Извини́, я не могу́ сейча́с говори́ть. У меня́ уро́к.",
+     "en": "Sorry, I can't speak now. I am having a lesson."
+    },
+    {
+     "ru": "У неё трениро́вка. Ско́ро бу́дет.",
+     "en": "She is at training now. She will be back soon."
+    },
+    {
+     "ru": "У нас есть пробле́мы.",
+     "en": "We have problems (in general)."
+    },
+    {
+     "ru": "У нас пробле́мы.",
+     "en": "We are having problems (right now)."
+    }
+   ]
+  },
+  {
+   "code": "10.4",
+   "summary": [
+    "«Как ты?» is a literal translation of «How are you?» but is very personal; it suggests a close, trusting relationship.",
+    "The usual Russian question is «Как у тебя́ (иду́т) дела́?» (literally: how are things going for you). The verb is almost always left out.",
+    "Answers range from Отли́чно and Всё хорошо́ to Так себе́, Не о́чень, Всё пло́хо and Ужа́сно.",
+    "The same pattern lets you ask about a specific area: Как у тебя́ дела́ на рабо́те?",
+    "Change the pronoun for other people: у неё, у него́, у них, у вас."
+   ],
+   "table": {
+    "headers": [
+     "Answer",
+     "English"
+    ],
+    "rows": [
+     [
+      "Отли́чно",
+      "I am perfect"
+     ],
+     [
+      "Всё хорошо́.",
+      "I am fine"
+     ],
+     [
+      "Норма́льно.",
+      "I am OK"
+     ],
+     [
+      "Ничего́.",
+      "Not bad"
+     ],
+     [
+      "Так себе́.",
+      "So-so"
+     ],
+     [
+      "Не о́чень.",
+      "Not really well"
+     ],
+     [
+      "Всё пло́хо.",
+      "Everything is bad"
+     ],
+     [
+      "Ужа́сно.",
+      "Terrible"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Приве́т! Как у тебя́ дела́? — Спаси́бо. Хорошо́. А у тебя́?",
+     "en": "Hi! How are you? — Thanks. Fine. And you?"
+    },
+    {
+     "ru": "Как у тебя́ дела́ на рабо́те? — Не пло́хо.",
+     "en": "How is your work? — Not bad."
+    },
+    {
+     "ru": "Как у неё дела́? — Говори́т, что у неё всё хорошо́.",
+     "en": "How is she? — She says she is fine."
+    },
+    {
+     "ru": "Де́ти, как у вас дела́ в шко́ле? — Отли́чно!",
+     "en": "Children, how are things going at school? — Excellent!"
+    },
+    {
+     "ru": "Как у него́ дела́?",
+     "en": "How is he?"
+    }
+   ]
+  }
+ ]
+}

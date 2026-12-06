@@ -1,0 +1,406 @@
+{
+ "id": "tolstoy-50",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 56,
+ "titleRu": "Но́ша",
+ "titleEn": "The Load",
+ "level": 3,
+ "summaryEn": "Two men walk along a road, each carrying a load. One keeps going without putting his load down; the other keeps stopping to rest. The one who kept stopping ends up more tired.",
+ "moral": "Steady effort is easier than constantly stopping and starting again. Each time you put the load down, you have to lift it again, and that costs more strength than carrying it straight through.",
+ "culture": [
+  {
+   "title": "Fables for the people",
+   "text": "Tolstoy wrote short stories and fables like this one for his village school at Yasnaya Polyana and for the readers of his «Русские книги для чтения» (Russian Readers). The language is plain and the point is moral. This is the same tradition as the fables of Ivan Krylov, which every Russian child still learns at school."
+  },
+  {
+   "title": "Ноша and the Russian idea of a burden",
+   "text": "The word «ноша» (a load carried on the back or shoulders) is rather literary and old-fashioned today, and it is often used figuratively for a burden in life. Russian culture often treats hardship as something to be carried patiently, as in the saying «нести свой крест» (to bear one's cross). Here the fable adds a practical twist: carrying on steadily is easier than stopping and starting."
+  },
+  {
+   "title": "A related proverb",
+   "text": "Russians have a well-known proverb with a similar spirit: «Ти́ше е́дешь — да́льше бу́дешь» (the quieter you travel, the further you'll get). It praises steady, patient progress over hurry and interruption."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Два челове́ка шли вме́сте по доро́ге и несли́ на плеча́х ка́ждый свою́ но́шу.",
+   "en": "Two men were walking together along the road, each carrying his own load on his shoulders.",
+   "literal": "Two of-man went together along road and carried on shoulders each own load.",
+   "note": "After «два» the noun is in the genitive singular: «два челове́ка». «По доро́ге» means 'along the road' (по + dative). «Ка́ждый свою́ но́шу» means 'each (carrying) his own load'.",
+   "tokens": [
+    {
+     "t": "Два",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral"
+    },
+    {
+     "t": "челове́ка",
+     "lemma": "челове́к",
+     "gloss": "men, people",
+     "gram": "noun, masc., genitive sg (after два)"
+    },
+    {
+     "t": "шли",
+     "lemma": "идти́",
+     "gloss": "were walking",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "вме́сте",
+     "lemma": "вме́сте",
+     "gloss": "together",
+     "gram": "adverb"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "доро́ге",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "несли́",
+     "lemma": "нести́",
+     "gloss": "were carrying",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition"
+    },
+    {
+     "t": "плеча́х",
+     "lemma": "плечо́",
+     "gloss": "shoulders",
+     "gram": "noun, neut., prepositional pl"
+    },
+    {
+     "t": "ка́ждый",
+     "lemma": "ка́ждый",
+     "gloss": "each",
+     "gram": "adjective/pronoun, masc., nominative sg"
+    },
+    {
+     "t": "свою́",
+     "lemma": "свой",
+     "gloss": "own",
+     "gram": "possessive, fem., accusative sg"
+    },
+    {
+     "t": "но́шу",
+     "lemma": "но́ша",
+     "gloss": "load, burden",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н челове́к нёс, не снима́я всю доро́гу, а друго́й всё остана́вливался, снима́л но́шу и сади́лся отдыха́ть.",
+   "en": "One man carried his load all the way without putting it down, but the other kept stopping, taking off his load and sitting down to rest.",
+   "literal": "One man carried, not taking-off all road, but other all stopped, took-off load and sat-down to-rest.",
+   "note": "«Не снима́я» is a gerund ('not taking off', 'without taking off'). «Всю доро́гу» (accusative) means 'the whole way'. «Всё» here means 'all the time, again and again'. The imperfective verbs show repeated action: he kept stopping, kept taking it off, kept sitting down.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "нёс",
+     "lemma": "нести́",
+     "gloss": "carried",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "снима́я",
+     "lemma": "снима́ть",
+     "gloss": "taking off",
+     "gram": "gerund (imperfective)"
+    },
+    {
+     "t": "всю",
+     "lemma": "весь",
+     "gloss": "all, the whole",
+     "gram": "adjective, fem., accusative sg"
+    },
+    {
+     "t": "доро́гу",
+     "lemma": "доро́га",
+     "gloss": "road, way",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, whereas",
+     "gram": null
+    },
+    {
+     "t": "друго́й",
+     "lemma": "друго́й",
+     "gloss": "the other",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all the time, again and again",
+     "gram": "adverb (here)"
+    },
+    {
+     "t": "остана́вливался",
+     "lemma": "остана́вливаться",
+     "gloss": "kept stopping",
+     "gram": "verb, past, masc., imperfective, reflexive"
+    },
+    {
+     "t": "снима́л",
+     "lemma": "снима́ть",
+     "gloss": "took off, put down",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "но́шу",
+     "lemma": "но́ша",
+     "gloss": "load",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сади́лся",
+     "lemma": "сади́ться",
+     "gloss": "sat down",
+     "gram": "verb, past, masc., imperfective, reflexive"
+    },
+    {
+     "t": "отдыха́ть",
+     "lemma": "отдыха́ть",
+     "gloss": "to rest",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Но ему́ на́до бы́ло вся́кий раз опя́ть поднима́ть но́шу и опя́ть взва́ливать на пле́чи.",
+   "en": "But every time he had to lift his load again and heave it back onto his shoulders.",
+   "literal": "But to-him necessary was every time again to-lift load and again to-heave onto shoulders.",
+   "note": "«Ему́ на́до бы́ло» is an impersonal construction: dative person + «на́до» + infinitive, 'he had to'. «Вся́кий раз» means 'every time'. After «на» with motion ('onto'), «плечи́» is accusative plural.",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "(to) him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "на́до",
+     "lemma": "на́до",
+     "gloss": "necessary, (he) must",
+     "gram": "predicate word"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "вся́кий",
+     "lemma": "вся́кий",
+     "gloss": "every",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "поднима́ть",
+     "lemma": "поднима́ть",
+     "gloss": "to lift, pick up",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "но́шу",
+     "lemma": "но́ша",
+     "gloss": "load",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "взва́ливать",
+     "lemma": "взва́ливать",
+     "gloss": "to heave, hoist up",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative (motion)"
+    },
+    {
+     "t": "пле́чи",
+     "lemma": "плечо́",
+     "gloss": "shoulders",
+     "gram": "noun, neut., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "И тот, кото́рый снима́л но́шу, бо́льше уста́л, чем тот, кото́рый нёс, не снима́я.",
+   "en": "And the one who kept taking off his load got more tired than the one who carried it without putting it down.",
+   "literal": "And that-one who took-off load more got-tired than that-one who carried, not taking-off.",
+   "note": "«Тот, кото́рый…» means 'the one who…'. «Кото́рый» is a relative word, like 'who' or 'which'. «Бо́льше … чем …» means 'more … than …'. «Уста́л» is a perfective verb: 'got tired'.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "тот",
+     "lemma": "тот",
+     "gloss": "that one, the one",
+     "gram": "pronoun, masc., nominative sg"
+    },
+    {
+     "t": "кото́рый",
+     "lemma": "кото́рый",
+     "gloss": "who, which",
+     "gram": "relative pronoun, masc., nominative sg"
+    },
+    {
+     "t": "снима́л",
+     "lemma": "снима́ть",
+     "gloss": "kept taking off",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "но́шу",
+     "lemma": "но́ша",
+     "gloss": "load",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "бо́льше",
+     "lemma": "бо́льше",
+     "gloss": "more",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "уста́л",
+     "lemma": "устава́ть / уста́ть",
+     "gloss": "got tired",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "чем",
+     "lemma": "чем",
+     "gloss": "than",
+     "gram": "conjunction"
+    },
+    {
+     "t": "тот",
+     "lemma": "тот",
+     "gloss": "that one, the one",
+     "gram": "pronoun, masc., nominative sg"
+    },
+    {
+     "t": "кото́рый",
+     "lemma": "кото́рый",
+     "gloss": "who",
+     "gram": "relative pronoun, masc., nominative sg"
+    },
+    {
+     "t": "нёс",
+     "lemma": "нести́",
+     "gloss": "carried",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "снима́я",
+     "lemma": "снима́ть",
+     "gloss": "taking off",
+     "gram": "gerund (imperfective)"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "past tense of verbs",
+  "accusative case of nouns",
+  "reflexive verbs (остана́вливался, сади́лся)",
+  "comparison with бо́льше… чем"
+ ]
+}

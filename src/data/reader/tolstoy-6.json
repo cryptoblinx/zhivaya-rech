@@ -1,0 +1,822 @@
+{
+ "id": "tolstoy-6",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 117,
+ "titleRu": "Ка́мень",
+ "titleEn": "The Stone",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "perfective and imperfective verbs",
+  "clauses with когда and пока не"
+ ],
+ "summaryEn": "A rich man throws a stone at a poor man who asks him for alms. The poor man keeps the stone to throw back one day. When the rich man is later taken to prison, the poor man drops the stone, because he now pities him.",
+ "moral": "Revenge loses its point when your enemy falls. Hatred based on fear disappears, and pity takes its place.",
+ "culture": [
+  {
+   "title": "Быль: a true-to-life story",
+   "text": "Tolstoy labels this text a «быль», a story presented as something that really happened, even if it is made up. It comes from his reading books for children, which he compiled in the 1870s for village schools. The tale is told in very plain language, and its meaning is clear without any explanation, much like a parable."
+  },
+  {
+   "title": "Милостыня: giving alms",
+   "text": "In Russian Orthodox tradition, giving alms to the poor was a Christian duty, and refusing a beggar was seen as a moral failing. Beggars were a normal sight at churches and in villages. That is why the rich man's refusal and his violence would shock Tolstoy's readers."
+  },
+  {
+   "title": "За пазуху: the peasant pocket",
+   "text": "Traditional peasant clothing, such as a belted shirt or coat, had no pockets. People tucked things into the loose fold at the chest, called the «пазуха». The phrase «держать камень за пазухой» (to keep a stone in your bosom) is still a Russian idiom for secretly nursing a grudge, which gives the story its sharper meaning."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Оди́н бе́дный пришёл к бога́тому и стал проси́ть ми́лостыню.",
+   "en": "A poor man came to a rich man and began to ask for alms.",
+   "literal": "One poor came to rich and began to ask alms.",
+   "note": "Бе́дный and бога́тый are adjectives used as nouns, meaning the poor man and the rich man. Оди́н here works like the English «a».",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "a, one",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "poor man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "бога́тому",
+     "lemma": "бога́тый",
+     "gloss": "rich man",
+     "gram": "adjective used as noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "проси́ть",
+     "lemma": "проси́ть",
+     "gloss": "to ask for",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "ми́лостыню",
+     "lemma": "милосты́ня",
+     "gloss": "alms, charity",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Бога́тый не дал ничего́ и сказа́л: «Поди́ вон!»",
+   "en": "The rich man gave nothing and said: «Get out!»",
+   "literal": "Rich not gave nothing and said: «Go away!»",
+   "note": "Russian uses a double negative: не дал ничего́ (did not give nothing). Поди́ is an old, rough way to say «go» (modern: иди́); поди́ вон means «get out».",
+   "tokens": [
+    {
+     "t": "Бога́тый",
+     "lemma": "бога́тый",
+     "gloss": "the rich man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "дал",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничто́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive after negation"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Поди́",
+     "lemma": "пойти́",
+     "gloss": "go, be off",
+     "gram": "verb, imperative, colloquial/old",
+     "old": true
+    },
+    {
+     "t": "вон",
+     "lemma": "вон",
+     "gloss": "away, out",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Но бе́дный не уходи́л.",
+   "en": "But the poor man did not leave.",
+   "literal": "But poor not was-leaving.",
+   "note": "The imperfective past уходи́л suggests he kept standing there and did not go away.",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "the poor man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "уходи́л",
+     "lemma": "уходи́ть",
+     "gloss": "was leaving, went away",
+     "gram": "verb, past, masc., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ бога́тый рассерди́лся, подня́л ка́мень и бро́сил им в бе́дного.",
+   "en": "Then the rich man got angry, picked up a stone and threw it at the poor man.",
+   "literal": "Then rich got-angry, picked-up stone and threw with-it at poor.",
+   "note": "Бро́сить чем в кого́: the thing thrown is in the instrumental (им, with it), and the target is в + accusative. Бе́дного is accusative animate, so it looks like the genitive.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "бога́тый",
+     "lemma": "бога́тый",
+     "gloss": "the rich man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "рассерди́лся",
+     "lemma": "рассерди́ться",
+     "gloss": "got angry",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "picked up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ка́мень",
+     "lemma": "ка́мень",
+     "gloss": "stone",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "бро́сил",
+     "lemma": "бро́сить",
+     "gloss": "threw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "им",
+     "lemma": "он",
+     "gloss": "with it (the stone)",
+     "gram": "pronoun, instrumental sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "бе́дного",
+     "lemma": "бе́дный",
+     "gloss": "the poor man",
+     "gram": "adjective used as noun, masc., accusative animate sg"
+    }
+   ]
+  },
+  {
+   "ru": "Бе́дный подня́л ка́мень, положи́л за паза́ху и сказа́л: «До тех пор бу́ду носи́ть э́тот ка́мень, пока́ не придётся и мне бро́сить в него́».",
+   "en": "The poor man picked up the stone, put it inside his shirt and said: «I will carry this stone until I too get the chance to throw it at him.»",
+   "literal": "Poor picked-up stone, put behind bosom and said: «Until those time will carry this stone, until not will-come-about also to-me to-throw in him.»",
+   "note": "До тех пор … пока́ не means «until (such a time) as». Придётся мне бро́сить is an impersonal dative construction: «it will fall to me to throw», meaning I will get the chance or have to.",
+   "tokens": [
+    {
+     "t": "Бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "the poor man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "picked up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ка́мень",
+     "lemma": "ка́мень",
+     "gloss": "stone",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "положи́л",
+     "lemma": "положи́ть",
+     "gloss": "put, placed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "behind, inside",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "паза́ху",
+     "lemma": "паза́ха",
+     "gloss": "bosom (the front fold of his shirt)",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "До",
+     "lemma": "до",
+     "gloss": "until",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "that, those",
+     "gram": "pronoun, genitive pl"
+    },
+    {
+     "t": "пор",
+     "lemma": "пора́",
+     "gloss": "time",
+     "gram": "noun, fem., genitive pl (до тех пор = until then)"
+    },
+    {
+     "t": "бу́ду",
+     "lemma": "быть",
+     "gloss": "will (be)",
+     "gram": "verb, future, 1st sg"
+    },
+    {
+     "t": "носи́ть",
+     "lemma": "носи́ть",
+     "gloss": "to carry",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "э́тот",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, masc., accusative inanimate"
+    },
+    {
+     "t": "ка́мень",
+     "lemma": "ка́мень",
+     "gloss": "stone",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "пока́",
+     "lemma": "пока́",
+     "gloss": "until, while",
+     "gram": "conjunction (пока́ не = until)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "придётся",
+     "lemma": "прийти́сь",
+     "gloss": "it will fall to (someone), it will be necessary",
+     "gram": "verb, future, 3rd sg, impersonal, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "also, too",
+     "gram": null
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бро́сить",
+     "lemma": "бро́сить",
+     "gloss": "to throw",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative (н- after preposition)"
+    }
+   ]
+  },
+  {
+   "ru": "И пришло́ э́то вре́мя.",
+   "en": "And that time came.",
+   "literal": "And came this time.",
+   "note": "The verb comes before its subject. Вре́мя is neuter, so the past tense is пришло́.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пришло́",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́тот",
+     "gloss": "this, that",
+     "gram": "demonstrative, neuter, nominative"
+    },
+    {
+     "t": "вре́мя",
+     "lemma": "вре́мя",
+     "gloss": "time",
+     "gram": "noun, neuter, nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Бога́тый сде́лал дурно́е де́ло; у него́ отня́ли всё, что у него́ бы́ло, и повезли́ в тюрьму́.",
+   "en": "The rich man committed a crime; they took away everything he had and drove him to prison.",
+   "literal": "Rich did bad deed; from him took-away everything that at him was, and drove to prison.",
+   "note": "Отня́ли and повезли́ are plural verbs with no subject, which means «they» in general (English would use the passive: he was stripped, he was driven). У него́ бы́ло means «he had». У него́ отня́ли is «from him they took away».",
+   "tokens": [
+    {
+     "t": "Бога́тый",
+     "lemma": "бога́тый",
+     "gloss": "the rich man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "сде́лал",
+     "lemma": "сде́лать",
+     "gloss": "did, committed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "дурно́е",
+     "lemma": "дурно́й",
+     "gloss": "bad, evil",
+     "gram": "adjective, neuter, accusative sg"
+    },
+    {
+     "t": "де́ло",
+     "lemma": "де́ло",
+     "gloss": "deed, act",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "from, at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "отня́ли",
+     "lemma": "отня́ть",
+     "gloss": "took away",
+     "gram": "verb, past, plural (they), perfective"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "everything",
+     "gram": "pronoun, neuter, accusative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that, which",
+     "gram": "relative pronoun"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was, (he) had",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "повезли́",
+     "lemma": "повезти́",
+     "gloss": "drove, took (by vehicle)",
+     "gram": "verb, past, plural (they), perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "тюрьму́",
+     "lemma": "тюрьма́",
+     "gloss": "prison",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ его́ везли́ в тюрьму́, бе́дный подошёл к нему́, вы́нул из-за паза́хи ка́мень и замахну́лся;",
+   "en": "When they were taking him to prison, the poor man went up to him, took the stone out of his shirt and swung his arm back;",
+   "literal": "When him were-driving to prison, poor came-up to him, took-out from-behind bosom stone and swung;",
+   "note": "Его́ везли́ is another impersonal «they» construction (he was being driven). Замахну́ться means to raise your arm to strike or throw, without yet doing it. Из-за means «from behind» and takes the genitive.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "везли́",
+     "lemma": "везти́",
+     "gloss": "were driving, were taking",
+     "gram": "verb, past, plural (they), imperfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "тюрьму́",
+     "lemma": "тюрьма́",
+     "gloss": "prison",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "the poor man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "подошёл",
+     "lemma": "подойти́",
+     "gloss": "went up, approached",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "нему́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, dative (н- after preposition)"
+    },
+    {
+     "t": "вы́нул",
+     "lemma": "вы́нуть",
+     "gloss": "took out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "из-за́",
+     "lemma": "из-за́",
+     "gloss": "from behind, from inside",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "паза́хи",
+     "lemma": "паза́ха",
+     "gloss": "bosom (front fold of the shirt)",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "ка́мень",
+     "lemma": "ка́мень",
+     "gloss": "stone",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "замахну́лся",
+     "lemma": "замахну́ться",
+     "gloss": "swung his arm, raised his arm to throw",
+     "gram": "verb, past, masc., perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м поразду́мался, бро́сил ка́мень на́земь и сказа́л:",
+   "en": "Then he thought it over, threw the stone to the ground and said:",
+   "literal": "Then thought-a-bit, threw stone to-ground and said:",
+   "note": "Пораздума́ться is a colloquial verb meaning to reflect for a little while. На́земь is an old word for «onto the ground» (modern: на зе́млю).",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, afterwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "поразду́мался",
+     "lemma": "пораздума́ться",
+     "gloss": "thought it over for a moment",
+     "gram": "verb, past, masc., perfective, reflexive",
+     "old": true
+    },
+    {
+     "t": "бро́сил",
+     "lemma": "бро́сить",
+     "gloss": "threw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ка́мень",
+     "lemma": "ка́мень",
+     "gloss": "stone",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "на́земь",
+     "lemma": "на́земь",
+     "gloss": "to the ground",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "«Напра́сно я так до́лго носи́л э́тот ка́мень: когда́ он был бога́т и силён, я боя́лся его́; а тепе́рь мне жа́лко его́».",
+   "en": "«It was for nothing that I carried this stone for so long: when he was rich and powerful, I was afraid of him; but now I feel sorry for him.»",
+   "literal": "«In-vain I so long carried this stone: when he was rich and strong, I feared him; but now to-me pity him.»",
+   "note": "Боя́ться takes the genitive, so его́ means «of him». Мне жа́лко его́ has no verb: it is literally «to me (it is) pity of him», meaning I feel sorry for him. Бога́т and силён are short adjective forms, used only as predicates.",
+   "tokens": [
+    {
+     "t": "Напра́сно",
+     "lemma": "напра́сно",
+     "gloss": "in vain, for nothing",
+     "gram": "adverb"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "до́лго",
+     "lemma": "до́лго",
+     "gloss": "for a long time",
+     "gram": "adverb"
+    },
+    {
+     "t": "носи́л",
+     "lemma": "носи́ть",
+     "gloss": "carried",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "э́тот",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, masc., accusative inanimate"
+    },
+    {
+     "t": "ка́мень",
+     "lemma": "ка́мень",
+     "gloss": "stone",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "бога́т",
+     "lemma": "бога́тый",
+     "gloss": "rich",
+     "gram": "adjective, short form, masc."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "силён",
+     "lemma": "си́льный",
+     "gloss": "strong, powerful",
+     "gram": "adjective, short form, masc."
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "боя́лся",
+     "lemma": "боя́ться",
+     "gloss": "was afraid of",
+     "gram": "verb, past, masc., imperfective, reflexive (+ genitive)"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, whereas",
+     "gram": null
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "жа́лко",
+     "lemma": "жа́лко",
+     "gloss": "(it is) a pity, sorry",
+     "gram": "predicate adverb (impersonal)"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive/accusative"
+    }
+   ]
+  }
+ ]
+}

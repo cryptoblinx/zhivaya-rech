@@ -1,0 +1,1022 @@
+{
+ "id": "tolstoy-11",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 148,
+ "titleRu": "От ско́рости си́ла",
+ "titleEn": "Strength Comes from Speed",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "past tense (perfective and imperfective)",
+  "conditional «если бы»",
+  "verbs of motion",
+  "genitive, dative and instrumental cases (glossed)"
+ ],
+ "summaryEn": "A cart is stuck on a railway crossing. The conductor shouts to brake, but the engine driver speeds up and smashes the cart aside. He explains that stopping would have derailed the train and killed everyone.",
+ "moral": "Speed gives force. A bold, fast action can be safer than a hesitant, slow one, and a small loss now may prevent a much bigger disaster.",
+ "culture": [
+  {
+   "title": "What is a быль?",
+   "text": "Tolstoy labels this text «быль», meaning something that really happened, as opposed to a сказка (fairy tale) or a made-up story. He placed such short true-to-life tales in his reading primers for village children. The point is usually practical wisdom, not a fairy-tale ending."
+  },
+  {
+   "title": "Railways and the peasant",
+   "text": "Railways spread quickly across Russia in the 1870s. For peasants a fast train was a new and frightening force. The old word «машина» here means the locomotive, while «машинист» (engine driver) is still the normal word today. A «переезд» is a level crossing, where roads and rails meet without a bridge."
+  },
+  {
+   "title": "Мужик, телега and the old village",
+   "text": "A «мужик» was a peasant man, and the «телега» was his horse-drawn farm cart. Serfdom had ended only in 1861, so Tolstoy's readers lived close to that world. Today «мужик» is a casual word for «guy», and in some contexts it can sound rough."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Оди́н раз маши́на е́хала о́чень ско́ро по желе́зной доро́ге.",
+   "en": "Once a train was travelling very fast along the railway.",
+   "literal": "One time machine travelled very quickly along iron road.",
+   "note": "«Оди́н раз» is a storyteller's «once upon a time». «Маши́на» means the locomotive here. «Ско́ро» meaning «fast» is old; today it means «soon», and «бы́стро» means «fast». «По» takes the dative: «по доро́ге» is «along the road».",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "маши́на",
+     "lemma": "маши́на",
+     "gloss": "locomotive, train engine",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "е́хала",
+     "lemma": "е́хать",
+     "gloss": "was travelling (by vehicle)",
+     "gram": "verb, imperfective, past, fem."
+    },
+    {
+     "t": "о́чень",
+     "lemma": "о́чень",
+     "gloss": "very",
+     "gram": "adverb"
+    },
+    {
+     "t": "ско́ро",
+     "lemma": "ско́ро",
+     "gloss": "fast, quickly",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "желе́зной",
+     "lemma": "желе́зный",
+     "gloss": "railway (literally iron)",
+     "gram": "adjective, fem., dative sg"
+    },
+    {
+     "t": "доро́ге",
+     "lemma": "доро́га",
+     "gloss": "road, track",
+     "gram": "noun, fem., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "А на са́мой доро́ге, на перее́зде, стоя́ла ло́шадь с тяжёлым во́зом.",
+   "en": "And right on the track, at a level crossing, stood a horse with a heavy load.",
+   "literal": "And on very road, on crossing, stood horse with heavy load.",
+   "note": "«Са́мой» before a noun means «the very, right on». The verb comes before the subject («stood a horse»), which is a common way to introduce a new thing in a scene. «С + instrumental» means «with».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "са́мой",
+     "lemma": "са́мый",
+     "gloss": "the very, right (on)",
+     "gram": "pronoun, fem., prepositional sg"
+    },
+    {
+     "t": "доро́ге",
+     "lemma": "доро́га",
+     "gloss": "track, road",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at, on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "перее́зде",
+     "lemma": "перее́зд",
+     "gloss": "level crossing",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "стоя́ла",
+     "lemma": "стоя́ть",
+     "gloss": "stood",
+     "gram": "verb, imperfective, past, fem."
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "тяжёлым",
+     "lemma": "тяжёлый",
+     "gloss": "heavy",
+     "gram": "adjective, masc., instrumental sg"
+    },
+    {
+     "t": "во́зом",
+     "lemma": "воз",
+     "gloss": "load, cartload",
+     "gram": "noun, masc., instrumental sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Мужи́к гнал ло́шадь че́рез доро́гу, но ло́шадь не могла́ сдви́нуть воз, потому́ что за́днее колесо́ соскочи́ло.",
+   "en": "A peasant was driving the horse across the track, but the horse could not budge the load, because the rear wheel had come off.",
+   "literal": "Peasant drove horse across road, but horse not could move load, because rear wheel jumped-off.",
+   "note": "«Гнал» is imperfective: he was driving, in progress. «Соскочи́ло» is perfective: the wheel had come off, and that is the reason. «Че́рез» takes the accusative.",
+   "tokens": [
+    {
+     "t": "Мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "гнал",
+     "lemma": "гнать",
+     "gloss": "was driving, urging on",
+     "gram": "verb, imperfective, past, masc."
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "че́рез",
+     "lemma": "че́рез",
+     "gloss": "across",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "доро́гу",
+     "lemma": "доро́га",
+     "gloss": "track, road",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "могла́",
+     "lemma": "мочь",
+     "gloss": "was able",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "сдви́нуть",
+     "lemma": "сдви́нуть",
+     "gloss": "to budge, move",
+     "gram": "verb, perfective, infinitive"
+    },
+    {
+     "t": "воз",
+     "lemma": "воз",
+     "gloss": "load, cartload",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "потому́",
+     "lemma": "потому́",
+     "gloss": "for that reason",
+     "gram": "adverb (part of «потому́ что»)"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that (because)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "за́днее",
+     "lemma": "за́дний",
+     "gloss": "rear, back",
+     "gram": "adjective, neut., nominative sg"
+    },
+    {
+     "t": "колесо́",
+     "lemma": "колесо́",
+     "gloss": "wheel",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "соскочи́ло",
+     "lemma": "соскочи́ть",
+     "gloss": "came off, jumped off",
+     "gram": "verb, perfective, past, neut."
+    }
+   ]
+  },
+  {
+   "ru": "Конду́ктор закрича́л машини́сту: «Держи́», но машини́ст не послу́шался.",
+   "en": "The conductor shouted to the engine driver: «Hold it!», but the driver did not obey.",
+   "literal": "Conductor shouted to-driver: Hold, but driver not obeyed.",
+   "note": "«Держи́» is the imperative of «держа́ть» (to hold). Here it is a command to brake and hold the train back. «Маши́нисту» is dative, the person spoken to. «Послу́шаться» takes the genitive, so «не послу́шался» means «did not listen to him» with no object stated.",
+   "tokens": [
+    {
+     "t": "Конду́ктор",
+     "lemma": "конду́ктор",
+     "gloss": "conductor, train guard",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "shouted, cried out",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "машини́сту",
+     "lemma": "маши́нист",
+     "gloss": "to the engine driver",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "Держи́",
+     "lemma": "держа́ть",
+     "gloss": "hold (it)!",
+     "gram": "verb, imperative, ty-form"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "машини́ст",
+     "lemma": "маши́нист",
+     "gloss": "engine driver",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "послу́шался",
+     "lemma": "послу́шаться",
+     "gloss": "obeyed, listened to him",
+     "gram": "verb, perfective, past, masc., reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Он смекну́л, что мужи́к не мо́жет ни согна́ть ло́шадь с теле́гой, ни свороти́ть её и что маши́ны сра́зу останови́ть нельзя́.",
+   "en": "He figured out that the peasant could neither drive the horse off with the cart nor turn it aside, and that the train could not be stopped at once.",
+   "literal": "He figured-out that peasant not can neither drive-off horse with cart, nor turn-aside it, and that of-machine at-once to-stop impossible.",
+   "note": "«Ни … ни …» means «neither … nor» and goes with «не». «Нельзя́ + infinitive» means «it is impossible to…». «Маши́ны» is genitive, an older style; today you would say «маши́ну». «Её» here means the horse-and-cart.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "смекну́л",
+     "lemma": "смекну́ть",
+     "gloss": "figured out, realised",
+     "gram": "verb, perfective, past, masc.",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "мо́жет",
+     "lemma": "мочь",
+     "gloss": "can, is able",
+     "gram": "verb, present, he/she"
+    },
+    {
+     "t": "ни",
+     "lemma": "ни",
+     "gloss": "neither",
+     "gram": "particle (ни … ни)"
+    },
+    {
+     "t": "согна́ть",
+     "lemma": "согна́ть",
+     "gloss": "to drive off",
+     "gram": "verb, perfective, infinitive"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "теле́гой",
+     "lemma": "теле́га",
+     "gloss": "cart",
+     "gram": "noun, fem., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "ни",
+     "lemma": "ни",
+     "gloss": "nor",
+     "gram": "particle (ни … ни)"
+    },
+    {
+     "t": "свороти́ть",
+     "lemma": "своро́тить",
+     "gloss": "to turn aside, shove off course",
+     "gram": "verb, perfective, infinitive",
+     "old": true
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it (the cart with the horse)",
+     "gram": "pronoun, fem., accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "маши́ны",
+     "lemma": "маши́на",
+     "gloss": "the train",
+     "gram": "noun, fem., genitive sg (object of останови́ть)"
+    },
+    {
+     "t": "сра́зу",
+     "lemma": "сра́зу",
+     "gloss": "at once",
+     "gram": "adverb"
+    },
+    {
+     "t": "останови́ть",
+     "lemma": "останови́ть",
+     "gloss": "to stop",
+     "gram": "verb, perfective, infinitive"
+    },
+    {
+     "t": "нельзя́",
+     "lemma": "нельзя́",
+     "gloss": "it is impossible",
+     "gram": "predicative word"
+    }
+   ]
+  },
+  {
+   "ru": "Он не стал остана́вливать, а са́мым ско́рым хо́дом пусти́л маши́ну и во весь дух налете́л на теле́гу.",
+   "en": "He did not start to stop it, but set the train going at the fastest speed and flew at full tilt at the cart.",
+   "literal": "He not began to-stop, but by-most fast course let machine and in whole spirit flew-at on cart.",
+   "note": "«Не стал + imperfective infinitive» means «did not set about doing something». «Са́мым ско́рым хо́дом» is instrumental: «at top speed». «Во весь дух» is an idiom meaning «at full speed». «Налете́ть на + accusative» means «to crash into».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began, set about",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "остана́вливать",
+     "lemma": "остана́вливать",
+     "gloss": "to stop (it)",
+     "gram": "verb, imperfective, infinitive"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, instead",
+     "gram": "conjunction"
+    },
+    {
+     "t": "са́мым",
+     "lemma": "са́мый",
+     "gloss": "the most",
+     "gram": "pronoun, masc., instrumental sg"
+    },
+    {
+     "t": "ско́рым",
+     "lemma": "ско́рый",
+     "gloss": "fast",
+     "gram": "adjective, masc., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "хо́дом",
+     "lemma": "ход",
+     "gloss": "speed, running",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "пусти́л",
+     "lemma": "пусти́ть",
+     "gloss": "set going, let loose",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "маши́ну",
+     "lemma": "маши́на",
+     "gloss": "the train engine",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "во",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition (idiom во весь дух)"
+    },
+    {
+     "t": "весь",
+     "lemma": "весь",
+     "gloss": "whole, all",
+     "gram": "pronoun, masc., accusative sg"
+    },
+    {
+     "t": "дух",
+     "lemma": "дух",
+     "gloss": "spirit, breath",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "налете́л",
+     "lemma": "налете́ть",
+     "gloss": "crashed into, flew at",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "теле́гу",
+     "lemma": "теле́га",
+     "gloss": "cart",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Мужи́к отбежа́л от теле́ги, а маши́на, как ще́пку, сбро́сила с доро́ги теле́гу и ло́шадь, а сама́ не тряхну́лась, пробежа́ла да́льше.",
+   "en": "The peasant ran away from the cart, and the train threw the cart and the horse off the track like a splinter, and did not even shake itself, but ran on.",
+   "literal": "Peasant ran-away from cart, and machine, like splinter, threw from road cart and horse, and itself not shook, ran-through further.",
+   "note": "The prefixes change the meaning: «отбежа́л» (ran away), «пробежа́ла» (ran through, past). «Как ще́пку» means «like a wood chip» (accusative, since it stands for what was thrown). «Сама́» means «itself».",
+   "tokens": [
+    {
+     "t": "Мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "отбежа́л",
+     "lemma": "отбежа́ть",
+     "gloss": "ran away",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "теле́ги",
+     "lemma": "теле́га",
+     "gloss": "cart",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "маши́на",
+     "lemma": "маши́на",
+     "gloss": "the train engine",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "like, as",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ще́пку",
+     "lemma": "ще́пка",
+     "gloss": "wood chip, splinter",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "сбро́сила",
+     "lemma": "сбро́сить",
+     "gloss": "threw off",
+     "gram": "verb, perfective, past, fem."
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "off, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "доро́ги",
+     "lemma": "доро́га",
+     "gloss": "track, road",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "теле́гу",
+     "lemma": "теле́га",
+     "gloss": "cart",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "сама́",
+     "lemma": "сам",
+     "gloss": "itself",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "тряхну́лась",
+     "lemma": "тряхну́ться",
+     "gloss": "shook, was jolted",
+     "gram": "verb, perfective, past, fem., reflexive",
+     "old": true
+    },
+    {
+     "t": "пробежа́ла",
+     "lemma": "пробежа́ть",
+     "gloss": "ran on, ran past",
+     "gram": "verb, perfective, past, fem."
+    },
+    {
+     "t": "да́льше",
+     "lemma": "да́льше",
+     "gloss": "further",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ машини́ст сказа́л конду́ктору:",
+   "en": "Then the engine driver said to the conductor:",
+   "literal": "Then driver said to-conductor:",
+   "note": "«Конду́ктору» is dative, the person spoken to, as with «маши́нисту» earlier.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "машини́ст",
+     "lemma": "маши́нист",
+     "gloss": "engine driver",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "конду́ктору",
+     "lemma": "конду́ктор",
+     "gloss": "to the conductor",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "«Тепе́рь мы то́лько уби́ли одну́ ло́шадь и слома́ли теле́гу, а е́сли бы я тебя́ послу́шал, мы са́ми бы уби́лись и переби́ли бы всех пассажи́ров.»",
+   "en": "«Now we have only killed one horse and broken a cart, but if I had listened to you, we would have got ourselves killed and wiped out all the passengers.»",
+   "literal": "Now we only killed one horse and broke cart, but if would I you listened, we ourselves would killed-ourselves and killed-off would all passengers.",
+   "note": "«Е́сли бы + past tense» describes an unreal situation: «if I had listened». The «бы» also appears in the second half: «мы бы уби́лись», «переби́ли бы». «Уби́лись» is reflexive and means «would have been killed». «Послу́шать» takes the accusative («тебя́») here and means «to obey».",
+   "tokens": [
+    {
+     "t": "Тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "уби́ли",
+     "lemma": "уби́ть",
+     "gloss": "killed",
+     "gram": "verb, perfective, past, plural"
+    },
+    {
+     "t": "одну́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., accusative"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "слома́ли",
+     "lemma": "слома́ть",
+     "gloss": "broke",
+     "gram": "verb, perfective, past, plural"
+    },
+    {
+     "t": "теле́гу",
+     "lemma": "теле́га",
+     "gloss": "cart",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would (unreal mood)",
+     "gram": "particle"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "послу́шал",
+     "lemma": "послу́шать",
+     "gloss": "listened to, obeyed",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "са́ми",
+     "lemma": "сам",
+     "gloss": "ourselves",
+     "gram": "pronoun, plural, nominative"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "particle"
+    },
+    {
+     "t": "уби́лись",
+     "lemma": "уби́ться",
+     "gloss": "got killed",
+     "gram": "verb, perfective, past, plural, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "переби́ли",
+     "lemma": "переби́ть",
+     "gloss": "killed off, wiped out",
+     "gram": "verb, perfective, past, plural"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "particle"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "all",
+     "gram": "pronoun, plural, accusative"
+    },
+    {
+     "t": "пассажи́ров",
+     "lemma": "пассажи́р",
+     "gloss": "passengers",
+     "gram": "noun, masc., accusative pl (animate = genitive form)"
+    }
+   ]
+  },
+  {
+   "ru": "«На ско́ром ходу́ мы сбро́сили теле́гу и не слыха́ли толчка́, а на ти́хом ходу́ нас бы вы́бросило из ре́льсов.»",
+   "en": "«At high speed we threw off the cart and did not feel a jolt, but at slow speed we would have been thrown off the rails.»",
+   "literal": "At fast course we threw-off cart and not heard jolt, but at slow course us would threw-out from rails.",
+   "note": "«На ходу́» is the set phrase for «while moving, at speed». «Нас бы вы́бросило» is an impersonal construction: literally «it would have thrown us out», with no subject. «Слыха́ли» means «heard» (old-style); here it means «felt». «Не слыха́ли толчка́» uses the genitive after the negation.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "at, on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ско́ром",
+     "lemma": "ско́рый",
+     "gloss": "fast",
+     "gram": "adjective, masc., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "ходу́",
+     "lemma": "ход",
+     "gloss": "speed, motion",
+     "gram": "noun, masc., prepositional sg (на ходу́)"
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сбро́сили",
+     "lemma": "сбро́сить",
+     "gloss": "threw off",
+     "gram": "verb, perfective, past, plural"
+    },
+    {
+     "t": "теле́гу",
+     "lemma": "теле́га",
+     "gloss": "cart",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "слыха́ли",
+     "lemma": "слыха́ть",
+     "gloss": "heard, felt",
+     "gram": "verb, imperfective, past, plural",
+     "old": true
+    },
+    {
+     "t": "толчка́",
+     "lemma": "толчо́к",
+     "gloss": "jolt, shock",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at, on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ти́хом",
+     "lemma": "ти́хий",
+     "gloss": "slow, quiet",
+     "gram": "adjective, masc., prepositional sg"
+    },
+    {
+     "t": "ходу́",
+     "lemma": "ход",
+     "gloss": "speed, motion",
+     "gram": "noun, masc., prepositional sg (на ходу́)"
+    },
+    {
+     "t": "нас",
+     "lemma": "мы",
+     "gloss": "us",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "particle"
+    },
+    {
+     "t": "вы́бросило",
+     "lemma": "вы́бросить",
+     "gloss": "would have thrown out",
+     "gram": "verb, perfective, past, neut. (impersonal)"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ре́льсов",
+     "lemma": "рельс",
+     "gloss": "rails",
+     "gram": "noun, masc., genitive pl"
+    }
+   ]
+  }
+ ]
+}

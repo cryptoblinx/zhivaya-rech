@@ -1,0 +1,934 @@
+{
+ "id": "tolstoy-45",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 140,
+ "titleRu": "Как научи́лись буха́рцы разводи́ть шелкови́чных черве́й",
+ "titleEn": "How the Bukharans Learned to Raise Silkworms",
+ "level": 3,
+ "unit": 10,
+ "grammar": [
+  "past tense",
+  "genitive (with нет, quantity, объект)",
+  "infinitive after verbs",
+  "complex sentences (что, чтобы, когда)"
+ ],
+ "summaryEn": "Only the Chinese knew how to make silk, and they kept it secret. The tsar of Bukhara tricked them by asking for a Chinese princess as his bride and telling her to smuggle silkworm eggs and mulberry seeds in her headdress. That is how Bukhara learned silk-making.",
+ "moral": "Cleverness can overcome a secret that others guard jealously, and knowledge, once carried across a border, spreads.",
+ "culture": [
+  {
+   "title": "What is a быль?",
+   "text": "Tolstoy labels this story a быль, meaning a story told as something that really happened, as opposed to a сказка (fairy tale) or a басня (fable). Russian readers expect a быль to be short, plain and factual in tone, even if the events are really a legend. Tolstoy included many such tales in his ABC books for village children."
+  },
+  {
+   "title": "The secret of silk and the Silk Road",
+   "text": "For centuries China guarded the secret of silk production, and silk was traded along the Silk Road at very high prices. Many cities in Central Asia, including Bukhara, grew rich on this trade. Legends say that the secret finally left China hidden in a princess's headdress, a story told in several versions across Asia."
+  },
+  {
+   "title": "Bukhara and the Russian reader",
+   "text": "Bukhara (now in Uzbekistan) was a famous trading city. In Tolstoy's time it was a Muslim emirate under Russian influence, since 1868, and Russian readers knew it as an exotic, wealthy place in Central Asia. The Russian text calls its ruler царь, which is the usual word in tales for any king or emperor."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Кита́йцы до́лго одни́ уме́ли разводи́ть шёлк и никому́ э́того иску́сства не пока́зывали, а продава́ли за дороги́е де́ньги шёлковые тка́ни.",
+   "en": "For a long time only the Chinese knew how to produce silk, and they showed this art to no one, but sold silk fabrics for a lot of money.",
+   "literal": "Chinese long alone knew to-breed silk and to-nobody this art not showed, but sold for expensive money silk fabrics.",
+   "note": "Russian uses a double negative: никому … не пока́зывали (showed to nobody). Одни́ here means alone, only. Де́ньги is plural in Russian (за дороги́е де́ньги, for expensive money = for a high price).",
+   "tokens": [
+    {
+     "t": "Кита́йцы",
+     "lemma": "кита́ец",
+     "gloss": "the Chinese",
+     "gram": "noun, masc., nominative pl."
+    },
+    {
+     "t": "до́лго",
+     "lemma": "до́лго",
+     "gloss": "for a long time",
+     "gram": "adverb"
+    },
+    {
+     "t": "одни́",
+     "lemma": "оди́н",
+     "gloss": "alone, only",
+     "gram": "pronoun/adjective, nominative pl."
+    },
+    {
+     "t": "уме́ли",
+     "lemma": "уме́ть",
+     "gloss": "knew how to",
+     "gram": "verb, past, pl."
+    },
+    {
+     "t": "разводи́ть",
+     "lemma": "разводи́ть",
+     "gloss": "to breed, to produce",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "шёлк",
+     "lemma": "шёлк",
+     "gloss": "silk",
+     "gram": "noun, masc., accusative sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "никому́",
+     "lemma": "никто́",
+     "gloss": "to nobody",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "э́того",
+     "lemma": "э́тот",
+     "gloss": "of this",
+     "gram": "demonstrative, genitive sg. neut."
+    },
+    {
+     "t": "иску́сства",
+     "lemma": "иску́сство",
+     "gloss": "art, skill",
+     "gram": "noun, neut., genitive sg."
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "пока́зывали",
+     "lemma": "пока́зывать",
+     "gloss": "showed",
+     "gram": "verb, past, pl., imperfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "продава́ли",
+     "lemma": "продава́ть",
+     "gloss": "sold",
+     "gram": "verb, past, pl., imperfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for (in exchange for)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "дороги́е",
+     "lemma": "дорого́й",
+     "gloss": "expensive",
+     "gram": "adjective, accusative pl."
+    },
+    {
+     "t": "де́ньги",
+     "lemma": "де́ньги",
+     "gloss": "money",
+     "gram": "noun, fem., plural only, accusative"
+    },
+    {
+     "t": "шёлковые",
+     "lemma": "шёлковый",
+     "gloss": "silk (adj.)",
+     "gram": "adjective, accusative pl."
+    },
+    {
+     "t": "тка́ни",
+     "lemma": "ткань",
+     "gloss": "fabrics, cloth",
+     "gram": "noun, fem., accusative pl."
+    }
+   ]
+  },
+  {
+   "ru": "Буха́рский царь услыха́л об э́том, и ему́ захоте́лось доста́ть черве́й и научи́ться э́тому де́лу.",
+   "en": "The tsar of Bukhara heard about this, and he wanted to get the worms and learn this business.",
+   "literal": "Bukharan tsar heard about this, and to-him it-wanted-itself to-get worms and to-learn this business.",
+   "note": "Ему́ захоте́лось is an impersonal construction: literally «it wanted itself to him», meaning he felt like it, he came to want. The person is in the dative. Научи́ться takes the dative: научи́ться э́тому де́лу.",
+   "tokens": [
+    {
+     "t": "Буха́рский",
+     "lemma": "буха́рский",
+     "gloss": "Bukharan, of Bukhara",
+     "gram": "adjective, masc., nominative sg."
+    },
+    {
+     "t": "царь",
+     "lemma": "царь",
+     "gloss": "tsar, king",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услы́хать",
+     "gloss": "heard (learned)",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "об",
+     "lemma": "о",
+     "gloss": "about",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "э́том",
+     "lemma": "э́то",
+     "gloss": "this",
+     "gram": "pronoun, prepositional sg. neut."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "захоте́лось",
+     "lemma": "захоте́ться",
+     "gloss": "felt like, came to want",
+     "gram": "verb, past, neut. (impersonal), perfective"
+    },
+    {
+     "t": "доста́ть",
+     "lemma": "доста́ть",
+     "gloss": "to get, to obtain",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "черве́й",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., accusative pl. (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "научи́ться",
+     "lemma": "научи́ться",
+     "gloss": "to learn",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "э́тому",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, dative sg. neut."
+    },
+    {
+     "t": "де́лу",
+     "lemma": "де́ло",
+     "gloss": "business, craft",
+     "gram": "noun, neut., dative sg."
+    }
+   ]
+  },
+  {
+   "ru": "Он проси́л кита́йцев дать ему́ семя́н и черве́й и дере́вьев.",
+   "en": "He asked the Chinese to give him seeds, worms and trees.",
+   "literal": "He asked Chinese to-give to-him of-seeds and of-worms and of-trees.",
+   "note": "Дать ему́ семя́н: the genitive here means some, a portion of. Семя́н (genitive pl. of се́мя) here means eggs and seeds in general. Де́рево has an irregular plural: дере́вья, genitive дере́вьев.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "проси́л",
+     "lemma": "проси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "кита́йцев",
+     "lemma": "кита́ец",
+     "gloss": "the Chinese",
+     "gram": "noun, masc., accusative pl. (animate)"
+    },
+    {
+     "t": "дать",
+     "lemma": "дать",
+     "gloss": "to give",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "семя́н",
+     "lemma": "се́мя",
+     "gloss": "seeds (eggs)",
+     "gram": "noun, neut., genitive pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "черве́й",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., genitive pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дере́вьев",
+     "lemma": "де́рево",
+     "gloss": "trees",
+     "gram": "noun, neut., genitive pl."
+    }
+   ]
+  },
+  {
+   "ru": "Они́ отказа́ли.",
+   "en": "They refused.",
+   "literal": "They refused.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl."
+    },
+    {
+     "t": "отказа́ли",
+     "lemma": "отказа́ть",
+     "gloss": "refused",
+     "gram": "verb, past, pl., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ буха́рский царь посла́л сва́тать за себя́ дочь у кита́йского импера́тора и веле́л сказа́ть неве́сте, что у него́ всего́ мно́го в ца́рстве, нет то́лько одного́ — шёлковых тка́ней, — так что́бы она́ с собо́ю потихо́ньку привезла́ семя́н шелкови́цы и черве́й, а то не во что ей бу́дет наряжа́ться.",
+   "en": "Then the tsar of Bukhara sent someone to ask for the Chinese emperor's daughter as his bride, and ordered them to tell the bride that he had plenty of everything in his kingdom, lacking only one thing, silk fabrics, so she should secretly bring with her seeds of the mulberry tree and worms, or else she would have nothing to dress in.",
+   "literal": "Then Bukharan tsar sent to-woo for himself daughter from Chinese emperor and ordered to-say to-bride that at him of-everything much in kingdom, is-not only of-one — of-silk fabrics — so that she with herself secretly would-bring seeds of-mulberry and of-worms, or-else not in-what to-her will-be to-dress-up.",
+   "note": "Сва́тать за себя́ is old usage: to propose on one's own behalf through a matchmaker or envoy. «У него́ всего́ мно́го» uses the У … construction for having, with всего́ in the genitive meaning of everything. Нет то́лько одного́ uses the genitive after нет. Так что́бы is a subjunctive purpose phrase, so she should. Не во что ей бу́дет наряжа́ться means she will have nothing to dress up in (lit. not in what).",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "буха́рский",
+     "lemma": "буха́рский",
+     "gloss": "Bukharan",
+     "gram": "adjective, masc., nominative sg."
+    },
+    {
+     "t": "царь",
+     "lemma": "царь",
+     "gloss": "tsar",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "посла́л",
+     "lemma": "посла́ть",
+     "gloss": "sent",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "сва́тать",
+     "lemma": "сва́тать",
+     "gloss": "to ask for a woman's hand (as matchmaker)",
+     "gram": "verb, infinitive, imperfective",
+     "old": true
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for (on behalf of)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "себя́",
+     "lemma": "себя́",
+     "gloss": "himself",
+     "gram": "reflexive pronoun, accusative"
+    },
+    {
+     "t": "дочь",
+     "lemma": "дочь",
+     "gloss": "daughter",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "from (at)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "кита́йского",
+     "lemma": "кита́йский",
+     "gloss": "Chinese",
+     "gram": "adjective, masc., genitive sg."
+    },
+    {
+     "t": "импера́тора",
+     "lemma": "импера́тор",
+     "gloss": "emperor",
+     "gram": "noun, masc., genitive sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "веле́л",
+     "lemma": "веле́ть",
+     "gloss": "ordered",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "сказа́ть",
+     "lemma": "сказа́ть",
+     "gloss": "to say, to tell",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "неве́сте",
+     "lemma": "неве́ста",
+     "gloss": "to the bride",
+     "gram": "noun, fem., dative sg."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at (he has)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "всего́",
+     "lemma": "всё",
+     "gloss": "of everything",
+     "gram": "pronoun, genitive sg."
+    },
+    {
+     "t": "мно́го",
+     "lemma": "мно́го",
+     "gloss": "a lot",
+     "gram": "adverb"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ца́рстве",
+     "lemma": "ца́рство",
+     "gloss": "kingdom",
+     "gram": "noun, neut., prepositional sg."
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is not",
+     "gram": "negative predicate + genitive"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "одного́",
+     "lemma": "оди́н",
+     "gloss": "of one (thing)",
+     "gram": "numeral, genitive sg. neut."
+    },
+    {
+     "t": "шёлковых",
+     "lemma": "шёлковый",
+     "gloss": "silk (adj.)",
+     "gram": "adjective, genitive pl."
+    },
+    {
+     "t": "тка́ней",
+     "lemma": "ткань",
+     "gloss": "fabrics",
+     "gram": "noun, fem., genitive pl."
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that, in order that",
+     "gram": "conjunction (+ past tense)"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "собо́ю",
+     "lemma": "себя́",
+     "gloss": "herself",
+     "gram": "reflexive pronoun, instrumental"
+    },
+    {
+     "t": "потихо́ньку",
+     "lemma": "потихо́ньку",
+     "gloss": "quietly, secretly",
+     "gram": "adverb"
+    },
+    {
+     "t": "привезла́",
+     "lemma": "привезти́",
+     "gloss": "would bring (by transport)",
+     "gram": "verb, past, fem., perfective (subjunctive with что́бы)"
+    },
+    {
+     "t": "семя́н",
+     "lemma": "се́мя",
+     "gloss": "seeds",
+     "gram": "noun, neut., genitive pl."
+    },
+    {
+     "t": "шелкови́цы",
+     "lemma": "шелкови́ца",
+     "gloss": "mulberry (tree)",
+     "gram": "noun, fem., genitive sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "черве́й",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., genitive pl."
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "otherwise",
+     "gram": "particle (а то = or else)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "во",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "to her, for her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бу́дет",
+     "lemma": "быть",
+     "gloss": "will be",
+     "gram": "verb, future, 3rd sg."
+    },
+    {
+     "t": "наряжа́ться",
+     "lemma": "наряжа́ться",
+     "gloss": "to dress up",
+     "gram": "verb, infinitive, reflexive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Царе́вна набрала́ семя́н черве́й и дере́вьев и положи́ла себе́ в головну́ю повя́зку.",
+   "en": "The princess collected seeds of worms and trees and put them in her headband.",
+   "literal": "Princess gathered of-seeds of-worms and of-trees and put to-herself in head band.",
+   "note": "Себе́ here means for herself, a little extra emphasis; English leaves it out. В голо́вную повя́зку: accusative because of the motion of putting (into).",
+   "tokens": [
+    {
+     "t": "Царе́вна",
+     "lemma": "царе́вна",
+     "gloss": "princess (tsar's daughter)",
+     "gram": "noun, fem., nominative sg.",
+     "old": true
+    },
+    {
+     "t": "набрала́",
+     "lemma": "набра́ть",
+     "gloss": "gathered, collected",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "семя́н",
+     "lemma": "се́мя",
+     "gloss": "seeds, eggs",
+     "gram": "noun, neut., genitive pl."
+    },
+    {
+     "t": "черве́й",
+     "lemma": "червь",
+     "gloss": "of worms",
+     "gram": "noun, masc., genitive pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дере́вьев",
+     "lemma": "де́рево",
+     "gloss": "of trees",
+     "gram": "noun, neut., genitive pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "положи́ла",
+     "lemma": "положи́ть",
+     "gloss": "put, placed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "for herself",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "головну́ю",
+     "lemma": "голо́вной",
+     "gloss": "head (adj.), for the head",
+     "gram": "adjective, fem., accusative sg."
+    },
+    {
+     "t": "повя́зку",
+     "lemma": "повя́зка",
+     "gloss": "band, headband, head-wrap",
+     "gram": "noun, fem., accusative sg.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ на грани́це ста́ли осма́тривать, не везёт ли она́ с собо́ю потихо́ньку чего́ запрещённого, никто́ не посме́л развяза́ть её повя́зку.",
+   "en": "When they began to inspect at the border whether she was secretly carrying anything forbidden, no one dared to untie her headband.",
+   "literal": "When at border began to-inspect, not carries whether she with herself secretly of-something forbidden, nobody not dared to-untie her band.",
+   "note": "Не везёт ли она́ … чего́ запрещённого is an indirect question: whether she was carrying anything forbidden. Ли marks the question, and чего́ запрещённого is genitive after the negative-looking не … ли. Ста́ли осма́тривать (began to inspect, imperfective infinitive) has no stated subject: they began. Никто́ не посме́л is another double negative.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at, on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "грани́це",
+     "lemma": "грани́ца",
+     "gloss": "border",
+     "gram": "noun, fem., prepositional sg."
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "осма́тривать",
+     "lemma": "осма́тривать",
+     "gloss": "to inspect, to search",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not (in indirect question)",
+     "gram": "particle"
+    },
+    {
+     "t": "везёт",
+     "lemma": "везти́",
+     "gloss": "is carrying (by transport)",
+     "gram": "verb, present, 3rd sg."
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "whether",
+     "gram": "particle (indirect question)"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "собо́ю",
+     "lemma": "себя́",
+     "gloss": "herself",
+     "gram": "reflexive pronoun, instrumental"
+    },
+    {
+     "t": "потихо́ньку",
+     "lemma": "потихо́ньку",
+     "gloss": "secretly",
+     "gram": "adverb"
+    },
+    {
+     "t": "чего́",
+     "lemma": "что",
+     "gloss": "anything, something",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "запрещённого",
+     "lemma": "запрещённый",
+     "gloss": "forbidden",
+     "gram": "adjective, neut., genitive sg."
+    },
+    {
+     "t": "никто́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "посме́л",
+     "lemma": "посме́ть",
+     "gloss": "dared",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "развяза́ть",
+     "lemma": "развяза́ть",
+     "gloss": "to untie",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "possessive pronoun"
+    },
+    {
+     "t": "повя́зку",
+     "lemma": "повя́зка",
+     "gloss": "headband, head-wrap",
+     "gram": "noun, fem., accusative sg.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "И буха́рцы развели́ у себя́ ту́товые дере́вья и шелкови́чных черве́й, и царе́вна научи́ла води́ть их.",
+   "en": "And the Bukharans raised mulberry trees and silkworms at home, and the princess taught them how to raise them.",
+   "literal": "And Bukharans bred at themselves mulberry trees and silk worms, and princess taught to-raise them.",
+   "note": "У себя́ means at home, in their own place (lit. at themselves). Води́ть here means to keep and raise (animals), a sense different from the usual to lead. Научи́ть + infinitive means to teach how to do something. Ту́товые and шелкови́чные both refer to the mulberry (silkworm) connection.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "буха́рцы",
+     "lemma": "буха́рец",
+     "gloss": "Bukharans, people of Bukhara",
+     "gram": "noun, masc., nominative pl."
+    },
+    {
+     "t": "развели́",
+     "lemma": "развести́",
+     "gloss": "bred, planted, started to grow",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "себя́",
+     "lemma": "себя́",
+     "gloss": "themselves",
+     "gram": "reflexive pronoun, genitive"
+    },
+    {
+     "t": "ту́товые",
+     "lemma": "ту́товый",
+     "gloss": "mulberry (adj.)",
+     "gram": "adjective, accusative pl.",
+     "old": true
+    },
+    {
+     "t": "дере́вья",
+     "lemma": "де́рево",
+     "gloss": "trees",
+     "gram": "noun, neut., accusative pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "шелкови́чных",
+     "lemma": "шелкови́чный",
+     "gloss": "silk-producing (silk-)",
+     "gram": "adjective, accusative pl. (animate)"
+    },
+    {
+     "t": "черве́й",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., accusative pl. (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "царе́вна",
+     "lemma": "царе́вна",
+     "gloss": "princess",
+     "gram": "noun, fem., nominative sg.",
+     "old": true
+    },
+    {
+     "t": "научи́ла",
+     "lemma": "научи́ть",
+     "gloss": "taught",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "води́ть",
+     "lemma": "води́ть",
+     "gloss": "to keep, to raise (animals)",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  }
+ ]
+}

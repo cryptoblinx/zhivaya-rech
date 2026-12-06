@@ -1,0 +1,606 @@
+{
+ "id": "tolstoy-14",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 84,
+ "titleRu": "Обезья́на",
+ "titleEn": "The Monkey",
+ "level": 3,
+ "summaryEn": "A man splits a log using a wedge. When he falls asleep, a monkey that was watching tries to do the same, but the log closes on its tail.",
+ "moral": "Don't copy what you don't understand. Imitating someone without knowing how or why they do something can get you into trouble.",
+ "culture": [
+  {
+   "title": "Tolstoy's fables",
+   "text": "Tolstoy wrote short fables, stories and fairy tales for his «Азбука» (ABC Book, 1872) and «Новая азбука» (1875). He used them to teach peasant children to read at the school he ran at Yásnaya Polyána. The language is simple and direct, and each story usually has a clear lesson."
+  },
+  {
+   "title": "Monkeys and imitation",
+   "text": "Russian has the verb «обезья́нничать» (to 'monkey around'), which means to copy someone mindlessly. It is close to the English 'ape'. The fable plays on this idea: the monkey copies the man's actions without understanding the wedge."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Оди́н челове́к пошёл в лес, сруби́л де́рево и стал распи́ливать.",
+   "en": "One man went into the forest, cut down a tree and began to saw it up.",
+   "literal": "One man went into forest, cut-down tree and began to-saw-up.",
+   "note": "Russian has no 'a' or 'the', so «оди́н челове́к» ('one man') is a common way to start a story. «в» + accusative («в лес») means going 'into' a place. «стал» + infinitive means 'began to'.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative = direction)"
+    },
+    {
+     "t": "лес",
+     "lemma": "лес",
+     "gloss": "forest",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "сруби́л",
+     "lemma": "сруби́ть",
+     "gloss": "cut down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "де́рево",
+     "lemma": "де́рево",
+     "gloss": "tree",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "распи́ливать",
+     "lemma": "распи́ливать",
+     "gloss": "to saw up, to saw apart",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Он подня́л коне́ц де́рева на пень, сел верхо́м и стал пили́ть.",
+   "en": "He lifted one end of the tree onto a stump, sat astride it and began to saw.",
+   "literal": "He raised end of-tree onto stump, sat astride and began to-saw.",
+   "note": "«де́рева» is the genitive case ('of the tree'), which you haven't studied yet. «на пень» is accusative because the end moves onto the stump. «верхо́м» means 'astride', as on a horse.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "lifted, raised",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "коне́ц",
+     "lemma": "коне́ц",
+     "gloss": "end",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "де́рева",
+     "lemma": "де́рево",
+     "gloss": "of the tree",
+     "gram": "noun, neuter, genitive sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition (+ accusative = direction)"
+    },
+    {
+     "t": "пень",
+     "lemma": "пень",
+     "gloss": "stump",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "сел",
+     "lemma": "сесть",
+     "gloss": "sat down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "верхо́м",
+     "lemma": "верхо́м",
+     "gloss": "astride",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "пили́ть",
+     "lemma": "пили́ть",
+     "gloss": "to saw",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м он заби́л кли́н в распи́ленное ме́сто и стал пили́ть да́льше.",
+   "en": "Then he drove a wedge into the sawn part and went on sawing further.",
+   "literal": "Then he hammered wedge into sawn-up place and began to-saw further.",
+   "note": "The wedge keeps the cut open so the saw doesn't get pinched. «Распи́ленное» is an adjective formed from a verb ('sawn-up'). «в» + accusative here means 'into'.",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, afterwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "заби́л",
+     "lemma": "заби́ть",
+     "gloss": "drove in, hammered in",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "кли́н",
+     "lemma": "кли́н",
+     "gloss": "wedge",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative = direction)"
+    },
+    {
+     "t": "распи́ленное",
+     "lemma": "распи́ленный",
+     "gloss": "sawn-up, split",
+     "gram": "adjective (participle), neuter, accusative sg"
+    },
+    {
+     "t": "ме́сто",
+     "lemma": "ме́сто",
+     "gloss": "place, spot",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "пили́ть",
+     "lemma": "пили́ть",
+     "gloss": "to saw",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "да́льше",
+     "lemma": "да́льше",
+     "gloss": "further, onward",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Распили́л, вы́нул кли́н и переложи́л его́ ещё да́льше.",
+   "en": "He sawed through, pulled out the wedge and moved it still further along.",
+   "literal": "Sawed-up, pulled-out wedge and moved it still further.",
+   "note": "There is no subject here. Russian doesn't repeat «он» when it is clear from the previous sentences. The past tense ends in -л for masculine verbs.",
+   "tokens": [
+    {
+     "t": "Распили́л",
+     "lemma": "распили́ть",
+     "gloss": "sawed (up to the wedge)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "вы́нул",
+     "lemma": "вы́нуть",
+     "gloss": "pulled out, took out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "кли́н",
+     "lemma": "кли́н",
+     "gloss": "wedge",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "переложи́л",
+     "lemma": "переложи́ть",
+     "gloss": "moved, put somewhere else",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it (the wedge)",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "still, even",
+     "gram": "adverb"
+    },
+    {
+     "t": "да́льше",
+     "lemma": "да́льше",
+     "gloss": "further",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Обезья́на сиде́ла на де́реве и смотре́ла.",
+   "en": "A monkey was sitting in the tree and watching.",
+   "literal": "Monkey sat on tree and looked.",
+   "note": "«на де́реве» is prepositional (location). Russian says 'on the tree' where English says 'in the tree'. The past tense of a feminine subject ends in -ла.",
+   "tokens": [
+    {
+     "t": "Обезья́на",
+     "lemma": "обезья́на",
+     "gloss": "monkey",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сиде́ла",
+     "lemma": "сиде́ть",
+     "gloss": "was sitting",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition (+ prepositional = location)"
+    },
+    {
+     "t": "де́реве",
+     "lemma": "де́рево",
+     "gloss": "tree",
+     "gram": "noun, neuter, prepositional sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "смотре́ла",
+     "lemma": "смотре́ть",
+     "gloss": "was watching",
+     "gram": "verb, past, fem., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ челове́к лёг спать, обезья́на се́ла верхо́м на де́реве и хоте́ла то же де́лать;",
+   "en": "When the man lay down to sleep, the monkey sat astride the tree and wanted to do the same;",
+   "literal": "When man lay down to-sleep, monkey sat astride on tree and wanted that same to-do;",
+   "note": "«на де́реве» is prepositional because the monkey is already at the tree. «то же» means 'the same thing'. «хоте́ла» + infinitive means 'wanted to do'.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "лёг",
+     "lemma": "лечь",
+     "gloss": "lay down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "спать",
+     "lemma": "спать",
+     "gloss": "to sleep",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "обезья́на",
+     "lemma": "обезья́на",
+     "gloss": "monkey",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "се́ла",
+     "lemma": "сесть",
+     "gloss": "sat down",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "верхо́м",
+     "lemma": "верхо́м",
+     "gloss": "astride",
+     "gram": "adverb"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition (+ prepositional = location)"
+    },
+    {
+     "t": "де́реве",
+     "lemma": "де́рево",
+     "gloss": "tree",
+     "gram": "noun, neuter, prepositional sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хоте́ла",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that, the (same)",
+     "gram": "pronoun, neuter, accusative"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "same, just (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "де́лать",
+     "lemma": "де́лать",
+     "gloss": "to do",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "но когда́ она́ вы́нула кли́н, де́рево сжа́лось и прищеми́ло ей хвост.",
+   "en": "but when she pulled out the wedge, the tree squeezed together and pinched her tail.",
+   "literal": "but when she pulled-out wedge, tree squeezed and pinched to-her tail.",
+   "note": "«ей» is the dative case ('to her'). Russian often uses it for body parts where English uses 'her': 'pinched to-her the tail'. «Сжа́лось» is neuter because «де́рево» is neuter.",
+   "tokens": [
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вы́нула",
+     "lemma": "вы́нуть",
+     "gloss": "pulled out",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "кли́н",
+     "lemma": "кли́н",
+     "gloss": "wedge",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "де́рево",
+     "lemma": "де́рево",
+     "gloss": "tree, log",
+     "gram": "noun, neuter, nominative sg"
+    },
+    {
+     "t": "сжа́лось",
+     "lemma": "сжа́ться",
+     "gloss": "squeezed together, closed up",
+     "gram": "verb, past, neuter, perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "прищеми́ло",
+     "lemma": "прище́мить",
+     "gloss": "pinched, trapped",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "хвост",
+     "lemma": "хвост",
+     "gloss": "tail",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ ста́ла рва́ться и крича́ть.",
+   "en": "She began to struggle and scream.",
+   "literal": "She began to-tear-herself and to-shout.",
+   "note": "«Рва́ться» (from «рвать», to tear) means to strain or struggle to break free. «Ста́ла» is the feminine past of «стал».",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "рва́ться",
+     "lemma": "рва́ться",
+     "gloss": "to struggle, to tear oneself loose",
+     "gram": "verb, infinitive, imperfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "крича́ть",
+     "lemma": "крича́ть",
+     "gloss": "to shout, to scream",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к просну́лся, приби́л обезья́ну и привяза́л на верёвку.",
+   "en": "The man woke up, beat the monkey and tied it up on a rope.",
+   "literal": "Man woke-up, beat monkey and tied on rope.",
+   "note": "«Приби́л» here means 'beat up', not 'nailed'. «Обезья́ну» is accusative (the object). «На верёвку» is accusative because the monkey is tied onto a rope, so it ends up on a leash. «Просну́лся» is reflexive ('woke himself up').",
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "просну́лся",
+     "lemma": "просну́ться",
+     "gloss": "woke up",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "приби́л",
+     "lemma": "приби́ть",
+     "gloss": "beat up, thrashed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "обезья́ну",
+     "lemma": "обезья́на",
+     "gloss": "monkey",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "привяза́л",
+     "lemma": "привяза́ть",
+     "gloss": "tied up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, onto",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "верёвку",
+     "lemma": "верёвка",
+     "gloss": "rope",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense (masculine, feminine and neuter forms)",
+  "Accusative of nouns (в лес, на пень, обезьяну)",
+  "Prepositional of nouns (на дереве)",
+  "Perfective and imperfective verb pairs (распиливать / распилить, пилить)"
+ ]
+}

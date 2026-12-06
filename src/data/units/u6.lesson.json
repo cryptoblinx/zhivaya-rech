@@ -1,0 +1,1750 @@
+{
+ "vocab": [
+  {
+   "ru": "дире́ктор",
+   "en": "director",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 119
+  },
+  {
+   "ru": "спра́шивать",
+   "en": "to ask (for)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я спра́шиваю, ты спра́шиваешь)",
+   "page": 119
+  },
+  {
+   "ru": "чита́ть",
+   "en": "to read",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я чита́ю, ты чита́ешь)",
+   "page": 119
+  },
+  {
+   "ru": "кни́га",
+   "en": "book",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 119
+  },
+  {
+   "ru": "газе́та",
+   "en": "newspaper",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 119
+  },
+  {
+   "ru": "статья́",
+   "en": "article",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 119
+  },
+  {
+   "ru": "оде́жда",
+   "en": "clothes",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 119
+  },
+  {
+   "ru": "о́бувь",
+   "en": "footwear, shoes",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 119
+  },
+  {
+   "ru": "покупа́ть",
+   "en": "to buy",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я покупа́ю, ты покупа́ешь)",
+   "page": 119
+  },
+  {
+   "ru": "журна́л",
+   "en": "magazine",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 120
+  },
+  {
+   "ru": "письмо́",
+   "en": "letter",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 120
+  },
+  {
+   "ru": "студе́нт",
+   "en": "student",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 120
+  },
+  {
+   "ru": "изуча́ть",
+   "en": "to study (a subject)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я изуча́ю, ты изуча́ешь)",
+   "page": 120
+  },
+  {
+   "ru": "эконо́мика",
+   "en": "economics, economy",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "пра́во",
+   "en": "law",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 120
+  },
+  {
+   "ru": "институ́т",
+   "en": "institute, university",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 120
+  },
+  {
+   "ru": "психоло́гия",
+   "en": "psychology",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "морко́вь",
+   "en": "carrots",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "капу́ста",
+   "en": "cabbage",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "рома́н",
+   "en": "novel",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 120
+  },
+  {
+   "ru": "смотре́ть",
+   "en": "to watch, to look",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я смотрю́, ты смо́тришь)",
+   "page": 120
+  },
+  {
+   "ru": "интерне́т",
+   "en": "the Internet",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 120
+  },
+  {
+   "ru": "пого́да",
+   "en": "weather",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "но́вости",
+   "en": "news",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 120
+  },
+  {
+   "ru": "понима́ть",
+   "en": "to understand",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я понима́ю, ты понима́ешь)",
+   "page": 120
+  },
+  {
+   "ru": "грамма́тика",
+   "en": "grammar",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "де́ти",
+   "en": "children",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 120
+  },
+  {
+   "ru": "ба́бушка",
+   "en": "grandmother",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 120
+  },
+  {
+   "ru": "слу́шать",
+   "en": "to listen to",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я слу́шаю, ты слу́шаешь)",
+   "page": 120
+  },
+  {
+   "ru": "знать",
+   "en": "to know",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я зна́ю, ты зна́ешь)",
+   "page": 120
+  },
+  {
+   "ru": "то́лько",
+   "en": "only",
+   "pos": "adverb",
+   "gram": null,
+   "page": 120
+  },
+  {
+   "ru": "кого́",
+   "en": "whom (accusative of кто)",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 120
+  },
+  {
+   "ru": "фильм",
+   "en": "film",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 121
+  },
+  {
+   "ru": "о́пера",
+   "en": "opera",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 121
+  },
+  {
+   "ru": "теа́тр",
+   "en": "theatre",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 121
+  },
+  {
+   "ru": "кока-ко́ла",
+   "en": "Coca-Cola",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 121
+  },
+  {
+   "ru": "сок",
+   "en": "juice",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 121
+  },
+  {
+   "ru": "вода́",
+   "en": "water",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 121
+  },
+  {
+   "ru": "подру́га",
+   "en": "girlfriend, (female) friend",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 121
+  },
+  {
+   "ru": "холоди́льник",
+   "en": "refrigerator",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 121
+  },
+  {
+   "ru": "банк",
+   "en": "bank",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 121
+  },
+  {
+   "ru": "ава́рия",
+   "en": "accident, breakdown",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 121
+  },
+  {
+   "ru": "о́вощи",
+   "en": "vegetables",
+   "pos": "noun",
+   "gram": "pl.",
+   "page": 122
+  },
+  {
+   "ru": "ры́ба",
+   "en": "fish",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 122
+  },
+  {
+   "ru": "смета́на",
+   "en": "sour cream",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 122
+  },
+  {
+   "ru": "молоко́",
+   "en": "milk",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 122
+  },
+  {
+   "ru": "торт",
+   "en": "cake",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 122
+  },
+  {
+   "ru": "да́ча",
+   "en": "summer cottage, dacha",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 122
+  },
+  {
+   "ru": "хи́мия",
+   "en": "chemistry",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 122
+  },
+  {
+   "ru": "матема́тика",
+   "en": "mathematics",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 122
+  },
+  {
+   "ru": "коме́дия",
+   "en": "comedy",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 122
+  },
+  {
+   "ru": "повторя́ть",
+   "en": "to repeat, to review",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я повторя́ю, ты повторя́ешь)",
+   "page": 122
+  },
+  {
+   "ru": "по́мнить",
+   "en": "to remember",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я по́мню, ты по́мнишь)",
+   "page": 123
+  },
+  {
+   "ru": "ма́ма",
+   "en": "mom",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 123
+  },
+  {
+   "ru": "па́па",
+   "en": "dad",
+   "pos": "noun",
+   "gram": "m. (feminine endings)",
+   "page": 123
+  },
+  {
+   "ru": "де́душка",
+   "en": "grandfather",
+   "pos": "noun",
+   "gram": "m. (feminine endings)",
+   "page": 123
+  },
+  {
+   "ru": "жена́",
+   "en": "wife",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 123
+  },
+  {
+   "ru": "звать",
+   "en": "to call (named)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (меня́ зову́т, как вас зову́т)",
+   "page": 125
+  },
+  {
+   "ru": "дя́дя",
+   "en": "uncle",
+   "pos": "noun",
+   "gram": "m. (feminine endings)",
+   "page": 126
+  },
+  {
+   "ru": "тётя",
+   "en": "aunt",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 126
+  },
+  {
+   "ru": "пенсионе́р",
+   "en": "pensioner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 127
+  },
+  {
+   "ru": "люби́ть",
+   "en": "to love, to like",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я люблю́, ты лю́бишь, они лю́бят)",
+   "page": 127
+  },
+  {
+   "ru": "ка́ша",
+   "en": "porridge",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 127
+  },
+  {
+   "ru": "шокола́д",
+   "en": "chocolate",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 127
+  },
+  {
+   "ru": "ко́фе",
+   "en": "coffee",
+   "pos": "noun",
+   "gram": "m., indeclinable",
+   "page": 127
+  },
+  {
+   "ru": "чай",
+   "en": "tea",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 127
+  },
+  {
+   "ru": "до́чка",
+   "en": "daughter (little)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 128
+  },
+  {
+   "ru": "бо́льше",
+   "en": "more",
+   "pos": "adverb",
+   "gram": null,
+   "page": 128
+  },
+  {
+   "ru": "хоте́ть",
+   "en": "to want",
+   "pos": "verb",
+   "gram": "verb (я хочу́, ты хо́чешь, он хо́чет; мы хоти́м, вы хоти́те, они хотя́т)",
+   "page": 128
+  },
+  {
+   "ru": "маши́на",
+   "en": "car",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 128
+  },
+  {
+   "ru": "гуля́ть",
+   "en": "to walk, to stroll",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я гуля́ю, ты гуля́ешь)",
+   "page": 128
+  },
+  {
+   "ru": "бана́н",
+   "en": "banana",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 128
+  },
+  {
+   "ru": "пожа́луйста",
+   "en": "please",
+   "pos": "other",
+   "gram": null,
+   "page": 128
+  },
+  {
+   "ru": "черепа́ха",
+   "en": "tortoise, turtle",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 128
+  },
+  {
+   "ru": "соба́ка",
+   "en": "dog",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 128
+  },
+  {
+   "ru": "мотоци́кл",
+   "en": "motorbike",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 128
+  },
+  {
+   "ru": "извини́!",
+   "en": "sorry!, excuse me!",
+   "pos": "phrase",
+   "gram": null,
+   "page": 128
+  },
+  {
+   "ru": "свобо́дно",
+   "en": "fluently, freely",
+   "pos": "adverb",
+   "gram": null,
+   "page": 129
+  },
+  {
+   "ru": "говори́ть по-ру́сски",
+   "en": "to speak Russian",
+   "pos": "phrase",
+   "gram": null,
+   "page": 129
+  },
+  {
+   "ru": "понеде́льник",
+   "en": "Monday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 130
+  },
+  {
+   "ru": "вто́рник",
+   "en": "Tuesday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 130
+  },
+  {
+   "ru": "среда́",
+   "en": "Wednesday",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 130
+  },
+  {
+   "ru": "четве́рг",
+   "en": "Thursday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 130
+  },
+  {
+   "ru": "пя́тница",
+   "en": "Friday",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 130
+  },
+  {
+   "ru": "суббо́та",
+   "en": "Saturday",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 130
+  },
+  {
+   "ru": "воскресе́нье",
+   "en": "Sunday",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 130
+  },
+  {
+   "ru": "выходны́е",
+   "en": "days off, weekend",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 130
+  },
+  {
+   "ru": "вы́ставка",
+   "en": "exhibition",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 130
+  },
+  {
+   "ru": "парк",
+   "en": "park",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 130
+  },
+  {
+   "ru": "экза́мен",
+   "en": "exam",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 130
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to relax",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отдыха́ю, ты отдыха́ешь)",
+   "page": 130
+  },
+  {
+   "ru": "вчера́",
+   "en": "yesterday",
+   "pos": "adverb",
+   "gram": null,
+   "page": 131
+  },
+  {
+   "ru": "за́втра",
+   "en": "tomorrow",
+   "pos": "adverb",
+   "gram": null,
+   "page": 132
+  },
+  {
+   "ru": "сего́дня",
+   "en": "today",
+   "pos": "adverb",
+   "gram": null,
+   "page": 131
+  },
+  {
+   "ru": "ве́чер",
+   "en": "evening",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 131
+  },
+  {
+   "ru": "у́тро",
+   "en": "morning",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 131
+  },
+  {
+   "ru": "день",
+   "en": "day, afternoon",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 131
+  },
+  {
+   "ru": "шко́ла",
+   "en": "school",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 131
+  },
+  {
+   "ru": "клуб",
+   "en": "club",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 131
+  },
+  {
+   "ru": "дискоте́ка",
+   "en": "disco",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 131
+  },
+  {
+   "ru": "экску́рсия",
+   "en": "excursion, tour",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 131
+  },
+  {
+   "ru": "конце́рт",
+   "en": "concert",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 131
+  },
+  {
+   "ru": "филармо́ния",
+   "en": "philharmonic hall",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 131
+  },
+  {
+   "ru": "трениро́вка",
+   "en": "training session",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 131
+  },
+  {
+   "ru": "фи́тнес-клуб",
+   "en": "fitness club",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 131
+  },
+  {
+   "ru": "быть",
+   "en": "to be",
+   "pos": "verb",
+   "gram": "future: я бу́ду, ты бу́дешь, он бу́дет, мы бу́дем, вы бу́дете, они бу́дут",
+   "page": 132
+  },
+  {
+   "ru": "де́лать",
+   "en": "to do, to make",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я де́лаю, ты де́лаешь)",
+   "page": 132
+  },
+  {
+   "ru": "рабо́тать",
+   "en": "to work",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я рабо́таю, ты рабо́таешь)",
+   "page": 132
+  },
+  {
+   "ru": "у́лица",
+   "en": "street, outdoors",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 133
+  },
+  {
+   "ru": "дождь",
+   "en": "rain",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 133
+  },
+  {
+   "ru": "ски́дки",
+   "en": "discounts, sales",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 133
+  },
+  {
+   "ru": "уро́к",
+   "en": "lesson",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 133
+  },
+  {
+   "ru": "де́ньги",
+   "en": "money",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 133
+  },
+  {
+   "ru": "хо́лодно",
+   "en": "cold (it is cold)",
+   "pos": "adverb",
+   "gram": "impersonal",
+   "page": 133
+  },
+  {
+   "ru": "жа́рко",
+   "en": "hot (it is hot)",
+   "pos": "adverb",
+   "gram": "impersonal",
+   "page": 133
+  },
+  {
+   "ru": "тру́дно",
+   "en": "difficult, hard",
+   "pos": "adverb",
+   "gram": "impersonal",
+   "page": 133
+  },
+  {
+   "ru": "интере́сно",
+   "en": "interesting",
+   "pos": "adverb",
+   "gram": "impersonal",
+   "page": 133
+  },
+  {
+   "ru": "ску́чно",
+   "en": "boring",
+   "pos": "adverb",
+   "gram": "impersonal",
+   "page": 134
+  },
+  {
+   "ru": "у́жинать",
+   "en": "to have dinner, to have supper",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я у́жинаю, ты у́жинаешь)",
+   "page": 134
+  },
+  {
+   "ru": "за́втракать",
+   "en": "to have breakfast",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я за́втракаю, ты за́втракаешь)",
+   "page": 135
+  },
+  {
+   "ru": "обе́дать",
+   "en": "to have lunch",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я обе́даю, ты обе́даешь)",
+   "page": 136
+  },
+  {
+   "ru": "ребёнок",
+   "en": "child",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 134
+  },
+  {
+   "ru": "о́тпуск",
+   "en": "holiday, vacation",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 134
+  },
+  {
+   "ru": "ско́ро",
+   "en": "soon",
+   "pos": "adverb",
+   "gram": null,
+   "page": 134
+  },
+  {
+   "ru": "ещё",
+   "en": "still, yet, else",
+   "pos": "adverb",
+   "gram": null,
+   "page": 134
+  },
+  {
+   "ru": "ви́за",
+   "en": "visa",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 134
+  },
+  {
+   "ru": "гость",
+   "en": "guest",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 135
+  },
+  {
+   "ru": "вре́мя",
+   "en": "time",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 136
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 136
+  },
+  {
+   "ru": "рестора́н",
+   "en": "restaurant",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 137
+  },
+  {
+   "ru": "метро́",
+   "en": "metro, subway",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 137
+  },
+  {
+   "ru": "стро́ить",
+   "en": "to build",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я стро́ю, ты стро́ишь)",
+   "page": 137
+  },
+  {
+   "ru": "жить",
+   "en": "to live",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я живу́, ты живёшь)",
+   "page": 137
+  },
+  {
+   "ru": "ждать",
+   "en": "to wait (for), to expect",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я жду, ты ждёшь, они ждут)",
+   "page": 138
+  },
+  {
+   "ru": "друг",
+   "en": "friend",
+   "pos": "noun",
+   "gram": "m., pl. друзья́",
+   "page": 138
+  },
+  {
+   "ru": "до́лго",
+   "en": "for a long time",
+   "pos": "adverb",
+   "gram": null,
+   "page": 138
+  },
+  {
+   "ru": "ду́мать",
+   "en": "to think",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я ду́маю, ты ду́маешь)",
+   "page": 138
+  },
+  {
+   "ru": "ра́но",
+   "en": "early",
+   "pos": "adverb",
+   "gram": null,
+   "page": 139
+  },
+  {
+   "ru": "по́здно",
+   "en": "late",
+   "pos": "adverb",
+   "gram": null,
+   "page": 139
+  },
+  {
+   "ru": "тролле́йбус",
+   "en": "trolleybus",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 139
+  },
+  {
+   "ru": "кри́зис",
+   "en": "crisis",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 139
+  },
+  {
+   "ru": "сюрпри́з",
+   "en": "surprise",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 139
+  },
+  {
+   "ru": "плане́та",
+   "en": "planet",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 139
+  },
+  {
+   "ru": "катастро́фа",
+   "en": "catastrophe",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 139
+  },
+  {
+   "ru": "успе́х",
+   "en": "success",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 139
+  },
+  {
+   "ru": "рефо́рма",
+   "en": "reform",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 139
+  },
+  {
+   "ru": "дожди́",
+   "en": "rains",
+   "pos": "noun",
+   "gram": "pl. of дождь",
+   "page": 139
+  },
+  {
+   "ru": "олимпиа́да",
+   "en": "Olympic Games, Olympiad",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 140
+  },
+  {
+   "ru": "спортсме́н",
+   "en": "athlete, sportsman",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 140
+  },
+  {
+   "ru": "кабине́т",
+   "en": "office, study",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 140
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Дире́ктор спра́шивает Ната́шу.",
+   "en": "Director asks Natasha.",
+   "page": 119
+  },
+  {
+   "ru": "Ната́ша чита́ет кни́гу.",
+   "en": "Natasha is reading a book.",
+   "page": 119
+  },
+  {
+   "ru": "Она́ ча́сто покупа́ет оде́жду и о́бувь.",
+   "en": "She often buys clothes and shoes.",
+   "page": 119
+  },
+  {
+   "ru": "Я чита́ю газе́ту.",
+   "en": "I am reading a newspaper.",
+   "page": 119
+  },
+  {
+   "ru": "Я чита́ю статью́.",
+   "en": "I am reading an article.",
+   "page": 119
+  },
+  {
+   "ru": "И́горь студе́нт.",
+   "en": "Igor is a student.",
+   "page": 120
+  },
+  {
+   "ru": "Он изуча́ет эконо́мику и пра́во.",
+   "en": "He studies economics and law.",
+   "page": 120
+  },
+  {
+   "ru": "Что ты изуча́л в институ́те? — Психоло́гию.",
+   "en": "What did you study at the institute? — Psychology.",
+   "page": 120
+  },
+  {
+   "ru": "Что она́ покупа́ет? — Морко́вь и капу́сту.",
+   "en": "What is she buying? — Some carrots and cabbage.",
+   "page": 120
+  },
+  {
+   "ru": "Что ты сейча́с чита́ешь? — Статью́ «Спорт сего́дня». А ты? — А я чита́ю рома́н «Война́ и мир».",
+   "en": "What are you reading now? — An article “Sports today”. And you? — And I am reading a novel “War and Peace”.",
+   "page": 120
+  },
+  {
+   "ru": "Что ты смо́тришь в интерне́те? — Пого́ду. А ты? — Но́вости.",
+   "en": "What are you looking at on the Internet? — The weather forecast. And you? — The news.",
+   "page": 120
+  },
+  {
+   "ru": "Я пло́хо понима́ю грамма́тику.",
+   "en": "I understand grammar badly.",
+   "page": 120
+  },
+  {
+   "ru": "Анто́н не понима́ет сестру́.",
+   "en": "Anthony doesn't understand his sister.",
+   "page": 120
+  },
+  {
+   "ru": "Де́ти ба́бушку не слу́шают.",
+   "en": "The children don't listen to their grandmother.",
+   "page": 120
+  },
+  {
+   "ru": "Дире́ктор спра́шивает Све́ту и́ли Ната́шу? — Све́ту.",
+   "en": "Does the director ask for Sveta or Natasha? — For Sveta.",
+   "page": 120
+  },
+  {
+   "ru": "Кого́ ты здесь зна́ешь? — Я зна́ю Тама́ру и Све́ту. А ты? — То́лько тебя́.",
+   "en": "Who do you know here? — I know Tamara and Sveta. And you? — I know only you.",
+   "page": 120
+  },
+  {
+   "ru": "Кто э́то? — Э́то Мари́на.",
+   "en": "Who is this? — This is Marina.",
+   "page": 121
+  },
+  {
+   "ru": "Где Мари́на? — Мари́на в ба́нке.",
+   "en": "Where is Marina? — Marina is in the bank.",
+   "page": 121
+  },
+  {
+   "ru": "Кого́ спра́шивает дире́ктор? — Мари́ну.",
+   "en": "Whom does the director ask for? — Marina.",
+   "page": 121
+  },
+  {
+   "ru": "Анто́н покупа́ет сок и ко́ка-ко́лу.",
+   "en": "Anton buys juice and Coca-Cola.",
+   "page": 121
+  },
+  {
+   "ru": "Что ты смо́тришь? — Фильм.",
+   "en": "What are you watching? — A film.",
+   "page": 121
+  },
+  {
+   "ru": "Я хорошо́ зна́ю Москву́.",
+   "en": "I know Moscow well.",
+   "page": 121
+  },
+  {
+   "ru": "Я живу́ в Москве́.",
+   "en": "I live in Moscow.",
+   "page": 121
+  },
+  {
+   "ru": "У вас есть сок и ко́ка-ко́ла.",
+   "en": "You have juice and Coca-Cola.",
+   "page": 121
+  },
+  {
+   "ru": "Она́ покупа́ет сок и ко́ка-ко́лу.",
+   "en": "She is buying juice and Coca-Cola.",
+   "page": 121
+  },
+  {
+   "ru": "У тебя́ есть сестра́? — Да, есть. — А как её зову́т? — Сестру́ зову́т Мари́на.",
+   "en": "Do you have a sister? — Yes, I do. — And what is her name? — My sister's name is Marina.",
+   "page": 125
+  },
+  {
+   "ru": "Э́то па́па и ма́ма. Па́пу зову́т Дми́трий, а ма́му зову́т Мари́я.",
+   "en": "This is dad and mom. Dad's name is Dmitry and mom's name is Maria.",
+   "page": 125
+  },
+  {
+   "ru": "У тебя́ есть подру́га? — Да, есть. — Как её зову́т? — Подру́гу зову́т Ка́тя.",
+   "en": "Do you have a girlfriend? — Yes. — What is her name? — Her name is Katya.",
+   "page": 125
+  },
+  {
+   "ru": "У тебя́ есть па́па? — Да, есть. — Как его́ зову́т? — Па́пу зову́т Оле́г.",
+   "en": "Do you have a dad? — Yes. — What is his name? — Dad's name is Oleg.",
+   "page": 125
+  },
+  {
+   "ru": "У тебя́ есть ба́бушка и де́душка? — Да, есть. — А как их зову́т? — Ба́бушку зову́т Еле́на Ма́рковна. — А де́душку? — Фёдор Бори́сович.",
+   "en": "Do you have a grandmother and grandfather? — Yes. — And what are their names? — Grandmother's name is Elena Markovna. — And grandfather's? — Fyodor Borisovich.",
+   "page": 125
+  },
+  {
+   "ru": "У меня́ есть тётя и дя́дя. — А как их зову́т? — Дя́дю зову́т Пётр. — А тётю? — Тётю зову́т Тама́ра.",
+   "en": "I have an aunt and an uncle. — And what are their names? — Uncle's name is Pyotr. — And aunt's? — Aunt's name is Tamara.",
+   "page": 126
+  },
+  {
+   "ru": "Ты лю́бишь чита́ть? — Да, люблю́.",
+   "en": "Do you like to read? — Yes, I do.",
+   "page": 127
+  },
+  {
+   "ru": "Кого́ она́ лю́бит? — Она́ лю́бит сестру́.",
+   "en": "Whom does she love? — She loves her sister.",
+   "page": 127
+  },
+  {
+   "ru": "Что она́ лю́бит? — Она́ лю́бит чай.",
+   "en": "What does she like? — She likes tea.",
+   "page": 127
+  },
+  {
+   "ru": "Что э́то? — Э́то ка́ша. — Я не люблю́ ка́шу. — А что ты лю́бишь? — Шокола́д.",
+   "en": "What is this? — It is porridge. — I don't like porridge. — And what do you like? — Chocolate.",
+   "page": 127
+  },
+  {
+   "ru": "Ты лю́бишь ко́фе? — Да, люблю́. — А молоко́? — Нет, не люблю́.",
+   "en": "Do you like coffee? — Yes, I do. — And milk? — No, I don't.",
+   "page": 127
+  },
+  {
+   "ru": "Анто́н лю́бит жену́ и до́чку.",
+   "en": "Anton loves his wife and daughter.",
+   "page": 128
+  },
+  {
+   "ru": "Ра́ньше Ви́ктор не люби́л ры́бу и морко́вь.",
+   "en": "Viktor used not to like fish and carrots.",
+   "page": 128
+  },
+  {
+   "ru": "Фёдор, кого́ ты лю́бишь? — Я люблю́ па́пу и ма́му.",
+   "en": "Fyodor, whom do you love? — I love dad and mom.",
+   "page": 128
+  },
+  {
+   "ru": "Что ты лю́бишь бо́льше, чай и́ли ко́фе?",
+   "en": "What do you like more, tea or coffee?",
+   "page": 128
+  },
+  {
+   "ru": "Я хочу́ маши́ну.",
+   "en": "I want to have a car.",
+   "page": 128
+  },
+  {
+   "ru": "Де́ти хотя́т гуля́ть.",
+   "en": "Children want to walk.",
+   "page": 128
+  },
+  {
+   "ru": "Мы не хоти́м ка́шу, мы хоти́м бана́ны и шокола́д.",
+   "en": "We don't want porridge, we want bananas and chocolate.",
+   "page": 128
+  },
+  {
+   "ru": "Что вы хоти́те, во́ду и́ли сок? — Сок, пожа́луйста.",
+   "en": "What would you like, water or juice? — Juice, please.",
+   "page": 128
+  },
+  {
+   "ru": "Кого́ ты хо́чешь, черепа́ху и́ли соба́ку? — Соба́ку!",
+   "en": "What do you want, a tortoise or a dog? — A dog!",
+   "page": 128
+  },
+  {
+   "ru": "Ра́ньше Анто́н хоте́л мотоци́кл, а сейча́с не хо́чет. Сейча́с он хо́чет маши́ну.",
+   "en": "In the past Anthony wanted a motorbike, but now he doesn't want it. Now he wants a car.",
+   "page": 128
+  },
+  {
+   "ru": "Извини́! Мы не хоте́ли!",
+   "en": "Sorry! We didn't mean that!",
+   "page": 128
+  },
+  {
+   "ru": "Я хочу́ свобо́дно говори́ть по-ру́сски.",
+   "en": "I want to speak Russian fluently.",
+   "page": 129
+  },
+  {
+   "ru": "Я люблю́ суббо́ту и не люблю́ понеде́льник. — А я люблю́ пя́тницу и не люблю́ воскресе́нье.",
+   "en": "I like Saturday and don't like Monday. — And I like Friday and don't like Sunday.",
+   "page": 129
+  },
+  {
+   "ru": "Я бо́льше не хочу́ рабо́тать.",
+   "en": "I don't want to work anymore.",
+   "page": 129
+  },
+  {
+   "ru": "В сре́ду вечером мы бы́ли в теа́тре на о́пере.",
+   "en": "On Wednesday evening we were at the theatre at an opera.",
+   "page": 130
+  },
+  {
+   "ru": "Что вы де́лали в выходны́е? — В суббо́ту мы бы́ли в Эрмита́же на вы́ставке, в воскресе́нье днём гуля́ли в па́рке, а ве́чером бы́ли в теа́тре, слу́шали о́перу.",
+   "en": "What did you do during your days off? — On Saturday we were at the exhibition in the Hermitage, on Sunday during the day we were walking in the park and in the evening we were in the theatre and listened to the opera.",
+   "page": 130
+  },
+  {
+   "ru": "В сре́ду у меня́ был экза́мен. А в четве́рг я отдыха́л.",
+   "en": "On Wednesday I had an exam. And on Thursday I relaxed.",
+   "page": 130
+  },
+  {
+   "ru": "Вчера́ была́ пя́тница. В пя́тницу Анто́н не рабо́тал. Он был до́ма.",
+   "en": "Yesterday it was Friday. On Friday Anthony didn't work. He was at home.",
+   "page": 131
+  },
+  {
+   "ru": "Анто́н, что ты бу́дешь де́лать за́втра? — За́втра я бу́ду отдыха́ть.",
+   "en": "Anton, what will you do tomorrow? — Tomorrow I will relax.",
+   "page": 132
+  },
+  {
+   "ru": "Что он де́лал вчера́? — Он отдыха́л.",
+   "en": "What did he do yesterday? — He relaxed.",
+   "page": 132
+  },
+  {
+   "ru": "Что он де́лает? — Он отдыха́ет.",
+   "en": "What is he doing? — He is relaxing.",
+   "page": 132
+  },
+  {
+   "ru": "Что он бу́дет де́лать за́втра? — Он бу́дет отдыха́ть.",
+   "en": "What will he do tomorrow? — He will relax.",
+   "page": 132
+  },
+  {
+   "ru": "Вчера́ Све́та рабо́тала. Сего́дня Све́та рабо́тает. За́втра Све́та бу́дет рабо́тать.",
+   "en": "Yesterday Sveta worked. Today Sveta works. Tomorrow Sveta will work.",
+   "page": 132
+  },
+  {
+   "ru": "Мы бу́дем изуча́ть ру́сский.",
+   "en": "We will study Russian.",
+   "page": 132
+  },
+  {
+   "ru": "Где ты бу́дешь в выходны́е? — В выходны́е я бу́ду на да́че.",
+   "en": "Where will you be on the weekend? — I will be in my summer cottage on the weekend.",
+   "page": 133
+  },
+  {
+   "ru": "Он бу́дет в о́фисе.",
+   "en": "He will be in the office.",
+   "page": 133
+  },
+  {
+   "ru": "За́втра бу́дет пя́тница.",
+   "en": "Tomorrow will be Friday.",
+   "page": 133
+  },
+  {
+   "ru": "За́втра на у́лице бу́дет дождь.",
+   "en": "Tomorrow it will rain outside.",
+   "page": 133
+  },
+  {
+   "ru": "За́втра у нас бу́дет экза́мен.",
+   "en": "Tomorrow we will have an exam.",
+   "page": 133
+  },
+  {
+   "ru": "За́втра у нас в магази́не бу́дут ски́дки.",
+   "en": "Tomorrow there will be discounts in our shop.",
+   "page": 133
+  },
+  {
+   "ru": "У тебя́ вчера́ был уро́к? — Да, был.",
+   "en": "Did you have a lesson yesterday? — Yes, I did.",
+   "page": 133
+  },
+  {
+   "ru": "За́втра у тебя́ бу́дет уро́к? — Да, бу́дет.",
+   "en": "Will you have a lesson tomorrow? — Yes, I will.",
+   "page": 133
+  },
+  {
+   "ru": "У тебя́ бу́дут де́ньги?",
+   "en": "Will you have money?",
+   "page": 133
+  },
+  {
+   "ru": "За́втра бу́дет хо́лодно.",
+   "en": "Tomorrow it will be cold.",
+   "page": 133
+  },
+  {
+   "ru": "Э́то бу́дет тру́дно, но интере́сно.",
+   "en": "This will be difficult, but interesting.",
+   "page": 133
+  },
+  {
+   "ru": "Что ты бу́дешь де́лать за́втра ве́чером? — Я бу́ду отдыха́ть до́ма.",
+   "en": "What will you do tomorrow evening? — I will relax at home.",
+   "page": 133
+  },
+  {
+   "ru": "Де́ти, вы бу́дете у́жинать? — Да, бу́дем.",
+   "en": "Children, will you have dinner? — Yes, we will.",
+   "page": 134
+  },
+  {
+   "ru": "Ива́н, ты бу́дешь смотре́ть фильм? — Нет, не бу́ду.",
+   "en": "Ivan, will you watch the film? — No, I won't.",
+   "page": 134
+  },
+  {
+   "ru": "Вчера́ на у́лице бы́ло о́чень хо́лодно. Говоря́т, за́втра то́же бу́дет хо́лодно.",
+   "en": "Yesterday it was very cold outdoors. They say it will be cold tomorrow too.",
+   "page": 134
+  },
+  {
+   "ru": "Ско́ро у них бу́дет ребёнок.",
+   "en": "They will have a child soon.",
+   "page": 134
+  },
+  {
+   "ru": "Когда́ у тебя́ бу́дет о́тпуск? — Ещё не ско́ро.",
+   "en": "When will you have a holiday? — Not soon.",
+   "page": 134
+  },
+  {
+   "ru": "У вас есть да́ча? — Ещё нет, но ско́ро бу́дет! Мы сейча́с покупа́ем да́чу!",
+   "en": "Do you have a summer cottage? — Not yet, but soon we will! We are buying it now!",
+   "page": 134
+  },
+  {
+   "ru": "Ско́ро у меня́ бу́дут экза́мены. — Когда́? — В ма́рте.",
+   "en": "I will have exams soon. — When? — In March.",
+   "page": 134
+  },
+  {
+   "ru": "У тебя́ уже́ есть ви́за? — Ещё нет, но ско́ро бу́дет.",
+   "en": "Have you got the visa already? — Not yet, but I will have it soon.",
+   "page": 134
+  },
+  {
+   "ru": "Где дире́ктор? — Он в ба́нке. Ско́ро бу́дет.",
+   "en": "Where is the director? — He is in the bank. He will be back soon.",
+   "page": 134
+  },
+  {
+   "ru": "Де́ти ждут ма́му до́ма.",
+   "en": "The children are waiting for mom at home.",
+   "page": 138
+  },
+  {
+   "ru": "Алло́! Ива́н, ты где? Мы тебя́ ждём! — Ско́ро уже́ бу́ду!",
+   "en": "Hello! Ivan, where are you? We are waiting for you! — I will come soon!",
+   "page": 138
+  },
+  {
+   "ru": "Де́ти, вы ещё до́лго бу́дете обе́дать? Вас на у́лице ждут друзья́.",
+   "en": "Children, are you going to have lunch for a long time? Your friends are waiting for you in the street.",
+   "page": 138
+  },
+  {
+   "ru": "Я не люблю́ ждать и не люблю́, когда́ ждут меня́.",
+   "en": "I don't like to wait and don't like it when somebody waits for me.",
+   "page": 138
+  },
+  {
+   "ru": "Ты ещё до́лго? Дире́ктор не бу́дет нас ждать!",
+   "en": "Will you be long? The director won't wait for us!",
+   "page": 138
+  },
+  {
+   "ru": "Кого́ вы ждёте? — Мы ждём Све́ту. Она́ сейча́с на уро́ке.",
+   "en": "Who are you waiting for? — We are waiting for Sveta. She is at the lesson now.",
+   "page": 138
+  },
+  {
+   "ru": "Макси́м, ты что здесь де́лаешь? — Жду жену́. Она́ о́бувь покупа́ет.",
+   "en": "Maxim, what are you doing here? — I am waiting for my wife. She is buying shoes.",
+   "page": 138
+  },
+  {
+   "ru": "Я бу́ду ждать тебя́ на у́лице в маши́не.",
+   "en": "I will wait for you outside in the car.",
+   "page": 138
+  },
+  {
+   "ru": "Как ты ду́маешь, что нас ждёт? — Не зна́ю.",
+   "en": "What do you think lies in store for us? — I don't know.",
+   "page": 138
+  },
+  {
+   "ru": "Вы уже́ здесь! Мы не жда́ли вас так ра́но! Ду́мали, вы бу́дете то́лько ве́чером.",
+   "en": "You are here already! We didn't expect you so early! We thought you would come only in the evening.",
+   "page": 139
+  },
+  {
+   "ru": "Где вы бы́ли? Почему́ так по́здно? — Мы до́лго жда́ли тролле́йбус.",
+   "en": "Where have you been? Why so late? — We have been waiting for a trolleybus for a long time.",
+   "page": 139
+  },
+  {
+   "ru": "Экономику ждёт кри́зис.",
+   "en": "Economies is expecting a crisis.",
+   "page": 139
+  },
+  {
+   "ru": "Росси́я ждёт рефо́рмы.",
+   "en": "Russia expects reforms.",
+   "page": 139
+  },
+  {
+   "ru": "Росси́ю ждут рефо́рмы.",
+   "en": "Reforms are inevitable for Russia.",
+   "page": 139
+  },
+  {
+   "ru": "Тебя́ ждёт сюрпри́з.",
+   "en": "There is a surprise for you.",
+   "page": 139
+  },
+  {
+   "ru": "Плане́ту ждёт катастро́фа.",
+   "en": "The planet is expecting a catastrophe.",
+   "page": 139
+  },
+  {
+   "ru": "Их ждёт успе́х!",
+   "en": "They will succeed.",
+   "page": 139
+  },
+  {
+   "ru": "Евро́пу ждут дожди́.",
+   "en": "Rains await Europe.",
+   "page": 139
+  }
+ ],
+ "topics": [
+  {
+   "code": "6.1",
+   "summary": [
+    "The accusative case is used for the direct object: the person or thing affected by the action of the subject. In Russian the subject is in the nominative and the object is in the accusative, so word order is not fixed.",
+    "Feminine nouns: -а changes to -у (газе́та → газе́ту) and -я changes to -ю (статья́ → статью́).",
+    "Feminine nouns ending in -ь do not change (о́бувь, морко́вь).",
+    "Masculine and neuter nouns and plurals: inanimate objects look the same as the nominative (журна́л, письмо́, журна́лы).",
+    "Animate objects (masc. and plural) use the genitive form; this is studied at the next level. Feminine animate nouns follow the -у/-ю rule.",
+    "Question words: КОГО? for animate objects, ЧТО? for inanimate objects.",
+    "«Меня́ зову́т…» uses the accusative: Сестру́ зову́т Мари́на. Also па́па, дя́дя, де́душка take feminine endings (Па́пу зову́т…). Verbs люби́ть, хоте́ть and ждать take an object in the accusative."
+   ],
+   "table": {
+    "headers": [
+     "ACCUSATIVE",
+     "m. / n.",
+     "f.",
+     "pl."
+    ],
+    "rows": [
+     [
+      "animate object КОГО?",
+      "= genitive",
+      "-у / -ю (ь stays ь)",
+      "= genitive, pl."
+     ],
+     [
+      "inanimate object ЧТО?",
+      "= nominative",
+      "-у / -ю (ь stays ь)",
+      "= nominative, pl."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Дире́ктор спра́шивает Ната́шу.",
+     "en": "Director asks Natasha."
+    },
+    {
+     "ru": "Ната́ша чита́ет кни́гу.",
+     "en": "Natasha is reading a book."
+    },
+    {
+     "ru": "Я чита́ю газе́ту.",
+     "en": "I am reading a newspaper."
+    },
+    {
+     "ru": "Я чита́ю статью́.",
+     "en": "I am reading an article."
+    },
+    {
+     "ru": "Она́ ча́сто покупа́ет оде́жду и о́бувь.",
+     "en": "She often buys clothes and shoes."
+    },
+    {
+     "ru": "Сестру́ зову́т Мари́на.",
+     "en": "My sister's name is Marina."
+    }
+   ]
+  },
+  {
+   "code": "6.2",
+   "summary": [
+    "To answer the question КОГДА? about a day of the week, use the preposition В + accusative.",
+    "Feminine day names change: среда́ → в сре́ду, пя́тница → в пя́тницу, суббо́та → в суббо́ту.",
+    "Masculine and neuter days stay the same: в понеде́льник, в четве́рг, в воскресе́нье.",
+    "Вторник: before the cluster the preposition is во — во вто́рник.",
+    "Выходны́е (дни) (days off, weekend): в выходны́е (дни).",
+    "Without a preposition the nominative is used to say which day it is: Вчера́ была́ пя́тница."
+   ],
+   "table": {
+    "headers": [
+     "ЧТО?",
+     "КОГДА? – в + acc."
+    ],
+    "rows": [
+     [
+      "понеде́льник (Monday)",
+      "в понеде́льник"
+     ],
+     [
+      "вто́рник (Tuesday)",
+      "во вто́рник"
+     ],
+     [
+      "среда́ (Wednesday)",
+      "в сре́ду"
+     ],
+     [
+      "четве́рг (Thursday)",
+      "в четве́рг"
+     ],
+     [
+      "пя́тница (Friday)",
+      "в пя́тницу"
+     ],
+     [
+      "суббо́та (Saturday)",
+      "в суббо́ту"
+     ],
+     [
+      "воскресе́нье (Sunday)",
+      "в воскресе́нье"
+     ],
+     [
+      "выходны́е (дни) (weekend)",
+      "в выходны́е (дни)"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "В сре́ду вечером мы бы́ли в теа́тре на о́пере.",
+     "en": "On Wednesday evening we were at the theatre at an opera."
+    },
+    {
+     "ru": "В сре́ду у меня́ был экза́мен. А в четве́рг я отдыха́л.",
+     "en": "On Wednesday I had an exam. And on Thursday I relaxed."
+    },
+    {
+     "ru": "Что вы де́лали в выходны́е?",
+     "en": "What did you do during your days off?"
+    },
+    {
+     "ru": "В пя́тницу Анто́н не рабо́тал.",
+     "en": "On Friday Anthony didn't work."
+    }
+   ]
+  },
+  {
+   "code": "6.3",
+   "summary": [
+    "The future tense is formed with the future forms of БЫТЬ: бу́ду, бу́дешь, бу́дет, бу́дем, бу́дете, бу́дут.",
+    "БЫТЬ in the future + infinitive: Я бу́ду отдыха́ть (I will relax).",
+    "БЫТЬ alone means will be: В выходны́е я бу́ду на да́че. Do not use two forms of «to be» together: not «Он бу́дет быть в о́фисе», but «Он бу́дет в о́фисе».",
+    "With the meaning «there will be / will have»: За́втра у нас бу́дет экза́мен; У тебя́ бу́дут де́ньги? The verb agrees with the thing you will have.",
+    "In impersonal sentences БЫТЬ is always neuter singular бу́дет: За́втра бу́дет хо́лодно.",
+    "Present of ждать (я жду, ты ждёшь…) and its object in the accusative: Мы ждём Све́ту. Also: Экономику ждёт кри́зис (the object comes first and the sentence suggests inevitability)."
+   ],
+   "table": {
+    "headers": [
+     "",
+     "singular",
+     "",
+     "plural"
+    ],
+    "rows": [
+     [
+      "я",
+      "бу́ду",
+      "мы",
+      "бу́дем"
+     ],
+     [
+      "ты",
+      "бу́дешь",
+      "вы",
+      "бу́дете"
+     ],
+     [
+      "он / она́ / оно́",
+      "бу́дет",
+      "они́",
+      "бу́дут"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Анто́н, что ты бу́дешь де́лать за́втра? — За́втра я бу́ду отдыха́ть.",
+     "en": "Anton, what will you do tomorrow? — Tomorrow I will relax."
+    },
+    {
+     "ru": "Где ты бу́дешь в выходны́е? — В выходны́е я бу́ду на да́че.",
+     "en": "Where will you be on the weekend? — I will be in my summer cottage."
+    },
+    {
+     "ru": "За́втра у нас бу́дет экза́мен.",
+     "en": "Tomorrow we will have an exam."
+    },
+    {
+     "ru": "За́втра бу́дет хо́лодно.",
+     "en": "Tomorrow it will be cold."
+    },
+    {
+     "ru": "Де́ти, вы бу́дете у́жинать? — Да, бу́дем.",
+     "en": "Children, will you have dinner? — Yes, we will."
+    }
+   ]
+  }
+ ]
+}

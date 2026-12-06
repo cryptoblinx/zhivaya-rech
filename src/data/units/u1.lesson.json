@@ -1,0 +1,1691 @@
+{
+ "vocab": [
+  {
+   "ru": "челове́к",
+   "en": "person / human / man",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "мужчи́на",
+   "en": "man",
+   "pos": "noun",
+   "gram": "m. (exception: ends in -а)",
+   "page": 25
+  },
+  {
+   "ru": "же́нщина",
+   "en": "woman",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "молодо́й челове́к",
+   "en": "young man",
+   "pos": "phrase",
+   "gram": null,
+   "page": 25
+  },
+  {
+   "ru": "де́вушка",
+   "en": "young woman",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "ма́льчик",
+   "en": "boy",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "де́вочка",
+   "en": "girl",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "де́ти",
+   "en": "children",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 25
+  },
+  {
+   "ru": "семья́",
+   "en": "family",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "муж",
+   "en": "husband",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "жена́",
+   "en": "wife",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "па́па",
+   "en": "father, dad",
+   "pos": "noun",
+   "gram": "m. (exception: ends in -а)",
+   "page": 25
+  },
+  {
+   "ru": "ма́ма",
+   "en": "mother, mum",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "сын",
+   "en": "son",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "до́чка",
+   "en": "daughter",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "брат",
+   "en": "brother",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "дя́дя",
+   "en": "uncle",
+   "pos": "noun",
+   "gram": "m. (exception: ends in -я)",
+   "page": 25
+  },
+  {
+   "ru": "тётя",
+   "en": "aunt",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "де́душка",
+   "en": "grandfather",
+   "pos": "noun",
+   "gram": "m. (exception: ends in -а)",
+   "page": 25
+  },
+  {
+   "ru": "ба́бушка",
+   "en": "grandmother",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "дере́вня",
+   "en": "village",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "о́зеро",
+   "en": "lake",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 25
+  },
+  {
+   "ru": "река́",
+   "en": "river",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "да́ча",
+   "en": "summer cottage, dacha",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "це́рковь",
+   "en": "church",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "го́род",
+   "en": "city / town",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "парк",
+   "en": "park",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "у́лица",
+   "en": "street",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "проспе́кт",
+   "en": "avenue",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "пло́щадь",
+   "en": "square",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "теа́тр",
+   "en": "theater",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "здесь",
+   "en": "here",
+   "pos": "adverb",
+   "gram": null,
+   "page": 25
+  },
+  {
+   "ru": "там",
+   "en": "there",
+   "pos": "adverb",
+   "gram": null,
+   "page": 25
+  },
+  {
+   "ru": "клуб",
+   "en": "club",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "рестора́н",
+   "en": "restaurant",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "бар",
+   "en": "bar",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "кафе́",
+   "en": "cafe",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 25
+  },
+  {
+   "ru": "стадио́н",
+   "en": "stadium",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "музе́й",
+   "en": "museum",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "апте́ка",
+   "en": "pharmacy",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "вокза́л",
+   "en": "railway station",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "по́чта",
+   "en": "post office",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "шко́ла",
+   "en": "school",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "институ́т",
+   "en": "institute",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "университе́т",
+   "en": "university",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "ры́нок",
+   "en": "market",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "тра́нспорт",
+   "en": "transportation",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "маши́на",
+   "en": "car / machine",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "авто́бус",
+   "en": "bus",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "трамва́й",
+   "en": "tram",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "тролле́йбус",
+   "en": "trolleybus",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "такси́",
+   "en": "taxi",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 25
+  },
+  {
+   "ru": "метро́",
+   "en": "subway, metro",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 25
+  },
+  {
+   "ru": "ско́рость",
+   "en": "speed",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "опа́сность",
+   "en": "danger",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "ава́рия",
+   "en": "accident",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "журна́л",
+   "en": "magazine",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "газе́та",
+   "en": "newspaper",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "кни́га",
+   "en": "book",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "статья́",
+   "en": "article",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "сло́во",
+   "en": "word",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 25
+  },
+  {
+   "ru": "слова́рь",
+   "en": "dictionary",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "письмо́",
+   "en": "letter",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 25
+  },
+  {
+   "ru": "поэ́зия",
+   "en": "poetry",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "жизнь",
+   "en": "life",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "кровь",
+   "en": "blood",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "ру́чка",
+   "en": "pen",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "каранда́ш",
+   "en": "pencil",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "су́мка",
+   "en": "bag",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "уро́к",
+   "en": "lesson",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "переры́в",
+   "en": "break",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "ле́кция",
+   "en": "lecture",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "стол",
+   "en": "table",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "пого́да",
+   "en": "weather",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "биле́т",
+   "en": "ticket",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 25
+  },
+  {
+   "ru": "премье́ра",
+   "en": "premiere",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 25
+  },
+  {
+   "ru": "сок",
+   "en": "juice",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 26
+  },
+  {
+   "ru": "молоко́",
+   "en": "milk",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "вода́",
+   "en": "water",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "чай",
+   "en": "tea",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 26
+  },
+  {
+   "ru": "ко́фе",
+   "en": "coffee",
+   "pos": "noun",
+   "gram": "m. (exception: ends in -е)",
+   "page": 26
+  },
+  {
+   "ru": "вино́",
+   "en": "wine",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "пи́во",
+   "en": "beer",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "ры́ба",
+   "en": "fish",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "сыр",
+   "en": "cheese",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 26
+  },
+  {
+   "ru": "вре́мя",
+   "en": "time",
+   "pos": "noun",
+   "gram": "n. (exception: ends in -я)",
+   "page": 26
+  },
+  {
+   "ru": "год",
+   "en": "year",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 26
+  },
+  {
+   "ru": "неде́ля",
+   "en": "week",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "ме́сяц",
+   "en": "month",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 26
+  },
+  {
+   "ru": "у́тро",
+   "en": "morning",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "день",
+   "en": "day",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 26
+  },
+  {
+   "ru": "ве́чер",
+   "en": "evening",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 26
+  },
+  {
+   "ru": "ночь",
+   "en": "night",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "сейча́с",
+   "en": "now",
+   "pos": "adverb",
+   "gram": null,
+   "page": 26
+  },
+  {
+   "ru": "рабо́та",
+   "en": "work / job",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "де́ло",
+   "en": "business / deal",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "ме́сто",
+   "en": "place",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "реше́ние",
+   "en": "decision",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "собы́тие",
+   "en": "event",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 26
+  },
+  {
+   "ru": "но́вость",
+   "en": "news",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "вещь",
+   "en": "thing",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "о́бувь",
+   "en": "shoes",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "оде́жда",
+   "en": "clothes",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 26
+  },
+  {
+   "ru": "да",
+   "en": "yes",
+   "pos": "other",
+   "gram": null,
+   "page": 26
+  },
+  {
+   "ru": "нет",
+   "en": "no",
+   "pos": "other",
+   "gram": null,
+   "page": 26
+  },
+  {
+   "ru": "не",
+   "en": "not",
+   "pos": "other",
+   "gram": null,
+   "page": 26
+  },
+  {
+   "ru": "э́то",
+   "en": "this is / it is",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 26
+  },
+  {
+   "ru": "кто",
+   "en": "who",
+   "pos": "pronoun",
+   "gram": "for people and animals",
+   "page": 27
+  },
+  {
+   "ru": "что",
+   "en": "what",
+   "pos": "pronoun",
+   "gram": "for inanimate things",
+   "page": 27
+  },
+  {
+   "ru": "часы́",
+   "en": "watch, clock",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 27
+  },
+  {
+   "ru": "попуга́й",
+   "en": "parrot",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 27
+  },
+  {
+   "ru": "соба́ка",
+   "en": "dog",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 28
+  },
+  {
+   "ru": "ко́шка",
+   "en": "cat",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 28
+  },
+  {
+   "ru": "дире́ктор",
+   "en": "director",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 27
+  },
+  {
+   "ru": "друг",
+   "en": "friend",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 29
+  },
+  {
+   "ru": "подру́га",
+   "en": "friend (female)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 31
+  },
+  {
+   "ru": "мо́ре",
+   "en": "sea",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 29
+  },
+  {
+   "ru": "здоро́вье",
+   "en": "health",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 29
+  },
+  {
+   "ru": "календа́рь",
+   "en": "calendar",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 29
+  },
+  {
+   "ru": "жи́тель",
+   "en": "resident",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 29
+  },
+  {
+   "ru": "дождь",
+   "en": "rain",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 29
+  },
+  {
+   "ru": "окно́",
+   "en": "window",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 30
+  },
+  {
+   "ru": "и́мя",
+   "en": "name",
+   "pos": "noun",
+   "gram": "n. (exception: ends in -я)",
+   "page": 30
+  },
+  {
+   "ru": "колле́га",
+   "en": "colleague",
+   "pos": "noun",
+   "gram": "m. or f.",
+   "page": 30
+  },
+  {
+   "ru": "любо́вь",
+   "en": "love",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 30
+  },
+  {
+   "ru": "студе́нт",
+   "en": "student",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 31
+  },
+  {
+   "ru": "студе́нтка",
+   "en": "student (female)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 31
+  },
+  {
+   "ru": "я",
+   "en": "I",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "ты",
+   "en": "you (singular, informal)",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "он",
+   "en": "he",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "она́",
+   "en": "she",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "оно́",
+   "en": "it",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "мы",
+   "en": "we",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "вы",
+   "en": "you (plural / polite: Вы)",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "они́",
+   "en": "they",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 31
+  },
+  {
+   "ru": "инжене́р",
+   "en": "engineer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "диза́йнер",
+   "en": "designer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "секрета́рь",
+   "en": "secretary",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "экскурсово́д",
+   "en": "guide",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "официа́нт",
+   "en": "waiter",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "охра́нник",
+   "en": "security guard",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "музыка́нт",
+   "en": "musician",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "преподава́тель",
+   "en": "teacher",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "ме́неджер",
+   "en": "manager",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "юри́ст",
+   "en": "jurist, lawyer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "перево́дчик",
+   "en": "translator",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "продаве́ц",
+   "en": "seller",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "бизнесме́н",
+   "en": "businessman",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "писа́тель",
+   "en": "writer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "строи́тель",
+   "en": "builder",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "архите́ктор",
+   "en": "architect",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "экономи́ст",
+   "en": "economist",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "шофёр",
+   "en": "driver",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "врач",
+   "en": "doctor",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "актёр",
+   "en": "actor",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "актри́са",
+   "en": "actress",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 32
+  },
+  {
+   "ru": "худо́жник",
+   "en": "artist, painter",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "веб-диза́йнер",
+   "en": "web designer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 32
+  },
+  {
+   "ru": "программи́ст",
+   "en": "programmer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 33
+  },
+  {
+   "ru": "а",
+   "en": "and / but (comparing)",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 33
+  },
+  {
+   "ru": "и",
+   "en": "and",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 33
+  },
+  {
+   "ru": "но",
+   "en": "but",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 33
+  },
+  {
+   "ru": "вы́ход",
+   "en": "exit",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 33
+  },
+  {
+   "ru": "банк",
+   "en": "bank",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 33
+  },
+  {
+   "ru": "где",
+   "en": "where",
+   "pos": "adverb",
+   "gram": null,
+   "page": 34
+  },
+  {
+   "ru": "компью́тер",
+   "en": "computer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 36
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Это молоко́? — Да, это молоко́.",
+   "en": "Is this milk? — Yes, it is.",
+   "page": 26
+  },
+  {
+   "ru": "Это чай? — Нет, это не чай.",
+   "en": "Is this tea? — No, it isn't.",
+   "page": 26
+  },
+  {
+   "ru": "Это вода́? — Да.",
+   "en": "Is this water? — Yes, it is.",
+   "page": 26
+  },
+  {
+   "ru": "Это Ната́ша? — Нет.",
+   "en": "Is this Natalie? — No, she isn't.",
+   "page": 26
+  },
+  {
+   "ru": "Никола́й инжене́р? — Да, Никола́й инжене́р.",
+   "en": "Is Nicholas an engineer? — Yes, he is.",
+   "page": 26
+  },
+  {
+   "ru": "Све́та секрета́рь? — Нет, Све́та не секрета́рь.",
+   "en": "Is Sveta a secretary? — No, she isn't.",
+   "page": 26
+  },
+  {
+   "ru": "Это Анто́н? — Да, это Анто́н.",
+   "en": "Is this Anton? — Yes, he is.",
+   "page": 26
+  },
+  {
+   "ru": "Это Ива́н? — Нет, это не Ива́н.",
+   "en": "Is this Ivan? — No, he isn't.",
+   "page": 27
+  },
+  {
+   "ru": "Это шофёр? — Да, шофёр.",
+   "en": "Is this a driver? — Yes, he is.",
+   "page": 27
+  },
+  {
+   "ru": "Это дире́ктор? — Нет, это не дире́ктор.",
+   "en": "Is this a director? — No, he isn't.",
+   "page": 27
+  },
+  {
+   "ru": "Это Мари́на? — Да.",
+   "en": "Is this Marina? — Yes, she is.",
+   "page": 27
+  },
+  {
+   "ru": "Это сок? — Нет.",
+   "en": "Is this juice? — No, it isn't.",
+   "page": 27
+  },
+  {
+   "ru": "Кто э́то? — Это Ива́н.",
+   "en": "Who is this? — This is Ivan.",
+   "page": 27
+  },
+  {
+   "ru": "Что э́то? — Это часы́.",
+   "en": "What is this? — This is a watch.",
+   "page": 27
+  },
+  {
+   "ru": "Кто э́то? — Это попуга́й.",
+   "en": "Who is this? — This is a parrot.",
+   "page": 27
+  },
+  {
+   "ru": "Кто э́то? — Это Анто́н и Ната́ша.",
+   "en": "Who is it? — These are Anton and Natasha.",
+   "page": 28
+  },
+  {
+   "ru": "Кто э́то? — Это соба́ка.",
+   "en": "Who is it? — This is a dog.",
+   "page": 28
+  },
+  {
+   "ru": "Кто э́то? — Это секрета́рь.",
+   "en": "Who is it? — This is a secretary.",
+   "page": 28
+  },
+  {
+   "ru": "Что э́то? — Это пи́во.",
+   "en": "What is it? — This is beer.",
+   "page": 28
+  },
+  {
+   "ru": "Кто э́то? — Это ко́шка.",
+   "en": "Who is it? — This is a cat.",
+   "page": 28
+  },
+  {
+   "ru": "Кто он? — Он дире́ктор.",
+   "en": "What is he? — He is the director.",
+   "page": 32
+  },
+  {
+   "ru": "Кто она́? — Она́ секрета́рь.",
+   "en": "What is she? — She is a secretary.",
+   "page": 32
+  },
+  {
+   "ru": "Кто они́? — Они́ муж и жена́.",
+   "en": "What are they? — They are husband and wife.",
+   "page": 32
+  },
+  {
+   "ru": "Кто Вы? — Я диза́йнер.",
+   "en": "What is your profession? — I am a designer.",
+   "page": 32
+  },
+  {
+   "ru": "Кто ты? — Я врач.",
+   "en": "What is your profession? — I am a doctor.",
+   "page": 32
+  },
+  {
+   "ru": "Кто вы? — Мы студе́нты.",
+   "en": "What are you? — We are students.",
+   "page": 32
+  },
+  {
+   "ru": "Кто э́то? — Это Макси́м. — Кто он? — Он архите́ктор.",
+   "en": "Who is this? — This is Maxim. — Who is he? — He is an architect.",
+   "page": 32
+  },
+  {
+   "ru": "Кто э́то? — Это Ири́на. — Кто она́? — Она́ юри́ст.",
+   "en": "Who is this? — This is Irina. — Who is she? — She is a jurist.",
+   "page": 32
+  },
+  {
+   "ru": "Кто э́то? — Это Никола́й и Све́та. Они́ брат и сестра́.",
+   "en": "Who is this? — This is Nikolai and Sveta. They are brother and sister.",
+   "page": 33
+  },
+  {
+   "ru": "Кто э́то? — Это Ви́ктор и Татья́на. Они́ муж и жена́.",
+   "en": "Who is this? — This is Viktor and Tatyana. They are husband and wife.",
+   "page": 33
+  },
+  {
+   "ru": "Мари́на, кто Вы? — Я секрета́рь.",
+   "en": "Marina, what is your profession? — I am a secretary.",
+   "page": 33
+  },
+  {
+   "ru": "Михаи́л, кто ты? — Я студе́нт.",
+   "en": "Mikhail, who are you? — I am a student.",
+   "page": 33
+  },
+  {
+   "ru": "Метро́ здесь, а банк там.",
+   "en": "The metro is here and the bank is there.",
+   "page": 33
+  },
+  {
+   "ru": "Он ме́неджер, а она́ секрета́рь.",
+   "en": "He is a manager and she is a secretary.",
+   "page": 33
+  },
+  {
+   "ru": "Вы́ход не здесь, а там.",
+   "en": "The exit isn't here, it is there.",
+   "page": 33
+  },
+  {
+   "ru": "Что э́то? — Это чай. — А э́то? — Это сок.",
+   "en": "What is this? — It is tea. — And what is this? — It is juice.",
+   "page": 33
+  },
+  {
+   "ru": "Я худо́жник. А Вы, Светла́на? — Я врач.",
+   "en": "I am an artist. And what about you, Svetlana? — I am a doctor.",
+   "page": 33
+  },
+  {
+   "ru": "Джон, кто Вы? — Я программи́ст. А Вы, Ната́ша? — Я экономи́ст.",
+   "en": "John, what are you? — I am a programmer. And you, Natalie? — I am an economist.",
+   "page": 33
+  },
+  {
+   "ru": "О́льга секрета́рь? — Нет, О́льга не секрета́рь. — А кто она́? — Она́ ме́неджер.",
+   "en": "Is Olga a secretary? — No, she is not. — And what is she? — She is a manager.",
+   "page": 34
+  },
+  {
+   "ru": "Андре́й, Вы шофёр? — Нет, я не шофёр. — А кто Вы? — Я охра́нник.",
+   "en": "Andrey, are you a driver? — No, I am not a driver. — And what are you? — I am a security guard.",
+   "page": 34
+  },
+  {
+   "ru": "Татья́на, кто ты? — Я диза́йнер. А ты, Бори́с? — Я инжене́р.",
+   "en": "Tatyana, who are you? — I am a designer. And you, Boris? — I am an engineer.",
+   "page": 34
+  },
+  {
+   "ru": "Све́та, И́горь! Вы где? — Мы здесь.",
+   "en": "Sveta, Igor! Where are you? — We are here.",
+   "page": 34
+  },
+  {
+   "ru": "Кто здесь? — Здесь я.",
+   "en": "Who is here? — It's me.",
+   "page": 34
+  },
+  {
+   "ru": "А Вы кто? — Я охра́нник.",
+   "en": "And who are you? — I am a security guard.",
+   "page": 34
+  },
+  {
+   "ru": "Сейча́с уро́к? — Нет, сейча́с переры́в.",
+   "en": "Are we having a lesson now? — No, it's a break.",
+   "page": 34
+  },
+  {
+   "ru": "Это сок? — Да. — А э́то что? — Это чай.",
+   "en": "Is this juice? — Yes. — And what is this? — This is tea.",
+   "page": 34
+  },
+  {
+   "ru": "Ви́ктор, Вы кто? — Я программи́ст. А Вы, Пётр? — Я музыка́нт.",
+   "en": "Viktor, who are you? — I am a programmer. And you, Pyotr? — I am a musician.",
+   "page": 35
+  },
+  {
+   "ru": "Это Мари́на и Никола́й. Они́ муж и жена́. Никола́й бизнесме́н. — А Мари́на кто? — Мари́на преподава́тель.",
+   "en": "This is Marina and Nikolai. They are husband and wife. Nikolai is a businessman. — And what is Marina? — Marina is a teacher.",
+   "page": 35
+  },
+  {
+   "ru": "Что здесь? — Здесь метро́.",
+   "en": "What is here? — Here is a metro.",
+   "page": 35
+  },
+  {
+   "ru": "А там что? — Там музе́й.",
+   "en": "And what is there? — There is a museum.",
+   "page": 35
+  },
+  {
+   "ru": "Что здесь? — Здесь кафе́.",
+   "en": "What is here? — Here is a cafe.",
+   "page": 35
+  },
+  {
+   "ru": "А клуб где? — Клуб там.",
+   "en": "Where is the club? — The club is there!",
+   "page": 35
+  },
+  {
+   "ru": "Де́ти, вы где? — Мы здесь!",
+   "en": "Children, where are you? — We are here.",
+   "page": 35
+  },
+  {
+   "ru": "Ната́ша, ты где? — Я здесь!",
+   "en": "Natalie, where are you? — I am here.",
+   "page": 35
+  },
+  {
+   "ru": "А где Анто́н? — Он там.",
+   "en": "And where is Anton? — He is there.",
+   "page": 35
+  },
+  {
+   "ru": "Кто э́то? — Это Ли́за.",
+   "en": "Who is this? — This is Liza.",
+   "page": 35
+  },
+  {
+   "ru": "Кто она́? — Она́ ме́неджер.",
+   "en": "Who is she? — She is a manager.",
+   "page": 35
+  },
+  {
+   "ru": "Что э́то? — Это молоко́.",
+   "en": "What is this? — This is milk.",
+   "page": 35
+  },
+  {
+   "ru": "Это компью́тер.",
+   "en": "This is a computer.",
+   "page": 36
+  },
+  {
+   "ru": "Кто э́то? — Это Окса́на.",
+   "en": "Who is this? — This is Oksana.",
+   "page": 36
+  },
+  {
+   "ru": "Она́ студе́нтка.",
+   "en": "She is a student.",
+   "page": 36
+  },
+  {
+   "ru": "Кто э́то? — Это Ива́н и Анто́н.",
+   "en": "Who is this? — This is Ivan and Anton.",
+   "page": 36
+  },
+  {
+   "ru": "Я архите́ктор.",
+   "en": "I am an architect.",
+   "page": 37
+  },
+  {
+   "ru": "Там теа́тр.",
+   "en": "There is a theater there.",
+   "page": 37
+  },
+  {
+   "ru": "Он шофёр? — Да, он шофёр.",
+   "en": "Is he a driver? — Yes, he is a driver.",
+   "page": 37
+  },
+  {
+   "ru": "Здесь кафе́.",
+   "en": "Here is a cafe.",
+   "page": 37
+  }
+ ],
+ "topics": [
+  {
+   "code": "1.1",
+   "summary": [
+    "Кто? (Who?) is used for humans and animals.",
+    "Что? (What?) is used for inanimate nouns (things).",
+    "There are no articles in Russian, and the verb «to be» is not used in the present tense.",
+    "A general (yes/no) question keeps the same word order as the statement; you only raise your voice at the end.",
+    "Short answers are normal: just Да or Нет.",
+    "Professions go with КТО in Russian: Кто он? — Он директор. (English says «What is he?»)"
+   ],
+   "table": {
+    "headers": [
+     "Кто? (Who?)",
+     "Что? (What?)"
+    ],
+    "rows": [
+     [
+      "for humans and animals",
+      "for inanimate nouns"
+     ],
+     [
+      "Кто э́то? — Это Ива́н.",
+      "Что э́то? — Это часы́."
+     ],
+     [
+      "Кто э́то? — Это попуга́й.",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Кто э́то? — Это Ива́н.",
+     "en": "Who is this? — This is Ivan."
+    },
+    {
+     "ru": "Что э́то? — Это часы́.",
+     "en": "What is this? — This is a watch."
+    },
+    {
+     "ru": "Кто э́то? — Это попуга́й.",
+     "en": "Who is this? — This is a parrot."
+    },
+    {
+     "ru": "Это молоко́? — Да, это молоко́.",
+     "en": "Is this milk? — Yes, it is."
+    },
+    {
+     "ru": "Это чай? — Нет, это не чай.",
+     "en": "Is this tea? — No, it isn't."
+    }
+   ]
+  },
+  {
+   "code": "1.2",
+   "summary": [
+    "All Russian nouns in the singular have a gender: masculine, feminine or neuter.",
+    "Nouns ending in a consonant (or -й) are masculine: стол, чай, трамвай.",
+    "Nouns ending in -а or -я are feminine: книга, неделя.",
+    "Nouns ending in -о or -е are neuter: озеро, море.",
+    "Nouns in -ь: -тель and -арь are masculine (писатель, словарь); -ость, -овь and -жь/-шь/-чь/-щь are feminine (новость, церковь, ночь, вещь). Most others must be memorised (день and дождь m.; площадь and обувь f.).",
+    "Exceptions: мужчина, папа, дядя, дедушка and кофе are masculine; время and имя are neuter; кафе is neuter; коллега can be m. or f."
+   ],
+   "table": {
+    "headers": [
+     "masculine (он)",
+     "feminine (она)",
+     "neuter (оно)"
+    ],
+    "rows": [
+     [
+      "consonant: журна́л",
+      "-а: шко́ла",
+      "-о: окно́"
+     ],
+     [
+      "-й: музе́й",
+      "-я: неде́ля",
+      "-е: мо́ре"
+     ],
+     [
+      "-ь (-тель, -арь): писа́тель, календа́рь, день",
+      "-ь (-ость, -овь, -жь/-шь/-чь/-щь): пло́щадь, но́вость, любо́вь, ночь, вещь",
+      ""
+     ],
+     [
+      "Exceptions: мужчи́на, па́па, дя́дя, де́душка, ко́фе",
+      "—",
+      "Exceptions: вре́мя, и́мя"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "стол, чай, трамва́й",
+     "en": "table, tea, tram (masculine, consonant endings)"
+    },
+    {
+     "ru": "кни́га, неде́ля, соба́ка",
+     "en": "book, week, dog (feminine)"
+    },
+    {
+     "ru": "о́зеро, мо́ре, ме́сто",
+     "en": "lake, sea, place (neuter)"
+    },
+    {
+     "ru": "писа́тель, слова́рь",
+     "en": "writer, dictionary (masculine in -ь)"
+    },
+    {
+     "ru": "но́вость, це́рковь, ночь, вещь",
+     "en": "news, church, night, thing (feminine in -ь)"
+    }
+   ]
+  },
+  {
+   "code": "1.3",
+   "summary": [
+    "Singular: я (I), ты (you), он (he), она (she), оно (it).",
+    "Plural: мы (we), вы (you), они (they).",
+    "English «you» has one form; Russian has ты (singular) and вы (plural).",
+    "вы is also the polite form; then it is written with a capital letter: Вы.",
+    "Professions are asked with КТО: Кто он? — Он директор.",
+    "Russian А can mean «and» or «but» and is used to compare: Он менеджер, а она секретарь.",
+    "Word order is not fixed; the most important information usually comes at the end of the sentence."
+   ],
+   "table": {
+    "headers": [
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "я — I",
+      "мы — we"
+     ],
+     [
+      "ты — you",
+      "вы — you"
+     ],
+     [
+      "он — he",
+      "они́ — they"
+     ],
+     [
+      "она́ — she",
+      ""
+     ],
+     [
+      "оно́ — it",
+      ""
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Кто он? — Он дире́ктор.",
+     "en": "What is he? — He is the director."
+    },
+    {
+     "ru": "Кто они́? — Они́ муж и жена́.",
+     "en": "What are they? — They are husband and wife."
+    },
+    {
+     "ru": "Кто ты? — Я врач.",
+     "en": "What is your profession? — I am a doctor."
+    },
+    {
+     "ru": "Кто вы? — Мы студе́нты.",
+     "en": "What are you? — We are students."
+    },
+    {
+     "ru": "Он ме́неджер, а она́ секрета́рь.",
+     "en": "He is a manager and she is a secretary."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1015 @@
+{
+ "id": "tolstoy-4",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 143,
+ "titleRu": "Подки́дыш",
+ "titleEn": "The Foundling",
+ "level": 2,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "verbs of motion (past)",
+  "у + genitive for 'have'"
+ ],
+ "summaryEn": "A poor girl, Masha, finds a crying baby wrapped in rags by her door and brings it home. Her mother first wants to hand the baby over to the authorities, but Masha pleads for it and the mother gives in.",
+ "moral": "Compassion matters more than poverty. Even people who have very little can find room to care for someone who has nothing.",
+ "culture": [
+  {
+   "title": "Foundlings in old Russia",
+   "text": "In the 19th century, poor or desperate parents sometimes left a newborn on a doorstep, hoping someone would take it in. A подкидыш («one thrown under», i.e. left for others to find) could be raised by the family that found it or handed to the local authorities and foundling homes. Stories like this one reflected a real social problem that Tolstoy's child readers would have known."
+  },
+  {
+   "title": "Diminutives show tenderness",
+   "text": "Russian uses many affectionate suffixes: ребёночек, красненькие, ручки, пальчики. English usually says 'little' or 'tiny' for this, but Russians simply change the word's ending. Masha uses them to touch her mother's heart, and the mother is moved. Матушка is an old, warm word for 'mother', which Masha uses to persuade her."
+  },
+  {
+   "title": "What is a быль?",
+   "text": "Быль means 'something that really happened' (from быть, 'to be'). Tolstoy used the label for short true-to-life stories in his school primers for peasant children. The label tells the reader that the moral comes from real life, not from a fairy tale."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У бе́дной же́нщины была́ дочь Ма́ша.",
+   "en": "A poor woman had a daughter, Masha.",
+   "literal": "At poor woman was daughter Masha.",
+   "note": "Russian says 'have' with у + genitive and the verb быть. In the past tense быть agrees with the thing possessed (дочь, feminine), so it is была́.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by (used for 'have')",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "бе́дной",
+     "lemma": "бе́дный",
+     "gloss": "poor",
+     "gram": "adjective, fem., genitive sg"
+    },
+    {
+     "t": "же́нщины",
+     "lemma": "же́нщина",
+     "gloss": "woman",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "дочь",
+     "lemma": "дочь",
+     "gloss": "daughter",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha (girl's name)",
+     "gram": "name, fem., nominative"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша у́тром пошла́ за водо́й и увида́ла, что у две́ри лежи́т что́-то завёрнутое в тря́пки.",
+   "en": "One morning Masha went to fetch water and saw that something wrapped in rags was lying by the door.",
+   "literal": "Masha in-the-morning went for water and saw, that at door lies something wrapped in rags.",
+   "note": "пошла́ за водо́й means 'went to get water': за + instrumental = 'in order to fetch'. Лежи́т stays in the present tense after 'saw', as in a direct observation. Что́-то («something») is neuter, so the participle is заве́рнутое.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "у́тром",
+     "lemma": "у́тро",
+     "gloss": "in the morning",
+     "gram": "noun, neuter, instrumental sg (used as adverb)"
+    },
+    {
+     "t": "пошла́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, fem., perfective (motion)"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for (to fetch)",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "водо́й",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "увида́ла",
+     "lemma": "увида́ть",
+     "gloss": "saw, caught sight of",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "by, near",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "две́ри",
+     "lemma": "дверь",
+     "gloss": "door",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "лежи́т",
+     "lemma": "лежа́ть",
+     "gloss": "is lying",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun, neuter, nominative"
+    },
+    {
+     "t": "завёрнутое",
+     "lemma": "завёрнутый",
+     "gloss": "wrapped",
+     "gram": "participle, neuter, nominative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + accusative (here)"
+    },
+    {
+     "t": "тря́пки",
+     "lemma": "тря́пка",
+     "gloss": "rags, pieces of cloth",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша поста́вила вёдра и разверну́ла тря́пки.",
+   "en": "Masha put down the buckets and unwrapped the rags.",
+   "literal": "Masha put buckets and unwrapped rags.",
+   "note": "Both verbs are perfective past tense: two completed actions in sequence. Ведро́ (bucket) has the irregular plural ведра́.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "поста́вила",
+     "lemma": "поста́вить",
+     "gloss": "put down, set",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "вёдра",
+     "lemma": "ведро́",
+     "gloss": "buckets, pails",
+     "gram": "noun, neuter, accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "разверну́ла",
+     "lemma": "разверну́ть",
+     "gloss": "unwrapped, unfolded",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "тря́пки",
+     "lemma": "тря́пка",
+     "gloss": "rags",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ она́ тро́нула тря́пки, из них закрича́ло что́-то: уа́! уа́! уа́!",
+   "en": "When she touched the rags, something cried out from inside them: Wah! Wah! Wah!",
+   "literal": "When she touched rags, from them cried-out something: wah! wah! wah!",
+   "note": "Since что́-то is grammatically neuter, the verb takes the neuter ending: закрича́ло. Word order puts the surprise (что́-то) at the end. Уа́! is how Russian writes a baby's cry.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тро́нула",
+     "lemma": "тро́нуть",
+     "gloss": "touched",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "тря́пки",
+     "lemma": "тря́пка",
+     "gloss": "rags",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "закрича́ло",
+     "lemma": "закрича́ть",
+     "gloss": "cried out",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun, neuter, nominative"
+    },
+    {
+     "t": "уа́",
+     "lemma": "уа́",
+     "gloss": "wah (baby's cry)",
+     "gram": "interjection"
+    },
+    {
+     "t": "уа́",
+     "lemma": "уа́",
+     "gloss": "wah",
+     "gram": "interjection"
+    },
+    {
+     "t": "уа́",
+     "lemma": "уа́",
+     "gloss": "wah",
+     "gram": "interjection"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша нагну́лась и увида́ла, что э́то был ма́ленький кра́сный ребёночек.",
+   "en": "Masha bent down and saw that it was a little red baby.",
+   "literal": "Masha bent-down and saw, that this was little red baby.",
+   "note": "In the past tense Russian does use 'to be' (был), unlike the present. Кра́сный is 'red' because newborns look red-faced.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "нагну́лась",
+     "lemma": "нагну́ться",
+     "gloss": "bent down",
+     "gram": "verb, past, fem., reflexive, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "увида́ла",
+     "lemma": "увида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́то",
+     "gloss": "this, it",
+     "gram": "demonstrative pronoun"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "ма́ленький",
+     "lemma": "ма́ленький",
+     "gloss": "little, small",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "кра́сный",
+     "lemma": "кра́сный",
+     "gloss": "red",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "ребёночек",
+     "lemma": "ребёночек",
+     "gloss": "baby, little child (affectionate)",
+     "gram": "noun, masc., nominative sg, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "Он гро́мко крича́л: уа́! уа́!",
+   "en": "He cried loudly: Wah! Wah!",
+   "literal": "He loudly cried: wah! wah!",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "гро́мко",
+     "lemma": "гро́мко",
+     "gloss": "loudly",
+     "gram": "adverb"
+    },
+    {
+     "t": "крича́л",
+     "lemma": "крича́ть",
+     "gloss": "was crying, shouting",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "уа́",
+     "lemma": "уа́",
+     "gloss": "wah",
+     "gram": "interjection"
+    },
+    {
+     "t": "уа́",
+     "lemma": "уа́",
+     "gloss": "wah",
+     "gram": "interjection"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша взяла́ его́ в ру́ки и понесла́ в дом, и ста́ла с ло́жки пои́ть молоко́м.",
+   "en": "Masha took him in her arms, carried him into the house, and began to feed him milk from a spoon.",
+   "literal": "Masha took him into hands and carried into house, and began from spoon to-give-to-drink with-milk.",
+   "note": "Пои́ть means 'to give a drink to someone', not 'to drink'. С ло́жки (с + genitive) means 'from a spoon'. Молоко́м is instrumental: the thing used. Ста́ла + infinitive = 'began to'.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "взяла́",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ру́ки",
+     "lemma": "рука́",
+     "gloss": "hands, arms",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "понесла́",
+     "lemma": "понести́",
+     "gloss": "carried (off), set off carrying",
+     "gram": "verb, past, fem., perfective (motion)"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ло́жки",
+     "lemma": "ло́жка",
+     "gloss": "spoon",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "пои́ть",
+     "lemma": "пои́ть",
+     "gloss": "to give (someone) a drink",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "молоко́м",
+     "lemma": "молоко́",
+     "gloss": "milk",
+     "gram": "noun, neuter, instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мать сказа́ла: «Что ты принесла́?»",
+   "en": "Her mother said: «What have you brought?»",
+   "literal": "Mother said: «What you brought?»",
+   "note": "Russian past tense covers both 'brought' and 'have brought'. Принесла́ is perfective: she carried it here and it is now here.",
+   "tokens": [
+    {
+     "t": "Мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "question word, accusative (object)"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you (informal)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "принесла́",
+     "lemma": "принести́",
+     "gloss": "brought",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша сказа́ла: «Ребёночка; я нашла́ у ва́шей две́ри».",
+   "en": "Masha said: «A baby. I found it by your door.»",
+   "literal": "Masha said: «Baby; I found at your door.»",
+   "note": "Ребёночка is accusative; for animate masculine nouns it looks like the genitive. Masha says ва́шей («your», formal plural) to her mother, which was a respectful way for a child to address a parent.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Ребёночка",
+     "lemma": "ребёночек",
+     "gloss": "a baby",
+     "gram": "noun, masc., animate accusative sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "нашла́",
+     "lemma": "найти́",
+     "gloss": "found",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "by, at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ва́шей",
+     "lemma": "ваш",
+     "gloss": "your",
+     "gram": "possessive, fem., genitive sg"
+    },
+    {
+     "t": "две́ри",
+     "lemma": "дверь",
+     "gloss": "door",
+     "gram": "noun, fem., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мать сказа́ла: «Мы и так бедны́, где нам корми́ть ещё ребёнка; я пойду́ к нача́льнику и скажу́, чтоб его́ взя́ли».",
+   "en": "Her mother said: «We are poor enough as it is. How can we feed another child? I will go to the official and tell him to take it.»",
+   "literal": "Mother said: «We even so poor, where to-us to-feed more child; I will-go to chief and will-say, so-that him would-take.»",
+   "note": "Где нам корми́ть… is an idiom meaning 'how could we possibly feed…?' (dative + infinitive). Чтоб его́ взя́ли is a short form of чтобы: 'so that they take him', and the plural verb взя́ли means 'someone', unspecified. Бедны́ is the short adjective form: 'are poor'.",
+   "tokens": [
+    {
+     "t": "Мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even, already",
+     "gram": "particle"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "as it is, without that",
+     "gram": "adverb"
+    },
+    {
+     "t": "бедны́",
+     "lemma": "бе́дный",
+     "gloss": "poor",
+     "gram": "adjective, short form, plural"
+    },
+    {
+     "t": "где",
+     "lemma": "где",
+     "gloss": "where (here: how can)",
+     "gram": "question word"
+    },
+    {
+     "t": "нам",
+     "lemma": "мы",
+     "gloss": "to us, for us",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "корми́ть",
+     "lemma": "корми́ть",
+     "gloss": "to feed",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "another, more",
+     "gram": "adverb"
+    },
+    {
+     "t": "ребёнка",
+     "lemma": "ребёнок",
+     "gloss": "child",
+     "gram": "noun, masc., animate accusative sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пойду́",
+     "lemma": "пойти́",
+     "gloss": "will go",
+     "gram": "verb, future, 1st sg, perfective (motion)"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to (a person)",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "нача́льнику",
+     "lemma": "нача́льник",
+     "gloss": "the chief, the official in charge",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "скажу́",
+     "lemma": "сказа́ть",
+     "gloss": "will say, will tell",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "чтоб",
+     "lemma": "что́бы",
+     "gloss": "so that",
+     "gram": "conjunction (short, colloquial form)"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "взя́ли",
+     "lemma": "взять",
+     "gloss": "would take",
+     "gram": "verb, past plural (after чтобы), perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша запла́кала и сказа́ла: «Ма́тушка, он не мно́го бу́дет есть, оста́вь его́.",
+   "en": "Masha began to cry and said: «Mother dear, he won't eat much, keep him.",
+   "literal": "Masha began-to-cry and said: «Mother-dear, he not much will eat, leave him.",
+   "note": "Запла́кала uses the prefix за- to mean 'burst into tears'. Бу́дет есть is the imperfective future (will + infinitive). Оста́вь is the imperative of оста́вить, here 'let him stay'.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "запла́кала",
+     "lemma": "запла́кать",
+     "gloss": "started crying",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "dear mother, mummy",
+     "gram": "noun, fem., vocative use (nominative form)",
+     "old": true
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "мно́го",
+     "lemma": "мно́го",
+     "gloss": "much, a lot",
+     "gram": "adverb"
+    },
+    {
+     "t": "бу́дет",
+     "lemma": "быть",
+     "gloss": "will (be)",
+     "gram": "verb, future, 3rd sg"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "to eat",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "оста́вь",
+     "lemma": "оста́вить",
+     "gloss": "leave, keep",
+     "gram": "verb, imperative, ты, perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Посмотри́, каки́е у него́ кра́сненькие смо́рщенные ру́чки и па́льчики».",
+   "en": "Look what red, wrinkled little hands and little fingers he has.»",
+   "literal": "Look, what at him reddish wrinkled little-hands and little-fingers.»",
+   "note": "У него́ + plural nouns again means 'he has'. Каки́е here is an exclamation: 'what (lovely) …!'. The diminutives ру́чки and па́льчики (from рука́ and па́лец) sound tender.",
+   "tokens": [
+    {
+     "t": "Посмотри́",
+     "lemma": "посмотре́ть",
+     "gloss": "look",
+     "gram": "verb, imperative, ты, perfective"
+    },
+    {
+     "t": "каки́е",
+     "lemma": "како́й",
+     "gloss": "what (kind of)",
+     "gram": "pronoun, nominative pl, exclamatory"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at (he has)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "кра́сненькие",
+     "lemma": "кра́сненький",
+     "gloss": "nice and red, reddish",
+     "gram": "adjective, nominative pl, diminutive"
+    },
+    {
+     "t": "смо́рщенные",
+     "lemma": "смо́рщенный",
+     "gloss": "wrinkled",
+     "gram": "participle/adjective, nominative pl"
+    },
+    {
+     "t": "ру́чки",
+     "lemma": "ру́чка",
+     "gloss": "little hands",
+     "gram": "noun, fem., nominative pl, diminutive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "па́льчики",
+     "lemma": "па́льчик",
+     "gloss": "little fingers",
+     "gram": "noun, masc., nominative pl, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "Мать посмотре́ла, ей ста́ло жа́лко.",
+   "en": "Her mother looked, and she felt sorry for the baby.",
+   "literal": "Mother looked, to-her became pitiful.",
+   "note": "Ей ста́ло жа́лко is an impersonal construction: the person who feels is in the dative, and the verb is neuter. Literally it is 'it became pitiful to her'. The English 'she felt pity' puts her as subject.",
+   "tokens": [
+    {
+     "t": "Мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "посмотре́ла",
+     "lemma": "посмотре́ть",
+     "gloss": "looked",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "to her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ста́ло",
+     "lemma": "стать",
+     "gloss": "became",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "жа́лко",
+     "lemma": "жа́лко",
+     "gloss": "sorry, pitiful",
+     "gram": "predicate adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ оста́вила ребёночка.",
+   "en": "She kept the baby.",
+   "literal": "She left baby.",
+   "note": "Оста́вить here means 'to let (him) stay', not 'to abandon'.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "оста́вила",
+     "lemma": "оста́вить",
+     "gloss": "left, kept",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ребёночка",
+     "lemma": "ребёночек",
+     "gloss": "the baby",
+     "gram": "noun, masc., animate accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша корми́ла и пелена́ла ребёночка, и пе́ла ему́ пе́сни, когда́ он ложи́лся спать.",
+   "en": "Masha fed the baby and swaddled him, and sang him songs when he went to sleep.",
+   "literal": "Masha fed and swaddled baby, and sang to-him songs, when he lay-down to-sleep.",
+   "note": "All the verbs are imperfective: they describe repeated, habitual care over time, not a single event. Ложи́лся спать means 'was going to bed' (the reflexive ложи́ться = 'lie down'). Ему́ is dative: 'sang (to) him'.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "корми́ла",
+     "lemma": "корми́ть",
+     "gloss": "fed",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пелена́ла",
+     "lemma": "пелена́ть",
+     "gloss": "swaddled",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "ребёночка",
+     "lemma": "ребёночек",
+     "gloss": "the baby",
+     "gram": "noun, masc., animate accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пе́ла",
+     "lemma": "петь",
+     "gloss": "sang",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "пе́сни",
+     "lemma": "пе́сня",
+     "gloss": "songs",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ложи́лся",
+     "lemma": "ложи́ться",
+     "gloss": "was lying down, went (to bed)",
+     "gram": "verb, past, masc., reflexive, imperfective"
+    },
+    {
+     "t": "спать",
+     "lemma": "спать",
+     "gloss": "to sleep",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "id": "tolstoy-20",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 53,
+ "titleRu": "Га́лка и го́луби",
+ "titleEn": "The Jackdaw and the Pigeons",
+ "level": 3,
+ "summaryEn": "A jackdaw sees that pigeons are fed well, so she whitens herself and slips into their dovecote. When she forgets herself and caws, the pigeons drive her out, and her own kind reject her too because she is white.",
+ "moral": "Do not pretend to be something you are not. If you try to be one of someone else's group, you may end up belonging nowhere.",
+ "culture": [
+  {
+   "title": "Fables and Tolstoy's primer",
+   "text": "Tolstoy wrote short fables like this one for his «Азбука» (ABC Book) and «Русские книги для чтения» in the 1870s, for village children at his school at Yasnaya Polyana. Animals stand for human types, and the story ends without a spelled-out moral, so the reader works it out. Many Russians still know these little texts from childhood."
+  },
+  {
+   "title": "Свои and чужие: 'our own' and 'strangers'",
+   "text": "The phrase «к своим» means 'to her own people'. Russian divides the world into «свои» (our people, insiders) and «чужие» (strangers, outsiders), and this contrast is very strong in everyday life. Being rejected by both groups is a particularly painful fate in the story."
+  },
+  {
+   "title": "The dovecote",
+   "text": "Keeping pigeons in a «голубятня» was a popular hobby, especially for boys and men in Russian towns and villages, and the hobby remained widespread into the 20th century. A related Russian idiom is «воро́на в павли́ньих перья́х» ('a crow in peacock feathers'), which describes someone who pretends to be better or grander than they are."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Га́лка увида́ла, что голубе́й хорошо́ ко́рмят, — вы́белилась и влете́ла в голуби́тню.",
+   "en": "The jackdaw saw that the pigeons were being fed well, so she whitened herself and flew into the dovecote.",
+   "literal": "Jackdaw saw that pigeons well [they] feed — whitened-herself and flew-in into dovecote.",
+   "note": "«Кормят» (literally 'they feed') is an impersonal 'they': the pigeons 'are fed', and nobody in particular is named. The dash replaces 'so'. «Увидала» is a colloquial variant of «увидела». The past tense is formed with -л- and agrees in gender: here feminine, -ла.",
+   "tokens": [
+    {
+     "t": "Га́лка",
+     "lemma": "га́лка",
+     "gloss": "jackdaw",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "увида́ла",
+     "lemma": "увида́ть",
+     "gloss": "saw, caught sight of",
+     "gram": "verb, past, fem. (colloquial form of уви́деть)",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "голубе́й",
+     "lemma": "го́лубь",
+     "gloss": "pigeons",
+     "gram": "noun, masc., accusative pl (animate)"
+    },
+    {
+     "t": "хорошо́",
+     "lemma": "хорошо́",
+     "gloss": "well",
+     "gram": "adverb"
+    },
+    {
+     "t": "ко́рмят",
+     "lemma": "корми́ть",
+     "gloss": "(they) feed",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "вы́белилась",
+     "lemma": "выбели́ться",
+     "gloss": "whitened herself",
+     "gram": "verb, past, fem., reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "влете́ла",
+     "lemma": "влете́ть",
+     "gloss": "flew in",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "голуби́тню",
+     "lemma": "голуби́тня",
+     "gloss": "dovecote, pigeon house",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Го́луби поду́мали сперва́, что она́ тако́й же го́лубь, и пусти́ли её.",
+   "en": "At first the pigeons thought that she was a pigeon just like them, and they let her in.",
+   "literal": "Pigeons thought at-first that she such same pigeon, and let her.",
+   "note": "There is no 'was' in the present-tense clause «она такой же голубь» (she [is] such-a-same pigeon). «Такой же» means 'the same kind of'. «Её» here is accusative: 'her'.",
+   "tokens": [
+    {
+     "t": "Го́луби",
+     "lemma": "го́лубь",
+     "gloss": "pigeons",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "поду́мали",
+     "lemma": "поду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, pl"
+    },
+    {
+     "t": "сперва́",
+     "lemma": "спе́рва",
+     "gloss": "at first",
+     "gram": "adverb (= снача́ла)"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тако́й",
+     "lemma": "тако́й",
+     "gloss": "such, of that kind",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "same, just",
+     "gram": "particle (emphasis)"
+    },
+    {
+     "t": "го́лубь",
+     "lemma": "го́лубь",
+     "gloss": "pigeon",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пусти́ли",
+     "lemma": "пусти́ть",
+     "gloss": "let in",
+     "gram": "verb, past, pl"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Но га́лка забы́лась и закрича́ла по-га́лчьи.",
+   "en": "But the jackdaw forgot herself and cried out like a jackdaw.",
+   "literal": "But jackdaw forgot-herself and cried in-jackdaw-way.",
+   "note": "«Забыться» (literally 'to forget oneself') means to lose self-control or forget what one is doing. «По-галчьи» is an adverb meaning 'in a jackdaw's way'. The prefix по- plus an adjective-like ending is a common way to say 'in the manner of'.",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "га́лка",
+     "lemma": "га́лка",
+     "gloss": "jackdaw",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "забы́лась",
+     "lemma": "забы́ться",
+     "gloss": "forgot herself",
+     "gram": "verb, past, fem., reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "закрича́ла",
+     "lemma": "закрича́ть",
+     "gloss": "cried out, started to shout",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "по-га́лчьи",
+     "lemma": "по-га́лчьи",
+     "gloss": "like a jackdaw, in jackdaw fashion",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ её го́луби ста́ли клева́ть и прогна́ли.",
+   "en": "Then the pigeons began to peck her and drove her away.",
+   "literal": "Then her pigeons began to-peck and drove-away.",
+   "note": "Careful: «её» is 'her' as the object (accusative), not 'her pigeons'. It is placed before the subject for emphasis. «Прогнали» has no object repeated: 'drove [her] away'. «Стали + infinitive» means 'began to'.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "го́луби",
+     "lemma": "го́лубь",
+     "gloss": "pigeons",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, pl"
+    },
+    {
+     "t": "клева́ть",
+     "lemma": "клева́ть",
+     "gloss": "to peck",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "прогна́ли",
+     "lemma": "прогна́ть",
+     "gloss": "drove away",
+     "gram": "verb, past, pl"
+    }
+   ]
+  },
+  {
+   "ru": "Га́лка полете́ла наза́д к свои́м, но га́лки испуга́лись её оттого́, что она́ была́ бе́лая, и то́же прогна́ли.",
+   "en": "The jackdaw flew back to her own kind, but the jackdaws were frightened of her because she was white, and they drove her away too.",
+   "literal": "Jackdaw flew back to own, but jackdaws got-frightened her because that she was white, and also drove-away.",
+   "note": "«К своим» is dative plural of «свой» used as a noun: 'to her own (people)'. «Испугались её» takes the genitive of «она»: «её» is 'of her' here, because «бояться/испугаться» takes the genitive. «Оттого, что» means 'because'. «Была белая» uses the past of 'to be': 'she was white'.",
+   "tokens": [
+    {
+     "t": "Га́лка",
+     "lemma": "га́лка",
+     "gloss": "jackdaw",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "полете́ла",
+     "lemma": "полете́ть",
+     "gloss": "flew (off)",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "свои́м",
+     "lemma": "свой",
+     "gloss": "her own (kind)",
+     "gram": "possessive, used as noun, dative pl"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "га́лки",
+     "lemma": "га́лка",
+     "gloss": "jackdaws",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "испуга́лись",
+     "lemma": "испуга́ться",
+     "gloss": "were frightened of",
+     "gram": "verb, past, pl, reflexive"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "of her",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "оттого́",
+     "lemma": "оттого́",
+     "gloss": "because of that",
+     "gram": "adverb; «оттого́, что» = because"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "бе́лая",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "то́же",
+     "lemma": "то́же",
+     "gloss": "also, too",
+     "gram": "adverb"
+    },
+    {
+     "t": "прогна́ли",
+     "lemma": "прогна́ть",
+     "gloss": "drove away",
+     "gram": "verb, past, pl"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "past tense (masculine, feminine, plural)",
+  "reflexive verbs in the past (выбелилась, забылась)",
+  "object pronoun её",
+  "direction with в + accusative (в голубятню)"
+ ]
+}

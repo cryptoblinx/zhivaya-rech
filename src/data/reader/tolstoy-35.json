@@ -1,0 +1,861 @@
+{
+ "id": "tolstoy-35",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Рассказ",
+ "words": 124,
+ "titleRu": "Как ма́льчик расска́зывал о том, как он переста́л боя́ться слепы́х ни́щих",
+ "titleEn": "How a Boy Told of How He Stopped Being Afraid of Blind Beggars",
+ "level": 3,
+ "unit": 8,
+ "grammar": [
+  "past tense (perfective and imperfective)",
+  "verbs of motion with prefixes",
+  "genitive after боя́ться and из/от",
+  "instrumental plural"
+ ],
+ "summaryEn": "A boy is frightened of blind beggars until two of them sit on his porch. When one takes his hand and he sees them receive bread gratefully, he feels sorry for them and loses his fear.",
+ "moral": "Fear often comes from not knowing people. When we meet someone face to face and see their humanity, pity and understanding replace fear.",
+ "culture": [
+  {
+   "title": "Beggars and alms in old Russia",
+   "text": "In 19th-century Russia, blind and crippled beggars wandered from village to village and sat by churches and gates. Giving alms (ми́лостыня) was a Christian duty, and people gave bread or small coins. The beggars often asked in the name of Christ, and parents sometimes used them to scare children, as the narrator's family did."
+  },
+  {
+   "title": "Спаси́ бог and спаси́бо",
+   "text": "The beggar's «спаси бог» is the old form of thanks, literally «God save (you)». The modern word спаси́бо comes from it. In Tolstoy's time it still sounded like a real blessing, not just everyday politeness."
+  },
+  {
+   "title": "Peasant homes and the porch",
+   "text": "The кры́льцо is the raised porch at the entrance of a village house. It was a natural place for visitors, travelers and beggars to wait. Making the sign of the cross (кре́ститься) before eating or after receiving a gift was an everyday habit for Orthodox believers."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Когда́ я был ма́ленький, меня́ пуга́ли слепы́ми ни́щими, и я боя́лся их.",
+   "en": "When I was little, they frightened me with blind beggars, and I was afraid of them.",
+   "literal": "When I was little, me frightened blind-ones beggars, and I feared them.",
+   "note": "Пуга́ли has no subject: the plural verb means «they / people». The instrumental (слепы́ми ни́щими) means «with» as a threat. Боя́ться takes the genitive, so их.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "ма́ленький",
+     "lemma": "ма́ленький",
+     "gloss": "little, small",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "пуга́ли",
+     "lemma": "пуга́ть",
+     "gloss": "frightened, scared",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "слепы́ми",
+     "lemma": "слепо́й",
+     "gloss": "blind",
+     "gram": "adjective, instrumental pl"
+    },
+    {
+     "t": "ни́щими",
+     "lemma": "ни́щий",
+     "gloss": "beggars",
+     "gram": "noun, masc., instrumental pl",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "боя́лся",
+     "lemma": "боя́ться",
+     "gloss": "was afraid of",
+     "gram": "verb, past, masc., takes genitive"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н раз я пришёл домо́й, а на крыльце́ сиде́ло дво́е слепы́х ни́щих.",
+   "en": "Once I came home, and on the porch sat two blind beggars.",
+   "literal": "One time I came home, and on porch sat two-of blind beggars.",
+   "note": "Дво́е is a collective numeral used with people. It takes a genitive plural noun, and the verb is neuter singular (сиде́ло). The word order puts the new information, the beggars, at the end.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc."
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc., accusative"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came, arrived (on foot)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition"
+    },
+    {
+     "t": "крыльце́",
+     "lemma": "крыльцо́",
+     "gloss": "porch, front steps",
+     "gram": "noun, neut., prepositional sg"
+    },
+    {
+     "t": "сиде́ло",
+     "lemma": "сиде́ть",
+     "gloss": "sat, were sitting",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "дво́е",
+     "lemma": "дво́е",
+     "gloss": "two (people)",
+     "gram": "collective numeral"
+    },
+    {
+     "t": "слепы́х",
+     "lemma": "слепо́й",
+     "gloss": "blind",
+     "gram": "adjective, genitive pl"
+    },
+    {
+     "t": "ни́щих",
+     "lemma": "ни́щий",
+     "gloss": "beggars",
+     "gram": "noun, genitive pl",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я не знал, что мне де́лать; я боя́лся бежа́ть наза́д и боя́лся пройти́ ми́мо них: я ду́мал, что они́ схва́тят меня́.",
+   "en": "I did not know what to do; I was afraid to run back and afraid to walk past them: I thought they would grab me.",
+   "literal": "I not knew what to-me to do; I feared to-run back and feared to-pass by them: I thought that they will-grab me.",
+   "note": "«Что мне де́лать» is literally «what to-me to do», a dative construction meaning «what should I do». Схва́тят is perfective, so it is a future form (they will grab). English puts it in the past: «would grab».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "знал",
+     "lemma": "знать",
+     "gloss": "knew",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "(for) me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "де́лать",
+     "lemma": "де́лать",
+     "gloss": "to do",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "боя́лся",
+     "lemma": "боя́ться",
+     "gloss": "was afraid",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "бежа́ть",
+     "lemma": "бежа́ть",
+     "gloss": "to run",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back, backwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "боя́лся",
+     "lemma": "боя́ться",
+     "gloss": "was afraid",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "пройти́",
+     "lemma": "пройти́",
+     "gloss": "to walk past, to pass",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "ми́мо",
+     "lemma": "ми́мо",
+     "gloss": "past, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ду́мал",
+     "lemma": "ду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "схва́тят",
+     "lemma": "схвати́ть",
+     "gloss": "will grab",
+     "gram": "verb, future, 3rd pl., perfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Вдруг оди́н из них (у него́ бы́ли бе́лые, как молоко́, глаза́) поднялся́, взял меня́ за ру́ку и сказа́л: «Паренёк! что же ми́лостыньку?»",
+   "en": "Suddenly one of them (he had eyes white as milk) got up, took me by the hand and said: «Lad! How about some alms?»",
+   "literal": "Suddenly one of them (at him were white, like milk, eyes) rose, took me by hand and said: «Lad! what then alms?»",
+   "note": "«У него́ бы́ли …» is the Russian way to say «he had»: literally «at him were». The beggar's question has no verb, which is colloquial: it means «what about giving me some alms?». Ми́лостыньку is the accusative of a diminutive form, which sounds pleading.",
+   "tokens": [
+    {
+     "t": "Вдруг",
+     "lemma": "вдруг",
+     "gloss": "suddenly",
+     "gram": "adverb"
+    },
+    {
+     "t": "оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "бы́ли",
+     "lemma": "быть",
+     "gloss": "were",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "бе́лые",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, nominative pl"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "like, as",
+     "gram": "conjunction"
+    },
+    {
+     "t": "молоко́",
+     "lemma": "молоко́",
+     "gloss": "milk",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "глаза́",
+     "lemma": "глаз",
+     "gloss": "eyes",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "поднялся́",
+     "lemma": "подня́ться",
+     "gloss": "got up, rose",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by (the part held)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ру́ку",
+     "lemma": "рука́",
+     "gloss": "hand, arm",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Паренёк",
+     "lemma": "паренёк",
+     "gloss": "lad, young fellow",
+     "gram": "noun, masc., nominative (used as address); colloquial"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "then, so (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "ми́лостыньку",
+     "lemma": "ми́лостынька",
+     "gloss": "a bit of alms, a little charity",
+     "gram": "noun, fem., accusative sg, diminutive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я вы́рвался от него́ и прибежа́л к ма́тери.",
+   "en": "I tore myself away from him and ran to my mother.",
+   "literal": "I tore-myself-away from him and ran-up to mother.",
+   "note": "К + dative shows movement toward a person, so к ма́тери means «to mother». The prefix при- in прибежа́л means arrival by running.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вы́рвался",
+     "lemma": "вы́рваться",
+     "gloss": "tore myself free, broke loose",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, away from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "прибежа́л",
+     "lemma": "прибежа́ть",
+     "gloss": "ran up, came running",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ма́тери",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ вы́слала со мно́ю де́нег и хле́ба.",
+   "en": "She sent out some money and bread with me.",
+   "literal": "She sent-out with me of-money and of-bread.",
+   "note": "Де́нег and хле́ба are in the genitive because they mean «some» (a partitive genitive). Со мно́ю is a slightly old form of со мной.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вы́слала",
+     "lemma": "вы́слать",
+     "gloss": "sent out",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "со",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "мно́ю",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, instrumental (old form of мной)",
+     "old": true
+    },
+    {
+     "t": "де́нег",
+     "lemma": "де́ньги",
+     "gloss": "money",
+     "gram": "noun, genitive pl (partitive)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хле́ба",
+     "lemma": "хлеб",
+     "gloss": "bread",
+     "gram": "noun, masc., genitive sg (partitive)"
+    }
+   ]
+  },
+  {
+   "ru": "Ни́щие обра́довались хле́бу, ста́ли крести́ться и есть.",
+   "en": "The beggars were glad of the bread; they began to cross themselves and to eat.",
+   "literal": "Beggars rejoiced bread-to, began to-cross-themselves and to-eat.",
+   "note": "Обра́доваться takes the dative: обра́доваться хле́бу means «to be glad about the bread». Ста́ть + infinitive means «to begin to».",
+   "tokens": [
+    {
+     "t": "Ни́щие",
+     "lemma": "ни́щий",
+     "gloss": "beggars",
+     "gram": "noun, nominative pl",
+     "old": true
+    },
+    {
+     "t": "обра́довались",
+     "lemma": "обра́доваться",
+     "gloss": "became glad, were pleased",
+     "gram": "verb, past, plural, perfective, takes dative"
+    },
+    {
+     "t": "хле́бу",
+     "lemma": "хлеб",
+     "gloss": "bread",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "ста́ть",
+     "gloss": "began",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "крести́ться",
+     "lemma": "крести́ться",
+     "gloss": "to cross oneself",
+     "gram": "verb, infinitive, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "to eat",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м ни́щий с бе́лыми глаза́ми сказа́л: «Хлеб твой хоро́ший — спаси́ бог».",
+   "en": "Then the beggar with the white eyes said: «Your bread is good, God save you.»",
+   "literal": "Then beggar with white eyes said: «Bread your good — save God».",
+   "note": "There is no word for «is» in the present tense: Хлеб твой хоро́ший means «bread (is) your good». «Спаси́ бог» is an old thank-you formula, literally «God save (you)». The modern спаси́бо comes from it.",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, afterwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "ни́щий",
+     "lemma": "ни́щий",
+     "gloss": "beggar",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "бе́лыми",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, instrumental pl"
+    },
+    {
+     "t": "глаза́ми",
+     "lemma": "глаз",
+     "gloss": "eyes",
+     "gram": "noun, masc., instrumental pl"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Хлеб",
+     "lemma": "хлеб",
+     "gloss": "bread",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "твой",
+     "lemma": "твой",
+     "gloss": "your",
+     "gram": "possessive pronoun, masc."
+    },
+    {
+     "t": "хоро́ший",
+     "lemma": "хоро́ший",
+     "gloss": "good",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "спаси́",
+     "lemma": "спасти́",
+     "gloss": "save, bless",
+     "gram": "verb, imperative",
+     "old": true
+    },
+    {
+     "t": "бог",
+     "lemma": "бог",
+     "gloss": "God",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "И он опя́ть взял меня́ за ру́ку и ощу́пал её.",
+   "en": "And he took me by the hand again and felt it all over.",
+   "literal": "And he again took me by hand and felt-over it.",
+   "note": "Ощу́пать is a perfective verb meaning «to feel over, examine by touch». The blind man is getting to know the boy through touch.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by (the part held)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ру́ку",
+     "lemma": "рука́",
+     "gloss": "hand",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ощу́пал",
+     "lemma": "ощу́пать",
+     "gloss": "felt over, examined by touch",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it, her (the hand)",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Мне его́ ста́ло жа́лко, и с тех пор я переста́л боя́ться слепы́х ни́щих.",
+   "en": "I began to feel sorry for him, and from then on I stopped being afraid of blind beggars.",
+   "literal": "To-me of-him became sorry, and from those times I stopped to-fear blind-of beggars.",
+   "note": "«Мне ста́ло жа́лко его́» is an impersonal construction: literally «to me it became pity (of) him», with the person who feels it in the dative. Переста́ть + infinitive means «to stop doing». Боя́ться takes the genitive, so слепы́х ни́щих.",
+   "tokens": [
+    {
+     "t": "Мне",
+     "lemma": "я",
+     "gloss": "to me, I",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him, for him",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "ста́ло",
+     "lemma": "ста́ть",
+     "gloss": "became",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "жа́лко",
+     "lemma": "жа́лко",
+     "gloss": "sorry, pitiful",
+     "gram": "predicate adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, since",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "those",
+     "gram": "demonstrative pronoun, genitive pl"
+    },
+    {
+     "t": "пор",
+     "lemma": "пора́",
+     "gloss": "times, time",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "переста́л",
+     "lemma": "переста́ть",
+     "gloss": "stopped",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "боя́ться",
+     "lemma": "боя́ться",
+     "gloss": "to be afraid of",
+     "gram": "verb, infinitive, takes genitive"
+    },
+    {
+     "t": "слепы́х",
+     "lemma": "слепо́й",
+     "gloss": "blind",
+     "gram": "adjective, genitive pl"
+    },
+    {
+     "t": "ни́щих",
+     "lemma": "ни́щий",
+     "gloss": "beggars",
+     "gram": "noun, genitive pl",
+     "old": true
+    }
+   ]
+  }
+ ]
+}

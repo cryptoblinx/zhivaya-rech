@@ -1,0 +1,509 @@
+{
+ "id": "tolstoy-24",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 69,
+ "titleRu": "Деле́ж насле́дства",
+ "titleEn": "Dividing the Inheritance",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "past tense",
+  "accusative (всю посуду, всю скотину)",
+  "future and imperative forms",
+  "У … было (had)"
+ ],
+ "summaryEn": "A father tells his two sons to divide everything in half after he dies. The brothers quarrel and ask a neighbor to settle it. They take his advice literally and cut everything in half, so nothing is left.",
+ "moral": "Following an instruction to the letter, without sense or goodwill, can destroy what it was meant to share. Brothers who cannot agree end up with nothing.",
+ "culture": [
+  {
+   "title": "Inheritance in a peasant family",
+   "text": "In a peasant household the property was the house, tools, animals and clothes, and the sons usually divided it between them after the father died. Such divisions often caused long quarrels between brothers. Tolstoy wrote for village children, so the problem would have been familiar to them."
+  },
+  {
+   "title": "The neighbor as judge",
+   "text": "In a village, people often asked a respected neighbor or elder to settle a dispute before turning to an official court. The verb судиться, to go to be judged, can mean either. That is why the brothers go к соседу, to the neighbor, and not to a court."
+  },
+  {
+   "title": "Fable and the word пополам",
+   "text": "A басня is a short story with a moral, often with a sharp or ironic ending. The neighbor's advice is absurd on purpose: nobody can sensibly cut clothes, dishes or cattle in half. Russians use пополам in everyday speech too, as in разделить пополам, to split fifty-fifty."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У одного́ отца́ бы́ло два сы́на.",
+   "en": "A certain father had two sons.",
+   "literal": "At one father was two sons.",
+   "note": "Russian says «at the father there was/were» (У + genitive + было) for «the father had». The verb быть agrees with the thing possessed. Here it is neuter бы́ло, as is usual with a number.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by (here: has/had)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "одного́",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., genitive sg"
+    },
+    {
+     "t": "отца́",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was, there were",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "два",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral"
+    },
+    {
+     "t": "сы́на",
+     "lemma": "сын",
+     "gloss": "sons",
+     "gram": "noun, masc., genitive sg (after два)"
+    }
+   ]
+  },
+  {
+   "ru": "Он сказа́л им: «Умру́ — раздели́те всё попола́м».",
+   "en": "He said to them: «When I die, divide everything in half.»",
+   "literal": "He said to-them: I-will-die — you-will-divide everything in-half.",
+   "note": "The future tense is used for «when I die». The perfective future разде́лите works as a polite command.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "им",
+     "lemma": "они́",
+     "gloss": "to them",
+     "gram": "pronoun, dative pl"
+    },
+    {
+     "t": "Умру́",
+     "lemma": "умере́ть",
+     "gloss": "I die, I will die",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "раздели́те",
+     "lemma": "раздели́ть",
+     "gloss": "divide",
+     "gram": "verb, future 2nd pl, used as a command"
+    },
+    {
+     "t": "всё",
+     "lemma": "весь",
+     "gloss": "everything",
+     "gram": "pronoun, neuter, accusative"
+    },
+    {
+     "t": "попола́м",
+     "lemma": "попола́м",
+     "gloss": "in half",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ оте́ц у́мер, сыновья́ не могли́ раздели́ться без спо́ра.",
+   "en": "When the father died, the sons could not divide the property without a quarrel.",
+   "literal": "When father died, sons not could divide-themselves without quarrel.",
+   "note": "Past tense: у́мер is the masculine form of умере́ть. Разде́литься is reflexive: they divide it among themselves. After без the noun is in the genitive: спо́ра.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "у́мер",
+     "lemma": "умере́ть",
+     "gloss": "died",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "сыновья́",
+     "lemma": "сын",
+     "gloss": "sons",
+     "gram": "noun, masc., nominative pl (irregular)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "могли́",
+     "lemma": "мочь",
+     "gloss": "were able, could",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "раздели́ться",
+     "lemma": "раздели́ться",
+     "gloss": "to divide up (among themselves)",
+     "gram": "verb, infinitive, reflexive, perfective"
+    },
+    {
+     "t": "без",
+     "lemma": "без",
+     "gloss": "without",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "спо́ра",
+     "lemma": "спор",
+     "gloss": "quarrel, dispute",
+     "gram": "noun, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ пошли́ суди́ться к сосе́ду.",
+   "en": "They went to their neighbor to have the matter judged.",
+   "literal": "They went to-be-judged to neighbor.",
+   "note": "Суди́ться means to take a dispute to be decided. К + dative means «to (a person)». The infinitive shows purpose.",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "пошли́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "суди́ться",
+     "lemma": "суди́ться",
+     "gloss": "to have a dispute judged, to go to law",
+     "gram": "verb, infinitive, reflexive",
+     "old": true
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to (a person)",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "сосе́ду",
+     "lemma": "сосе́д",
+     "gloss": "neighbor",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Сосе́д спроси́л у них: «Как вам оте́ц веле́л дели́ться?»",
+   "en": "The neighbor asked them: «How did your father tell you to divide it?»",
+   "literal": "Neighbor asked at them: How to-you father ordered to-divide-oneself?",
+   "note": "Russian says спроси́ть у кого́ (ask «at» someone). Веле́ть means to tell someone to do something and takes the dative of the person (вам).",
+   "tokens": [
+    {
+     "t": "Сосе́д",
+     "lemma": "сосе́д",
+     "gloss": "neighbor",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "спроси́л",
+     "lemma": "спроси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "from, of (ask someone)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "вам",
+     "lemma": "вы",
+     "gloss": "to you",
+     "gram": "pronoun, dative pl"
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "веле́л",
+     "lemma": "вели́ть",
+     "gloss": "ordered, told",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "дели́ться",
+     "lemma": "дели́ться",
+     "gloss": "to divide up",
+     "gram": "verb, infinitive, reflexive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ сказа́ли: «Он веле́л дели́ть все попола́м».",
+   "en": "They said: «He told us to divide everything in half.»",
+   "literal": "They said: He ordered to-divide all in-half.",
+   "note": "Все (plural «all») stands here for «everything». Дели́ть is the imperfective infinitive: divide (something).",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "сказа́ли",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "веле́л",
+     "lemma": "вели́ть",
+     "gloss": "ordered, told",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "дели́ть",
+     "lemma": "дели́ть",
+     "gloss": "to divide",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "everything, all",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "попола́м",
+     "lemma": "попола́м",
+     "gloss": "in half",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Сосе́д сказа́л: «Так разорви́те попола́м все пла́тья, разбе́йте попола́м всю посу́ду и попола́м разре́жьте всю скоти́ну».",
+   "en": "The neighbor said: «Then tear all the clothes in half, smash all the dishes in half, and cut all the livestock in half.»",
+   "literal": "Neighbor said: So tear-up in-half all clothes, smash in-half all dishes and in-half cut all livestock.",
+   "note": "These are commands (imperative, -ите), and the verb comes first. The neighbor sarcastically follows the father's words literally. Пла́тья here means clothes in general. Today it usually means dresses. Скоти́на is farm animals.",
+   "tokens": [
+    {
+     "t": "Сосе́д",
+     "lemma": "сосе́д",
+     "gloss": "neighbor",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Так",
+     "lemma": "так",
+     "gloss": "so, in that case",
+     "gram": "adverb"
+    },
+    {
+     "t": "разорви́те",
+     "lemma": "разорва́ть",
+     "gloss": "tear up",
+     "gram": "verb, imperative, 2nd pl, perfective"
+    },
+    {
+     "t": "попола́м",
+     "lemma": "попола́м",
+     "gloss": "in half",
+     "gram": "adverb"
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "пла́тья",
+     "lemma": "пла́тье",
+     "gloss": "clothes (old sense; now: dresses)",
+     "gram": "noun, neuter, accusative pl",
+     "old": true
+    },
+    {
+     "t": "разбе́йте",
+     "lemma": "разби́ть",
+     "gloss": "smash, break",
+     "gram": "verb, imperative, 2nd pl, perfective"
+    },
+    {
+     "t": "попола́м",
+     "lemma": "попола́м",
+     "gloss": "in half",
+     "gram": "adverb"
+    },
+    {
+     "t": "всю",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, fem., accusative sg"
+    },
+    {
+     "t": "посу́ду",
+     "lemma": "посу́да",
+     "gloss": "dishes, crockery",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "попола́м",
+     "lemma": "попола́м",
+     "gloss": "in half",
+     "gram": "adverb"
+    },
+    {
+     "t": "разре́жьте",
+     "lemma": "разре́зать",
+     "gloss": "cut up",
+     "gram": "verb, imperative, 2nd pl, perfective"
+    },
+    {
+     "t": "всю",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, fem., accusative sg"
+    },
+    {
+     "t": "скоти́ну",
+     "lemma": "скоти́на",
+     "gloss": "livestock, cattle",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Бра́тья послу́шали сосе́да, и у них ничего́ не оста́лось.",
+   "en": "The brothers followed the neighbor's advice, and nothing was left to them.",
+   "literal": "Brothers listened-to neighbor, and at them nothing not remained.",
+   "note": "Russian uses a double negative: ничего́ не оста́лось, literally «nothing did not remain». У них shows who is left with nothing, as in «they had nothing left».",
+   "tokens": [
+    {
+     "t": "Бра́тья",
+     "lemma": "брат",
+     "gloss": "brothers",
+     "gram": "noun, masc., nominative pl (irregular)"
+    },
+    {
+     "t": "послу́шали",
+     "lemma": "послу́шать",
+     "gloss": "listened to, obeyed",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "сосе́да",
+     "lemma": "сосе́д",
+     "gloss": "the neighbor",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at (they had)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничто́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive (with negation)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "оста́лось",
+     "lemma": "оста́ться",
+     "gloss": "remained, was left",
+     "gram": "verb, past, neuter, perfective"
+    }
+   ]
+  }
+ ]
+}

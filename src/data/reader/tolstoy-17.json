@@ -1,0 +1,643 @@
+{
+ "id": "tolstoy-17",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 88,
+ "titleRu": "Как в го́роде Пари́же почини́ли дом",
+ "titleEn": "How a House Was Repaired in the City of Paris",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "past tense (perfective)",
+  "accusative plural",
+  "чтобы + infinitive / past",
+  "от … до …, genitive"
+ ],
+ "summaryEn": "The walls of a big house were coming apart. A clever man fitted iron eyelets in the walls and a heated iron bar with hooks. As the bar cooled it shrank and pulled the walls back together.",
+ "moral": "A clever idea, here using the way heat expands metal and cold shrinks it, can solve a big problem without destroying anything.",
+ "culture": [
+  {
+   "title": "Быль: a true story",
+   "text": "Tolstoy labels this text «быль», meaning something that really happened, as opposed to a «сказка» (fairy tale). He wrote many short factual tales like this for his «Новая азбука» (New Primer, 1875), which he used in the village school he ran at Yasnaya Polyana. They taught children to read and also taught them about the world."
+  },
+  {
+   "title": "Why Tolstoy explains Paris",
+   "text": "The footnote «Париж – главный город у французов» shows that Tolstoy did not assume peasant children knew where Paris was. In the 1870s many Russian villagers could not read and had never left their district. Tolstoy wrote very simply and explained any unfamiliar name."
+  },
+  {
+   "title": "Вершок: an old Russian measure",
+   "text": "A вершок was an old Russian unit of length, about 4.4 cm (1.75 inches). It was part of a system with the аршин (about 71 cm) and the сажень (about 2.13 m). Russia replaced these with the metric system after 1918. You now meet these words only in old books and sayings, for example «ни на вершок» (not an inch)."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "В одно́м большо́м до́ме разошли́сь врозь сте́ны.",
+   "en": "In one big house the walls had come apart.",
+   "literal": "In one big house came-apart apart walls.",
+   "note": "Russian often puts the verb before the subject when it introduces something new. Одном here means a certain, not the number one. Разойтись врозь means to move apart in different directions.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "одно́м",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral/adj., masc., prepositional sg"
+    },
+    {
+     "t": "большо́м",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., prepositional sg"
+    },
+    {
+     "t": "до́ме",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "разошли́сь",
+     "lemma": "разойти́сь",
+     "gloss": "came apart, diverged",
+     "gram": "verb, past, plural, perfective, reflexive"
+    },
+    {
+     "t": "врозь",
+     "lemma": "врозь",
+     "gloss": "apart",
+     "gram": "adverb"
+    },
+    {
+     "t": "сте́ны",
+     "lemma": "стена́",
+     "gloss": "walls",
+     "gram": "noun, fem., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Ста́ли ду́мать, как их свести́ так, что́бы не лома́ть кры́ши.",
+   "en": "They began to think how to bring them together without having to break up the roof.",
+   "literal": "Began to-think, how them to-bring-together so, in-order-that not to-break roofs.",
+   "note": "Ста́ли ду́мать has no subject, which in Russian means they began to think. Что́бы + infinitive expresses purpose: so as not to break.",
+   "tokens": [
+    {
+     "t": "Ста́ли",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "ду́мать",
+     "lemma": "ду́мать",
+     "gloss": "to think",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": null
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them (the walls)",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "свести́",
+     "lemma": "свести́",
+     "gloss": "to bring together",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "in such a way",
+     "gram": "adverb"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that, in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "лома́ть",
+     "lemma": "лома́ть",
+     "gloss": "to break",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "кры́ши",
+     "lemma": "кры́ша",
+     "gloss": "roof",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н челове́к приду́мал.",
+   "en": "One man thought of a way.",
+   "literal": "One man thought-up.",
+   "note": "Приду́мал has no object here. It means he came up with an idea or solution.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral/adj., masc., nominative"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "приду́мал",
+     "lemma": "приду́мать",
+     "gloss": "thought up, devised",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Он вде́лал с обе́их сторо́н в сте́ны желе́зные ушки́;",
+   "en": "He fixed iron eyelets into the walls on both sides;",
+   "literal": "He set-in from both sides into walls iron eyelets;",
+   "note": "С обе́их сторо́н means from both sides (genitive plural after с). В + accusative (в стены́) shows movement into something. Ушки́ here are loops or eyelets, not ears.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вде́лал",
+     "lemma": "вде́лать",
+     "gloss": "fixed in, set into",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, on",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "обе́их",
+     "lemma": "о́ба",
+     "gloss": "both",
+     "gram": "numeral, genitive pl"
+    },
+    {
+     "t": "сторо́н",
+     "lemma": "сторона́",
+     "gloss": "sides",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "сте́ны",
+     "lemma": "стена́",
+     "gloss": "walls",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "желе́зные",
+     "lemma": "желе́зный",
+     "gloss": "iron",
+     "gram": "adjective, accusative pl"
+    },
+    {
+     "t": "ушки́",
+     "lemma": "ушко́",
+     "gloss": "eyelets, loops",
+     "gram": "noun, neut., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "пото́м сде́лал желе́зную полосу́, таку́ю, что́бы она́ на вершо́к не хвата́ла от ушка́ до ушка́.",
+   "en": "then he made an iron bar, one that fell short by a vershok (about 4.4 cm) from eyelet to eyelet.",
+   "literal": "then made iron bar, such, so-that it by vershok not sufficed from eyelet to eyelet.",
+   "note": "Не хвата́ть means to be not enough, to fall short. На вершо́к means by one vershok. От … до … means from … to ….",
+   "tokens": [
+    {
+     "t": "пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, after that",
+     "gram": "adverb"
+    },
+    {
+     "t": "сде́лал",
+     "lemma": "сде́лать",
+     "gloss": "made",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "желе́зную",
+     "lemma": "желе́зный",
+     "gloss": "iron",
+     "gram": "adjective, fem., accusative sg"
+    },
+    {
+     "t": "полосу́",
+     "lemma": "полоса́",
+     "gloss": "bar, strip",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "таку́ю",
+     "lemma": "тако́й",
+     "gloss": "such, of such a kind",
+     "gram": "pronoun, fem., accusative sg"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "it (the bar)",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "by (an amount)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "вершо́к",
+     "lemma": "вершо́к",
+     "gloss": "vershok (old measure, about 4.4 cm)",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "хвата́ла",
+     "lemma": "хвата́ть",
+     "gloss": "was lacking, fell short",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ушка́",
+     "lemma": "ушко́",
+     "gloss": "eyelet",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "to, up to",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ушка́",
+     "lemma": "ушко́",
+     "gloss": "eyelet",
+     "gram": "noun, neut., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м загну́л на ней крюки́ по конца́м так, что́бы крюки́ входи́ли в ушки́.",
+   "en": "Then he bent hooks on it at the ends, so that the hooks would fit into the eyelets.",
+   "literal": "Then bent on it hooks at ends so, so-that hooks entered into eyelets.",
+   "note": "The subject он is left out because the verb ending already shows who did it. По конца́м (по + dative plural) means at the ends, one at each end. Входи́ли is the past tense after что́бы and means would go in.",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "загну́л",
+     "lemma": "загну́ть",
+     "gloss": "bent (over), turned up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ней",
+     "lemma": "она́",
+     "gloss": "it (the bar)",
+     "gram": "pronoun, fem., prepositional sg"
+    },
+    {
+     "t": "крюки́",
+     "lemma": "крюк",
+     "gloss": "hooks",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "at, along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "конца́м",
+     "lemma": "коне́ц",
+     "gloss": "ends",
+     "gram": "noun, masc., dative pl"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "in such a way",
+     "gram": "adverb"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "крюки́",
+     "lemma": "крюк",
+     "gloss": "hooks",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "входи́ли",
+     "lemma": "входи́ть",
+     "gloss": "would go in, would fit",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ушки́",
+     "lemma": "ушко́",
+     "gloss": "eyelets",
+     "gram": "noun, neut., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м разогре́л полосу́ на огне́;",
+   "en": "Then he heated the bar over a fire;",
+   "literal": "Then heated bar on fire;",
+   "note": "На огне́ is prepositional: on or over the fire. English says over the fire.",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "разогре́л",
+     "lemma": "разогре́ть",
+     "gloss": "heated up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "полосу́",
+     "lemma": "полоса́",
+     "gloss": "bar, strip",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, over",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "огне́",
+     "lemma": "ого́нь",
+     "gloss": "fire",
+     "gram": "noun, masc., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "она́ раздала́сь и доста́ла от ушка́ до ушка́.",
+   "en": "it expanded and reached from eyelet to eyelet.",
+   "literal": "it expanded and reached from eyelet to eyelet.",
+   "note": "Доста́ла is the opposite of не хвата́ла in the earlier sentence: before, the bar fell short, now it reaches. Разда́ться here means to spread out or expand.",
+   "tokens": [
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "it (the bar)",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "раздала́сь",
+     "lemma": "разда́ться",
+     "gloss": "expanded, stretched out",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "доста́ла",
+     "lemma": "доста́ть",
+     "gloss": "reached",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ушка́",
+     "lemma": "ушко́",
+     "gloss": "eyelet",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "to",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ушка́",
+     "lemma": "ушко́",
+     "gloss": "eyelet",
+     "gram": "noun, neut., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ он заде́л крюка́ми за ушки́ и оста́вил её так.",
+   "en": "Then he hooked the hooks onto the eyelets and left it like that.",
+   "literal": "Then he caught with-hooks on eyelets and left it so.",
+   "note": "Заде́ть за + accusative means to catch or hook onto something. Крюка́ми is instrumental plural (with the hooks), a case you have not studied yet. English just says hooked the hooks onto.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then, at that point",
+     "gram": "adverb"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "заде́л",
+     "lemma": "заде́ть",
+     "gloss": "caught, hooked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "крюка́ми",
+     "lemma": "крюк",
+     "gloss": "with the hooks",
+     "gram": "noun, masc., instrumental pl"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "onto, behind",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ушки́",
+     "lemma": "ушко́",
+     "gloss": "eyelets",
+     "gram": "noun, neut., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "оста́вил",
+     "lemma": "оста́вить",
+     "gloss": "left",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it (the bar)",
+     "gram": "pronoun, accusative sg"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "like that, as it was",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Полоса́ ста́ла остыва́ть и сжима́ться и стяну́ла сте́ны.",
+   "en": "The bar began to cool and contract, and it pulled the walls together.",
+   "literal": "Bar began to-cool and to-contract and pulled-together walls.",
+   "note": "Ста́ть + imperfective infinitive means to begin to do something. Остыва́ть and сжима́ться are imperfective (a process), while стяну́ла is perfective (the completed result).",
+   "tokens": [
+    {
+     "t": "Полоса́",
+     "lemma": "полоса́",
+     "gloss": "bar, strip",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "остыва́ть",
+     "lemma": "остыва́ть",
+     "gloss": "to cool down",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сжима́ться",
+     "lemma": "сжима́ться",
+     "gloss": "to contract, shrink",
+     "gram": "verb, infinitive, imperfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стяну́ла",
+     "lemma": "стяну́ть",
+     "gloss": "pulled together",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "сте́ны",
+     "lemma": "стена́",
+     "gloss": "walls",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  }
+ ]
+}

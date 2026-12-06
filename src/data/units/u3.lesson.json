@@ -1,0 +1,2210 @@
+{
+ "vocab": [
+  {
+   "ru": "студе́нт",
+   "en": "student (male)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 59
+  },
+  {
+   "ru": "студе́нтка",
+   "en": "student (female)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 65
+  },
+  {
+   "ru": "музе́й",
+   "en": "museum",
+   "pos": "noun",
+   "gram": "m.; pl. музе́и",
+   "page": 59
+  },
+  {
+   "ru": "слова́рь",
+   "en": "dictionary",
+   "pos": "noun",
+   "gram": "m.; pl. словари́",
+   "page": 59
+  },
+  {
+   "ru": "шко́ла",
+   "en": "school",
+   "pos": "noun",
+   "gram": "f.; pl. шко́лы",
+   "page": 59
+  },
+  {
+   "ru": "экску́рсия",
+   "en": "excursion, tour",
+   "pos": "noun",
+   "gram": "f.; pl. экску́рсии",
+   "page": 59
+  },
+  {
+   "ru": "пло́щадь",
+   "en": "square (in a town)",
+   "pos": "noun",
+   "gram": "f.; pl. пло́щади",
+   "page": 59
+  },
+  {
+   "ru": "сло́во",
+   "en": "word",
+   "pos": "noun",
+   "gram": "n.; pl. слова́",
+   "page": 59
+  },
+  {
+   "ru": "мо́ре",
+   "en": "sea",
+   "pos": "noun",
+   "gram": "n.; pl. моря́",
+   "page": 59
+  },
+  {
+   "ru": "стол",
+   "en": "table",
+   "pos": "noun",
+   "gram": "m.; pl. столы́",
+   "page": 59
+  },
+  {
+   "ru": "телефо́н",
+   "en": "telephone",
+   "pos": "noun",
+   "gram": "m.; pl. телефо́ны",
+   "page": 59
+  },
+  {
+   "ru": "неде́ля",
+   "en": "week",
+   "pos": "noun",
+   "gram": "f.; pl. неде́ли",
+   "page": 59
+  },
+  {
+   "ru": "окно́",
+   "en": "window",
+   "pos": "noun",
+   "gram": "n.; pl. о́кна",
+   "page": 59
+  },
+  {
+   "ru": "зада́ние",
+   "en": "task, exercise",
+   "pos": "noun",
+   "gram": "n.; pl. зада́ния",
+   "page": 59
+  },
+  {
+   "ru": "бар",
+   "en": "bar",
+   "pos": "noun",
+   "gram": "m.; pl. бары́",
+   "page": 60
+  },
+  {
+   "ru": "число́",
+   "en": "number, date",
+   "pos": "noun",
+   "gram": "n.; pl. чи́сла",
+   "page": 60
+  },
+  {
+   "ru": "семья́",
+   "en": "family",
+   "pos": "noun",
+   "gram": "f.; pl. се́мьи",
+   "page": 60
+  },
+  {
+   "ru": "де́ло",
+   "en": "matter, affair, business",
+   "pos": "noun",
+   "gram": "n.; pl. дела́",
+   "page": 60
+  },
+  {
+   "ru": "проспе́кт",
+   "en": "avenue",
+   "pos": "noun",
+   "gram": "m.; pl. проспе́кты",
+   "page": 60
+  },
+  {
+   "ru": "сообще́ние",
+   "en": "message",
+   "pos": "noun",
+   "gram": "n.; pl. сообще́ния",
+   "page": 60
+  },
+  {
+   "ru": "трамва́й",
+   "en": "tram",
+   "pos": "noun",
+   "gram": "m.; pl. трамва́и",
+   "page": 60
+  },
+  {
+   "ru": "газе́та",
+   "en": "newspaper",
+   "pos": "noun",
+   "gram": "f.; pl. газе́ты",
+   "page": 60
+  },
+  {
+   "ru": "яйцо́",
+   "en": "egg",
+   "pos": "noun",
+   "gram": "n.; pl. я́йца",
+   "page": 60
+  },
+  {
+   "ru": "секрета́рь",
+   "en": "secretary",
+   "pos": "noun",
+   "gram": "m.; pl. секретари́",
+   "page": 60
+  },
+  {
+   "ru": "маши́на",
+   "en": "car, machine",
+   "pos": "noun",
+   "gram": "f.; pl. маши́ны",
+   "page": 60
+  },
+  {
+   "ru": "пра́вило",
+   "en": "rule",
+   "pos": "noun",
+   "gram": "n.; pl. пра́вила",
+   "page": 60
+  },
+  {
+   "ru": "час",
+   "en": "hour",
+   "pos": "noun",
+   "gram": "m.; pl. часы́",
+   "page": 60
+  },
+  {
+   "ru": "фи́рма",
+   "en": "firm, company",
+   "pos": "noun",
+   "gram": "f.; pl. фи́рмы",
+   "page": 60
+  },
+  {
+   "ru": "пра́во",
+   "en": "right, law",
+   "pos": "noun",
+   "gram": "n.; pl. права́",
+   "page": 60
+  },
+  {
+   "ru": "чай",
+   "en": "tea",
+   "pos": "noun",
+   "gram": "m.; pl. чаи́",
+   "page": 60
+  },
+  {
+   "ru": "но́вость",
+   "en": "news item",
+   "pos": "noun",
+   "gram": "f.; pl. но́вости",
+   "page": 60
+  },
+  {
+   "ru": "реше́ние",
+   "en": "solution, decision",
+   "pos": "noun",
+   "gram": "n.; pl. реше́ния",
+   "page": 60
+  },
+  {
+   "ru": "журна́л",
+   "en": "magazine, journal",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 60
+  },
+  {
+   "ru": "ко́мната",
+   "en": "room",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 60
+  },
+  {
+   "ru": "теа́тр",
+   "en": "theatre",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 60
+  },
+  {
+   "ru": "компа́ния",
+   "en": "company",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 60
+  },
+  {
+   "ru": "гость",
+   "en": "guest",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 60
+  },
+  {
+   "ru": "вопро́с",
+   "en": "question",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 60
+  },
+  {
+   "ru": "проду́кт",
+   "en": "product",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 60
+  },
+  {
+   "ru": "каранда́ш",
+   "en": "pencil",
+   "pos": "noun",
+   "gram": "m.; pl. карандаши́",
+   "page": 61
+  },
+  {
+   "ru": "врач",
+   "en": "doctor",
+   "pos": "noun",
+   "gram": "m.; pl. врачи́",
+   "page": 61
+  },
+  {
+   "ru": "колле́га",
+   "en": "colleague",
+   "pos": "noun",
+   "gram": "m./f.; pl. колле́ги",
+   "page": 61
+  },
+  {
+   "ru": "соба́ка",
+   "en": "dog",
+   "pos": "noun",
+   "gram": "f.; pl. соба́ки",
+   "page": 61
+  },
+  {
+   "ru": "ключ",
+   "en": "key",
+   "pos": "noun",
+   "gram": "m.; pl. ключи́",
+   "page": 61
+  },
+  {
+   "ru": "пробле́ма",
+   "en": "problem",
+   "pos": "noun",
+   "gram": "f.; pl. пробле́мы",
+   "page": 61
+  },
+  {
+   "ru": "су́мка",
+   "en": "bag",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "трениро́вка",
+   "en": "training session",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "подру́га",
+   "en": "girlfriend, (female) friend",
+   "pos": "noun",
+   "gram": "f.; pl. подру́ги",
+   "page": 61
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "ко́шка",
+   "en": "cat",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "институ́т",
+   "en": "institute",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 61
+  },
+  {
+   "ru": "ру́чка",
+   "en": "pen",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "да́ча",
+   "en": "summer cottage, dacha",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "рестора́н",
+   "en": "restaurant",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 61
+  },
+  {
+   "ru": "эта́ж",
+   "en": "floor, storey",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 61
+  },
+  {
+   "ru": "у́лица",
+   "en": "street",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "уро́к",
+   "en": "lesson",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 61
+  },
+  {
+   "ru": "кни́га",
+   "en": "book",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "откры́тка",
+   "en": "postcard",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 61
+  },
+  {
+   "ru": "парк",
+   "en": "park",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 61
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 61
+  },
+  {
+   "ru": "банк",
+   "en": "bank",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 61
+  },
+  {
+   "ru": "ребёнок",
+   "en": "child, baby",
+   "pos": "noun",
+   "gram": "m.; pl. де́ти",
+   "page": 61
+  },
+  {
+   "ru": "де́ти",
+   "en": "children",
+   "pos": "noun",
+   "gram": "pl. only (of ребёнок)",
+   "page": 61
+  },
+  {
+   "ru": "челове́к",
+   "en": "human, person",
+   "pos": "noun",
+   "gram": "m.; pl. лю́ди",
+   "page": 61
+  },
+  {
+   "ru": "лю́ди",
+   "en": "people",
+   "pos": "noun",
+   "gram": "pl. only (of челове́к)",
+   "page": 61
+  },
+  {
+   "ru": "брат",
+   "en": "brother",
+   "pos": "noun",
+   "gram": "m.; pl. бра́тья",
+   "page": 61
+  },
+  {
+   "ru": "друг",
+   "en": "friend",
+   "pos": "noun",
+   "gram": "m.; pl. друзья́",
+   "page": 61
+  },
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.; pl. сёстры",
+   "page": 62
+  },
+  {
+   "ru": "день",
+   "en": "day",
+   "pos": "noun",
+   "gram": "m.; pl. дни",
+   "page": 62
+  },
+  {
+   "ru": "ры́нок",
+   "en": "market",
+   "pos": "noun",
+   "gram": "m.; pl. ры́нки",
+   "page": 62
+  },
+  {
+   "ru": "оде́жда",
+   "en": "clothing",
+   "pos": "noun",
+   "gram": "f., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "о́бувь",
+   "en": "shoes, footwear",
+   "pos": "noun",
+   "gram": "f., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "молоко́",
+   "en": "milk",
+   "pos": "noun",
+   "gram": "n., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "вода́",
+   "en": "water",
+   "pos": "noun",
+   "gram": "f., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "вре́мя",
+   "en": "time",
+   "pos": "noun",
+   "gram": "n., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "ме́бель",
+   "en": "furniture",
+   "pos": "noun",
+   "gram": "f., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "посу́да",
+   "en": "tableware, dishes",
+   "pos": "noun",
+   "gram": "f., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "пече́нье",
+   "en": "cookies, biscuits",
+   "pos": "noun",
+   "gram": "n., sing. only",
+   "page": 62
+  },
+  {
+   "ru": "де́ньги",
+   "en": "money",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 62
+  },
+  {
+   "ru": "брю́ки",
+   "en": "trousers, pants",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 62
+  },
+  {
+   "ru": "джи́нсы",
+   "en": "jeans",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 62
+  },
+  {
+   "ru": "часы́",
+   "en": "watch, clock",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 62
+  },
+  {
+   "ru": "очки́",
+   "en": "glasses",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 62
+  },
+  {
+   "ru": "рубль",
+   "en": "rouble",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 62
+  },
+  {
+   "ru": "статья́",
+   "en": "article",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 62
+  },
+  {
+   "ru": "собы́тие",
+   "en": "event",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 62
+  },
+  {
+   "ru": "фильм",
+   "en": "film",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 62
+  },
+  {
+   "ru": "ме́сто",
+   "en": "place",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 62
+  },
+  {
+   "ru": "командиро́вка",
+   "en": "business trip",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 62
+  },
+  {
+   "ru": "мужчи́на",
+   "en": "man",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 63
+  },
+  {
+   "ru": "шофёр",
+   "en": "driver",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 63
+  },
+  {
+   "ru": "ба́бушка",
+   "en": "grandmother",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 63
+  },
+  {
+   "ru": "де́душка",
+   "en": "grandfather",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 63
+  },
+  {
+   "ru": "дождь",
+   "en": "rain",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 63
+  },
+  {
+   "ru": "у́тро",
+   "en": "morning",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 63
+  },
+  {
+   "ru": "ночь",
+   "en": "night",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 63
+  },
+  {
+   "ru": "дире́ктор",
+   "en": "director, manager",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 63
+  },
+  {
+   "ru": "звать",
+   "en": "to call (Как вас зову́т? = What is your name?)",
+   "pos": "verb",
+   "gram": "used as они зову́т",
+   "page": 63
+  },
+  {
+   "ru": "слу́шать",
+   "en": "to listen",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я слу́шаю, ты слу́шаешь)",
+   "page": 63
+  },
+  {
+   "ru": "спра́шивать",
+   "en": "to ask",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я спра́шиваю, ты спра́шиваешь)",
+   "page": 63
+  },
+  {
+   "ru": "знать",
+   "en": "to know",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я зна́ю, ты зна́ешь)",
+   "page": 63
+  },
+  {
+   "ru": "понима́ть",
+   "en": "to understand",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я понима́ю, ты понима́ешь)",
+   "page": 63
+  },
+  {
+   "ru": "У меня́ есть",
+   "en": "I have (lit. there is … at me)",
+   "pos": "phrase",
+   "gram": null,
+   "page": 63
+  },
+  {
+   "ru": "есть",
+   "en": "there is / there are (used in the «I have» construction)",
+   "pos": "other",
+   "gram": null,
+   "page": 64
+  },
+  {
+   "ru": "име́ть",
+   "en": "to have (official style)",
+   "pos": "verb",
+   "gram": null,
+   "page": 64
+  },
+  {
+   "ru": "инжене́р",
+   "en": "engineer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 64
+  },
+  {
+   "ru": "муж",
+   "en": "husband",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 64
+  },
+  {
+   "ru": "жена́",
+   "en": "wife",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 64
+  },
+  {
+   "ru": "сего́дня",
+   "en": "today",
+   "pos": "adverb",
+   "gram": null,
+   "page": 64
+  },
+  {
+   "ru": "нет",
+   "en": "no; there isn't",
+   "pos": "other",
+   "gram": null,
+   "page": 64
+  },
+  {
+   "ru": "то́же",
+   "en": "also, too",
+   "pos": "adverb",
+   "gram": null,
+   "page": 64
+  },
+  {
+   "ru": "Извини́те",
+   "en": "excuse me, sorry",
+   "pos": "phrase",
+   "gram": null,
+   "page": 65
+  },
+  {
+   "ru": "Вот, пожа́луйста",
+   "en": "here you are",
+   "pos": "phrase",
+   "gram": null,
+   "page": 65
+  },
+  {
+   "ru": "до́чка",
+   "en": "daughter",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 65
+  },
+  {
+   "ru": "кварти́ра",
+   "en": "flat, apartment",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 65
+  },
+  {
+   "ru": "рабо́та",
+   "en": "work, job",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 66
+  },
+  {
+   "ru": "изуча́ть",
+   "en": "to study, to learn",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я изуча́ю, ты изуча́ешь)",
+   "page": 66
+  },
+  {
+   "ru": "права́",
+   "en": "driving licence",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 65
+  },
+  {
+   "ru": "клие́нт",
+   "en": "client",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 68
+  },
+  {
+   "ru": "то́лько",
+   "en": "only",
+   "pos": "adverb",
+   "gram": null,
+   "page": 67
+  },
+  {
+   "ru": "кто",
+   "en": "who",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 66
+  },
+  {
+   "ru": "кого́",
+   "en": "whom (object form of кто)",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 66
+  },
+  {
+   "ru": "у кого́",
+   "en": "who has …?",
+   "pos": "phrase",
+   "gram": null,
+   "page": 66
+  },
+  {
+   "ru": "переводчик",
+   "en": "translator",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 69
+  },
+  {
+   "ru": "экономи́ст",
+   "en": "economist",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 69
+  },
+  {
+   "ru": "бильярд",
+   "en": "billiards",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 69
+  },
+  {
+   "ru": "рабо́тать",
+   "en": "to work",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я рабо́таю, ты рабо́таешь)",
+   "page": 70
+  },
+  {
+   "ru": "говори́ть",
+   "en": "to talk, to speak, to say",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я говорю́, ты говори́шь)",
+   "page": 70
+  },
+  {
+   "ru": "по́мнить",
+   "en": "to remember",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я по́мню, ты по́мнишь)",
+   "page": 70
+  },
+  {
+   "ru": "смотре́ть",
+   "en": "to watch, to look",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я смотрю́, ты смо́тришь)",
+   "page": 70
+  },
+  {
+   "ru": "стро́ить",
+   "en": "to build",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я стро́ю, ты стро́ишь)",
+   "page": 70
+  },
+  {
+   "ru": "кури́ть",
+   "en": "to smoke",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я курю́, ты ку́ришь)",
+   "page": 70
+  },
+  {
+   "ru": "де́лать",
+   "en": "to do, to make",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я де́лаю, ты де́лаешь)",
+   "page": 70
+  },
+  {
+   "ru": "игра́ть",
+   "en": "to play, to act",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я игра́ю, ты игра́ешь)",
+   "page": 70
+  },
+  {
+   "ru": "чита́ть",
+   "en": "to read",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я чита́ю, ты чита́ешь)",
+   "page": 71
+  },
+  {
+   "ru": "покупа́ть",
+   "en": "to buy",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я покупа́ю, ты покупа́ешь)",
+   "page": 71
+  },
+  {
+   "ru": "за́втракать",
+   "en": "to have breakfast",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я за́втракаю, ты за́втракаешь)",
+   "page": 72
+  },
+  {
+   "ru": "гуля́ть",
+   "en": "to walk, to stroll",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я гуля́ю, ты гуля́ешь)",
+   "page": 73
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to relax",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отдыха́ю, ты отдыха́ешь)",
+   "page": 73
+  },
+  {
+   "ru": "ду́мать",
+   "en": "to think",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я ду́маю, ты ду́маешь)",
+   "page": 75
+  },
+  {
+   "ru": "там",
+   "en": "there",
+   "pos": "adverb",
+   "gram": null,
+   "page": 70
+  },
+  {
+   "ru": "здесь",
+   "en": "here",
+   "pos": "adverb",
+   "gram": null,
+   "page": 71
+  },
+  {
+   "ru": "сейча́с",
+   "en": "now",
+   "pos": "adverb",
+   "gram": null,
+   "page": 70
+  },
+  {
+   "ru": "пра́вда",
+   "en": "truth; true",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 71
+  },
+  {
+   "ru": "дом",
+   "en": "house",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 71
+  },
+  {
+   "ru": "бизнес-це́нтр",
+   "en": "business centre",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 71
+  },
+  {
+   "ru": "стадио́н",
+   "en": "stadium",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 71
+  },
+  {
+   "ru": "телеви́зор",
+   "en": "television set",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 72
+  },
+  {
+   "ru": "диск",
+   "en": "disc, CD",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 72
+  },
+  {
+   "ru": "футбо́л",
+   "en": "football",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 72
+  },
+  {
+   "ru": "переры́в",
+   "en": "break, pause",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 73
+  },
+  {
+   "ru": "фи́тнес-це́нтр",
+   "en": "fitness centre",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 73
+  },
+  {
+   "ru": "ра́дио",
+   "en": "radio",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 73
+  },
+  {
+   "ru": "рома́н",
+   "en": "novel",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 73
+  },
+  {
+   "ru": "гара́ж",
+   "en": "garage",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 73
+  },
+  {
+   "ru": "сериа́л",
+   "en": "TV series",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 73
+  },
+  {
+   "ru": "фотоальбо́м",
+   "en": "photo album",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 73
+  },
+  {
+   "ru": "хорошо́",
+   "en": "good, well",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "пло́хо",
+   "en": "bad, badly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "интере́сно",
+   "en": "interesting, interestingly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "ску́чно",
+   "en": "boring, dull",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "до́рого",
+   "en": "expensive",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "дёшево",
+   "en": "cheap",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "мно́го",
+   "en": "many, much, a lot",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "немно́го",
+   "en": "a little",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "ма́ло",
+   "en": "little, not enough",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "бы́стро",
+   "en": "quickly, fast",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "ме́дленно",
+   "en": "slowly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "тру́дно",
+   "en": "difficult",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "легко́",
+   "en": "easy, easily",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "гро́мко",
+   "en": "loud, loudly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "ти́хо",
+   "en": "quiet, quietly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "хо́лодно",
+   "en": "cold",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "тепло́",
+   "en": "warm",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "жа́рко",
+   "en": "hot",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "ва́жно",
+   "en": "important",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "внима́тельно",
+   "en": "carefully, attentively",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "опа́сно",
+   "en": "dangerous",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "ужа́сно",
+   "en": "terrible, terribly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "о́чень",
+   "en": "very",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "так",
+   "en": "so",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "сли́шком",
+   "en": "too (much)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "почему́",
+   "en": "why",
+   "pos": "adverb",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "потому́ что",
+   "en": "because",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 74
+  },
+  {
+   "ru": "кондиционе́р",
+   "en": "air conditioner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 74
+  },
+  {
+   "ru": "ава́рия",
+   "en": "accident, breakdown",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 76
+  },
+  {
+   "ru": "интерне́т",
+   "en": "internet",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 76
+  },
+  {
+   "ru": "ша́хматы",
+   "en": "chess",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 77
+  },
+  {
+   "ru": "префера́нс",
+   "en": "preference (card game)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 77
+  },
+  {
+   "ru": "ру́сский",
+   "en": "Russian (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 77
+  },
+  {
+   "ru": "по-ру́сски",
+   "en": "in Russian",
+   "pos": "adverb",
+   "gram": null,
+   "page": 77
+  },
+  {
+   "ru": "англи́йский",
+   "en": "English (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 77
+  },
+  {
+   "ru": "по-англи́йски",
+   "en": "in English",
+   "pos": "adverb",
+   "gram": null,
+   "page": 77
+  },
+  {
+   "ru": "испа́нский",
+   "en": "Spanish (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 77
+  },
+  {
+   "ru": "францу́зский",
+   "en": "French (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 78
+  },
+  {
+   "ru": "по-францу́зски",
+   "en": "in French",
+   "pos": "adverb",
+   "gram": null,
+   "page": 78
+  },
+  {
+   "ru": "неме́цкий",
+   "en": "German (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 78
+  },
+  {
+   "ru": "по-неме́цки",
+   "en": "in German",
+   "pos": "adverb",
+   "gram": null,
+   "page": 78
+  },
+  {
+   "ru": "кита́йский",
+   "en": "Chinese (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 78
+  },
+  {
+   "ru": "по-кита́йски",
+   "en": "in Chinese",
+   "pos": "adverb",
+   "gram": null,
+   "page": 78
+  },
+  {
+   "ru": "япо́нский",
+   "en": "Japanese (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 78
+  },
+  {
+   "ru": "по-япо́нски",
+   "en": "in Japanese",
+   "pos": "adverb",
+   "gram": null,
+   "page": 78
+  },
+  {
+   "ru": "по-испа́нски",
+   "en": "in Spanish",
+   "pos": "adverb",
+   "gram": null,
+   "page": 78
+  },
+  {
+   "ru": "Росси́я",
+   "en": "Russia",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 78
+  },
+  {
+   "ru": "А́нглия",
+   "en": "England",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 78
+  },
+  {
+   "ru": "Фра́нция",
+   "en": "France",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 78
+  },
+  {
+   "ru": "Герма́ния",
+   "en": "Germany",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 78
+  },
+  {
+   "ru": "Кита́й",
+   "en": "China",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 78
+  },
+  {
+   "ru": "Япо́ния",
+   "en": "Japan",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 78
+  },
+  {
+   "ru": "Испа́ния",
+   "en": "Spain",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 78
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Как вас зову́т? — Меня́ зову́т Никола́й. А вас? — Ири́на.",
+   "en": "What is your name? — My name is Nikolai. And yours? — Irina.",
+   "page": 63
+  },
+  {
+   "ru": "Кто вы? — Мы студе́нты. — Как вас зову́т? — Меня́ зову́т То́мас, а его́ зову́т Ри́чард.",
+   "en": "Who are you? — We are students. — What are your names? — My name is Thomas and his name is Richard.",
+   "page": 63
+  },
+  {
+   "ru": "Э́то секрета́рь. Её зову́т Ви́ка.",
+   "en": "This is a secretary. Her name is Vika.",
+   "page": 63
+  },
+  {
+   "ru": "Ты его́ зна́ешь? — Да, зна́ю. Его́ зову́т Ива́н. Он шофёр.",
+   "en": "Do you know him? — Yes, I do. His name is Ivan. He is a driver.",
+   "page": 63
+  },
+  {
+   "ru": "Она́ нас не понима́ет.",
+   "en": "She doesn't understand us.",
+   "page": 63
+  },
+  {
+   "ru": "У меня́ есть журна́л.",
+   "en": "I have a magazine.",
+   "page": 63
+  },
+  {
+   "ru": "У меня́ есть … У тебя́ есть … У него́ есть … У неё есть … У нас есть … У вас есть … У них есть …",
+   "en": "I have … You have … He has … She has … We have … You have … They have …",
+   "page": 63
+  },
+  {
+   "ru": "Он инжене́р. Его́ зову́т Никола́й. У него́ есть маши́на.",
+   "en": "He is an engineer. His name is Nikolai. He has a car.",
+   "page": 64
+  },
+  {
+   "ru": "Она́ секрета́рь. Её зову́т Ната́ша. У неё есть муж.",
+   "en": "She is a secretary. Her name is Natasha. She has a husband.",
+   "page": 64
+  },
+  {
+   "ru": "Они́ студе́нты. Их зову́т То́мас и Ри́чард. У них сего́дня есть уро́к.",
+   "en": "They are students. Their names are Thomas and Richard. They have a lesson today.",
+   "page": 64
+  },
+  {
+   "ru": "Ната́ша, у тебя́ сего́дня есть трениро́вка? — Да, есть. А у тебя́? — У меня́ нет.",
+   "en": "Natasha, do you have a training today? — Yes, I do. What about you? — No, I don't.",
+   "page": 64
+  },
+  {
+   "ru": "У тебя́ сего́дня есть встре́ча? — Да, есть. А у тебя́? — У меня́ то́же есть.",
+   "en": "Do you have a meeting today? — Yes, I do. What about you? — So do I.",
+   "page": 64
+  },
+  {
+   "ru": "У тебя́ сего́дня есть вре́мя? — Да, есть.",
+   "en": "Do you have time today? — Yes, I do.",
+   "page": 64
+  },
+  {
+   "ru": "Кто э́то? — Э́то Анто́н. — Ты не зна́ешь, у него́ есть жена́? — Да, есть.",
+   "en": "Who is this? — This is Anton. — Do you know whether he is married? — Yes, he is.",
+   "page": 64
+  },
+  {
+   "ru": "У вас есть пробле́ма, а у нас есть реше́ние.",
+   "en": "You have a problem, we have a solution.",
+   "page": 64
+  },
+  {
+   "ru": "Извини́те, у Вас есть ру́чка? — Да, есть. Вот, пожа́луйста.",
+   "en": "Excuse me, do you have a pen? — Yes, I do. Here you are.",
+   "page": 65
+  },
+  {
+   "ru": "Э́то Никола́й. Он студе́нт. У него́ есть подру́га. Её зову́т Ната́ша. Ната́ша то́же студе́нтка.",
+   "en": "This is Nicholas. He is a student. He has a girlfriend. Her name is Natasha. She is a student too.",
+   "page": 65
+  },
+  {
+   "ru": "У вас есть права́? — Да есть.",
+   "en": "Do you have a driving license? — Yes, I do.",
+   "page": 65
+  },
+  {
+   "ru": "У кого́ есть кни́га? — У меня́ есть. / У меня́.",
+   "en": "Who has a book? — I do.",
+   "page": 67
+  },
+  {
+   "ru": "Извини́те, у кого́ есть каранда́ш? — У меня́ есть. Вот, пожа́луйста.",
+   "en": "Excuse me, who has a pencil? — I do. Here you are.",
+   "page": 67
+  },
+  {
+   "ru": "У кого́ есть вопро́сы? — У нас.",
+   "en": "Who has questions? — We do.",
+   "page": 67
+  },
+  {
+   "ru": "У кого́ есть маши́на? — У него́ есть.",
+   "en": "Who has a car? — He does.",
+   "page": 67
+  },
+  {
+   "ru": "У кого́ есть телефо́н? — У неё.",
+   "en": "Who has a telephone? — She does.",
+   "page": 67
+  },
+  {
+   "ru": "У кого́ есть реше́ние? — У нас есть.",
+   "en": "Who has a solution? — We do.",
+   "page": 67
+  },
+  {
+   "ru": "Извини́те, у кого́ есть ру́чка? — У меня́.",
+   "en": "Excuse me, who has a pen? — I do.",
+   "page": 67
+  },
+  {
+   "ru": "Извини́те, у кого́ есть слова́рь? — У меня́ есть.",
+   "en": "Excuse me, who has a dictionary? — I do.",
+   "page": 67
+  },
+  {
+   "ru": "Кто меня́ спра́шивает? — Клие́нт.",
+   "en": "Who is asking for me? — A client.",
+   "page": 68
+  },
+  {
+   "ru": "Кого́ она́ спра́шивает? — Вас.",
+   "en": "Whom is she asking for? — You.",
+   "page": 68
+  },
+  {
+   "ru": "Кого́ ты здесь зна́ешь? — То́лько тебя́.",
+   "en": "Whom do you know here? — Only you.",
+   "page": 67
+  },
+  {
+   "ru": "У тебя́ есть сестра́? — Да, есть. А у тебя́? — Нет.",
+   "en": "Do you have a sister? — Yes, I do. And you? — No.",
+   "page": 68
+  },
+  {
+   "ru": "Ната́ша! Ты сего́дня рабо́таешь? — Да, рабо́таю. А ты? — Я то́же.",
+   "en": "Natasha! Are you working today? — Yes, I am. And you? — Me too.",
+   "page": 68
+  },
+  {
+   "ru": "Как Вас зову́т? — Меня́ зову́т Ната́ша. А Вас? — Меня́ зову́т Никола́й.",
+   "en": "What is your name? — My name is Natasha. And yours? — My name is Nikolai.",
+   "page": 69
+  },
+  {
+   "ru": "Что де́лают де́ти? — Они́ смо́трят фильм.",
+   "en": "What are the children doing? — They are watching a film.",
+   "page": 70
+  },
+  {
+   "ru": "То́мас, ты говори́шь по-ру́сски? — Да, говорю́.",
+   "en": "Thomas, do you speak Russian? — Yes, I do.",
+   "page": 70
+  },
+  {
+   "ru": "Что ты де́лаешь? — Смотрю́ фильм «Ми́стер и ми́ссис Смит». Там игра́ют Бред Питт и Андже́лина Джоли́.",
+   "en": "What are you doing? — I'm watching «Mr. and Mrs. Smith». Brad Pitt and Angelina Jolie act in this film.",
+   "page": 70
+  },
+  {
+   "ru": "И́горь, ты ку́ришь? — Нет, я не курю́.",
+   "en": "Igor, do you smoke? — No, I don't smoke.",
+   "page": 70
+  },
+  {
+   "ru": "Извини́те, я не по́мню, как Вас зову́т.",
+   "en": "Excuse me, I don't remember your name.",
+   "page": 70
+  },
+  {
+   "ru": "Говоря́т, у вас есть да́ча? — Да, есть.",
+   "en": "They say you have a summer cottage, don't you? — Yes, I do.",
+   "page": 70
+  },
+  {
+   "ru": "Говоря́т, Ната́ша сейча́с не рабо́тает.",
+   "en": "They say Natasha doesn't work now.",
+   "page": 70
+  },
+  {
+   "ru": "Меня́ зову́т Ива́н.",
+   "en": "They call me Ivan.",
+   "page": 71
+  },
+  {
+   "ru": "Говоря́т, что вы покупа́ете дом. Э́то пра́вда? — Да, пра́вда. Покупа́ем.",
+   "en": "They say you are buying a house. Is it true? — Yes, it is. We are buying it.",
+   "page": 71
+  },
+  {
+   "ru": "Ты не зна́ешь, что здесь стро́ят? — Здесь стро́ят бизнес-це́нтр.",
+   "en": "Do you know what is being built here? — A business centre.",
+   "page": 71
+  },
+  {
+   "ru": "Здесь не ку́рят.",
+   "en": "No smoking here.",
+   "page": 71
+  },
+  {
+   "ru": "Здесь стро́ят стадио́н.",
+   "en": "A stadium is being built here.",
+   "page": 71
+  },
+  {
+   "ru": "Ты мно́го отдыха́ешь.",
+   "en": "You rest a lot.",
+   "page": 74
+  },
+  {
+   "ru": "Ты ма́ло отдыха́ешь.",
+   "en": "You don't rest enough.",
+   "page": 74
+  },
+  {
+   "ru": "Она́ мно́го говори́т.",
+   "en": "She talks a lot.",
+   "page": 74
+  },
+  {
+   "ru": "Сего́дня тепло́.",
+   "en": "It's warm today.",
+   "page": 74
+  },
+  {
+   "ru": "Там ску́чно.",
+   "en": "It's dull there.",
+   "page": 74
+  },
+  {
+   "ru": "(Э́то) тру́дно, но интере́сно.",
+   "en": "It's difficult but interesting.",
+   "page": 74
+  },
+  {
+   "ru": "Там тру́дно рабо́тать.",
+   "en": "It's difficult to work there.",
+   "page": 74
+  },
+  {
+   "ru": "Почему́ здесь так жа́рко? — Потому́ что кондиционе́р пло́хо рабо́тает.",
+   "en": "Why is it so hot here? — Because the air-conditioner doesn't work well.",
+   "page": 74
+  },
+  {
+   "ru": "Э́то тру́дно? — Нет. Легко́.",
+   "en": "Is it difficult? — No, it's easy.",
+   "page": 75
+  },
+  {
+   "ru": "Сего́дня жа́рко.",
+   "en": "It's hot today.",
+   "page": 75
+  },
+  {
+   "ru": "Там ску́чно, а здесь интере́сно.",
+   "en": "It's dull there and here it's interesting.",
+   "page": 75
+  },
+  {
+   "ru": "О́чень пло́хо!",
+   "en": "It's very bad.",
+   "page": 75
+  },
+  {
+   "ru": "Сли́шком до́рого!",
+   "en": "It's too expensive.",
+   "page": 75
+  },
+  {
+   "ru": "Э́то ва́жно, а э́то не о́чень ва́жно.",
+   "en": "This is important and this is not very important.",
+   "page": 75
+  },
+  {
+   "ru": "А э́то легко́, но ску́чно.",
+   "en": "And this is easy but dull.",
+   "page": 75
+  },
+  {
+   "ru": "Я тебя́ внима́тельно слу́шаю.",
+   "en": "I am listening to you attentively.",
+   "page": 75
+  },
+  {
+   "ru": "Е́сли ты говори́шь не о́чень бы́стро, я тебя́ хорошо́ понима́ю.",
+   "en": "When you don't speak too fast I understand you well.",
+   "page": 75
+  },
+  {
+   "ru": "Она́ тебя́ хорошо́ по́мнит. А ты её?",
+   "en": "She remembers you well. And you?",
+   "page": 75
+  },
+  {
+   "ru": "Он её пло́хо зна́ет.",
+   "en": "He doesn't know her well.",
+   "page": 75
+  },
+  {
+   "ru": "Что ты чита́ешь? — Рома́н «Идио́т». — И как? — О́чень интере́сно, но тру́дно.",
+   "en": "What are you reading? — The novel “Idiot”. — How is it? — It's very interesting but difficult.",
+   "page": 75
+  },
+  {
+   "ru": "Говоря́т, там тру́дно рабо́тать.",
+   "en": "They say it's difficult to work there.",
+   "page": 75
+  },
+  {
+   "ru": "Как ты ду́маешь, здесь опа́сно? — Нет. Я ду́маю, здесь не так опа́сно, как говоря́т.",
+   "en": "Do you think it is dangerous here? — No, I don't. I think it's not so dangerous as people say.",
+   "page": 75
+  },
+  {
+   "ru": "Тру́дно изуча́ть ру́сский? — Нет. Э́то не так тру́дно, как говоря́т.",
+   "en": "Is it difficult to study Russian? — No, it isn't as difficult as people say.",
+   "page": 75
+  },
+  {
+   "ru": "Почему́ здесь так хо́лодно? — Не зна́ю.",
+   "en": "Why is it so cold here? — I don't know.",
+   "page": 76
+  },
+  {
+   "ru": "Вы меня́ понима́ете? — Да, немно́го.",
+   "en": "Do you understand me? — Yes, I understand you a little.",
+   "page": 76
+  },
+  {
+   "ru": "Там ава́рия! Э́то ужа́сно!",
+   "en": "There is an accident. It's terrible.",
+   "page": 76
+  },
+  {
+   "ru": "Джон изуча́ет ру́сский.",
+   "en": "John learns Russian.",
+   "page": 77
+  },
+  {
+   "ru": "Джон говори́т по-ру́сски.",
+   "en": "John speaks Russian.",
+   "page": 77
+  },
+  {
+   "ru": "Джон хорошо́ чита́ет по-ру́сски.",
+   "en": "John reads well in Russian.",
+   "page": 77
+  },
+  {
+   "ru": "Я пло́хо говорю́ по-англи́йски.",
+   "en": "I speak English badly.",
+   "page": 77
+  },
+  {
+   "ru": "Де́ти изуча́ют англи́йский.",
+   "en": "Children learn English.",
+   "page": 77
+  },
+  {
+   "ru": "Я немно́го говорю́ по-англи́йски.",
+   "en": "I speak a little English.",
+   "page": 77
+  },
+  {
+   "ru": "Он зна́ет испа́нский.",
+   "en": "He knows Spanish.",
+   "page": 77
+  },
+  {
+   "ru": "Я говорю́ то́лько по-ру́сски.",
+   "en": "I just speak Russian.",
+   "page": 77
+  },
+  {
+   "ru": "Я понима́ю по-англи́йски, но не говорю́.",
+   "en": "I understand English but cannot speak it.",
+   "page": 77
+  },
+  {
+   "ru": "Пётр Ива́нович! У нас есть вопро́с! Как по-англи́йски «Сего́дня жа́рко»? — «It's hot today». — Спаси́бо!",
+   "en": "Pyotr Ivanovich! We have a question! How do you say «Сегодня жарко» in English? — «It's hot today». — Thank you!",
+   "page": 79
+  }
+ ],
+ "topics": [
+  {
+   "code": "3.1",
+   "summary": [
+    "The hard/soft distinction of word endings matters in the plural.",
+    "Masculine and feminine nouns take the same plural endings: -Ы (hard) and -И (soft).",
+    "Neuter nouns take -А (hard, from -О) and -Я (soft, from -Е).",
+    "Masculine: add -Ы to a consonant (стол – столы́); change -Й or -Ь to -И (музе́й – музе́и, слова́рь – словари́).",
+    "Feminine: change -А to -Ы (шко́ла – шко́лы); change -Я or -Ь to -И (неде́ля – неде́ли, пло́щадь – пло́щади).",
+    "Never write Ы after к, г, х, ж, ш, ч, щ – write И instead (каранда́ш – карандаши́, соба́ка – соба́ки).",
+    "Exceptions: ребёнок – де́ти, челове́к – лю́ди, брат – бра́тья, друг – друзья́, сестра́ – сёстры, день – дни, ры́нок – ры́нки. Some nouns have only singular (молоко́, вода́) or only plural (де́ньги, очки́)."
+   ],
+   "table": {
+    "headers": [
+     "",
+     "masculine (consonant)",
+     "masculine (Й / Ь)",
+     "feminine (-А)",
+     "feminine (-Я / Ь)",
+     "neuter (-О)",
+     "neuter (-Е)"
+    ],
+    "rows": [
+     [
+      "singular",
+      "студе́нт",
+      "музе́й, слова́рь",
+      "шко́ла",
+      "экску́рсия, пло́щадь",
+      "сло́во",
+      "мо́ре"
+     ],
+     [
+      "plural ending",
+      "-Ы",
+      "-И",
+      "-Ы",
+      "-И",
+      "-А",
+      "-Я"
+     ],
+     [
+      "plural",
+      "студе́нты",
+      "музе́и, словари́",
+      "шко́лы",
+      "экску́рсии, пло́щади",
+      "слова́",
+      "моря́"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "стол – столы́",
+     "en": "table – tables"
+    },
+    {
+     "ru": "неде́ля – неде́ли",
+     "en": "week – weeks"
+    },
+    {
+     "ru": "окно́ – о́кна",
+     "en": "window – windows"
+    },
+    {
+     "ru": "каранда́ш – карандаши́",
+     "en": "pencil – pencils"
+    },
+    {
+     "ru": "друг – друзья́",
+     "en": "friend – friends"
+    },
+    {
+     "ru": "ребёнок – де́ти",
+     "en": "child – children"
+    }
+   ]
+  },
+  {
+   "code": "3.2",
+   "summary": [
+    "To say «I have …» Russian uses «У меня́ есть …» (lit. «there is … at me»).",
+    "The pattern is: у + object form of the pronoun + есть + thing (У меня́ есть журна́л).",
+    "The thing you have is the grammatical subject, not the person.",
+    "«есть» is the only surviving present-tense form of «to be» and is used in this construction. Иметь («to have») sounds official, so «Я име́ю журна́л» is unnatural.",
+    "After the preposition У, его́, её, их become него́, неё, них (у него́, у неё, у них).",
+    "Question «Who has …?» is «У кого́ есть …?»; the short answer is «У меня́ (есть)».",
+    "In a dialogue, shorten the question to the key element and repeat the same pronoun form: «У тебя́ есть …? – Да. А у тебя́?»"
+   ],
+   "table": {
+    "headers": [
+     "English",
+     "Russian"
+    ],
+    "rows": [
+     [
+      "I have …",
+      "У меня́ есть …"
+     ],
+     [
+      "You have … (ты)",
+      "У тебя́ есть …"
+     ],
+     [
+      "He has …",
+      "У него́ есть …"
+     ],
+     [
+      "She has …",
+      "У неё есть …"
+     ],
+     [
+      "We have …",
+      "У нас есть …"
+     ],
+     [
+      "You have … (вы)",
+      "У вас есть …"
+     ],
+     [
+      "They have …",
+      "У них есть …"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "У меня́ есть журна́л.",
+     "en": "I have a magazine."
+    },
+    {
+     "ru": "У него́ есть маши́на.",
+     "en": "He has a car."
+    },
+    {
+     "ru": "У вас есть пробле́ма, а у нас есть реше́ние.",
+     "en": "You have a problem, we have a solution."
+    },
+    {
+     "ru": "У кого́ есть кни́га? — У меня́ есть.",
+     "en": "Who has a book? — I do."
+    },
+    {
+     "ru": "У тебя́ есть сестра́? — Да, есть. А у тебя́?",
+     "en": "Do you have a sister? — Yes, I do. And you?"
+    }
+   ]
+  },
+  {
+   "code": "3.3",
+   "summary": [
+    "Present-tense forms of the 1st and 2nd conjugations are similar, with a slight difference in endings.",
+    "1st conjugation: remove -ть and add the ending (рабо́та|ть → я рабо́таю, ты рабо́таешь).",
+    "2nd conjugation: remove -ить or -еть (three letters) and add the ending (говор|и́ть → я говорю́, ты говори́шь).",
+    "2nd conjugation endings: -Ю, -ИШЬ, -ИТ, -ИМ, -ИТЕ, -ЯТ.",
+    "2nd conjugation verbs in this unit: говори́ть, по́мнить, смотре́ть, стро́ить, кури́ть.",
+    "Indefinite-personal sentences have no subject; the verb is in the 3rd person plural (они́): «Говоря́т, …» = they say; «Здесь не ку́рят» = no smoking here."
+   ],
+   "table": {
+    "headers": [
+     "person",
+     "1st conj. ending",
+     "2nd conj. ending",
+     "рабо́тать (I)",
+     "говори́ть (II)"
+    ],
+    "rows": [
+     [
+      "я",
+      "-Ю",
+      "-Ю",
+      "рабо́таю",
+      "говорю́"
+     ],
+     [
+      "ты",
+      "-ЕШЬ",
+      "-ИШЬ",
+      "рабо́таешь",
+      "говори́шь"
+     ],
+     [
+      "он / она́ / оно́",
+      "-ЕТ",
+      "-ИТ",
+      "рабо́тает",
+      "говори́т"
+     ],
+     [
+      "мы",
+      "-ЕМ",
+      "-ИМ",
+      "рабо́таем",
+      "говори́м"
+     ],
+     [
+      "вы",
+      "-ЕТЕ",
+      "-ИТЕ",
+      "рабо́таете",
+      "говори́те"
+     ],
+     [
+      "они́",
+      "-ЮТ",
+      "-ЯТ",
+      "рабо́тают",
+      "говоря́т"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "То́мас, ты говори́шь по-ру́сски? — Да, говорю́.",
+     "en": "Thomas, do you speak Russian? — Yes, I do."
+    },
+    {
+     "ru": "Что де́лают де́ти? — Они́ смо́трят фильм.",
+     "en": "What are the children doing? — They are watching a film."
+    },
+    {
+     "ru": "И́горь, ты ку́ришь? — Нет, я не курю́.",
+     "en": "Igor, do you smoke? — No, I don't smoke."
+    },
+    {
+     "ru": "Извини́те, я не по́мню, как Вас зову́т.",
+     "en": "Excuse me, I don't remember your name."
+    },
+    {
+     "ru": "Здесь стро́ят стадио́н.",
+     "en": "A stadium is being built here."
+    }
+   ]
+  },
+  {
+   "code": "3.4",
+   "summary": [
+    "Russian adverbs answer the question «Как?» (How?). Most end in -О (хорошо́, ме́дленно).",
+    "Adverbs do not change form; they describe an action (Она́ мно́го говори́т).",
+    "In English many words work as both adjective and adverb. In Russian they differ: хорошо́ (adverb) vs хоро́ший (adjective).",
+    "Adverbs can form whole sentences, and «Э́то» (it) can be omitted: Сего́дня тепло́. Там ску́чно.",
+    "Intensifiers go before adverbs: не, о́чень, так, не о́чень, сли́шком (о́чень тру́дно = very difficult).",
+    "Language names: use «знать / изуча́ть» + ру́сский, but «говори́ть / понима́ть / чита́ть» + по-ру́сски (Джон изуча́ет ру́сский; Джон говори́т по-ру́сски)."
+   ],
+   "table": {
+    "headers": [
+     "adverb",
+     "meaning",
+     "opposite",
+     "meaning"
+    ],
+    "rows": [
+     [
+      "хорошо́",
+      "good / well",
+      "пло́хо",
+      "bad"
+     ],
+     [
+      "интере́сно",
+      "interesting",
+      "ску́чно",
+      "boring / dull"
+     ],
+     [
+      "до́рого",
+      "expensive",
+      "дёшево",
+      "cheap"
+     ],
+     [
+      "мно́го",
+      "many / much / a lot",
+      "немно́го / ма́ло",
+      "little"
+     ],
+     [
+      "бы́стро",
+      "quickly / fast",
+      "ме́дленно",
+      "slowly"
+     ],
+     [
+      "тру́дно",
+      "difficult",
+      "легко́",
+      "easy"
+     ],
+     [
+      "гро́мко",
+      "loud",
+      "ти́хо",
+      "quiet"
+     ],
+     [
+      "хо́лодно",
+      "cold",
+      "тепло́ / жа́рко",
+      "warm / hot"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Как он рабо́тает? — Хорошо́.",
+     "en": "How does he work? — He works well."
+    },
+    {
+     "ru": "Сего́дня тепло́.",
+     "en": "It's warm today."
+    },
+    {
+     "ru": "(Э́то) тру́дно, но интере́сно.",
+     "en": "It's difficult but interesting."
+    },
+    {
+     "ru": "Сли́шком до́рого!",
+     "en": "It's too expensive."
+    },
+    {
+     "ru": "Я понима́ю по-англи́йски, но не говорю́.",
+     "en": "I understand English but cannot speak it."
+    }
+   ]
+  }
+ ]
+}

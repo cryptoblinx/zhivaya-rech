@@ -1,0 +1,1725 @@
+{
+ "vocab": [
+  {
+   "ru": "го́род",
+   "en": "city, town",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 80
+  },
+  {
+   "ru": "письмо́",
+   "en": "letter",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 80
+  },
+  {
+   "ru": "шко́ла",
+   "en": "school",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 80
+  },
+  {
+   "ru": "музе́й",
+   "en": "museum",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 80
+  },
+  {
+   "ru": "мо́ре",
+   "en": "sea",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 80
+  },
+  {
+   "ru": "дере́вня",
+   "en": "village",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 80
+  },
+  {
+   "ru": "слова́рь",
+   "en": "dictionary",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 80
+  },
+  {
+   "ru": "зада́ние",
+   "en": "task, assignment",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 80
+  },
+  {
+   "ru": "Росси́я",
+   "en": "Russia",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 80
+  },
+  {
+   "ru": "пло́щадь",
+   "en": "square (in a city)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 80
+  },
+  {
+   "ru": "институ́т",
+   "en": "institute",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 80
+  },
+  {
+   "ru": "у́лица",
+   "en": "street; outdoors",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 80
+  },
+  {
+   "ru": "де́ти",
+   "en": "children",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 80
+  },
+  {
+   "ru": "гуля́ть",
+   "en": "to walk, to stroll",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я гуля́ю, ты гуля́ешь)",
+   "page": 80
+  },
+  {
+   "ru": "рабо́тать",
+   "en": "to work",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я рабо́таю, ты рабо́таешь)",
+   "page": 80
+  },
+  {
+   "ru": "рестора́н",
+   "en": "restaurant",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "бар",
+   "en": "bar",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "о́фис",
+   "en": "office",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "трамва́й",
+   "en": "tram",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "календа́рь",
+   "en": "calendar",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "ко́мната",
+   "en": "room",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 81
+  },
+  {
+   "ru": "семья́",
+   "en": "family",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 81
+  },
+  {
+   "ru": "о́зеро",
+   "en": "lake",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 81
+  },
+  {
+   "ru": "ме́сто",
+   "en": "place, spot",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 81
+  },
+  {
+   "ru": "кафе́",
+   "en": "café",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 81
+  },
+  {
+   "ru": "банк",
+   "en": "bank",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to relax, to be on holiday",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отдыха́ю, ты отдыха́ешь)",
+   "page": 81
+  },
+  {
+   "ru": "обе́дать",
+   "en": "to have lunch",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я обе́даю, ты обе́даешь)",
+   "page": 81
+  },
+  {
+   "ru": "студе́нт",
+   "en": "student",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "дом",
+   "en": "house, home",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 81
+  },
+  {
+   "ru": "до́ма",
+   "en": "at home",
+   "pos": "adverb",
+   "gram": null,
+   "page": 81
+  },
+  {
+   "ru": "сад",
+   "en": "garden",
+   "pos": "noun",
+   "gram": "m., в саду́",
+   "page": 81
+  },
+  {
+   "ru": "лес",
+   "en": "forest",
+   "pos": "noun",
+   "gram": "m., в лесу́",
+   "page": 81
+  },
+  {
+   "ru": "аэропо́рт",
+   "en": "airport",
+   "pos": "noun",
+   "gram": "m., в аэропорту́",
+   "page": 81
+  },
+  {
+   "ru": "па́рк",
+   "en": "park",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 82
+  },
+  {
+   "ru": "ску́чно",
+   "en": "boring, dull",
+   "pos": "adverb",
+   "gram": null,
+   "page": 82
+  },
+  {
+   "ru": "тру́дно",
+   "en": "difficult",
+   "pos": "adverb",
+   "gram": null,
+   "page": 82
+  },
+  {
+   "ru": "о́чень",
+   "en": "very",
+   "pos": "adverb",
+   "gram": null,
+   "page": 82
+  },
+  {
+   "ru": "хо́лодно",
+   "en": "cold (it is cold)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 82
+  },
+  {
+   "ru": "сего́дня",
+   "en": "today",
+   "pos": "adverb",
+   "gram": null,
+   "page": 82
+  },
+  {
+   "ru": "дире́ктор",
+   "en": "director, manager",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 82
+  },
+  {
+   "ru": "ма́ма",
+   "en": "mum",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 82
+  },
+  {
+   "ru": "де́лать",
+   "en": "to do, to make",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я де́лаю, ты де́лаешь)",
+   "page": 82
+  },
+  {
+   "ru": "компью́тер",
+   "en": "computer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 82
+  },
+  {
+   "ru": "друг",
+   "en": "friend",
+   "pos": "noun",
+   "gram": "m., pl. друзья́",
+   "page": 82
+  },
+  {
+   "ru": "Аме́рика",
+   "en": "America",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 82
+  },
+  {
+   "ru": "по́мнить",
+   "en": "to remember",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я по́мню, ты по́мнишь)",
+   "page": 82
+  },
+  {
+   "ru": "игра́ть",
+   "en": "to play; to act (in a film)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я игра́ю, ты игра́ешь)",
+   "page": 82
+  },
+  {
+   "ru": "фильм",
+   "en": "film",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 82
+  },
+  {
+   "ru": "кни́га",
+   "en": "book",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 82
+  },
+  {
+   "ru": "А́фрика",
+   "en": "Africa",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 82
+  },
+  {
+   "ru": "вы́ставка",
+   "en": "exhibition",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 82
+  },
+  {
+   "ru": "обе́д",
+   "en": "lunch",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 82
+  },
+  {
+   "ru": "Кита́й",
+   "en": "China",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 83
+  },
+  {
+   "ru": "да́ча",
+   "en": "dacha, country house",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 83
+  },
+  {
+   "ru": "статья́",
+   "en": "article",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 83
+  },
+  {
+   "ru": "футбо́л",
+   "en": "football",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 83
+  },
+  {
+   "ru": "стадио́н",
+   "en": "stadium",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 83
+  },
+  {
+   "ru": "у́жинать",
+   "en": "to have dinner",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я у́жинаю, ты у́жинаешь)",
+   "page": 83
+  },
+  {
+   "ru": "клуб",
+   "en": "club",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 83
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop, store",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 83
+  },
+  {
+   "ru": "тури́ст",
+   "en": "tourist",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 84
+  },
+  {
+   "ru": "библиоте́ка",
+   "en": "library",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 84
+  },
+  {
+   "ru": "журна́л",
+   "en": "magazine, journal",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 84
+  },
+  {
+   "ru": "стол",
+   "en": "table, desk",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 84
+  },
+  {
+   "ru": "кури́ть",
+   "en": "to smoke",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я курю́, ты ку́ришь)",
+   "page": 84
+  },
+  {
+   "ru": "за́втракать",
+   "en": "to have breakfast",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я за́втракаю, ты за́втракаешь)",
+   "page": 84
+  },
+  {
+   "ru": "смотре́ть",
+   "en": "to watch, to look",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я смотрю́, ты смо́тришь)",
+   "page": 84
+  },
+  {
+   "ru": "но́вости",
+   "en": "news",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 84
+  },
+  {
+   "ru": "интерне́т",
+   "en": "the internet",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 84
+  },
+  {
+   "ru": "секрета́рь",
+   "en": "secretary",
+   "pos": "noun",
+   "gram": "m./f.",
+   "page": 84
+  },
+  {
+   "ru": "покупа́ть",
+   "en": "to buy",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я покупа́ю, ты покупа́ешь)",
+   "page": 84
+  },
+  {
+   "ru": "газе́та",
+   "en": "newspaper",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 84
+  },
+  {
+   "ru": "кио́ск",
+   "en": "kiosk",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 84
+  },
+  {
+   "ru": "перево́дчик",
+   "en": "translator, interpreter",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 85
+  },
+  {
+   "ru": "изуча́ть",
+   "en": "to study (a subject)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я изуча́ю, ты изуча́ешь)",
+   "page": 85
+  },
+  {
+   "ru": "фру́кты",
+   "en": "fruit",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 85
+  },
+  {
+   "ru": "теа́тр",
+   "en": "theatre",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 85
+  },
+  {
+   "ru": "жить",
+   "en": "to live",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я живу́, ты живёшь, они́ живу́т)",
+   "page": 86
+  },
+  {
+   "ru": "вме́сте",
+   "en": "together",
+   "pos": "adverb",
+   "gram": null,
+   "page": 86
+  },
+  {
+   "ru": "знать",
+   "en": "to know",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я зна́ю, ты зна́ешь)",
+   "page": 87
+  },
+  {
+   "ru": "ру́сский язы́к",
+   "en": "the Russian language",
+   "pos": "phrase",
+   "gram": null,
+   "page": 87
+  },
+  {
+   "ru": "хорошо́",
+   "en": "well, good",
+   "pos": "adverb",
+   "gram": null,
+   "page": 87
+  },
+  {
+   "ru": "подру́га",
+   "en": "friend (female)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 87
+  },
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 87
+  },
+  {
+   "ru": "брат",
+   "en": "brother",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 87
+  },
+  {
+   "ru": "экономи́ст",
+   "en": "economist",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 87
+  },
+  {
+   "ru": "экску́рсия",
+   "en": "excursion",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 87
+  },
+  {
+   "ru": "мэ́рия",
+   "en": "town hall",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 87
+  },
+  {
+   "ru": "аудито́рия",
+   "en": "lecture room",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 87
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 88
+  },
+  {
+   "ru": "страна́",
+   "en": "country",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 89
+  },
+  {
+   "ru": "университе́т",
+   "en": "university",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "юг",
+   "en": "south",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "су́мка",
+   "en": "bag",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 89
+  },
+  {
+   "ru": "о́стров",
+   "en": "island",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "пляж",
+   "en": "beach",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 90
+  },
+  {
+   "ru": "плане́та",
+   "en": "planet",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 90
+  },
+  {
+   "ru": "фи́рма",
+   "en": "firm, company",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 90
+  },
+  {
+   "ru": "бале́т",
+   "en": "ballet",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "рабо́та",
+   "en": "work, job",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 89
+  },
+  {
+   "ru": "уро́к",
+   "en": "lesson",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 90
+  },
+  {
+   "ru": "спекта́кль",
+   "en": "performance, play",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "о́пера",
+   "en": "opera",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 89
+  },
+  {
+   "ru": "конце́рт",
+   "en": "concert",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "филармо́ния",
+   "en": "philharmonic hall",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 89
+  },
+  {
+   "ru": "у́жин",
+   "en": "dinner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "переры́в",
+   "en": "break",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 89
+  },
+  {
+   "ru": "дискоте́ка",
+   "en": "discothèque, disco",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 89
+  },
+  {
+   "ru": "вокза́л",
+   "en": "railway station",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 90
+  },
+  {
+   "ru": "по́чта",
+   "en": "post office",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 90
+  },
+  {
+   "ru": "заво́д",
+   "en": "factory",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 90
+  },
+  {
+   "ru": "о́тпуск",
+   "en": "holiday, leave",
+   "pos": "noun",
+   "gram": "m., в о́тпуске",
+   "page": 90
+  },
+  {
+   "ru": "командиро́вка",
+   "en": "business trip",
+   "pos": "noun",
+   "gram": "f., в командиро́вке",
+   "page": 90
+  },
+  {
+   "ru": "ча́сто",
+   "en": "often",
+   "pos": "adverb",
+   "gram": null,
+   "page": 92
+  },
+  {
+   "ru": "ре́дко",
+   "en": "seldom, rarely",
+   "pos": "adverb",
+   "gram": null,
+   "page": 92
+  },
+  {
+   "ru": "обы́чно",
+   "en": "usually",
+   "pos": "adverb",
+   "gram": null,
+   "page": 92
+  },
+  {
+   "ru": "всегда́",
+   "en": "always",
+   "pos": "adverb",
+   "gram": null,
+   "page": 92
+  },
+  {
+   "ru": "иногда́",
+   "en": "sometimes",
+   "pos": "adverb",
+   "gram": null,
+   "page": 92
+  },
+  {
+   "ru": "никогда́ не",
+   "en": "never",
+   "pos": "phrase",
+   "gram": "used with a negative verb",
+   "page": 92
+  },
+  {
+   "ru": "кварти́ра",
+   "en": "flat, apartment",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 92
+  },
+  {
+   "ru": "сериа́л",
+   "en": "TV series, soap",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 92
+  },
+  {
+   "ru": "ка́рты",
+   "en": "cards",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 93
+  },
+  {
+   "ru": "слу́шать",
+   "en": "to listen to",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я слу́шаю, ты слу́шаешь)",
+   "page": 93
+  },
+  {
+   "ru": "проду́кты",
+   "en": "groceries, food products",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 93
+  },
+  {
+   "ru": "гиперма́ркет",
+   "en": "hypermarket",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 93
+  },
+  {
+   "ru": "то́же",
+   "en": "also, too",
+   "pos": "adverb",
+   "gram": null,
+   "page": 93
+  },
+  {
+   "ru": "там",
+   "en": "there",
+   "pos": "adverb",
+   "gram": null,
+   "page": 93
+  },
+  {
+   "ru": "телеви́зор",
+   "en": "TV set",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 93
+  },
+  {
+   "ru": "жена́",
+   "en": "wife",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 93
+  },
+  {
+   "ru": "то́лько",
+   "en": "only",
+   "pos": "adverb",
+   "gram": null,
+   "page": 93
+  },
+  {
+   "ru": "потому́ что",
+   "en": "because",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 93
+  },
+  {
+   "ru": "е́сть",
+   "en": "there is / there are; (to) have",
+   "pos": "other",
+   "gram": "У меня́ есть… = I have…",
+   "page": 93
+  },
+  {
+   "ru": "у",
+   "en": "at, by (У меня́ = I have)",
+   "pos": "preposition",
+   "gram": "+ gen.",
+   "page": 93
+  },
+  {
+   "ru": "ска́нер",
+   "en": "scanner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 94
+  },
+  {
+   "ru": "де́душка",
+   "en": "grandfather",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 94
+  },
+  {
+   "ru": "здесь",
+   "en": "here",
+   "pos": "adverb",
+   "gram": null,
+   "page": 94
+  },
+  {
+   "ru": "лифт",
+   "en": "lift, elevator",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 94
+  },
+  {
+   "ru": "аспири́н",
+   "en": "aspirin",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 94
+  },
+  {
+   "ru": "электри́чество",
+   "en": "electricity",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 95
+  },
+  {
+   "ru": "кондиционе́р",
+   "en": "air conditioner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 95
+  },
+  {
+   "ru": "метро́",
+   "en": "metro, underground",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 95
+  },
+  {
+   "ru": "стро́ить",
+   "en": "to build",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я стро́ю, ты стро́ишь)",
+   "page": 95
+  },
+  {
+   "ru": "почему́",
+   "en": "why",
+   "pos": "other",
+   "gram": null,
+   "page": 95
+  },
+  {
+   "ru": "го́ры",
+   "en": "mountains",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 95
+  },
+  {
+   "ru": "гости́ница",
+   "en": "hotel",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 96
+  },
+  {
+   "ru": "маши́на",
+   "en": "car",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 96
+  },
+  {
+   "ru": "ша́хматы",
+   "en": "chess",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 96
+  },
+  {
+   "ru": "райо́н",
+   "en": "district",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 96
+  },
+  {
+   "ru": "бассе́йн",
+   "en": "swimming pool",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 96
+  },
+  {
+   "ru": "кабине́т",
+   "en": "office (study), private room",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 96
+  },
+  {
+   "ru": "попуга́й",
+   "en": "parrot",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 96
+  },
+  {
+   "ru": "жизнь",
+   "en": "life",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 96
+  },
+  {
+   "ru": "ключи́",
+   "en": "keys",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 97
+  },
+  {
+   "ru": "ко́шка",
+   "en": "cat",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 97
+  },
+  {
+   "ru": "биле́т",
+   "en": "ticket",
+   "pos": "noun",
+   "gram": "m., pl. биле́ты",
+   "page": 97
+  },
+  {
+   "ru": "вино́",
+   "en": "wine",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 97
+  },
+  {
+   "ru": "очки́",
+   "en": "glasses",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 97
+  },
+  {
+   "ru": "ры́ба",
+   "en": "fish",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 97
+  },
+  {
+   "ru": "соба́ка",
+   "en": "dog",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 97
+  },
+  {
+   "ru": "де́ньги",
+   "en": "money",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 97
+  },
+  {
+   "ru": "молоко́",
+   "en": "milk",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 97
+  },
+  {
+   "ru": "сыр",
+   "en": "cheese",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 97
+  },
+  {
+   "ru": "холоди́льник",
+   "en": "refrigerator",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 97
+  },
+  {
+   "ru": "ку́хня",
+   "en": "kitchen",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 97
+  },
+  {
+   "ru": "окно́",
+   "en": "window",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 97
+  },
+  {
+   "ru": "дива́н",
+   "en": "sofa",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 97
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "– Где ты рабо́таешь? – Я рабо́таю в институ́те.",
+   "en": "Where do you work? — I work at an institute.",
+   "page": 80
+  },
+  {
+   "ru": "– Где де́ти? – Де́ти гуля́ют на у́лице.",
+   "en": "Where are the children? — The children are walking in the street.",
+   "page": 80
+  },
+  {
+   "ru": "– Где рабо́тает Анто́н? – Он рабо́тает в ба́нке.",
+   "en": "Where does Anton work? — He works in a bank.",
+   "page": 81
+  },
+  {
+   "ru": "– А где рабо́тает Све́та? – Она́ рабо́тает в музе́е.",
+   "en": "And where does Sveta work? — She works in a museum.",
+   "page": 81
+  },
+  {
+   "ru": "– Где де́ти? – Они́ сейча́с в шко́ле.",
+   "en": "Where are the children? — They are at school now.",
+   "page": 81
+  },
+  {
+   "ru": "Мы отдыха́ем в дере́вне.",
+   "en": "We are spending our holiday in the village.",
+   "page": 81
+  },
+  {
+   "ru": "Ната́ша отдыха́ет на о́зере.",
+   "en": "Natasha is relaxing at the lake.",
+   "page": 81
+  },
+  {
+   "ru": "Студе́нты обе́дают в кафе́.",
+   "en": "The students are having lunch in a café.",
+   "page": 81
+  },
+  {
+   "ru": "– Де́ти в шко́ле? – Нет, они́ до́ма.",
+   "en": "Are the children at school? — No, they are at home.",
+   "page": 81
+  },
+  {
+   "ru": "– Где де́ти? – Они́ гуля́ют в па́рке.",
+   "en": "Where are the children? — They are walking in the park.",
+   "page": 82
+  },
+  {
+   "ru": "В о́фисе рабо́тать не тру́дно, но о́чень ску́чно.",
+   "en": "It's not difficult to work in the office but very dull.",
+   "page": 82
+  },
+  {
+   "ru": "– Где ма́ма? – Она́ в саду́.",
+   "en": "Where is mum? — She is in the garden.",
+   "page": 82
+  },
+  {
+   "ru": "Сего́дня на у́лице о́чень хо́лодно.",
+   "en": "It's very cold today outdoors.",
+   "page": 82
+  },
+  {
+   "ru": "Све́та и Ма́ша гуля́ют на у́лице.",
+   "en": "Sveta and Masha are walking in the street.",
+   "page": 82
+  },
+  {
+   "ru": "– Дире́ктор в о́фисе? – Да, он на ме́сте.",
+   "en": "Is the director in the office? — Yes, he is there.",
+   "page": 82
+  },
+  {
+   "ru": "– А где Ива́н? Что он де́лает? – Он в ко́мнате. Рабо́тает на компью́тере.",
+   "en": "And where is Ivan? What is he doing? — He is in his room. He is working at the computer.",
+   "page": 82
+  },
+  {
+   "ru": "У меня́ есть друзья́ в Аме́рике.",
+   "en": "I have friends in America.",
+   "page": 82
+  },
+  {
+   "ru": "– Све́та, ты не по́мнишь, кто игра́ет в фи́льме «Му́мия»? – Не по́мню.",
+   "en": "Sveta, do you remember by chance, who acts in «The Mummy»? — I don't remember.",
+   "page": 82
+  },
+  {
+   "ru": "– Где вы живёте? – Мы живём в Ло́ндоне.",
+   "en": "Where do you live? — We live in London.",
+   "page": 86
+  },
+  {
+   "ru": "Ива́н и Мари́на живу́т вме́сте.",
+   "en": "Ivan and Marina live together.",
+   "page": 86
+  },
+  {
+   "ru": "В Петербу́рге тру́дно жить, е́сли ты не зна́ешь ру́сский язы́к.",
+   "en": "It's difficult to live in St. Petersburg if you don't know the Russian language.",
+   "page": 87
+  },
+  {
+   "ru": "Мы живём хорошо́!",
+   "en": "We live well.",
+   "page": 87
+  },
+  {
+   "ru": "У меня́ в Аме́рике есть друзья́. Их зову́т Ри́чард и То́мас.",
+   "en": "I have friends in America. Their names are Richard and Thomas.",
+   "page": 87
+  },
+  {
+   "ru": "То́мас живёт в Лос-Андже́лесе, а Ри́чард в Бо́стоне.",
+   "en": "Thomas lives in Los Angeles and Richard lives in Boston.",
+   "page": 87
+  },
+  {
+   "ru": "У меня́ в Герма́нии есть подру́га. Она́ живёт в Мю́нхене.",
+   "en": "I have a friend in Germany. She lives in Munich.",
+   "page": 87
+  },
+  {
+   "ru": "Ива́н никогда́ не ку́рит в кварти́ре.",
+   "en": "Ivan never smokes in his flat.",
+   "page": 92
+  },
+  {
+   "ru": "Ви́ктор никогда́ не смо́трит сериа́лы.",
+   "en": "Victor never watches soaps.",
+   "page": 92
+  },
+  {
+   "ru": "Я никогда́ не игра́ю в ка́рты.",
+   "en": "I never play cards.",
+   "page": 93
+  },
+  {
+   "ru": "Де́ти меня́ никогда́ не слу́шают.",
+   "en": "Children never listen to me.",
+   "page": 93
+  },
+  {
+   "ru": "Он никогда́ не чита́ет газе́ты и не смо́трит но́вости.",
+   "en": "He never reads newspapers or watches news.",
+   "page": 93
+  },
+  {
+   "ru": "– Где ты обы́чно за́втракаешь? – Я обы́чно за́втракаю до́ма. А ты? – А я ре́дко за́втракаю до́ма. Я обы́чно за́втракаю в Макдо́нальдсе.",
+   "en": "Where do you usually have breakfast? — I usually have breakfast at home. And you? — I seldom have breakfast at home. I usually have breakfast at McDonald's.",
+   "page": 93
+  },
+  {
+   "ru": "– Обы́чно я покупа́ю проду́кты в гиперма́ркете «ОКЕЙ». А ты где? – Я то́же иногда́ покупа́ю проду́кты там.",
+   "en": "Usually I buy groceries in the OKEY hypermarket. And you, where? — I also sometimes buy groceries there.",
+   "page": 93
+  },
+  {
+   "ru": "– Ты ча́сто смо́тришь телеви́зор? – Нет, я о́чень ре́дко смотрю́ телеви́зор.",
+   "en": "Do you often watch TV? — No, I very seldom watch TV.",
+   "page": 93
+  },
+  {
+   "ru": "– А жена́? – Жена́ ча́сто смо́трит телеви́зор. Обы́чно она́ смо́трит сериа́лы.",
+   "en": "And your wife? — My wife often watches TV. She usually watches soaps.",
+   "page": 93
+  },
+  {
+   "ru": "– А ты что смо́тришь? – Я смотрю́ то́лько но́вости!",
+   "en": "And what do you watch? — I watch only the news!",
+   "page": 93
+  },
+  {
+   "ru": "– Обы́чно мы отдыха́ем в клу́бе «Сноб». – Я то́же иногда́ отдыха́ю там.",
+   "en": "Usually we relax in the club «Snob». — I also sometimes relax there.",
+   "page": 93
+  },
+  {
+   "ru": "Я ре́дко покупа́ю газе́ты, потому́ что обы́чно смотрю́ но́вости в интерне́те.",
+   "en": "I seldom buy newspapers, because I usually watch the news on the internet.",
+   "page": 93
+  },
+  {
+   "ru": "У меня́ есть кни́га.",
+   "en": "I have a book.",
+   "page": 93
+  },
+  {
+   "ru": "В го́роде есть теа́тр.",
+   "en": "There is a theater in the town.",
+   "page": 93
+  },
+  {
+   "ru": "У нас в го́роде есть теа́тр.",
+   "en": "There is a theater in our town.",
+   "page": 94
+  },
+  {
+   "ru": "У них в го́роде есть музе́й.",
+   "en": "There is a museum in their town.",
+   "page": 94
+  },
+  {
+   "ru": "У них в о́фисе есть ска́нер.",
+   "en": "There is a scanner in their office.",
+   "page": 94
+  },
+  {
+   "ru": "У нас в о́фисе не рабо́тает ска́нер.",
+   "en": "In our office the scanner doesn't work.",
+   "page": 94
+  },
+  {
+   "ru": "У нас в семье́ ку́рит то́лько де́душка.",
+   "en": "In our family only grandfather smokes.",
+   "page": 94
+  },
+  {
+   "ru": "– Све́та, у нас до́ма есть слова́рь? – Нет. Но у меня́ на рабо́те слова́рь есть.",
+   "en": "Sveta, do we have a dictionary at home? — No, we don't. But I have a dictionary at my workplace.",
+   "page": 94
+  },
+  {
+   "ru": "Здесь есть лифт.",
+   "en": "Here is a lift.",
+   "page": 94
+  },
+  {
+   "ru": "В библиоте́ке есть газе́ты и журна́лы.",
+   "en": "There are newspapers and journals at the library.",
+   "page": 94
+  },
+  {
+   "ru": "У неё в су́мке есть аспири́н.",
+   "en": "She has aspirin in her bag.",
+   "page": 94
+  },
+  {
+   "ru": "У неё в ко́мнате есть телеви́зор.",
+   "en": "She has a TV in her room.",
+   "page": 94
+  },
+  {
+   "ru": "– У вас в кварти́ре есть электри́чество? – Да, есть. А у вас? – А у нас нет.",
+   "en": "Is there electricity in your flat? — Yes, there is. And in your flat? — No, there isn't.",
+   "page": 95
+  },
+  {
+   "ru": "– У тебя́ до́ма есть интерне́т? – Да, есть. А у тебя́? – У меня́ то́же есть.",
+   "en": "Is there internet at your home? — Yes, there is. And at your home? — Yes, there is, too.",
+   "page": 95
+  },
+  {
+   "ru": "– У вас до́ма есть кондиционе́р? – Да, есть. А у вас? – У нас нет.",
+   "en": "Do you have an air-conditioner at home? — Yes, I do. And you? — No, we don't.",
+   "page": 95
+  },
+  {
+   "ru": "У них в о́фисе не рабо́тает кондиционе́р.",
+   "en": "The air-conditioner in their office doesn't work.",
+   "page": 95
+  },
+  {
+   "ru": "У нас в го́роде стро́ят метро́.",
+   "en": "The metro is built in our city.",
+   "page": 95
+  },
+  {
+   "ru": "Извини́те, но у нас в рестора́не не ку́рят!",
+   "en": "Sorry, smoking is not allowed in our restaurant!",
+   "page": 95
+  },
+  {
+   "ru": "– Ма́ма, у тебя́ в ко́мнате рабо́тает кондиционе́р? – Да, рабо́тает. – А у меня́ (в ко́мнате) не рабо́тает.",
+   "en": "Mum, does the air-conditioner work in your room? — Yes, it does. — But in mine it doesn't.",
+   "page": 95
+  },
+  {
+   "ru": "– Анто́н, у вас в кварти́ре интерне́т рабо́тает? – Да, рабо́тает. А у вас? – А у нас не рабо́тает.",
+   "en": "Anthony, does the Internet work in your flat? — Yes, it does. And in yours? — No, it doesn't.",
+   "page": 95
+  },
+  {
+   "ru": "– Почему́ де́ти смо́трят телеви́зор у нас в ко́мнате? – Потому́ что у них в ко́мнате телеви́зор не рабо́тает.",
+   "en": "Why do the children watch TV in our room? — Because the TV in their room doesn't work.",
+   "page": 95
+  },
+  {
+   "ru": "Где? – У нас в семье́",
+   "en": "Where? — In our family",
+   "page": 94
+  },
+  {
+   "ru": "Где? – У неё в су́мке",
+   "en": "Where? — In her bag",
+   "page": 94
+  },
+  {
+   "ru": "Где? – У них в о́фисе",
+   "en": "Where? — In their office",
+   "page": 94
+  },
+  {
+   "ru": "Где? – У тебя́ на рабо́те",
+   "en": "Where? — At your work",
+   "page": 94
+  },
+  {
+   "ru": "Где? – У вас в ко́мнате",
+   "en": "Where? — In your room",
+   "page": 94
+  },
+  {
+   "ru": "Где? – У меня́ до́ма",
+   "en": "Where? — At my home",
+   "page": 94
+  },
+  {
+   "ru": "Где? – У него́ на столе́",
+   "en": "Where? — On his desk",
+   "page": 94
+  },
+  {
+   "ru": "Где? – У нас в Петербу́рге",
+   "en": "Where? — In our city, in Petersburg",
+   "page": 94
+  },
+  {
+   "ru": "Где сыр? – Он в холоди́льнике.",
+   "en": "Where is the cheese? — It is in the refrigerator.",
+   "page": 97
+  },
+  {
+   "ru": "Где Све́та? – Она́ до́ма.",
+   "en": "Where is Sveta? — She is at home.",
+   "page": 97
+  },
+  {
+   "ru": "Где кни́га? – Я не зна́ю, где она́.",
+   "en": "Where is the book? — I don't know where it is.",
+   "page": 97
+  }
+ ],
+ "topics": [
+  {
+   "code": "4.1",
+   "summary": [
+    "To answer the question ГДЕ? (Where?), Russian uses the prepositions В or НА followed by a noun in the prepositional case.",
+    "Most singular nouns take the ending -е in the prepositional case: masculine add -е (банк → в ба́нке); nouns in -й or -ь change it to -е (музе́й → в музе́е, слова́рь → в словаре́).",
+    "Feminine nouns change -а / -я to -е (шко́ла → в шко́ле, дере́вня → в дере́вне); neuter nouns change -о / -е to -е (мо́ре → на мо́ре).",
+    "Feminine nouns in -ия and neuter nouns in -ие take -ии (Росси́я → в Росси́и, зада́ние → в зада́нии); feminine nouns in -ь take -и (пло́щадь → на пло́щади). Compare the regular семья́ → в семье́, Коре́я → в Коре́е.",
+    "Exceptions: дом → до́ма (at home, no preposition); a few masculine nouns have a stressed ending -у: в саду́, в лесу́, в аэропорту́.",
+    "В means «inside» or a building (в па́рке, в теа́тре, в шко́ле); НА means «outside», an open place, a process or an event (на у́лице, на стадио́не, на рабо́те, на конце́рте).",
+    "Exceptions to the В / НА logic: в о́тпуске, в командиро́вке; на заво́де, на по́чте, на вокза́ле.",
+    "The verb жить (to live) is 1st conjugation but irregular: я живу́, ты живёшь, он живёт, мы живём, вы живёте, они́ живу́т."
+   ],
+   "table": {
+    "headers": [
+     "Gender",
+     "Rule (nominative → prepositional)",
+     "Examples"
+    ],
+    "rows": [
+     [
+      "m. (он)",
+      "+ -е; -й / -ь → -е",
+      "го́род → в го́роде; музе́й → в музе́е; слова́рь → в словаре́"
+     ],
+     [
+      "n. (оно́)",
+      "-о / -е → -е; -ие → -ии",
+      "письмо́ → в письме́; мо́ре → на мо́ре; зада́ние → в зада́нии"
+     ],
+     [
+      "f. (она́)",
+      "-а / -я → -е; -ия → -ии; -ь → -и",
+      "шко́ла → в шко́ле; дере́вня → в дере́вне; Росси́я → в Росси́и; пло́щадь → на пло́щади"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "– Где ты рабо́таешь? – Я рабо́таю в институ́те.",
+     "en": "Where do you work? — I work at an institute."
+    },
+    {
+     "ru": "– Где де́ти? – Де́ти гуля́ют на у́лице.",
+     "en": "Where are the children? — The children are walking in the street."
+    },
+    {
+     "ru": "Мы отдыха́ем в дере́вне.",
+     "en": "We are spending our holiday in the village."
+    },
+    {
+     "ru": "– Де́ти в шко́ле? – Нет, они́ до́ма.",
+     "en": "Are the children at school? — No, they are at home."
+    },
+    {
+     "ru": "– Где ма́ма? – Она́ в саду́.",
+     "en": "Where is mum? — She is in the garden."
+    },
+    {
+     "ru": "У меня́ в Герма́нии есть подру́га. Она́ живёт в Мю́нхене.",
+     "en": "I have a friend in Germany. She lives in Munich."
+    }
+   ]
+  },
+  {
+   "code": "4.2",
+   "summary": [
+    "Adverbs of frequency tell how often something happens: ча́сто (often), ре́дко (seldom), обы́чно (usually), всегда́ (always), иногда́ (sometimes), никогда́ не (never).",
+    "They usually stand before the verb: Я обы́чно за́втракаю до́ма.",
+    "The Russian «никогда́» is used only with a negative predicate: никогда́ НЕ + verb.",
+    "So Russian uses a double negative: Я никогда́ не игра́ю в ка́рты = I never play cards."
+   ],
+   "table": {
+    "headers": [
+     "Russian",
+     "English"
+    ],
+    "rows": [
+     [
+      "ча́сто",
+      "often"
+     ],
+     [
+      "ре́дко",
+      "seldom"
+     ],
+     [
+      "обы́чно",
+      "usually"
+     ],
+     [
+      "всегда́",
+      "always"
+     ],
+     [
+      "иногда́",
+      "sometimes"
+     ],
+     [
+      "никогда́ не",
+      "never"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Ива́н никогда́ не ку́рит в кварти́ре.",
+     "en": "Ivan never smokes in his flat."
+    },
+    {
+     "ru": "Ви́ктор никогда́ не смо́трит сериа́лы.",
+     "en": "Victor never watches soaps."
+    },
+    {
+     "ru": "Я никогда́ не игра́ю в ка́рты.",
+     "en": "I never play cards."
+    },
+    {
+     "ru": "– Ты ча́сто смо́тришь телеви́зор? – Нет, я о́чень ре́дко смотрю́ телеви́зор.",
+     "en": "Do you often watch TV? — No, I very seldom watch TV."
+    },
+    {
+     "ru": "Я ре́дко покупа́ю газе́ты, потому́ что обы́чно смотрю́ но́вости в интерне́те.",
+     "en": "I seldom buy newspapers, because I usually watch the news on the internet."
+    }
+   ]
+  },
+  {
+   "code": "4.3",
+   "summary": [
+    "English «I have…» and «There is / There are…» are both translated into Russian by one construction: у + person/place + есть + thing.",
+    "У меня́ есть кни́га = I have a book; В го́роде есть теа́тр = There is a theater in the town.",
+    "Instead of the possessive «our / their / your…» before a place, Russian uses «у нас», «у них», «у тебя́»…: У нас в го́роде есть теа́тр = There is a theater in our town.",
+    "This pattern is typical in answer to ГДЕ?: У нас в семье́, У неё в су́мке, У тебя́ на рабо́те, У меня́ до́ма.",
+    "«У нас в Петербу́рге» is used when the speaker lives in Petersburg and sees it as home.",
+    "The pronouns он, она́, они́ can replace inanimate nouns too: Где кни́га? – Я не зна́ю, где она́."
+   ],
+   "table": {
+    "headers": [
+     "Где?",
+     "English"
+    ],
+    "rows": [
+     [
+      "У нас в семье́",
+      "in our family"
+     ],
+     [
+      "У неё в су́мке",
+      "in her bag"
+     ],
+     [
+      "У них в о́фисе",
+      "in their office"
+     ],
+     [
+      "У тебя́ на рабо́те",
+      "at your work"
+     ],
+     [
+      "У вас в ко́мнате",
+      "in your room"
+     ],
+     [
+      "У меня́ до́ма",
+      "at my home"
+     ],
+     [
+      "У него́ на столе́",
+      "on his desk"
+     ],
+     [
+      "У нас в Петербу́рге",
+      "in our city / in Petersburg"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "У меня́ есть кни́га.",
+     "en": "I have a book."
+    },
+    {
+     "ru": "В го́роде есть теа́тр.",
+     "en": "There is a theater in the town."
+    },
+    {
+     "ru": "У нас в го́роде есть теа́тр.",
+     "en": "There is a theater in our town."
+    },
+    {
+     "ru": "У них в о́фисе есть ска́нер.",
+     "en": "There is a scanner in their office."
+    },
+    {
+     "ru": "У неё в ко́мнате есть телеви́зор.",
+     "en": "She has a TV in her room."
+    },
+    {
+     "ru": "– У тебя́ до́ма есть интерне́т? – Да, есть. А у тебя́?",
+     "en": "Is there internet at your home? — Yes, there is. And at your home?"
+    }
+   ]
+  }
+ ]
+}

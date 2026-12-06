@@ -1,0 +1,1251 @@
+{
+ "id": "tolstoy-15",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Рассказ",
+ "words": 179,
+ "titleRu": "Как ма́льчик расска́зывал про то, как его́ не взя́ли в го́род",
+ "titleEn": "How a Boy Told About Not Being Taken to Town",
+ "level": 2,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "verbs of motion",
+  "accusative of direction (в город, на улицу)",
+  "direct speech"
+ ],
+ "summaryEn": "A boy begs his father to take him to town, but the father refuses. The boy cries himself to sleep and dreams he goes to town with his father and gets a kalach. When he wakes, the father comes home with a real kalach for him.",
+ "moral": "A child's longing and a parent's small act of kindness: the father keeps the boy in mind and brings the treat, and the boy's joy is complete.",
+ "culture": [
+  {
+   "title": "The Russian stove",
+   "text": "In a peasant izba the big brick stove (пе́чь) was the center of the home. It heated the house, baked bread and cooked food. Its flat top was the warmest place to sleep, so children climbed up on it (влез на печку) to get warm after playing in the cold."
+  },
+  {
+   "title": "Kalach",
+   "text": "A калач is a white wheat roll, often shaped like a ring or a padlock. In villages, where everyday bread was dark rye, white bread was a treat. Bringing back a kalach from town was a classic gift for a child."
+  },
+  {
+   "title": "Father and village life",
+   "text": "Peasant children called their father ба́тя or ба́тюшка, which are warm, informal words. A trip to town was a big event, and in winter it was cold and long, so a small child was often left at home. Tolstoy wrote this story for his village school primer, using simple speech like the children's own."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Собра́лся ба́тюшка в го́род, а я ему́ говорю́: «Ба́тя, возьми́ меня́ с собо́й».",
+   "en": "Father got ready to go to town, and I said to him: «Daddy, take me with you.»",
+   "literal": "Got-ready father to town, and I to-him say: «Daddy, take me with self.»",
+   "note": "The verb comes first in Russian, which is common in storytelling. The present говорю́ is used for a past event to make it vivid. с собо́й literally means «with oneself» and here means «with you».",
+   "tokens": [
+    {
+     "t": "Собра́лся",
+     "lemma": "собра́ться",
+     "gloss": "got ready, set about",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "ба́тюшка",
+     "lemma": "ба́тюшка",
+     "gloss": "father (affectionate)",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "го́род",
+     "lemma": "го́род",
+     "gloss": "town, city",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "говорю́",
+     "lemma": "говори́ть",
+     "gloss": "say",
+     "gram": "verb, present, 1st sg, 2nd conjugation"
+    },
+    {
+     "t": "Ба́тя",
+     "lemma": "ба́тя",
+     "gloss": "Daddy",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "возьми́",
+     "lemma": "взять",
+     "gloss": "take",
+     "gram": "verb, imperative, sg"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "собо́й",
+     "lemma": "себя́",
+     "gloss": "oneself (with you)",
+     "gram": "reflexive pronoun, instrumental"
+    }
+   ]
+  },
+  {
+   "ru": "А он говори́т: «Ты там замёрзнешь; куда́ тебя́».",
+   "en": "And he said: «You'll freeze there; where would we take you?»",
+   "literal": "And he says: «You there will-freeze; where you.»",
+   "note": "куда́ тебя́ is a short, elliptical phrase with the verb left out: «where (would I take) you?», meaning «no way».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "там",
+     "lemma": "там",
+     "gloss": "there",
+     "gram": "adverb"
+    },
+    {
+     "t": "замёрзнешь",
+     "lemma": "замёрзнуть",
+     "gloss": "you will freeze",
+     "gram": "verb, future, 2nd sg, perfective"
+    },
+    {
+     "t": "куда́",
+     "lemma": "куда́",
+     "gloss": "where to",
+     "gram": "adverb"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Я поверну́лся, запла́кал и пошёл в чула́н.",
+   "en": "I turned around, started to cry, and went into the storeroom.",
+   "literal": "I turned, began-to-cry and went into storeroom.",
+   "note": "The prefix за- in запла́кал means «began to cry». в чула́н is accusative because it shows direction (into).",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "поверну́лся",
+     "lemma": "поверну́ться",
+     "gloss": "turned around",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "запла́кал",
+     "lemma": "запла́кать",
+     "gloss": "started crying",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb of motion, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "чула́н",
+     "lemma": "чула́н",
+     "gloss": "storeroom, closet off the hall",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Пла́кал-пла́кал и засну́л.",
+   "en": "I cried and cried and fell asleep.",
+   "literal": "Cried-cried and fell-asleep.",
+   "note": "Repeating a verb (пла́кал-пла́кал) shows a long action. The subject я is left out because the verb ending shows it.",
+   "tokens": [
+    {
+     "t": "Пла́кал-пла́кал",
+     "lemma": "пла́кать",
+     "gloss": "cried and cried",
+     "gram": "verb, past, masc., imperfective, repeated"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "засну́л",
+     "lemma": "засну́ть",
+     "gloss": "fell asleep",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "И ви́жу я во сне, бу́дто от на́шей дере́вни небольша́я доро́жка к часо́вне, и ви́жу я — по э́той доро́жке идёт ба́тя.",
+   "en": "And in my dream I see a small path leading from our village to the chapel, and I see Daddy walking along this path.",
+   "literal": "And see I in dream, as-if from our village small path to chapel, and see I — along this path goes Daddy.",
+   "note": "Russian has no verb «to be» in the present, so there is no verb between доро́жка and the place words: «a path (is) from the village to the chapel». The present tense ви́жу is used for a vivid retelling. бу́дто means «as if, as though».",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ви́жу",
+     "lemma": "ви́деть",
+     "gloss": "I see",
+     "gram": "verb, present, 1st sg, 2nd conjugation with alternation"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "во",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "сне",
+     "lemma": "сон",
+     "gloss": "dream, sleep",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "бу́дто",
+     "lemma": "бу́дто",
+     "gloss": "as if, as though",
+     "gram": "conjunction"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "на́шей",
+     "lemma": "наш",
+     "gloss": "our",
+     "gram": "possessive, fem., genitive sg"
+    },
+    {
+     "t": "дере́вни",
+     "lemma": "дере́вня",
+     "gloss": "village",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "небольша́я",
+     "lemma": "небольшо́й",
+     "gloss": "small",
+     "gram": "adjective, fem., nominative sg"
+    },
+    {
+     "t": "доро́жка",
+     "lemma": "доро́жка",
+     "gloss": "little path",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "часо́вне",
+     "lemma": "часо́вня",
+     "gloss": "chapel",
+     "gram": "noun, fem., dative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ви́жу",
+     "lemma": "ви́деть",
+     "gloss": "I see",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "э́той",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, fem., dative sg"
+    },
+    {
+     "t": "доро́жке",
+     "lemma": "доро́жка",
+     "gloss": "path",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "идёт",
+     "lemma": "идти́",
+     "gloss": "is walking",
+     "gram": "verb of motion, present, 3rd sg"
+    },
+    {
+     "t": "ба́тя",
+     "lemma": "ба́тя",
+     "gloss": "Daddy",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я догна́л его́, и мы пошли́ с ним вме́сте в го́род.",
+   "en": "I caught up with him, and we went to town together.",
+   "literal": "I caught-up him, and we went with him together to town.",
+   "note": "пошли́ is a perfective past of идти́: «set off, went». с ним вме́сте is a doubled «with him together».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "догна́л",
+     "lemma": "догна́ть",
+     "gloss": "caught up with",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пошли́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb of motion, past, plural, perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ним",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, instrumental (after preposition)"
+    },
+    {
+     "t": "вме́сте",
+     "lemma": "вме́сте",
+     "gloss": "together",
+     "gram": "adverb"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "го́род",
+     "lemma": "го́род",
+     "gloss": "town",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Иду́ я и ви́жу — впереди́ то́пится пе́чка.",
+   "en": "I am walking along and I see a stove burning ahead of me.",
+   "literal": "Walk I and see — ahead is-being-heated little-stove.",
+   "note": "Tolstoy puts the verb first, and the present tense makes the dream vivid. то́пится means «is lit, is burning»; the -ся ending gives it a passive meaning, «is being fired».",
+   "tokens": [
+    {
+     "t": "Иду́",
+     "lemma": "идти́",
+     "gloss": "I walk",
+     "gram": "verb of motion, present, 1st sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ви́жу",
+     "lemma": "ви́деть",
+     "gloss": "I see",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "впереди́",
+     "lemma": "впереди́",
+     "gloss": "ahead",
+     "gram": "adverb"
+    },
+    {
+     "t": "то́пится",
+     "lemma": "топи́ться",
+     "gloss": "is burning, is being fired",
+     "gram": "verb, present, 3rd sg, reflexive"
+    },
+    {
+     "t": "пе́чка",
+     "lemma": "пе́чка",
+     "gloss": "stove",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я говорю́: «Ба́тя, э́то го́род?»",
+   "en": "I say: «Daddy, is this the town?»",
+   "literal": "I say: «Daddy, this town?»",
+   "note": "There is no verb «to be» in the present tense. A question is formed with intonation alone: э́то го́род? = «(Is) this (a/the) town?».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "говорю́",
+     "lemma": "говори́ть",
+     "gloss": "say",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "Ба́тя",
+     "lemma": "ба́тя",
+     "gloss": "Daddy",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́то",
+     "gloss": "this",
+     "gram": "demonstrative, neuter"
+    },
+    {
+     "t": "го́род",
+     "lemma": "го́род",
+     "gloss": "town",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "А он говори́т: «Он са́мый».",
+   "en": "And he says: «That's the one.»",
+   "literal": "And he says: «It very-one.»",
+   "note": "Он са́мый is an idiom: «the very one, exactly it». Here он means «it» because го́род is masculine.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "са́мый",
+     "lemma": "са́мый",
+     "gloss": "the very (one)",
+     "gram": "adjective, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м мы дошли́ до пе́чки, и ви́жу я — там пеку́т калачи́.",
+   "en": "Then we reached the stove, and I see that they are baking kalaches there.",
+   "literal": "Then we reached to stove, and see I — there bake kalaches.",
+   "note": "до + genitive means «as far as, up to». пеку́т (they bake) with no subject is an impersonal «they»: «people are baking».",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "дошли́",
+     "lemma": "дойти́",
+     "gloss": "reached, got as far as",
+     "gram": "verb of motion, past, plural, perfective"
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "up to",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "пе́чки",
+     "lemma": "пе́чка",
+     "gloss": "stove",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ви́жу",
+     "lemma": "ви́деть",
+     "gloss": "I see",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "там",
+     "lemma": "там",
+     "gloss": "there",
+     "gram": "adverb"
+    },
+    {
+     "t": "пеку́т",
+     "lemma": "печь",
+     "gloss": "they bake",
+     "gram": "verb, present, 3rd pl, 1st conjugation"
+    },
+    {
+     "t": "калачи́",
+     "lemma": "кала́ч",
+     "gloss": "kalaches (white bread rolls)",
+     "gram": "noun, masc., accusative pl",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я говорю́: «Купи́ мне кала́чика».",
+   "en": "I say: «Buy me a little kalach.»",
+   "literal": "I say: «Buy to-me little-kalach.»",
+   "note": "кала́чика is a diminutive («little kalach»). The genitive ending suggests «some, a bit of»; a modern speaker would say кала́чик.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "говорю́",
+     "lemma": "говори́ть",
+     "gloss": "say",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "Купи́",
+     "lemma": "купи́ть",
+     "gloss": "buy",
+     "gram": "verb, imperative, sg, perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me, to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "кала́чика",
+     "lemma": "кала́чик",
+     "gloss": "a little kalach",
+     "gram": "noun, masc., diminutive, genitive sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Он купи́л и дал мне.",
+   "en": "He bought one and gave it to me.",
+   "literal": "He bought and gave to-me.",
+   "note": "Russian often leaves out an object that is obvious: «bought (it) and gave (it) to me».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "купи́л",
+     "lemma": "купи́ть",
+     "gloss": "bought",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дал",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    }
+   ]
+  },
+  {
+   "ru": "Тут я просну́лся, встал, обу́лся, взял рукави́цы и пошёл на у́лицу.",
+   "en": "Then I woke up, got up, put on my boots, took my mittens and went outside.",
+   "literal": "Here I woke-up, stood-up, put-on-shoes, took mittens and went onto street.",
+   "note": "Five perfective past verbs in a row show quick, completed actions. на у́лицу (accusative) shows motion «out into the street». обу́лся means «put on one's footwear».",
+   "tokens": [
+    {
+     "t": "Тут",
+     "lemma": "тут",
+     "gloss": "then, at this point",
+     "gram": "adverb"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "просну́лся",
+     "lemma": "просну́ться",
+     "gloss": "woke up",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "встал",
+     "lemma": "встать",
+     "gloss": "got up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "обу́лся",
+     "lemma": "обу́ться",
+     "gloss": "put on my shoes",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "рукави́цы",
+     "lemma": "рукави́ца",
+     "gloss": "mittens",
+     "gram": "noun, fem., accusative pl",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went",
+     "gram": "verb of motion, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, out to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "у́лицу",
+     "lemma": "у́лица",
+     "gloss": "street, outdoors",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "На у́лице ребя́та ката́ются на ледя́нках и на сала́зках.",
+   "en": "Outside, the children are sledding on ice-sleds and on little sleighs.",
+   "literal": "On street kids ride on ice-sleds and on sleds.",
+   "note": "на у́лице (prepositional) tells where, and на у́лицу in the previous sentence (accusative) tells where to. ката́ться means «to ride for fun», here sliding on sleds. A ледя́нка is a flat sled with an ice-coated bottom, and сала́зки are simple sleds.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on, in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "у́лице",
+     "lemma": "у́лица",
+     "gloss": "street, outside",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "ребя́та",
+     "lemma": "ребя́та",
+     "gloss": "kids, children",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "ката́ются",
+     "lemma": "ката́ться",
+     "gloss": "ride, slide for fun",
+     "gram": "verb, present, 3rd pl, reflexive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ледя́нках",
+     "lemma": "ледя́нка",
+     "gloss": "ice-sleds (sleds with ice-coated runners)",
+     "gram": "noun, fem., prepositional pl",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "сала́зках",
+     "lemma": "сала́зки",
+     "gloss": "small sleds, sleighs",
+     "gram": "noun, plural, prepositional",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я стал с ни́ми ката́ться и ката́лся до тех пор, пока́ не иззя́б.",
+   "en": "I started sledding with them and sledded until I was chilled to the bone.",
+   "literal": "I began with them to-ride and rode until those time, while not got-chilled.",
+   "note": "стал + infinitive means «began to do». до тех пор, пока́ не… means «until…»: the Russian structure includes не, which English leaves out. иззя́б is an old or dialect word meaning «got thoroughly cold».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ни́ми",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, instrumental (after preposition)"
+    },
+    {
+     "t": "ката́ться",
+     "lemma": "ката́ться",
+     "gloss": "to ride, to slide",
+     "gram": "verb, infinitive, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ката́лся",
+     "lemma": "ката́ться",
+     "gloss": "rode, slid",
+     "gram": "verb, past, masc., imperfective, reflexive"
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "until, up to",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, genitive pl"
+    },
+    {
+     "t": "пор",
+     "lemma": "пора́",
+     "gloss": "time",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "пока́",
+     "lemma": "пока́",
+     "gloss": "while, until",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not (part of «until»)",
+     "gram": "particle"
+    },
+    {
+     "t": "иззя́б",
+     "lemma": "иззя́бнуть",
+     "gloss": "got chilled through, froze",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "То́лько я верну́лся и влез на пе́чку, слы́шу — ба́тя верну́лся из го́рода.",
+   "en": "I had only just come back and climbed up on the stove when I heard that Daddy had come back from town.",
+   "literal": "Only I returned and climbed onto stove, hear — Daddy returned from town.",
+   "note": "То́лько… here means «as soon as, no sooner than». влез на пе́чку: the big Russian stove had a warm sleeping shelf on top, and на + accusative shows motion up onto it. из го́рода uses the genitive after из («from»).",
+   "tokens": [
+    {
+     "t": "То́лько",
+     "lemma": "то́лько",
+     "gloss": "as soon as, only",
+     "gram": "particle/conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "верну́лся",
+     "lemma": "верну́ться",
+     "gloss": "returned, came back",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "влез",
+     "lemma": "влезть",
+     "gloss": "climbed up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "пе́чку",
+     "lemma": "пе́чка",
+     "gloss": "stove",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "слы́шу",
+     "lemma": "слы́шать",
+     "gloss": "I hear",
+     "gram": "verb, present, 1st sg, 2nd conjugation"
+    },
+    {
+     "t": "ба́тя",
+     "lemma": "ба́тя",
+     "gloss": "Daddy",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "верну́лся",
+     "lemma": "верну́ться",
+     "gloss": "came back",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "го́рода",
+     "lemma": "го́род",
+     "gloss": "town",
+     "gram": "noun, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Я обра́довался, вскочи́л и говорю́: «Ба́тя, что — купи́л мне кала́чика?»",
+   "en": "I was delighted, jumped up and said: «Daddy, did you buy me a little kalach?»",
+   "literal": "I rejoiced, jumped-up and say: «Daddy, what — bought to-me little-kalach?»",
+   "note": "что here works like a question word that introduces a yes/no question («well, did you…?»), not «what». The second говорю́ is present tense again, used to make the story vivid.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "обра́довался",
+     "lemma": "обра́доваться",
+     "gloss": "was glad, rejoiced",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "вскочи́л",
+     "lemma": "вскочи́ть",
+     "gloss": "jumped up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говорю́",
+     "lemma": "говори́ть",
+     "gloss": "say",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "Ба́тя",
+     "lemma": "ба́тя",
+     "gloss": "Daddy",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "well, so (introduces a question)",
+     "gram": "particle"
+    },
+    {
+     "t": "купи́л",
+     "lemma": "купи́ть",
+     "gloss": "did you buy",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "кала́чика",
+     "lemma": "кала́чик",
+     "gloss": "a little kalach",
+     "gram": "noun, masc., diminutive, genitive sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Он говори́т: «Купи́л», и дал мне кала́ч.",
+   "en": "He says: «I did,» and gave me a kalach.",
+   "literal": "He says: «Bought,» and gave to-me kalach.",
+   "note": "A yes/no question is often answered by repeating the verb: купи́л = «(I) bought (it)», meaning «yes».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Купи́л",
+     "lemma": "купи́ть",
+     "gloss": "(I) bought",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дал",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "кала́ч",
+     "lemma": "кала́ч",
+     "gloss": "kalach (white bread roll)",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я с пе́чи скочи́л на ла́вку и стал пляса́ть от ра́дости.",
+   "en": "I jumped from the stove onto the bench and began to dance for joy.",
+   "literal": "I from stove jumped onto bench and began to-dance from joy.",
+   "note": "с пе́чи («from the stove») is the opposite of на пе́чку («onto the stove»): с/со + genitive, на + accusative. от ра́дости means «from joy, out of joy», using от + genitive. скочи́л is an old or dialect form of the modern спры́гнул or соскочи́л.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "пе́чи",
+     "lemma": "печь",
+     "gloss": "stove",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "скочи́л",
+     "lemma": "скочи́ть",
+     "gloss": "jumped",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ла́вку",
+     "lemma": "ла́вка",
+     "gloss": "bench",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "пляса́ть",
+     "lemma": "пляса́ть",
+     "gloss": "to dance",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ра́дости",
+     "lemma": "ра́дость",
+     "gloss": "joy",
+     "gram": "noun, fem., genitive sg"
+    }
+   ]
+  }
+ ]
+}

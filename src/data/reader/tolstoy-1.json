@@ -1,0 +1,455 @@
+{
+ "id": "tolstoy-1",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 60,
+ "titleRu": "Мураве́й и голу́бка",
+ "titleEn": "The Ant and the Dove",
+ "level": 2,
+ "summaryEn": "An ant nearly drowns in a stream, and a dove saves it by throwing it a branch. Later a hunter sets a net for the dove, and the ant bites the hunter so the dove can escape.",
+ "moral": "Kindness is repaid with kindness, and even the small and weak can help those who have helped them.",
+ "culture": [
+  {
+   "title": "Tolstoy's fables for children",
+   "text": "Tolstoy wrote this fable for his «Русские книги для чтения» (Russian Readers), which he made for peasant children's schools. It retells an ancient fable, often credited to Aesop, in very plain, short sentences. In Russian a fable (басня) always ends with a clear moral, and the form is also tied to Ivan Krylov, Russia's most famous fabulist."
+  },
+  {
+   "title": "Голубь and голубка",
+   "text": "Russian has a masculine голубь (male pigeon or dove) and a feminine голубка (female or gentle dove). English has no such pair, but Russian often uses голубка as a tender word for a loved one. Doves also stand for peace and gentleness, which is why this one is the kind helper in the story."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Мураве́й спусти́лся к ручью́: захоте́л напи́ться.",
+   "en": "The ant went down to the stream: he wanted a drink.",
+   "literal": "Ant went-down to stream: wanted to-drink.",
+   "note": "Past-tense verbs end in -л for a masculine subject. The preposition к ('toward') takes the dative case, so ручей becomes ручью. Russian often uses a colon where English would say 'because' or 'he'd gone to...'.",
+   "tokens": [
+    {
+     "t": "Мураве́й",
+     "lemma": "мураве́й",
+     "gloss": "ant",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "спусти́лся",
+     "lemma": "спусти́ться",
+     "gloss": "went down, descended",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ручью́",
+     "lemma": "руче́й",
+     "gloss": "stream, brook",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "захоте́л",
+     "lemma": "захоте́ть",
+     "gloss": "wanted, felt like",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "напи́ться",
+     "lemma": "напи́ться",
+     "gloss": "to drink (to quench thirst)",
+     "gram": "verb, infinitive, perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Волна́ захлестну́ла его́ и чуть не потопи́ла.",
+   "en": "A wave washed over him and almost drowned him.",
+   "literal": "Wave washed-over him and almost not drowned.",
+   "note": "«Чуть не» + past tense means 'almost did something'. It looks like a negative, but the meaning is positive: he almost drowned, and he did not. The object его is not repeated before потопила, which is normal in Russian.",
+   "tokens": [
+    {
+     "t": "Волна́",
+     "lemma": "волна́",
+     "gloss": "wave",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "захлестну́ла",
+     "lemma": "захлестну́ть",
+     "gloss": "washed over, engulfed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "чуть",
+     "lemma": "чуть",
+     "gloss": "almost, barely",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "потопи́ла",
+     "lemma": "потопи́ть",
+     "gloss": "drowned, sank",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Голу́бка несла́ ве́тку;",
+   "en": "A dove was carrying a branch;",
+   "literal": "Dove carried branch;",
+   "note": "Несла is the past tense of нести (to carry), feminine because голубка is feminine. The imperfective verb shows an ongoing action, 'was carrying'. Russian has no articles, so 'a dove' and 'the dove' are both just голубка.",
+   "tokens": [
+    {
+     "t": "Голу́бка",
+     "lemma": "голу́бка",
+     "gloss": "dove (female)",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "несла́",
+     "lemma": "нести́",
+     "gloss": "was carrying",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "ве́тку",
+     "lemma": "ве́тка",
+     "gloss": "branch, twig",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "она́ уви́дела — мураве́й то́нет, и бро́сила ему́ ве́тку в руче́й.",
+   "en": "she saw the ant drowning, and threw the branch to him into the stream.",
+   "literal": "she saw — ant drowns, and threw to-him branch into stream.",
+   "note": "Russian does not need 'that' after 'saw', so the dash simply introduces what she saw. The present tense «тонет» is used because the drowning was happening at the moment of seeing. Ему means 'to him' (dative). В + accusative (в ручей) shows motion into something, unlike в + prepositional, which shows location.",
+   "tokens": [
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "уви́дела",
+     "lemma": "уви́деть",
+     "gloss": "saw, noticed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "мураве́й",
+     "lemma": "мураве́й",
+     "gloss": "ant",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "то́нет",
+     "lemma": "тону́ть",
+     "gloss": "is drowning",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "бро́сила",
+     "lemma": "бро́сить",
+     "gloss": "threw",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ве́тку",
+     "lemma": "ве́тка",
+     "gloss": "branch",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "руче́й",
+     "lemma": "руче́й",
+     "gloss": "stream",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мураве́й сел на ве́тку и спасся.",
+   "en": "The ant climbed onto the branch and was saved.",
+   "literal": "Ant sat onto branch and saved-himself.",
+   "note": "Сел means 'sat down' or 'got onto', not 'was sitting'. На + accusative (на ветку) shows motion onto something. Спасся is reflexive, 'saved himself' or 'was saved', and here it means he got to safety.",
+   "tokens": [
+    {
+     "t": "Мураве́й",
+     "lemma": "мураве́й",
+     "gloss": "ant",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сел",
+     "lemma": "сесть",
+     "gloss": "sat down, got onto",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "ве́тку",
+     "lemma": "ве́тка",
+     "gloss": "branch",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "спа́сся",
+     "lemma": "спасти́сь",
+     "gloss": "was saved, escaped",
+     "gram": "verb, past, masc., perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м охо́тник расста́вил сеть на голу́бку и хоте́л захлопну́ть.",
+   "en": "Later a hunter set a net for the dove and was about to snap it shut.",
+   "literal": "Then hunter set-out net on dove and wanted to-slam-shut.",
+   "note": "На голубку (accusative) means 'for the dove' as the target of the trap. Захлопнуть has no object because 'the net' is understood. Хотел + infinitive can mean 'was about to' as well as 'wanted to'.",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, later",
+     "gram": "adverb"
+    },
+    {
+     "t": "охо́тник",
+     "lemma": "охо́тник",
+     "gloss": "hunter",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "расста́вил",
+     "lemma": "расста́вить",
+     "gloss": "set up, laid out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "сеть",
+     "lemma": "сеть",
+     "gloss": "net",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "for (as a target)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "голу́бку",
+     "lemma": "голу́бка",
+     "gloss": "dove",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хоте́л",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "захлопну́ть",
+     "lemma": "захлопну́ть",
+     "gloss": "to slam shut, snap closed",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Мураве́й подпо́лз к охо́тнику и укуси́л его́ за но́гу;",
+   "en": "The ant crawled up to the hunter and bit him on the leg;",
+   "literal": "Ant crawled-up to hunter and bit him by leg;",
+   "note": "Подполз is the past tense of подползти, 'crawl up to', and it takes к + dative. Russian says 'bit him by the leg' (за ногу, accusative), not 'bit his leg', so the person is the object and the body part comes after за.",
+   "tokens": [
+    {
+     "t": "Мураве́й",
+     "lemma": "мураве́й",
+     "gloss": "ant",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "подпо́лз",
+     "lemma": "подползти́",
+     "gloss": "crawled up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "охо́тнику",
+     "lemma": "охо́тник",
+     "gloss": "hunter",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "укуси́л",
+     "lemma": "укуси́ть",
+     "gloss": "bit",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by, on (the part held or hit)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "но́гу",
+     "lemma": "нога́",
+     "gloss": "leg, foot",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "охо́тник о́хнул и урони́л сеть.",
+   "en": "the hunter gasped and dropped the net.",
+   "literal": "hunter gasped and dropped net.",
+   "note": "Охнуть means to let out an «ох!», a short cry of pain or surprise. English has no single verb for it, so it is translated as 'gasped' or 'cried out'.",
+   "tokens": [
+    {
+     "t": "охо́тник",
+     "lemma": "охо́тник",
+     "gloss": "hunter",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "о́хнул",
+     "lemma": "охну́ть",
+     "gloss": "gasped, cried 'oh!'",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "урони́л",
+     "lemma": "урони́ть",
+     "gloss": "dropped",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "сеть",
+     "lemma": "сеть",
+     "gloss": "net",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Голу́бка вспорхну́ла и улете́ла.",
+   "en": "The dove fluttered up and flew away.",
+   "literal": "Dove fluttered-up and flew-away.",
+   "note": "The prefixes change the meaning of the verbs. Вспорхнуть means 'to flutter up suddenly' and улететь means 'to fly away'. Both are perfective, so each action happens once and is finished.",
+   "tokens": [
+    {
+     "t": "Голу́бка",
+     "lemma": "голу́бка",
+     "gloss": "dove",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "вспорхну́ла",
+     "lemma": "вспорхну́ть",
+     "gloss": "fluttered up, took off",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "улете́ла",
+     "lemma": "улете́ть",
+     "gloss": "flew away",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (perfective and imperfective verbs)",
+  "Accusative of nouns (direct objects and в/на/за + accusative)",
+  "Infinitive after хотел/захотел (\"wanted to…\")"
+ ]
+}

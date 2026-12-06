@@ -1,0 +1,540 @@
+{
+ "id": "tolstoy-33",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 74,
+ "titleRu": "Слон",
+ "titleEn": "The Elephant",
+ "level": 3,
+ "summaryEn": "An Indian man mistreats his elephant and is killed by it. His widow throws her children at the elephant's feet, and the elephant spares them and lets the eldest boy become its new master.",
+ "moral": "Kindness and trust can disarm anger; the elephant answers the widow's desperate plea with mercy and gives the boy the loyalty it had refused to his cruel father.",
+ "culture": [
+  {
+   "title": "What is a «быль»?",
+   "text": "Tolstoy labels this text a «быль», meaning a 'true story' or something that really happened. Russian has this separate word to distinguish true stories from «сказка» (fairy tale) and «басня» (fable). Tolstoy included many such short pieces in his reading primers for village children, the «Азбука» and the «Русская книга для чтения»."
+  },
+  {
+   "title": "Индеец in Tolstoy's time",
+   "text": "Today «индеец» usually means a Native American, but in the 1870s it could also mean a person from India, which fits the elephant here. The modern word for a person from India is «индиец». Tolstoy's readers knew India as a faraway land of elephants."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У одного́ инде́йца был слон.",
+   "en": "An Indian man had an elephant.",
+   "literal": "At one Indian was elephant.",
+   "note": "Russian says possession with «у + genitive» and the verb «быть». In the past tense «был» agrees with the thing possessed (слон, masculine), not with the owner. The genitive form «у одного индейца» is new at this level, but it is related to «у меня есть».",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by (used for possession)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "одного́",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., genitive sg"
+    },
+    {
+     "t": "инде́йца",
+     "lemma": "инде́ец",
+     "gloss": "Indian (man)",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "слон",
+     "lemma": "слон",
+     "gloss": "elephant",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Хозя́ин ду́рно корми́л его́ и заставля́л мно́го рабо́тать.",
+   "en": "The owner fed him badly and made him work a lot.",
+   "literal": "Owner badly fed him and forced much to work.",
+   "note": "«Дурно» is an old-fashioned word for 'badly'; today people say «плохо». «Заставлять» + infinitive means 'to make someone do something'. The imperfective past «заставлял» shows a repeated, ongoing action.",
+   "tokens": [
+    {
+     "t": "Хозя́ин",
+     "lemma": "хозя́ин",
+     "gloss": "owner, master",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ду́рно",
+     "lemma": "ду́рно",
+     "gloss": "badly",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "корми́л",
+     "lemma": "корми́ть",
+     "gloss": "fed",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "заставля́л",
+     "lemma": "заставля́ть",
+     "gloss": "forced, made (someone do)",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "мно́го",
+     "lemma": "мно́го",
+     "gloss": "a lot, much",
+     "gram": "adverb"
+    },
+    {
+     "t": "рабо́тать",
+     "lemma": "рабо́тать",
+     "gloss": "to work",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н раз слон рассерди́лся и наступи́л ного́ю на своего́ хозя́ина.",
+   "en": "Once the elephant got angry and stepped on his owner.",
+   "literal": "One time elephant got-angry and stepped with-foot on his-own owner.",
+   "note": "«Один раз» means 'once, one time'. «Ногою» is the instrumental case ('with the foot'). The ending «-ою» is an older or literary form, and today people usually say «ногой». «Своего» means 'his own' and refers back to the subject (the elephant). Since «хозяин» is a person, the accusative looks like the genitive («своего хозяина»).",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "слон",
+     "lemma": "слон",
+     "gloss": "elephant",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "рассерди́лся",
+     "lemma": "рассерди́ться",
+     "gloss": "got angry",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "наступи́л",
+     "lemma": "наступи́ть",
+     "gloss": "stepped (on)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ного́ю",
+     "lemma": "нога́",
+     "gloss": "with (his) foot",
+     "gram": "noun, fem., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + accusative here"
+    },
+    {
+     "t": "своего́",
+     "lemma": "свой",
+     "gloss": "his own",
+     "gram": "possessive, masc., animate accusative sg"
+    },
+    {
+     "t": "хозя́ина",
+     "lemma": "хозя́ин",
+     "gloss": "owner",
+     "gram": "noun, masc., animate accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Инде́ец у́мер.",
+   "en": "The Indian died.",
+   "literal": "Indian died.",
+   "note": "Russian has no articles (a, the), so «индеец» can mean 'the Indian' or 'an Indian'.",
+   "tokens": [
+    {
+     "t": "Инде́ец",
+     "lemma": "инде́ец",
+     "gloss": "Indian (man)",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "у́мер",
+     "lemma": "умере́ть",
+     "gloss": "died",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ жена́ инде́йца запла́кала, принесла́ свои́х дете́й к слону́ и бро́сила их слону́ под но́ги.",
+   "en": "Then the Indian's wife began to cry, brought her children to the elephant and threw them down under the elephant's feet.",
+   "literal": "Then wife of-Indian began-to-cry, brought her-own children to elephant and threw them to-elephant under feet.",
+   "note": "«Жена индейца»: the genitive shows 'whose' wife. «К слону» uses «к» + dative ('towards'). «Слону под ноги» puts «слону» in the dative to show whose feet, a common Russian way of saying 'at the elephant's feet'. «Под ноги» takes the accusative because it describes movement. The verb prefix «за-» in «заплакала» gives the sense 'burst into tears'.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "жена́",
+     "lemma": "жена́",
+     "gloss": "wife",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "инде́йца",
+     "lemma": "инде́ец",
+     "gloss": "of the Indian",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "запла́кала",
+     "lemma": "запла́кать",
+     "gloss": "began to cry, burst into tears",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "принесла́",
+     "lemma": "принести́",
+     "gloss": "brought (carrying)",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "свои́х",
+     "lemma": "свой",
+     "gloss": "her own",
+     "gram": "possessive, animate accusative pl"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, animate accusative pl"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "слону́",
+     "lemma": "слон",
+     "gloss": "to the elephant",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "бро́сила",
+     "lemma": "бро́сить",
+     "gloss": "threw",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "слону́",
+     "lemma": "слон",
+     "gloss": "(to) the elephant",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition + accusative (motion)"
+    },
+    {
+     "t": "но́ги",
+     "lemma": "нога́",
+     "gloss": "feet, legs",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ сказа́ла: «Слон! ты уби́л отца́, убе́й и их».",
+   "en": "She said: “Elephant! You killed their father, so kill them too.”",
+   "literal": "She said: Elephant! you killed father, kill also them.",
+   "note": "Russian often leaves out 'their' when it is obvious, so «отца» is simply 'the father'. «И» here means 'also, too'. «Убей» is the imperative (command) of «убить». She uses «ты», the informal 'you', to address the elephant.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Слон",
+     "lemma": "слон",
+     "gloss": "elephant",
+     "gram": "noun, masc., nominative sg (used as address)"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you (informal)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "уби́л",
+     "lemma": "уби́ть",
+     "gloss": "killed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "отца́",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., animate accusative sg"
+    },
+    {
+     "t": "убе́й",
+     "lemma": "уби́ть",
+     "gloss": "kill!",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "also, too",
+     "gram": null
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Слон посмотре́л на дете́й, взял хо́ботом ста́ршего, потихо́ньку подня́л и посади́л его́ себе́ на ше́ю.",
+   "en": "The elephant looked at the children, took the eldest with his trunk, slowly lifted him up and set him on his own neck.",
+   "literal": "Elephant looked at children, took with-trunk eldest, quietly lifted and seated him to-himself on neck.",
+   "note": "«Хоботом» is instrumental, meaning 'with/by means of the trunk'. «Старшего» is an adjective used as a noun ('the eldest one'). «Потихоньку» is a colloquial word meaning 'gently, slowly, quietly'. «Себе на шею» is literally 'onto himself onto the neck', i.e. onto his own neck. «Взял», «поднял» and «посадил» are perfective verbs, which show a sequence of completed actions.",
+   "tokens": [
+    {
+     "t": "Слон",
+     "lemma": "слон",
+     "gloss": "elephant",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "посмотре́л",
+     "lemma": "посмотре́ть",
+     "gloss": "looked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, animate accusative pl"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "хо́ботом",
+     "lemma": "хо́бот",
+     "gloss": "with (his) trunk",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "ста́ршего",
+     "lemma": "ста́ршийй",
+     "gloss": "the eldest (one)",
+     "gram": "adjective used as noun, masc., animate accusative sg"
+    },
+    {
+     "t": "потихо́ньку",
+     "lemma": "потихо́ньку",
+     "gloss": "slowly, gently",
+     "gram": "adverb, colloquial"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "lifted up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "посади́л",
+     "lemma": "посади́ть",
+     "gloss": "set, seated",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "(onto) himself, his own",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative (motion)"
+    },
+    {
+     "t": "ше́ю",
+     "lemma": "ше́я",
+     "gloss": "neck",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "И слон стал слу́шаться э́того ма́льчика и рабо́тать для него́.",
+   "en": "And the elephant began to obey this boy and to work for him.",
+   "literal": "And elephant became to-obey this boy and to-work for him.",
+   "note": "«Стал» + infinitive means 'began to'. The verb «слушаться» ('to obey') takes the genitive, so we get «этого мальчика». «Для него» uses «н-» at the start of «него» because it comes after a preposition.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "слон",
+     "lemma": "слон",
+     "gloss": "elephant",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began, became",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "слу́шаться",
+     "lemma": "слу́шаться",
+     "gloss": "to obey",
+     "gram": "verb, infinitive, imperfective, reflexive (+ genitive)"
+    },
+    {
+     "t": "э́того",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, masc., genitive sg"
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "рабо́тать",
+     "lemma": "рабо́тать",
+     "gloss": "to work",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "для",
+     "lemma": "для",
+     "gloss": "for",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (masc., fem., plural)",
+  "Accusative of nouns",
+  "Imperative (убей)",
+  "Genitive and instrumental forms (glossed)"
+ ]
+}

@@ -1,0 +1,2048 @@
+{
+ "id": "tolstoy-7",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Описание",
+ "words": 298,
+ "titleRu": "Эскимо́сы",
+ "titleEn": "The Eskimos",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "plural of nouns",
+  "нет + genitive",
+  "instrumental case",
+  "habitual «бывает»"
+ ],
+ "summaryEn": "Tolstoy describes the land of the Eskimos, with its long polar night and short summer. He covers their snow houses, their food, their clothes made from animal skins, and how the women carry their babies.",
+ "moral": null,
+ "culture": [
+  {
+   "title": "Tolstoy's reading books",
+   "text": "Tolstoy wrote short factual pieces like this for his “Azbuka” and “Russian Books for Reading”. He used them to teach peasant children at his school about the wider world, so the style is plain and concrete. The tone is also a 19th-century outsider's view: phrases such as «едят, как звери» are judgmental, and you would not write them today."
+  },
+  {
+   "title": "Эскимосы in Russia today",
+   "text": "Russians still commonly say «эскимосы», and the word is not felt to be offensive the way “Eskimo” can be in Canada. Russia has its own Yupik (Eskimo) people, living on the Chukotka coast across the Bering Strait from Alaska. Russian speakers know the polar night from Murmansk, where the sun does not rise for weeks in winter."
+  },
+  {
+   "title": "Polar night and white nights",
+   "text": "The sun that never sets in summer is familiar to Russians as the «бе́лые но́чи» (white nights) of St Petersburg. Tolstoy compares the snow house to a «пе́чка» (stove) because every peasant child knew the big dome-topped brick stove at the heart of a village house. A snow house built in the same rounded shape would be easy for them to picture."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "На све́те есть земля́, где то́лько три ме́сяца быва́ет ле́то, а остально́е вре́мя быва́ет зима́.",
+   "en": "There is a land in the world where summer lasts only three months, and the rest of the time it is winter.",
+   "literal": "On world is land where only three months happens summer, and remaining time happens winter.",
+   "note": "быва́ть means 'to happen, to occur regularly'. Russian uses it for what typically exists or happens, where English just says 'is'.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on, in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "све́те",
+     "lemma": "свет",
+     "gloss": "world",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "there is",
+     "gram": "verb, present"
+    },
+    {
+     "t": "земля́",
+     "lemma": "земля́",
+     "gloss": "land",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "где",
+     "lemma": "где",
+     "gloss": "where",
+     "gram": null
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": null
+    },
+    {
+     "t": "три",
+     "lemma": "три",
+     "gloss": "three",
+     "gram": "numeral"
+    },
+    {
+     "t": "ме́сяца",
+     "lemma": "ме́сяц",
+     "gloss": "months",
+     "gram": "noun, masc., genitive sg (after 3)"
+    },
+    {
+     "t": "быва́ет",
+     "lemma": "быва́ть",
+     "gloss": "happens, occurs, is",
+     "gram": "verb, present 3rd sg, imperfective"
+    },
+    {
+     "t": "ле́то",
+     "lemma": "ле́то",
+     "gloss": "summer",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, whereas",
+     "gram": null
+    },
+    {
+     "t": "остально́е",
+     "lemma": "остально́й",
+     "gloss": "remaining, the rest of",
+     "gram": "adjective, neut., nominative sg"
+    },
+    {
+     "t": "вре́мя",
+     "lemma": "вре́мя",
+     "gloss": "time",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "быва́ет",
+     "lemma": "быва́ть",
+     "gloss": "happens, is",
+     "gram": "verb, present 3rd sg"
+    },
+    {
+     "t": "зима́",
+     "lemma": "зима́",
+     "gloss": "winter",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Зимо́й дни быва́ют таки́е коро́ткие, что то́лько взойдёт со́лнце, тотча́с и ся́дет.",
+   "en": "In winter the days are so short that the sun has hardly risen before it sets.",
+   "literal": "In winter days happen such short that only will rise sun, immediately and will set.",
+   "note": "то́лько … и here means 'no sooner than'. The future perfective verbs (взойдёт, ся́дет) describe what happens each time, as a general pattern.",
+   "tokens": [
+    {
+     "t": "Зимо́й",
+     "lemma": "зимо́й",
+     "gloss": "in winter",
+     "gram": "adverb (instrumental form)"
+    },
+    {
+     "t": "дни",
+     "lemma": "день",
+     "gloss": "days",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "быва́ют",
+     "lemma": "быва́ть",
+     "gloss": "are, happen to be",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "таки́е",
+     "lemma": "тако́й",
+     "gloss": "such, so",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "коро́ткие",
+     "lemma": "коро́ткий",
+     "gloss": "short",
+     "gram": "adjective, nominative pl"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that (so … that)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "as soon as, no sooner",
+     "gram": null
+    },
+    {
+     "t": "взойдёт",
+     "lemma": "взойти́",
+     "gloss": "rises",
+     "gram": "verb, future perfective 3rd sg"
+    },
+    {
+     "t": "со́лнце",
+     "lemma": "со́лнце",
+     "gloss": "sun",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "тотча́с",
+     "lemma": "тотча́с",
+     "gloss": "immediately",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ся́дет",
+     "lemma": "сесть",
+     "gloss": "sets (goes down)",
+     "gram": "verb, future perfective 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "А три ме́сяца, в са́мую середи́ну зимы́, со́лнце совсе́м не восхо́дит, и все три ме́сяца темно́.",
+   "en": "And for three months, in the very middle of winter, the sun does not rise at all, and it is dark for all three months.",
+   "literal": "And three months, in very middle of winter, sun completely not rises, and all three months dark.",
+   "note": "Time spans like три ме́сяца and все три ме́сяца are put in the accusative with no preposition ('for three months'). темно́ is an adverb used without 'to be': 'it is dark'.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "три",
+     "lemma": "три",
+     "gloss": "three",
+     "gram": "numeral"
+    },
+    {
+     "t": "ме́сяца",
+     "lemma": "ме́сяц",
+     "gloss": "months",
+     "gram": "noun, masc., genitive sg (after 3)"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "са́мую",
+     "lemma": "са́мый",
+     "gloss": "very, exact",
+     "gram": "adjective, fem., accusative sg"
+    },
+    {
+     "t": "середи́ну",
+     "lemma": "середи́на",
+     "gloss": "middle",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "зимы́",
+     "lemma": "зима́",
+     "gloss": "of winter",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "со́лнце",
+     "lemma": "со́лнце",
+     "gloss": "sun",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "совсе́м",
+     "lemma": "совсе́м",
+     "gloss": "completely, at all",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "восхо́дит",
+     "lemma": "восходи́ть",
+     "gloss": "rises",
+     "gram": "verb, present 3rd sg, imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, plural"
+    },
+    {
+     "t": "три",
+     "lemma": "три",
+     "gloss": "three",
+     "gram": "numeral"
+    },
+    {
+     "t": "ме́сяца",
+     "lemma": "ме́сяц",
+     "gloss": "months",
+     "gram": "noun, masc., genitive sg (after 3)"
+    },
+    {
+     "t": "темно́",
+     "lemma": "темно́",
+     "gloss": "it is dark",
+     "gram": "adverb, predicative"
+    }
+   ]
+  },
+  {
+   "ru": "В э́той земле́ живу́т лю́ди; их называ́ют эскимо́сами.",
+   "en": "People live in this land; they are called Eskimos.",
+   "literal": "In this land live people; them they-call Eskimos.",
+   "note": "их называ́ют is an impersonal 'they' construction, the usual Russian way to say 'they are called'. The name goes in the instrumental case.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "э́той",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "pronoun, fem., prepositional sg"
+    },
+    {
+     "t": "земле́",
+     "lemma": "земля́",
+     "gloss": "land",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "живу́т",
+     "lemma": "жить",
+     "gloss": "live",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "лю́ди",
+     "lemma": "лю́ди",
+     "gloss": "people",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "называ́ют",
+     "lemma": "называ́ть",
+     "gloss": "call",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "эскимо́сами",
+     "lemma": "эскимо́с",
+     "gloss": "Eskimos",
+     "gram": "noun, masc., instrumental pl"
+    }
+   ]
+  },
+  {
+   "ru": "Лю́ди э́ти говоря́т свои́м языко́м, други́х языко́в не понима́ют и никуда́ из свое́й земли́ не е́здят.",
+   "en": "These people speak their own language, do not understand other languages, and never travel anywhere out of their land.",
+   "literal": "People these speak own language, other languages not understand and nowhere from own land not travel.",
+   "note": "Russian piles up negatives: никуда́ … не е́здят is 'do not go anywhere'. The object of the negated verb (други́х языко́в) is in the genitive plural.",
+   "tokens": [
+    {
+     "t": "Лю́ди",
+     "lemma": "лю́ди",
+     "gloss": "people",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "э́ти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "говоря́т",
+     "lemma": "говори́ть",
+     "gloss": "speak",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "свои́м",
+     "lemma": "свой",
+     "gloss": "their own",
+     "gram": "possessive, masc., instrumental sg"
+    },
+    {
+     "t": "языко́м",
+     "lemma": "язы́к",
+     "gloss": "language",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "други́х",
+     "lemma": "друго́й",
+     "gloss": "other",
+     "gram": "adjective, genitive pl"
+    },
+    {
+     "t": "языко́в",
+     "lemma": "язы́к",
+     "gloss": "languages",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "понима́ют",
+     "lemma": "понима́ть",
+     "gloss": "understand",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "никуда́",
+     "lemma": "никуда́",
+     "gloss": "nowhere, not anywhere",
+     "gram": "adverb"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "свое́й",
+     "lemma": "свой",
+     "gloss": "their own",
+     "gram": "possessive, fem., genitive sg"
+    },
+    {
+     "t": "земли́",
+     "lemma": "земля́",
+     "gloss": "land",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "е́здят",
+     "lemma": "е́здить",
+     "gloss": "travel (by vehicle)",
+     "gram": "verb, present 3rd pl, multidirectional"
+    }
+   ]
+  },
+  {
+   "ru": "Ро́стом эскимо́сы быва́ют невелики́, но го́ловы у них о́чень больши́е.",
+   "en": "Eskimos are not tall, but their heads are very big.",
+   "literal": "In height Eskimos happen not-large, but heads at them very big.",
+   "note": "'Ро́стом' (instrumental) means 'in height'. 'У них го́ловы больши́е' is the У + genitive pattern, literally 'at them heads big'.",
+   "tokens": [
+    {
+     "t": "Ро́стом",
+     "lemma": "рост",
+     "gloss": "in height",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "эскимо́сы",
+     "lemma": "эскимо́с",
+     "gloss": "Eskimos",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "быва́ют",
+     "lemma": "быва́ть",
+     "gloss": "are, tend to be",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "невелики́",
+     "lemma": "невели́кий",
+     "gloss": "not big, smallish",
+     "gram": "adjective, short form, pl"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "го́ловы",
+     "lemma": "голова́",
+     "gloss": "heads",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "о́чень",
+     "lemma": "о́чень",
+     "gloss": "very",
+     "gram": null
+    },
+    {
+     "t": "больши́е",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Те́ло у них не бе́лое, а бу́рое, во́лосы черны́ и жёстки.",
+   "en": "Their skin is not white but brown, and their hair is black and coarse.",
+   "literal": "Body at them not white, but brown, hair black and coarse.",
+   "note": "No 'is' in the present tense. те́ло means 'body', here the colour of the skin. черны́ and жестки́ are short-form adjectives (plural).",
+   "tokens": [
+    {
+     "t": "Те́ло",
+     "lemma": "те́ло",
+     "gloss": "body (here: skin)",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "бе́лое",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, neut., nominative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "бу́рое",
+     "lemma": "бу́рый",
+     "gloss": "brown",
+     "gram": "adjective, neut., nominative sg"
+    },
+    {
+     "t": "во́лосы",
+     "lemma": "во́лосы",
+     "gloss": "hair",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "черны́",
+     "lemma": "чёрный",
+     "gloss": "black",
+     "gram": "adjective, short form, pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "жёстки",
+     "lemma": "жёсткий",
+     "gloss": "coarse, stiff",
+     "gram": "adjective, short form, pl"
+    }
+   ]
+  },
+  {
+   "ru": "Носы́ у них то́нкие, ску́лы широ́кие, глаза́ ма́ленькие.",
+   "en": "Their noses are thin, their cheekbones wide, their eyes small.",
+   "literal": "Noses at them thin, cheekbones wide, eyes small.",
+   "note": "The printed text had «топкие», an obvious misprint, corrected here to «тонкие» (thin). The verb 'are' is missing, as usual in the present.",
+   "tokens": [
+    {
+     "t": "Носы́",
+     "lemma": "нос",
+     "gloss": "noses",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "то́нкие",
+     "lemma": "то́нкий",
+     "gloss": "thin",
+     "gram": "adjective, nominative pl"
+    },
+    {
+     "t": "ску́лы",
+     "lemma": "скула́",
+     "gloss": "cheekbones",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "широ́кие",
+     "lemma": "широ́кий",
+     "gloss": "wide",
+     "gram": "adjective, nominative pl"
+    },
+    {
+     "t": "глаза́",
+     "lemma": "глаз",
+     "gloss": "eyes",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "ма́ленькие",
+     "lemma": "ма́ленький",
+     "gloss": "small",
+     "gram": "adjective, nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Эскимо́сы живу́т в снеговы́х дома́х.",
+   "en": "The Eskimos live in snow houses.",
+   "literal": "Eskimos live in snow houses.",
+   "note": "After в, 'where?' takes the prepositional plural: в дома́х.",
+   "tokens": [
+    {
+     "t": "Эскимо́сы",
+     "lemma": "эскимо́с",
+     "gloss": "Eskimos",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "живу́т",
+     "lemma": "жить",
+     "gloss": "live",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "снеговы́х",
+     "lemma": "снегово́й",
+     "gloss": "snow, made of snow",
+     "gram": "adjective, prepositional pl"
+    },
+    {
+     "t": "дома́х",
+     "lemma": "дом",
+     "gloss": "houses",
+     "gram": "noun, masc., prepositional pl"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ стро́ят их так: набуря́т из снегу́ кирпиче́й и сло́жат из них дом, как пе́чку.",
+   "en": "They build them like this: they cut bricks out of snow and put a house together from them, like a stove.",
+   "literal": "They build them so: will-cut-out from snow bricks and will-put-together from them house, like stove.",
+   "note": "Future perfective verbs (набу́рят, сло́жат) describe the steps of a procedure in order, where English uses the present. «Из снегу» is an old partitive genitive, now «из снега».",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "стро́ят",
+     "lemma": "стро́ить",
+     "gloss": "build",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them (the houses)",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "like this, this way",
+     "gram": "adverb"
+    },
+    {
+     "t": "набуря́т",
+     "lemma": "набури́ть",
+     "gloss": "cut out, bore out (blocks)",
+     "gram": "verb, future perfective 3rd pl",
+     "old": true
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "снегу́",
+     "lemma": "снег",
+     "gloss": "snow",
+     "gram": "noun, masc., genitive sg (old form)",
+     "old": true
+    },
+    {
+     "t": "кирпиче́й",
+     "lemma": "кирпи́ч",
+     "gloss": "bricks (blocks)",
+     "gram": "noun, masc., genitive pl (after the verb)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сло́жат",
+     "lemma": "сложи́ть",
+     "gloss": "put together",
+     "gram": "verb, future perfective 3rd pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "like",
+     "gram": null
+    },
+    {
+     "t": "пе́чку",
+     "lemma": "пе́чка",
+     "gloss": "stove",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Вме́сто стёкол они́ вставля́ют в сте́ны льди́ны, а вме́сто двере́й они́ де́лают дли́нную трубу́ под сне́гом и че́рез э́ту трубу́ влеза́ют в свои́ дома́.",
+   "en": "Instead of glass they set blocks of ice into the walls, and instead of doors they make a long tunnel under the snow and climb into their houses through this tunnel.",
+   "literal": "Instead of panes they insert in walls blocks of ice, and instead of doors they make long pipe under snow and through this pipe climb in own houses.",
+   "note": "Case contrast: в сте́ны (accusative, motion 'into the walls') but под сне́гом (instrumental, location 'under the snow'). вме́сто takes the genitive plural.",
+   "tokens": [
+    {
+     "t": "Вме́сто",
+     "lemma": "вме́сто",
+     "gloss": "instead of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "стёкол",
+     "lemma": "стекло́",
+     "gloss": "panes of glass",
+     "gram": "noun, neut., genitive pl"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "вставля́ют",
+     "lemma": "вставля́ть",
+     "gloss": "insert, set in",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "сте́ны",
+     "lemma": "стена́",
+     "gloss": "walls",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "льди́ны",
+     "lemma": "льди́на",
+     "gloss": "blocks of ice",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "вме́сто",
+     "lemma": "вме́сто",
+     "gloss": "instead of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "двере́й",
+     "lemma": "дверь",
+     "gloss": "doors",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "де́лают",
+     "lemma": "де́лать",
+     "gloss": "make",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "дли́нную",
+     "lemma": "дли́нный",
+     "gloss": "long",
+     "gram": "adjective, fem., accusative sg"
+    },
+    {
+     "t": "трубу́",
+     "lemma": "труба́",
+     "gloss": "pipe, tunnel",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition + instrumental (location)"
+    },
+    {
+     "t": "сне́гом",
+     "lemma": "снег",
+     "gloss": "snow",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "че́рез",
+     "lemma": "че́рез",
+     "gloss": "through",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "э́ту",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "pronoun, fem., accusative sg"
+    },
+    {
+     "t": "трубу́",
+     "lemma": "труба́",
+     "gloss": "pipe, tunnel",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "влеза́ют",
+     "lemma": "влеза́ть",
+     "gloss": "climb in, crawl in",
+     "gram": "verb, present 3rd pl, imperfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "свои́",
+     "lemma": "свой",
+     "gloss": "their own",
+     "gram": "possessive, accusative pl"
+    },
+    {
+     "t": "дома́",
+     "lemma": "дом",
+     "gloss": "houses",
+     "gram": "noun, masc., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ прихо́дит зима́, их дома́ совсе́м зано́сит сне́гом, и у них де́лается тепло́.",
+   "en": "When winter comes, their houses are completely buried in snow, and it becomes warm for them.",
+   "literal": "When comes winter, their houses completely covers over with snow, and at them becomes warm.",
+   "note": "заносит сне́гом has no stated subject: literally 'it covers their houses with snow', so English uses the passive. «У них делается тепло» means 'it gets warm for them', with the warmth as an adverb, not an adjective.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "прихо́дит",
+     "lemma": "приходи́ть",
+     "gloss": "comes, arrives",
+     "gram": "verb, present 3rd sg"
+    },
+    {
+     "t": "зима́",
+     "lemma": "зима́",
+     "gloss": "winter",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "их",
+     "lemma": "их",
+     "gloss": "their",
+     "gram": "possessive (never changes)"
+    },
+    {
+     "t": "дома́",
+     "lemma": "дом",
+     "gloss": "houses",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "совсе́м",
+     "lemma": "совсе́м",
+     "gloss": "completely",
+     "gram": "adverb"
+    },
+    {
+     "t": "зано́сит",
+     "lemma": "заноси́ть",
+     "gloss": "covers over, buries",
+     "gram": "verb, present 3rd sg, impersonal 'it covers'"
+    },
+    {
+     "t": "сне́гом",
+     "lemma": "снег",
+     "gloss": "with snow",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "де́лается",
+     "lemma": "де́латься",
+     "gloss": "becomes, gets",
+     "gram": "verb, present 3rd sg, reflexive"
+    },
+    {
+     "t": "тепло́",
+     "lemma": "тепло́",
+     "gloss": "warm",
+     "gram": "adverb, predicative"
+    }
+   ]
+  },
+  {
+   "ru": "Едя́т эскимо́сы оле́ней, волко́в, бе́лых медве́дей.",
+   "en": "The Eskimos eat reindeer, wolves and polar bears.",
+   "literal": "Eat Eskimos deer, wolves, white bears.",
+   "note": "The verb comes first, which is common in descriptions. For animate masculine nouns the accusative plural equals the genitive plural: оле́ней, волко́в, медве́дей.",
+   "tokens": [
+    {
+     "t": "Едя́т",
+     "lemma": "есть",
+     "gloss": "eat",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "эскимо́сы",
+     "lemma": "эскимо́с",
+     "gloss": "Eskimos",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "оле́ней",
+     "lemma": "оле́нь",
+     "gloss": "deer, reindeer",
+     "gram": "noun, masc., accusative pl (animate)"
+    },
+    {
+     "t": "волко́в",
+     "lemma": "волк",
+     "gloss": "wolves",
+     "gram": "noun, masc., accusative pl (animate)"
+    },
+    {
+     "t": "бе́лых",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, accusative pl (animate)"
+    },
+    {
+     "t": "медве́дей",
+     "lemma": "медве́дь",
+     "gloss": "bears",
+     "gram": "noun, masc., accusative pl (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ лову́т ры́бу в мо́ре крючка́ми на па́лках и сетя́ми.",
+   "en": "They catch fish in the sea with hooks on sticks and with nets.",
+   "literal": "They catch fish in sea with hooks on sticks and with nets.",
+   "note": "The instrumental case (крючка́ми, се́тями) says what they use, with no preposition for 'with'.",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "ло́вят",
+     "lemma": "лови́ть",
+     "gloss": "catch",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "ры́бу",
+     "lemma": "ры́ба",
+     "gloss": "fish",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., prepositional sg"
+    },
+    {
+     "t": "крючка́ми",
+     "lemma": "крючо́к",
+     "gloss": "with hooks",
+     "gram": "noun, masc., instrumental pl"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "па́лках",
+     "lemma": "па́лка",
+     "gloss": "sticks, poles",
+     "gram": "noun, fem., prepositional pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сетя́ми",
+     "lemma": "сеть",
+     "gloss": "with nets",
+     "gram": "noun, fem., instrumental pl"
+    }
+   ]
+  },
+  {
+   "ru": "Зверей они́ убива́ют из лу́ков стре́лами и ко́пьями.",
+   "en": "They kill animals with arrows shot from bows, and with spears.",
+   "literal": "Animals they kill from bows arrows and spears.",
+   "note": "Звере́й is put first for emphasis. «Из луков» means 'shooting from bows'. Animate accusative plural equals genitive plural.",
+   "tokens": [
+    {
+     "t": "Зверей",
+     "lemma": "зверь",
+     "gloss": "animals",
+     "gram": "noun, masc., accusative pl (animate)"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "убива́ют",
+     "lemma": "убива́ть",
+     "gloss": "kill",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "лу́ков",
+     "lemma": "лук",
+     "gloss": "bows",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "стре́лами",
+     "lemma": "стрела́",
+     "gloss": "with arrows",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ко́пьями",
+     "lemma": "копьё",
+     "gloss": "with spears",
+     "gram": "noun, neut., instrumental pl"
+    }
+   ]
+  },
+  {
+   "ru": "Эскимо́сы едя́т, как зве́ри, сыро́е мя́со.",
+   "en": "The Eskimos eat raw meat, like animals.",
+   "literal": "Eskimos eat, like animals, raw meat.",
+   "note": "This is Tolstoy's judgmental 19th-century view. In reality, eating raw or frozen meat and fish is a practical response to a land with almost no fuel.",
+   "tokens": [
+    {
+     "t": "Эскимо́сы",
+     "lemma": "эскимо́с",
+     "gloss": "Eskimos",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "едя́т",
+     "lemma": "есть",
+     "gloss": "eat",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "like, as",
+     "gram": null
+    },
+    {
+     "t": "зве́ри",
+     "lemma": "зверь",
+     "gloss": "animals",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "сыро́е",
+     "lemma": "сыро́й",
+     "gloss": "raw",
+     "gram": "adjective, neut., accusative sg"
+    },
+    {
+     "t": "мя́со",
+     "lemma": "мя́со",
+     "gloss": "meat",
+     "gram": "noun, neut., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "У них нет льна и пеньки́, что́бы де́лать руба́хи и верёвки, нет и ше́рсти, что́бы де́лать сукно́.",
+   "en": "They have no flax or hemp to make shirts and ropes, and no wool to make cloth.",
+   "literal": "At them is-not flax and hemp, in order to make shirts and ropes, is-not and wool, in order to make cloth.",
+   "note": "«У них нет …» is the Russian way to say 'they do not have', and the thing missing goes in the genitive (льна, пеньки́, ше́рсти). The second нет starts a new clause, and и here means 'nor'.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is no",
+     "gram": "negative 'there is not' + genitive"
+    },
+    {
+     "t": "льна",
+     "lemma": "лён",
+     "gloss": "flax",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пеньки́",
+     "lemma": "пенька́",
+     "gloss": "hemp (fibre for rope)",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "in order to",
+     "gram": "conjunction + infinitive"
+    },
+    {
+     "t": "де́лать",
+     "lemma": "де́лать",
+     "gloss": "to make",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "руба́хи",
+     "lemma": "руба́ха",
+     "gloss": "shirts",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "верёвки",
+     "lemma": "верёвка",
+     "gloss": "ropes",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is no",
+     "gram": "negative 'there is not' + genitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "nor, also",
+     "gram": null
+    },
+    {
+     "t": "ше́рсти",
+     "lemma": "шерсть",
+     "gloss": "wool",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "in order to",
+     "gram": "conjunction + infinitive"
+    },
+    {
+     "t": "де́лать",
+     "lemma": "де́лать",
+     "gloss": "to make",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "сукно́",
+     "lemma": "сукно́",
+     "gloss": "cloth (coarse woollen)",
+     "gram": "noun, neut., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Верёвки они́ де́лают из жил зверей, а пла́тье — из звери́ных кож.",
+   "en": "They make ropes from animal sinews, and clothing from animal skins.",
+   "literal": "Ropes they make from sinews of animals, and clothing from animal skins.",
+   "note": "из + genitive plural says what something is made from. In Tolstoy's time пла́тье meant clothing in general; today it means only 'dress'.",
+   "tokens": [
+    {
+     "t": "Верёвки",
+     "lemma": "верёвка",
+     "gloss": "ropes",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "де́лают",
+     "lemma": "де́лать",
+     "gloss": "make",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "жил",
+     "lemma": "жила́",
+     "gloss": "sinews, tendons",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "звере́й",
+     "lemma": "зверь",
+     "gloss": "of animals",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пла́тье",
+     "lemma": "пла́тье",
+     "gloss": "clothing (modern: dress)",
+     "gram": "noun, neut., accusative sg",
+     "old": true
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "звери́ных",
+     "lemma": "звери́ный",
+     "gloss": "animal",
+     "gram": "adjective, genitive pl"
+    },
+    {
+     "t": "кож",
+     "lemma": "ко́жа",
+     "gloss": "skins, hides",
+     "gram": "noun, fem., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ скла́дывают две ко́жи ше́рстью нару́жу, протыка́ют ры́бьими костя́ми и сшива́ют жи́лами.",
+   "en": "They lay two skins together with the fur on the outside, pierce them with fish bones and sew them together with sinews.",
+   "literal": "They fold two skins with fur outward, pierce with fish bones and sew together with sinews.",
+   "note": "Several instrumental plurals tell us what tools are used: ры́бьими костя́ми, жи́лами. The object of протыка́ют is understood from the previous clause ('them').",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "скла́дывают",
+     "lemma": "скла́дывать",
+     "gloss": "lay together, fold",
+     "gram": "verb, present 3rd pl, imperfective"
+    },
+    {
+     "t": "две",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral, fem."
+    },
+    {
+     "t": "ко́жи",
+     "lemma": "ко́жа",
+     "gloss": "skins",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "ше́рстью",
+     "lemma": "шерсть",
+     "gloss": "with the fur",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "нару́жу",
+     "lemma": "нару́жу",
+     "gloss": "outward",
+     "gram": "adverb"
+    },
+    {
+     "t": "протыка́ют",
+     "lemma": "протыка́ть",
+     "gloss": "pierce, poke through",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "ры́бьими",
+     "lemma": "ры́бий",
+     "gloss": "fish (adj.)",
+     "gram": "adjective, instrumental pl"
+    },
+    {
+     "t": "костя́ми",
+     "lemma": "кость",
+     "gloss": "with bones",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сшива́ют",
+     "lemma": "сшива́ть",
+     "gloss": "sew together",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "жи́лами",
+     "lemma": "жила́",
+     "gloss": "with sinews",
+     "gram": "noun, fem., instrumental pl"
+    }
+   ]
+  },
+  {
+   "ru": "Так же они́ де́лают руба́хи, штаны́ и сапоги́.",
+   "en": "They make shirts, trousers and boots in the same way.",
+   "literal": "So same they make shirts, trousers and boots.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Так",
+     "lemma": "так",
+     "gloss": "so, in this way",
+     "gram": "adverb"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "same (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "де́лают",
+     "lemma": "де́лать",
+     "gloss": "make",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "руба́хи",
+     "lemma": "руба́ха",
+     "gloss": "shirts",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "штаны́",
+     "lemma": "штаны́",
+     "gloss": "trousers",
+     "gram": "noun, plural only, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сапоги́",
+     "lemma": "сапо́г",
+     "gloss": "boots",
+     "gram": "noun, masc., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Желе́за у них то́же нет.",
+   "en": "They have no iron either.",
+   "literal": "Iron at them also is-not.",
+   "note": "Again «У них нет …» with the genitive (желе́за). The missing item comes first for emphasis, which is why the word order differs from English.",
+   "tokens": [
+    {
+     "t": "Желе́за",
+     "lemma": "желе́зо",
+     "gloss": "iron",
+     "gram": "noun, neut., genitive sg (after нет)"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "то́же",
+     "lemma": "то́же",
+     "gloss": "also, too",
+     "gram": "adverb"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is no",
+     "gram": "negative 'there is not' + genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ де́лают ко́пья и стре́лы из косте́й.",
+   "en": "They make spears and arrows from bones.",
+   "literal": "They make spears and arrows from bones.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "де́лают",
+     "lemma": "де́лать",
+     "gloss": "make",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "ко́пья",
+     "lemma": "копьё",
+     "gloss": "spears",
+     "gram": "noun, neut., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стре́лы",
+     "lemma": "стрела́",
+     "gloss": "arrows",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "косте́й",
+     "lemma": "кость",
+     "gloss": "bones",
+     "gram": "noun, fem., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Бо́льше всего́ они́ лю́бят есть звери́ный и ры́бий жир.",
+   "en": "Most of all they like to eat animal fat and fish fat.",
+   "literal": "More than everything they love to eat animal and fish fat.",
+   "note": "бо́льше всего́ is the set phrase for 'most of all'. Here есть is the infinitive 'to eat', not 'there is'.",
+   "tokens": [
+    {
+     "t": "Бо́льше",
+     "lemma": "бо́льше",
+     "gloss": "more",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "всего́",
+     "lemma": "всё",
+     "gloss": "than everything",
+     "gram": "pronoun, genitive sg"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "лю́бят",
+     "lemma": "люби́ть",
+     "gloss": "like, love",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "to eat",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "звери́ный",
+     "lemma": "звери́ный",
+     "gloss": "animal",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ры́бий",
+     "lemma": "ры́бий",
+     "gloss": "fish (adj.)",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "жир",
+     "lemma": "жир",
+     "gloss": "fat",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Же́нщины и мужчи́ны одева́ются одина́ково.",
+   "en": "Women and men dress the same way.",
+   "literal": "Women and men dress themselves identically.",
+   "note": "одева́ться is a reflexive verb: 'to dress oneself', hence 'to get dressed, to dress'.",
+   "tokens": [
+    {
+     "t": "Же́нщины",
+     "lemma": "же́нщина",
+     "gloss": "women",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "мужчи́ны",
+     "lemma": "мужчи́на",
+     "gloss": "men",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "одева́ются",
+     "lemma": "одева́ться",
+     "gloss": "dress, get dressed",
+     "gram": "verb, present 3rd pl, reflexive"
+    },
+    {
+     "t": "одина́ково",
+     "lemma": "одина́ково",
+     "gloss": "in the same way",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "У же́нщин то́лько быва́ют о́чень широки́ сапоги́.",
+   "en": "Only the women's boots are very wide.",
+   "literal": "At women only happen very wide boots.",
+   "note": "«У женщин … сапоги» is the У + genitive pattern for 'women have boots'. Here it just means 'the women's boots'. широки́ is the short plural form of the adjective.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, with",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "же́нщин",
+     "lemma": "же́нщина",
+     "gloss": "women",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": null
+    },
+    {
+     "t": "быва́ют",
+     "lemma": "быва́ть",
+     "gloss": "are, happen to be",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "о́чень",
+     "lemma": "о́чень",
+     "gloss": "very",
+     "gram": null
+    },
+    {
+     "t": "широки́",
+     "lemma": "широ́кий",
+     "gloss": "wide",
+     "gram": "adjective, short form, pl"
+    },
+    {
+     "t": "сапоги́",
+     "lemma": "сапо́г",
+     "gloss": "boots",
+     "gram": "noun, masc., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "В э́ти широ́кие голени́ща сапого́в они́ кладу́т ма́леньких дете́й и так но́сят их.",
+   "en": "Into these wide boot-tops they put small children and carry them that way.",
+   "literal": "In these wide boot-tops of boots they put small children and so carry them.",
+   "note": "голени́ще is the leg part of a boot. «Сапого́в» is an old genitive plural, now сапо́г. Animate accusative plural equals genitive plural: ма́леньких дете́й.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "э́ти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "широ́кие",
+     "lemma": "широ́кий",
+     "gloss": "wide",
+     "gram": "adjective, accusative pl"
+    },
+    {
+     "t": "голени́ща",
+     "lemma": "голени́ще",
+     "gloss": "boot-tops, boot legs",
+     "gram": "noun, neut., accusative pl"
+    },
+    {
+     "t": "сапого́в",
+     "lemma": "сапо́г",
+     "gloss": "of boots",
+     "gram": "noun, masc., genitive pl (old form)",
+     "old": true
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "кладу́т",
+     "lemma": "класть",
+     "gloss": "put, place",
+     "gram": "verb, present 3rd pl"
+    },
+    {
+     "t": "ма́леньких",
+     "lemma": "ма́ленький",
+     "gloss": "small",
+     "gram": "adjective, accusative pl (animate)"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural, accusative (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "like that, in this way",
+     "gram": "adverb"
+    },
+    {
+     "t": "но́сят",
+     "lemma": "носи́ть",
+     "gloss": "carry",
+     "gram": "verb, present 3rd pl, multidirectional"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "В среди́не зимы́ у эскимо́сов быва́ет три ме́сяца темно́.",
+   "en": "In the middle of winter it is dark for three months for the Eskimos.",
+   "literal": "In middle of winter at Eskimos happens three months dark.",
+   "note": "«У эскимо́сов быва́ет …» means 'the Eskimos have / experience'. среди́на is an old variant of середи́на.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "среди́не",
+     "lemma": "среди́на",
+     "gloss": "middle",
+     "gram": "noun, fem., prepositional sg (old variant of середи́на)",
+     "old": true
+    },
+    {
+     "t": "зимы́",
+     "lemma": "зима́",
+     "gloss": "of winter",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, among",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "эскимо́сов",
+     "lemma": "эскимо́с",
+     "gloss": "Eskimos",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "быва́ет",
+     "lemma": "быва́ть",
+     "gloss": "there is, occurs",
+     "gram": "verb, present 3rd sg"
+    },
+    {
+     "t": "три",
+     "lemma": "три",
+     "gloss": "three",
+     "gram": "numeral"
+    },
+    {
+     "t": "ме́сяца",
+     "lemma": "ме́сяц",
+     "gloss": "months",
+     "gram": "noun, masc., genitive sg (after 3)"
+    },
+    {
+     "t": "темно́",
+     "lemma": "темно́",
+     "gloss": "dark",
+     "gram": "adverb, predicative"
+    }
+   ]
+  },
+  {
+   "ru": "А ле́том со́лнце совсе́м не сади́тся, и ноче́й совсе́м не быва́ет.",
+   "en": "And in summer the sun does not set at all, and there are no nights at all.",
+   "literal": "And in summer sun completely not sets, and nights completely not happens.",
+   "note": "ноче́й не быва́ет is a negative 'there are no': the thing that does not exist goes in the genitive (ноче́й, genitive plural), and the verb is singular быва́ет.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "ле́том",
+     "lemma": "ле́то",
+     "gloss": "in summer",
+     "gram": "noun, neut., instrumental sg (used as adverb)"
+    },
+    {
+     "t": "со́лнце",
+     "lemma": "со́лнце",
+     "gloss": "sun",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "совсе́м",
+     "lemma": "совсе́м",
+     "gloss": "completely, at all",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "сади́тся",
+     "lemma": "сади́ться",
+     "gloss": "sets (goes down)",
+     "gram": "verb, present 3rd sg, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ноче́й",
+     "lemma": "ночь",
+     "gloss": "nights",
+     "gram": "noun, fem., genitive pl (after negation)"
+    },
+    {
+     "t": "совсе́м",
+     "lemma": "совсе́м",
+     "gloss": "at all",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "быва́ет",
+     "lemma": "быва́ть",
+     "gloss": "there are, happens",
+     "gram": "verb, present 3rd sg"
+    }
+   ]
+  }
+ ]
+}

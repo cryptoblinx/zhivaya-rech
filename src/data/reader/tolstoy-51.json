@@ -1,0 +1,1048 @@
+{
+ "id": "tolstoy-51",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 146,
+ "titleRu": "Ко́сточка",
+ "titleEn": "The Plum Stone",
+ "level": 3,
+ "summaryEn": "A mother buys plums for the children. Little Vanya secretly eats one, then lies about it. His father tells him a plum stone can kill a person, and Vanya's fear gives him away.",
+ "moral": "Lies are hard to keep up, and a guilty conscience gives you away. It is better to tell the truth.",
+ "culture": [
+  {
+   "title": "What is a «быль»?",
+   "text": "Tolstoy labelled this story «быль», meaning a short account of something that is told as having really happened. It is different from a «сказка» (fairy tale) or a «басня» (fable). Tolstoy put such stories in his school primers («Азбука», 1872, and «Новая азбука», 1875), which were used to teach peasant children to read."
+  },
+  {
+   "title": "Red as a crayfish",
+   "text": "«Покрасне́л как рак» means 'turned red as a crayfish'. English says 'red as a beetroot' or 'red as a lobster'. Russians boil crayfish, and they turn bright red. It is a common way to say someone blushed from shame or embarrassment."
+  },
+  {
+   "title": "Fruit, the family table and the горница",
+   "text": "In a peasant home, fruit was a treat to be shared after the meal, so Vanya's temptation is real. The «го́рница» was the clean main room of a village house, set aside for guests and special occasions. The father uses a joke to teach his lesson rather than punishing Vanya, which is typical of Tolstoy's gentle teaching style."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Купи́ла мать слив и хоте́ла их дать де́тям по́сле обе́да.",
+   "en": "Mother bought some plums and wanted to give them to the children after dinner.",
+   "literal": "Bought mother plums and wanted them to-give to-children after dinner.",
+   "note": "The verb comes before the subject (Купила мать), which is a common storytelling order. «Слив» is genitive plural, used here for 'some plums'. «Обед» is the main midday meal, not necessarily 'dinner' in the evening.",
+   "tokens": [
+    {
+     "t": "Купи́ла",
+     "lemma": "купи́ть",
+     "gloss": "bought",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "слив",
+     "lemma": "сли́ва",
+     "gloss": "plums (some)",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хоте́ла",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "дать",
+     "lemma": "дать",
+     "gloss": "to give",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "де́тям",
+     "lemma": "де́ти",
+     "gloss": "to the children",
+     "gram": "noun, dative pl"
+    },
+    {
+     "t": "по́сле",
+     "lemma": "по́сле",
+     "gloss": "after",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "обе́да",
+     "lemma": "обе́д",
+     "gloss": "dinner, the midday meal",
+     "gram": "noun, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ лежа́ли на таре́лке.",
+   "en": "They were lying on a plate.",
+   "literal": "They lay on plate.",
+   "note": "«На тарелке» is на + prepositional case, answering 'where?'. Russian has no 'a/the', so «тарелке» can mean 'a plate' or 'the plate'.",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "лежа́ли",
+     "lemma": "лежа́ть",
+     "gloss": "were lying",
+     "gram": "verb, past, pl."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional (location)"
+    },
+    {
+     "t": "таре́лке",
+     "lemma": "таре́лка",
+     "gloss": "plate",
+     "gram": "noun, fem., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ва́ня никогда́ не ел слив и все ню́хал их.",
+   "en": "Vanya had never eaten plums, and he kept sniffing them.",
+   "literal": "Vanya never not ate plums and all sniffed them.",
+   "note": "Russian uses a double negative (никогда́ не): 'never not ate'. Here «все» means 'all the time, constantly', not 'everyone'. Russian past tense also covers the English past perfect ('had never eaten').",
+   "tokens": [
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya (short for Иван)",
+     "gram": "noun, masc. name, nominative sg"
+    },
+    {
+     "t": "никогда́",
+     "lemma": "никогда́",
+     "gloss": "never",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ел",
+     "lemma": "есть",
+     "gloss": "ate",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "слив",
+     "lemma": "сли́ва",
+     "gloss": "plums",
+     "gram": "noun, fem., genitive pl (after negation)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "все",
+     "lemma": "все",
+     "gloss": "all the time, kept on",
+     "gram": "adverb (here)"
+    },
+    {
+     "t": "ню́хал",
+     "lemma": "нюха́ть",
+     "gloss": "sniffed",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "И о́чень они́ ему́ нра́вились.",
+   "en": "And he liked them very much.",
+   "literal": "And very they to-him were-pleasing.",
+   "note": "«Нравиться» works 'backwards' from English: the thing liked is the subject (они = the plums) and the person who likes is in the dative (ему = 'to him').",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "о́чень",
+     "lemma": "о́чень",
+     "gloss": "very (much)",
+     "gram": "adverb"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they (the plums)",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative sg"
+    },
+    {
+     "t": "нра́вились",
+     "lemma": "нра́виться",
+     "gloss": "were pleasing",
+     "gram": "verb, past, pl., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "О́чень хоте́лось съесть.",
+   "en": "He badly wanted to eat one.",
+   "literal": "Very it-wanted-itself to-eat.",
+   "note": "This is an impersonal construction: «хоте́лось» is neuter and has no subject. The person who wants is left out here (it would be «ему́ хоте́лось», 'he felt like'). «Съесть» is the perfective of «есть»: to eat something up.",
+   "tokens": [
+    {
+     "t": "О́чень",
+     "lemma": "о́чень",
+     "gloss": "very (much)",
+     "gram": "adverb"
+    },
+    {
+     "t": "хоте́лось",
+     "lemma": "хоте́ться",
+     "gloss": "(he) felt a strong wish",
+     "gram": "verb, past, neuter, impersonal"
+    },
+    {
+     "t": "съесть",
+     "lemma": "съесть",
+     "gloss": "to eat up",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Он все ходи́л ми́мо слив.",
+   "en": "He kept walking past the plums.",
+   "literal": "He all walked past plums.",
+   "note": "«Мимо» takes the genitive case, hence слив. «Ходи́ть» is imperfective and shows repeated, habitual action (back and forth).",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "все",
+     "lemma": "все",
+     "gloss": "all the time, kept on",
+     "gram": "adverb (here)"
+    },
+    {
+     "t": "ходи́л",
+     "lemma": "ходи́ть",
+     "gloss": "walked (back and forth)",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "ми́мо",
+     "lemma": "ми́мо",
+     "gloss": "past",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "слив",
+     "lemma": "сли́ва",
+     "gloss": "plums",
+     "gram": "noun, fem., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ никого́ не бы́ло в го́рнице, он не удержа́лся, схвати́л одну́ сли́ву и съел.",
+   "en": "When there was nobody in the front room, he couldn't resist, grabbed one plum and ate it.",
+   "literal": "When nobody not was in room, he not restrained-himself, grabbed one plum and ate.",
+   "note": "«Никого́ не бы́ло» means 'there was nobody'. Russian past tense of «быть» is used for 'there was'. «Никого́» is genitive after the negation. «Горни́ца» is an old word for the clean main room of a peasant house. «Не удержа́лся» is literally 'did not hold himself back'.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "никого́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, genitive (after negation)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was, there was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional (location)"
+    },
+    {
+     "t": "го́рнице",
+     "lemma": "горни́ца",
+     "gloss": "the main room (of a peasant house)",
+     "gram": "noun, fem., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "удержа́лся",
+     "lemma": "удержа́ться",
+     "gloss": "held himself back, resisted",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "схвати́л",
+     "lemma": "схвати́ть",
+     "gloss": "grabbed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "одну́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., accusative"
+    },
+    {
+     "t": "сли́ву",
+     "lemma": "сли́ва",
+     "gloss": "plum",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "съел",
+     "lemma": "съесть",
+     "gloss": "ate (it) up",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Пе́ред обе́дом мать сочла́ сли́вы и ви́дит, одно́й нет.",
+   "en": "Before dinner Mother counted the plums and saw that one was missing.",
+   "literal": "Before dinner mother counted plums and sees, of-one there-is-not.",
+   "note": "«Сочла́» is an old form of счесть, 'to count' (now we say «сосчита́ла»). The switch to present tense («ви́дит») makes the story more vivid. «Одно́й нет» is 'there isn't one (plum)', with the genitive after «нет».",
+   "tokens": [
+    {
+     "t": "Пе́ред",
+     "lemma": "пе́ред",
+     "gloss": "before",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "обе́дом",
+     "lemma": "обе́д",
+     "gloss": "dinner",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сочла́",
+     "lemma": "счесть",
+     "gloss": "counted",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "сли́вы",
+     "lemma": "сли́ва",
+     "gloss": "the plums",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ви́дит",
+     "lemma": "ви́деть",
+     "gloss": "sees",
+     "gram": "verb, present, 3rd sg (2nd conjugation)"
+    },
+    {
+     "t": "одно́й",
+     "lemma": "оди́н",
+     "gloss": "of one, one",
+     "gram": "numeral, fem., genitive"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is not",
+     "gram": "negative 'there is not' + genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ сказа́ла отцу́.",
+   "en": "She told Father.",
+   "literal": "She said to-father.",
+   "note": "«Отцу́» is the dative case, 'to father'. The thing she said is left out, as it is in the English 'told'.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said, told",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "отцу́",
+     "lemma": "оте́ц",
+     "gloss": "to the father",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "За обе́дом оте́ц и говори́т: «А что, де́ти, не съел ли кто́-нибудь одну́ сли́ву?»",
+   "en": "At dinner Father says: \"Well, children, hasn't one of you eaten a plum?\"",
+   "literal": "At dinner father and says: \"And what, children, not ate whether somebody one plum?\"",
+   "note": "«За обе́дом» means 'at dinner' (за + instrumental, 'at the table'). «И говори́т» is a storytelling idiom, roughly 'and (he) says'. The particle «ли» turns the statement into a yes/no question ('whether'). «Кто́-нибудь» means 'anyone/someone'. The father's question is polite and indirect.",
+   "tokens": [
+    {
+     "t": "За",
+     "lemma": "за",
+     "gloss": "at (the table)",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "обе́дом",
+     "lemma": "обе́д",
+     "gloss": "dinner",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and (storytelling particle)",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg (2nd conjugation)"
+    },
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, well",
+     "gram": "conjunction/particle"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun"
+    },
+    {
+     "t": "де́ти",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, pl., nominative (address)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "съел",
+     "lemma": "съесть",
+     "gloss": "ate (up)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "whether (question particle)",
+     "gram": "particle"
+    },
+    {
+     "t": "кто́-нибудь",
+     "lemma": "кто́-нибудь",
+     "gloss": "anyone, someone",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "одну́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., accusative"
+    },
+    {
+     "t": "сли́ву",
+     "lemma": "сли́ва",
+     "gloss": "plum",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Все сказа́ли: «Нет».",
+   "en": "Everyone said, \"No.\"",
+   "literal": "All said: \"No.\"",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Все",
+     "lemma": "все",
+     "gloss": "everyone",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "сказа́ли",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    }
+   ]
+  },
+  {
+   "ru": "Ва́ня покрасне́л как рак, и сказа́л то́же: «Нет, я не ел».",
+   "en": "Vanya turned red as a crayfish and said the same: \"No, I didn't eat any.\"",
+   "literal": "Vanya reddened like crayfish, and said also: \"No, I not ate.\"",
+   "note": "«Как рак» is a set comparison ('red as a crayfish'). «Тоже» here means 'also', in the sense of 'the same as the others'. «Не ел» is the imperfective past, which is normal for denying an action in general.",
+   "tokens": [
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "noun, masc. name, nominative sg"
+    },
+    {
+     "t": "покрасне́л",
+     "lemma": "покрасне́ть",
+     "gloss": "turned red, blushed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "like, as",
+     "gram": "conjunction"
+    },
+    {
+     "t": "рак",
+     "lemma": "рак",
+     "gloss": "crayfish",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "то́же",
+     "lemma": "то́же",
+     "gloss": "also, too",
+     "gram": "adverb"
+    },
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ел",
+     "lemma": "есть",
+     "gloss": "ate",
+     "gram": "verb, past, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ оте́ц сказа́л: «Что съел кто́-нибудь из вас, э́то нехорошо́; но не в том беда́.",
+   "en": "Then Father said: \"That one of you ate one is not good; but that is not the trouble.",
+   "literal": "Then father said: \"That ate somebody of you, this not-good; but not in that trouble.",
+   "note": "«Что съел кто-нибудь из вас» is a clause serving as the subject, 'the fact that one of you ate it'. «Не в том беда» means 'the trouble is not in that'. There is no verb 'to be' in Russian present tense, and word order is flexible. «Из вас» is из + genitive, 'out of you (pl.)'.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "that (the fact that)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "съел",
+     "lemma": "съесть",
+     "gloss": "ate",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "кто́-нибудь",
+     "lemma": "кто́-нибудь",
+     "gloss": "someone",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of, of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "вас",
+     "lemma": "вы",
+     "gloss": "you (pl.)",
+     "gram": "pronoun, genitive pl"
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́то",
+     "gloss": "this, that",
+     "gram": "pronoun"
+    },
+    {
+     "t": "нехорошо́",
+     "lemma": "нехорошо́",
+     "gloss": "not good, bad",
+     "gram": "predicate adverb"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "том",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "pronoun, prepositional sg"
+    },
+    {
+     "t": "беда́",
+     "lemma": "беда́",
+     "gloss": "trouble, misfortune",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Беда́ в том, что в сли́вах есть ко́сточки, и е́сли кто не уме́ет их есть и прогло́тит ко́сточку, то че́рез день умрёт.",
+   "en": "The trouble is that plums have stones in them, and if someone doesn't know how to eat them and swallows a stone, he will die in a day.",
+   "literal": "Trouble in that, that in plums there-are stones, and if who not can them to-eat and swallows stone, then in a day will-die.",
+   "note": "«В сли́вах есть ко́сточки» uses есть for 'there are', much like «у меня есть». «Кто» here means 'anyone, someone' in an 'if' clause. «Уме́ть» is 'to know how to'. «Че́рез день» means 'a day later', 'after a day'. «Умрёт» is the perfective future of «умере́ть»: 'will die'. «То» is an 'then' that introduces the result clause after «если». Note that the father is making this up.",
+   "tokens": [
+    {
+     "t": "Беда́",
+     "lemma": "беда́",
+     "gloss": "the trouble",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "том",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "pronoun, prepositional sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "сли́вах",
+     "lemma": "сли́ва",
+     "gloss": "plums",
+     "gram": "noun, fem., prepositional pl"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "there is/are",
+     "gram": "verb 'to be', present"
+    },
+    {
+     "t": "ко́сточки",
+     "lemma": "ко́сточка",
+     "gloss": "stones, pits",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "кто",
+     "lemma": "кто",
+     "gloss": "someone, anyone",
+     "gram": "pronoun"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "уме́ет",
+     "lemma": "уме́ть",
+     "gloss": "knows how to, can",
+     "gram": "verb, present, 3rd sg (1st conjugation)"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative pl"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "to eat",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "прогло́тит",
+     "lemma": "проглоти́ть",
+     "gloss": "swallows",
+     "gram": "verb, future, 3rd sg, perfective"
+    },
+    {
+     "t": "ко́сточку",
+     "lemma": "ко́сточка",
+     "gloss": "stone, pit",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "then",
+     "gram": "particle (introduces result)"
+    },
+    {
+     "t": "че́рез",
+     "lemma": "че́рез",
+     "gloss": "after, in",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "день",
+     "lemma": "день",
+     "gloss": "day",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "умрёт",
+     "lemma": "умере́ть",
+     "gloss": "will die",
+     "gram": "verb, future, 3rd sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Я э́того бою́сь».",
+   "en": "I am afraid of that.\"",
+   "literal": "I of-this fear.\"",
+   "note": "«Боя́ться» takes the genitive: «э́того» is the genitive of «э́то». It is a reflexive verb (-ся), so «бою́сь» is 'I fear'.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "э́того",
+     "lemma": "э́то",
+     "gloss": "of this",
+     "gram": "pronoun, genitive sg"
+    },
+    {
+     "t": "бою́сь",
+     "lemma": "боя́ться",
+     "gloss": "am afraid",
+     "gram": "verb, present, 1st sg, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Ва́ня побледне́л и сказа́л: «Нет, я ко́сточку бро́сил за око́шко».",
+   "en": "Vanya turned pale and said: \"No, I threw the stone out of the window.\"",
+   "literal": "Vanya paled and said: \"No, I stone threw behind window.\"",
+   "note": "«Око́шко» is a diminutive of «окно́» (window). «За око́шко» (за + accusative) means 'out of the window, beyond it' because it shows direction. Vanya gives himself away by admitting he ate the plum, since he talks about the stone.",
+   "tokens": [
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "noun, masc. name, nominative sg"
+    },
+    {
+     "t": "побледне́л",
+     "lemma": "побледне́ть",
+     "gloss": "turned pale",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "ко́сточку",
+     "lemma": "ко́сточка",
+     "gloss": "the stone",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "бро́сил",
+     "lemma": "бро́сить",
+     "gloss": "threw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "out of, beyond",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "око́шко",
+     "lemma": "око́шко",
+     "gloss": "(little) window",
+     "gram": "noun, neuter, accusative sg, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "И все засмея́лись, а Ва́ня запла́кал.",
+   "en": "And everyone burst out laughing, and Vanya started to cry.",
+   "literal": "And all laughed, and Vanya cried.",
+   "note": "The prefix за- gives the verbs the meaning 'burst into, began to': «засмея́лись» is 'burst out laughing' and «запла́кал» is 'burst into tears'. «А» here shows contrast: 'but/while'.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "все",
+     "lemma": "все",
+     "gloss": "everyone",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "засмея́лись",
+     "lemma": "засмея́ться",
+     "gloss": "burst out laughing",
+     "gram": "verb, past, pl., reflexive, perfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but (contrast)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "noun, masc. name, nominative sg"
+    },
+    {
+     "t": "запла́кал",
+     "lemma": "запла́кать",
+     "gloss": "began to cry",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense (masculine, feminine and plural forms)",
+  "Accusative of nouns (direct objects such as одну сливу)",
+  "Prepositional case for location (на тарелке, в горнице)",
+  "Time of day expressions (перед обедом, за обедом, после обеда)"
+ ]
+}

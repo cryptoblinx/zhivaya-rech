@@ -1,0 +1,1157 @@
+{
+ "id": "tolstoy-53",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Описание",
+ "words": 161,
+ "titleRu": "Сан-Гота́рдская соба́ка",
+ "titleEn": "The St Gotthard Dog",
+ "level": 2,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "prepositional and accusative",
+  "verbs of motion (идти)",
+  "быть/есть: there is, there are"
+ ],
+ "summaryEn": "A description of the St Gotthard mountain pass between Switzerland and Italy, where monks and their trained dogs search the snow for lost travellers. It ends with a short story of a woman and her child found in a blizzard.",
+ "moral": "In dangerous places people and their dogs look after travellers, though they cannot always save everyone: here only the child survives.",
+ "culture": [
+  {
+   "title": "Аршин: an old Russian measure",
+   "text": "An аршин was a traditional Russian unit of length, about 71 cm. Five аршин is therefore around 3.5 metres of snow. Russians used it for cloth and for everyday distances until the metric system was introduced in the early 20th century."
+  },
+  {
+   "title": "Monasteries as shelter for travellers",
+   "text": "In old Russia, as in the Alps, monasteries often gave food and a bed to people on the road. Russian readers of Tolstoy's day would have found the monks' hospitality familiar. Rescue dogs from Alpine monasteries later became world-famous, most of all the St Bernards of the neighbouring Great St Bernard Pass."
+  },
+  {
+   "title": "Tolstoy's readers for children",
+   "text": "Tolstoy wrote short factual pieces and stories like this one for his village school at Yasnaya Polyana and for his «Азбука» and «Русская книга для чтения». He used plain, simple sentences. Russian children often still meet his texts at school."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Есть рядом две земли: Швейцария и Италия.",
+   "en": "Two countries lie side by side: Switzerland and Italy.",
+   "literal": "There-are alongside two lands: Switzerland and Italy.",
+   "note": "Here земля means country, an old-fashioned use. Today you would say страна. Есть at the start means there are.",
+   "tokens": [
+    {
+     "t": "Есть",
+     "lemma": "есть",
+     "gloss": "there is / there are",
+     "gram": "verb, present, existence"
+    },
+    {
+     "t": "рядом",
+     "lemma": "ря́дом",
+     "gloss": "side by side, next to each other",
+     "gram": "adverb"
+    },
+    {
+     "t": "две",
+     "lemma": "две",
+     "gloss": "two",
+     "gram": "numeral, fem. (takes genitive singular)"
+    },
+    {
+     "t": "земли",
+     "lemma": "земля́",
+     "gloss": "lands, countries",
+     "gram": "noun, fem., genitive sg (after две)",
+     "old": true
+    },
+    {
+     "t": "Швейцария",
+     "lemma": "Швейца́рия",
+     "gloss": "Switzerland",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "Италия",
+     "lemma": "Ита́лия",
+     "gloss": "Italy",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Между этими двумя землями есть горы Альпы.",
+   "en": "Between these two countries are the Alps mountains.",
+   "literal": "Between these two lands there-are mountains Alps.",
+   "note": "Между takes the instrumental: между + этими двумя землями. The «есть» sentence tells us what exists in a place.",
+   "tokens": [
+    {
+     "t": "Между",
+     "lemma": "ме́жду",
+     "gloss": "between",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "этими",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, instrumental pl"
+    },
+    {
+     "t": "двумя",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral, instrumental"
+    },
+    {
+     "t": "землями",
+     "lemma": "земля́",
+     "gloss": "lands, countries",
+     "gram": "noun, fem., instrumental pl",
+     "old": true
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "there are",
+     "gram": "verb, present, existence"
+    },
+    {
+     "t": "горы",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "Альпы",
+     "lemma": "А́льпы",
+     "gloss": "the Alps",
+     "gram": "noun, nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Горы эти так высоки, что снег на них никогда не тает.",
+   "en": "These mountains are so high that the snow on them never melts.",
+   "literal": "Mountains these so high that snow on them never not melts.",
+   "note": "Высоки is the short form of the adjective (plural), used here as a predicate with no «to be». Russian uses a double negative: никогда не.",
+   "tokens": [
+    {
+     "t": "Горы",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "эти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, nominative pl"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "высоки",
+     "lemma": "высо́кий",
+     "gloss": "high",
+     "gram": "adjective, short form, plural"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "снег",
+     "lemma": "снег",
+     "gloss": "snow",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, prepositional pl"
+    },
+    {
+     "t": "никогда",
+     "lemma": "никогда́",
+     "gloss": "never",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "тает",
+     "lemma": "та́ять",
+     "gloss": "melts",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "По дороге из Швейцарии в Италию надо переходить через эти горы.",
+   "en": "On the road from Switzerland to Italy you have to cross these mountains.",
+   "literal": "Along road from Switzerland into Italy necessary to-cross across these mountains.",
+   "note": "Надо + infinitive means one must or one has to, with no subject. Через takes the accusative.",
+   "tokens": [
+    {
+     "t": "По",
+     "lemma": "по",
+     "gloss": "along, on",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "дороге",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., dative sg (after по)"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "Швейцарии",
+     "lemma": "Швейца́рия",
+     "gloss": "Switzerland",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": "preposition"
+    },
+    {
+     "t": "Италию",
+     "lemma": "Ита́лия",
+     "gloss": "Italy",
+     "gram": "noun, fem., accusative sg (direction)"
+    },
+    {
+     "t": "надо",
+     "lemma": "на́до",
+     "gloss": "it is necessary, one has to",
+     "gram": "predicate word + infinitive"
+    },
+    {
+     "t": "переходить",
+     "lemma": "переходи́ть",
+     "gloss": "to cross",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "через",
+     "lemma": "че́рез",
+     "gloss": "across, over",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "эти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, accusative pl"
+    },
+    {
+     "t": "горы",
+     "lemma": "гора́",
+     "gloss": "mountains",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Дорога идёт через гору Сан-Готард.",
+   "en": "The road goes over Mount St Gotthard.",
+   "literal": "Road goes across mountain San-Gotthard.",
+   "note": "Идти is also used for a road that runs or leads somewhere.",
+   "tokens": [
+    {
+     "t": "Дорога",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "идёт",
+     "lemma": "идти́",
+     "gloss": "goes, runs",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "через",
+     "lemma": "че́рез",
+     "gloss": "across, over",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "гору",
+     "lemma": "гора́",
+     "gloss": "mountain",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "Сан-Готард",
+     "lemma": "Сан-Гота́рд",
+     "gloss": "St Gotthard",
+     "gram": "proper name, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "На самом верху этой горы, на дороге, построен монастырь.",
+   "en": "At the very top of this mountain, on the road, a monastery has been built.",
+   "literal": "On very top of-this mountain, on road, built monastery.",
+   "note": "Построен is a passive participle (is built). The subject монастырь comes last. На самом верху means right at the top.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on, at",
+     "gram": "preposition"
+    },
+    {
+     "t": "самом",
+     "lemma": "са́мый",
+     "gloss": "very (the very top)",
+     "gram": "adjective, masc., prepositional sg"
+    },
+    {
+     "t": "верху",
+     "lemma": "верх",
+     "gloss": "top",
+     "gram": "noun, masc., prepositional sg (-у ending)"
+    },
+    {
+     "t": "этой",
+     "lemma": "э́тот",
+     "gloss": "of this",
+     "gram": "demonstrative, fem., genitive sg"
+    },
+    {
+     "t": "горы",
+     "lemma": "гора́",
+     "gloss": "mountain",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition"
+    },
+    {
+     "t": "дороге",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "построен",
+     "lemma": "постро́ен",
+     "gloss": "is built, has been built",
+     "gram": "short passive participle, masc."
+    },
+    {
+     "t": "монастырь",
+     "lemma": "монасты́рь",
+     "gloss": "monastery",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "И в этом монастыре живут монахи.",
+   "en": "And monks live in this monastery.",
+   "literal": "And in this monastery live monks.",
+   "note": "The verb comes before the subject (живут монахи) to introduce new people.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "этом",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, masc., prepositional sg"
+    },
+    {
+     "t": "монастыре",
+     "lemma": "монасты́рь",
+     "gloss": "monastery",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "живут",
+     "lemma": "жить",
+     "gloss": "live",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "монахи",
+     "lemma": "мона́х",
+     "gloss": "monks",
+     "gram": "noun, masc., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Монахи эти молятся богу и пускают к себе дорожных людей на отдых и на ночлег.",
+   "en": "These monks pray to God and let travellers into their home to rest and spend the night.",
+   "literal": "Monks these pray to-God and let to themselves road people for rest and for night-lodging.",
+   "note": "Молиться takes the dative (молиться богу). Дорожные люди (travellers, people of the road) is dated. Today you would say путники or путешественники.",
+   "tokens": [
+    {
+     "t": "Монахи",
+     "lemma": "мона́х",
+     "gloss": "monks",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "эти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, nominative pl"
+    },
+    {
+     "t": "молятся",
+     "lemma": "моли́ться",
+     "gloss": "pray",
+     "gram": "verb, present, 3rd pl, reflexive"
+    },
+    {
+     "t": "богу",
+     "lemma": "бог",
+     "gloss": "to God",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пускают",
+     "lemma": "пуска́ть",
+     "gloss": "let in, admit",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "себе",
+     "lemma": "себя́",
+     "gloss": "themselves, their own place",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "дорожных",
+     "lemma": "доро́жный",
+     "gloss": "travelling, of the road",
+     "gram": "adjective, accusative pl (animate)",
+     "old": true
+    },
+    {
+     "t": "людей",
+     "lemma": "лю́ди",
+     "gloss": "people",
+     "gram": "noun, accusative pl (animate)"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "for (a purpose)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "отдых",
+     "lemma": "о́тдых",
+     "gloss": "rest",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "for (a purpose)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ночлег",
+     "lemma": "ночле́г",
+     "gloss": "a night's lodging",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "На Сан-Готарде всегда бывает пасмурно; летом туман, и ничего не видно.",
+   "en": "It is always overcast on St Gotthard. In summer there is fog and nothing can be seen.",
+   "literal": "On San-Gotthard always happens overcast; in-summer fog, and nothing not visible.",
+   "note": "Russian leaves out «is» in летом туман (in summer, fog). Ничего не видно is an impersonal phrase with a double negative: nothing is visible.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition"
+    },
+    {
+     "t": "Сан-Готарде",
+     "lemma": "Сан-Гота́рд",
+     "gloss": "St Gotthard",
+     "gram": "proper name, prepositional sg"
+    },
+    {
+     "t": "всегда",
+     "lemma": "всегда́",
+     "gloss": "always",
+     "gram": "adverb of frequency"
+    },
+    {
+     "t": "бывает",
+     "lemma": "быва́ть",
+     "gloss": "happens, is (usually)",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "пасмурно",
+     "lemma": "па́смурно",
+     "gloss": "overcast, gloomy",
+     "gram": "adverb used as predicate"
+    },
+    {
+     "t": "летом",
+     "lemma": "ле́то",
+     "gloss": "in summer",
+     "gram": "noun, neuter, instrumental sg (time)"
+    },
+    {
+     "t": "туман",
+     "lemma": "тума́н",
+     "gloss": "fog",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ничего",
+     "lemma": "ничто́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "видно",
+     "lemma": "ви́дно",
+     "gloss": "visible, can be seen",
+     "gram": "predicate adverb"
+    }
+   ]
+  },
+  {
+   "ru": "А зимой бывают такие метели, что на пять аршин заносит снегом.",
+   "en": "And in winter there are such blizzards that the snow piles up five arshins deep.",
+   "literal": "And in-winter happen such blizzards that by five arshins covers-over with-snow.",
+   "note": "Заносит снегом is impersonal, with no subject: it covers over with snow. На пять аршин means to the depth of five arshins (about 3.5 m).",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "зимой",
+     "lemma": "зима́",
+     "gloss": "in winter",
+     "gram": "noun, fem., instrumental sg (time)"
+    },
+    {
+     "t": "бывают",
+     "lemma": "быва́ть",
+     "gloss": "occur, happen",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "такие",
+     "lemma": "тако́й",
+     "gloss": "such",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "метели",
+     "lemma": "мете́ль",
+     "gloss": "blizzards",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "by, to the extent of",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "пять",
+     "lemma": "пять",
+     "gloss": "five",
+     "gram": "numeral"
+    },
+    {
+     "t": "аршин",
+     "lemma": "арши́н",
+     "gloss": "arshins (old measure, about 71 cm)",
+     "gram": "noun, masc., genitive pl",
+     "old": true
+    },
+    {
+     "t": "заносит",
+     "lemma": "заноси́ть",
+     "gloss": "covers over, buries",
+     "gram": "verb, present, 3rd sg, impersonal"
+    },
+    {
+     "t": "снегом",
+     "lemma": "снег",
+     "gloss": "with snow",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "И проезжие и прохожие часто замерзают в эти метели.",
+   "en": "Both people riding through and people on foot often freeze to death in these blizzards.",
+   "literal": "And passers-through-riding and passers-by often freeze in these blizzards.",
+   "note": "Проезжие and прохожие are adjectives used as nouns: those who pass by on a vehicle, and those who pass on foot. Проезжие is dated. The pattern «и… и…» means both… and….",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "both",
+     "gram": null
+    },
+    {
+     "t": "проезжие",
+     "lemma": "прое́зжий",
+     "gloss": "travellers passing through by vehicle or horse",
+     "gram": "adjective used as noun, nominative pl",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "прохожие",
+     "lemma": "прохо́жий",
+     "gloss": "passers-by on foot",
+     "gram": "adjective used as noun, nominative pl"
+    },
+    {
+     "t": "часто",
+     "lemma": "ча́сто",
+     "gloss": "often",
+     "gram": "adverb of frequency"
+    },
+    {
+     "t": "замерзают",
+     "lemma": "замерза́ть",
+     "gloss": "freeze (to death)",
+     "gram": "verb, present, 3rd pl, imperfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in, during",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "эти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, accusative pl"
+    },
+    {
+     "t": "метели",
+     "lemma": "мете́ль",
+     "gloss": "blizzards",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "У монахов есть собаки.",
+   "en": "The monks have dogs.",
+   "literal": "At monks there-are dogs.",
+   "note": "Russian says «I have» with у + genitive + есть: у монахов есть = the monks have.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at (У кого есть = who has)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "монахов",
+     "lemma": "мона́х",
+     "gloss": "monks",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "there is / there are",
+     "gram": "verb, present, existence"
+    },
+    {
+     "t": "собаки",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "И собаки эти приучены отыскивать в снегу людей.",
+   "en": "And these dogs are trained to search for people in the snow.",
+   "literal": "And dogs these trained to-seek-out in snow people.",
+   "note": "Приучены is a passive participle (are trained). Отыскивать means to search for and find. Снегу has the special ending -у (в снегу).",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "собаки",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "эти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, nominative pl"
+    },
+    {
+     "t": "приучены",
+     "lemma": "приу́чен",
+     "gloss": "are trained, accustomed",
+     "gram": "short passive participle, plural"
+    },
+    {
+     "t": "отыскивать",
+     "lemma": "оты́скивать",
+     "gloss": "to search for and find",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "снегу",
+     "lemma": "снег",
+     "gloss": "snow",
+     "gram": "noun, masc., prepositional sg (-у ending)"
+    },
+    {
+     "t": "людей",
+     "lemma": "лю́ди",
+     "gloss": "people",
+     "gram": "noun, accusative pl (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Один раз по дороге в Швейцарию шла женщина с ребёночком.",
+   "en": "Once a woman was walking along the road to Switzerland with a small child.",
+   "literal": "One time along road into Switzerland walked woman with little-child.",
+   "note": "Один раз means once. The verb шла comes before the subject женщина. Ребёночек is a colloquial diminutive of ребёнок. Шла is on foot, past of идти.",
+   "tokens": [
+    {
+     "t": "Один",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "дороге",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., dative sg (after по)"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": "preposition"
+    },
+    {
+     "t": "Швейцарию",
+     "lemma": "Швейца́рия",
+     "gloss": "Switzerland",
+     "gram": "noun, fem., accusative sg (direction)"
+    },
+    {
+     "t": "шла",
+     "lemma": "идти́",
+     "gloss": "was walking",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "женщина",
+     "lemma": "же́нщина",
+     "gloss": "woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ребёночком",
+     "lemma": "ребёночек",
+     "gloss": "little child, baby",
+     "gram": "noun, masc., instrumental sg, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "Началась метель; женщина сбилась с дороги.",
+   "en": "A blizzard began, and the woman lost her way.",
+   "literal": "Began blizzard; woman strayed from road.",
+   "note": "Сбиться с дороги means to lose one's way. Both verbs are perfective past forms with the reflexive ending -сь, and their endings show a feminine subject.",
+   "tokens": [
+    {
+     "t": "Началась",
+     "lemma": "нача́ться",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "метель",
+     "lemma": "мете́ль",
+     "gloss": "blizzard",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "женщина",
+     "lemma": "же́нщина",
+     "gloss": "woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сбилась",
+     "lemma": "сби́ться",
+     "gloss": "strayed, got lost",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "off, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "дороги",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Села в снегу и застыла.",
+   "en": "She sat down in the snow and froze.",
+   "literal": "Sat-down in snow and went-stiff.",
+   "note": "The subject (she) is left out because the verb ending shows it: села and застыла are feminine. In Tolstoy's text this sentence follows a full stop, with a lowercase letter.",
+   "tokens": [
+    {
+     "t": "Села",
+     "lemma": "сесть",
+     "gloss": "sat down",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "снегу",
+     "lemma": "снег",
+     "gloss": "snow",
+     "gram": "noun, masc., prepositional sg (-у ending)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "застыла",
+     "lemma": "засты́ть",
+     "gloss": "froze, went stiff with cold",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Монахи вышли с собаками и нашли женщину с ребёночком.",
+   "en": "The monks went out with the dogs and found the woman with her child.",
+   "literal": "Monks went-out with dogs and found woman with little-child.",
+   "note": "Вышли and нашли are perfective past tense and describe completed actions in sequence. С + instrumental means with (с собаками, с ребёночком).",
+   "tokens": [
+    {
+     "t": "Монахи",
+     "lemma": "мона́х",
+     "gloss": "monks",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "вышли",
+     "lemma": "вы́йти",
+     "gloss": "went out",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "собаками",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "нашли",
+     "lemma": "найти́",
+     "gloss": "found",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "женщину",
+     "lemma": "же́нщина",
+     "gloss": "woman",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ребёночком",
+     "lemma": "ребёночек",
+     "gloss": "little child, baby",
+     "gram": "noun, masc., instrumental sg, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "Монахи отогрели ребёночка и выкормили.",
+   "en": "The monks warmed the child up and nursed it back to health.",
+   "literal": "Monks warmed-up little-child and fed-up.",
+   "note": "The second verb, выкормили, has no object because ребёночка is understood. Выкормить means to bring up or nurse by feeding.",
+   "tokens": [
+    {
+     "t": "Монахи",
+     "lemma": "мона́х",
+     "gloss": "monks",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "отогрели",
+     "lemma": "отогре́ть",
+     "gloss": "warmed up, revived",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "ребёночка",
+     "lemma": "ребёночек",
+     "gloss": "little child, baby",
+     "gram": "noun, masc., accusative sg (animate), diminutive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "выкормили",
+     "lemma": "вы́кормить",
+     "gloss": "fed and raised, nursed",
+     "gram": "verb, past, pl., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А женщину они принесли уже мёртвую и похоронили у себя в монастыре.",
+   "en": "But the woman they brought back already dead, and they buried her at their monastery.",
+   "literal": "And woman they brought already dead and buried at themselves in monastery.",
+   "note": "Женщину is placed first for contrast with the child. У себя means at their own place. Уже means already, here already dead.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but, as for",
+     "gram": "conjunction"
+    },
+    {
+     "t": "женщину",
+     "lemma": "же́нщина",
+     "gloss": "woman",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "они",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "принесли",
+     "lemma": "принести́",
+     "gloss": "brought, carried",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "уже",
+     "lemma": "уже́",
+     "gloss": "already",
+     "gram": "adverb"
+    },
+    {
+     "t": "мёртвую",
+     "lemma": "мёртвый",
+     "gloss": "dead",
+     "gram": "adjective, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "похоронили",
+     "lemma": "похорони́ть",
+     "gloss": "buried",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "себя",
+     "lemma": "себя́",
+     "gloss": "themselves, their own place",
+     "gram": "reflexive pronoun, genitive"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in, at",
+     "gram": "preposition"
+    },
+    {
+     "t": "монастыре",
+     "lemma": "монасты́рь",
+     "gloss": "monastery",
+     "gram": "noun, masc., prepositional sg"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,274 @@
+{
+ "id": "tolstoy-32",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 37,
+ "titleRu": "Лягу́шка и лев",
+ "titleEn": "The Frog and the Lion",
+ "level": 2,
+ "summaryEn": "A lion hears a loud croaking and thinks a huge beast is nearby, so he gets frightened. When he sees it is only a small frog, he crushes it and tells himself not to be scared before he has looked properly.",
+ "moral": "Don't be afraid of something just because it sounds big or loud. Look at it carefully first, because noise is not the same as size or danger.",
+ "culture": [
+  {
+   "title": "The fable (басня)",
+   "text": "Fables with talking animals are very popular in Russian literature and are a standard part of school reading. The best-known Russian fabulist is Ivan Krylov, but Tolstoy also wrote many short fables like this one for his village school primers. Animals stand for human types: the lion is the proud, powerful king of beasts, and here he is made to look a bit foolish."
+  },
+  {
+   "title": "A Russian saying about fear",
+   "text": "Russians have a proverb with a similar idea: «Пуганая ворона куста боится» (a frightened crow is afraid of a bush). It means that someone who has been scared once sees danger everywhere. English speakers might say \"once bitten, twice shy\"."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Лев услыха́л — лягу́шка гро́мко ква́кает, и испуга́лся.",
+   "en": "The lion heard a frog croaking loudly, and he got scared.",
+   "literal": "Lion heard — frog loudly croaks, and got-scared.",
+   "note": "The dash replaces 'that' or 'a ... -ing'. Russian simply puts the two clauses side by side: 'heard — the frog croaks'. The sentence is in the past tense, but the croaking is in the present because that is what the lion hears at that moment. Russian has no articles (a/the).",
+   "tokens": [
+    {
+     "t": "Лев",
+     "lemma": "лев",
+     "gloss": "lion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услыха́ть",
+     "gloss": "heard",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "лягу́шка",
+     "lemma": "лягу́шка",
+     "gloss": "frog",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "гро́мко",
+     "lemma": "гро́мко",
+     "gloss": "loudly",
+     "gram": "adverb"
+    },
+    {
+     "t": "ква́кает",
+     "lemma": "ква́кать",
+     "gloss": "croaks",
+     "gram": "verb, present, 3rd sg, 1st conj."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "испуга́лся",
+     "lemma": "испуга́ться",
+     "gloss": "got scared",
+     "gram": "verb, past, masc., perfective, reflexive (-ся)"
+    }
+   ]
+  },
+  {
+   "ru": "Он поду́мал, что большо́й зверь так гро́мко кричи́т.",
+   "en": "He thought that a big beast was shouting so loudly.",
+   "literal": "He thought, that big beast so loudly shouts.",
+   "note": "Russian keeps the present tense (кричи́т, 'shouts') inside the reported thought, where English shifts to 'was shouting'. Russian always puts a comma before что.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "поду́мал",
+     "lemma": "поду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "большо́й",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "зверь",
+     "lemma": "зверь",
+     "gloss": "beast, wild animal",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "гро́мко",
+     "lemma": "гро́мко",
+     "gloss": "loudly",
+     "gram": "adverb"
+    },
+    {
+     "t": "кричи́т",
+     "lemma": "крича́ть",
+     "gloss": "shouts",
+     "gram": "verb, present, 3rd sg, 2nd conj."
+    }
+   ]
+  },
+  {
+   "ru": "Он подожда́л немно́го, ви́дит — вы́шла лягу́шка из боло́та.",
+   "en": "He waited a little, and then he saw a frog come out of the swamp.",
+   "literal": "He waited a-little, sees — came-out frog from swamp.",
+   "note": "Tolstoy switches to the present tense (ви́дит, 'sees') to make the story more vivid, as people do in spoken storytelling. In вы́шла лягу́шка the verb comes before the subject, which is common when something new appears. Из takes the genitive, so боло́та ends in -а.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "подожда́л",
+     "lemma": "подожда́ть",
+     "gloss": "waited",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "немно́го",
+     "lemma": "немно́го",
+     "gloss": "a little",
+     "gram": "adverb"
+    },
+    {
+     "t": "ви́дит",
+     "lemma": "ви́деть",
+     "gloss": "sees",
+     "gram": "verb, present, 3rd sg, 2nd conj."
+    },
+    {
+     "t": "вы́шла",
+     "lemma": "вы́йти",
+     "gloss": "came out",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "лягу́шка",
+     "lemma": "лягу́шка",
+     "gloss": "frog",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "боло́та",
+     "lemma": "боло́то",
+     "gloss": "swamp, marsh",
+     "gram": "noun, neuter, genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Лев раздави́л её ла́пой и сказа́л: «Вперёд не рассмотре́вши, не бу́ду пуга́ться».",
+   "en": "The lion crushed her with his paw and said: \"In future, I won't be scared without looking first.\"",
+   "literal": "Lion crushed her paw-with and said: \"Ahead not having-examined, not will be-frightened.\"",
+   "note": "Ла́пой is in the instrumental case and means 'with (his) paw', with no preposition. Рассмотре́вши is an old-fashioned form of рассмотре́в ('having looked closely'). Вперёд here means 'from now on, in future'. Не бу́ду пуга́ться means 'I will not be scared' (future of быть + infinitive).",
+   "tokens": [
+    {
+     "t": "Лев",
+     "lemma": "лев",
+     "gloss": "lion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "раздави́л",
+     "lemma": "раздави́ть",
+     "gloss": "crushed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her (the frog)",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "ла́пой",
+     "lemma": "ла́па",
+     "gloss": "with a paw",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Вперёд",
+     "lemma": "вперёд",
+     "gloss": "in future, from now on",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negative particle"
+    },
+    {
+     "t": "рассмотре́вши",
+     "lemma": "рассмотре́ть",
+     "gloss": "having looked closely",
+     "gram": "adverbial participle (gerund), perfective, archaic form",
+     "old": true
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negative particle"
+    },
+    {
+     "t": "бу́ду",
+     "lemma": "быть",
+     "gloss": "will (be)",
+     "gram": "verb, future of 'to be', 1st sg"
+    },
+    {
+     "t": "пуга́ться",
+     "lemma": "пуга́ться",
+     "gloss": "to be frightened",
+     "gram": "verb, infinitive, imperfective, reflexive (-ся)"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "past tense (услышал, испугался, подумал, вышла)",
+  "present tense verbs (квакает, кричит, видит)",
+  "object pronoun её (accusative)",
+  "future tense (не буду пугаться)"
+ ]
+}

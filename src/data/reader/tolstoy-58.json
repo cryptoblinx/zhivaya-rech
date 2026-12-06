@@ -1,0 +1,2071 @@
+{
+ "id": "tolstoy-58",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Стихи-сказка",
+ "words": 284,
+ "titleRu": "Святого́р-богаты́рь",
+ "titleEn": "Svyatogor the Hero",
+ "level": 3,
+ "unit": 10,
+ "grammar": [
+  "archaic poetic word forms",
+  "past tense and verbs of motion",
+  "instrumental, genitive and dative in folk verse"
+ ],
+ "summaryEn": "The giant hero Svyatogor feels too strong for the world and boasts that he could lift the whole earth. He meets a small traveller with a bag, and cannot even budge it. The bag holds the pull of Mother Earth, and the traveller is the ploughman Mikula, whom the earth loves.",
+ "moral": "Boasting of one's strength is foolish. The simple peasant who works the land is stronger than the proudest hero, because the earth itself loves him.",
+ "culture": [
+  {
+   "title": "Byliny and bogatyrs",
+   "text": "A bylina is a Russian oral epic song about bogatyrs, heroic warriors of the Kyivan Rus era. Singers performed them for centuries without writing them down. They use fixed epithets («чистое поле», «добрый конь»), repeated formulas («взговорит… на те слова») and an uneven, chant-like rhythm. This is why the language sounds so unlike modern Russian."
+  },
+  {
+   "title": "Mother Damp Earth",
+   "text": "Мать сыра земля, literally «Mother Damp Earth», comes from old Slavic belief. The earth was a living, nurturing mother, to be respected and never insulted. Peasants kissed the soil, asked its forgiveness and swore oaths on it. In this story the earth's pull is the heaviest thing in the world, and it loves only the man who tills it."
+  },
+  {
+   "title": "Mikula the ploughman",
+   "text": "Mikula Selyaninovich is the epic ploughman-hero. His patronymic comes from селянин, «villager» or «peasant». In the byliny he is stronger than the warrior-heroes, which shows a deep respect for peasant labour. For Tolstoy, who wrote for peasant children, the message was fitting: honest work on the land is the real strength."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Выезжа́л ли Святого́р гуля́ть в чи́сто по́ле,",
+   "en": "Whenever Svyatogor rode out to stroll in the open field,",
+   "literal": "Rode-out whether Svyatogor to-stroll into clear field,",
+   "note": "In verse, ли after a verb can mean «whenever / if ever». Чисто поле is a fixed epic phrase for open, empty steppe.",
+   "tokens": [
+    {
+     "t": "Выезжа́л",
+     "lemma": "выезжа́ть",
+     "gloss": "rode out",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "whether / whenever (particle)",
+     "gram": "particle"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor (hero's name)",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "гуля́ть",
+     "lemma": "гуля́ть",
+     "gloss": "to stroll, to wander",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition"
+    },
+    {
+     "t": "чи́сто",
+     "lemma": "чи́стый",
+     "gloss": "clear, open",
+     "gram": "adjective, neut., accusative (shortened)",
+     "old": true
+    },
+    {
+     "t": "по́ле",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neut., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Никого́-то, Святого́р, он не наха́живал,",
+   "en": "he never came across anyone, Svyatogor,",
+   "literal": "Nobody-indeed, Svyatogor, he not came-across,",
+   "note": "Double negative: никого and не together. Нахаживал is a rare repeated-action form of находить, meaning «used to come across».",
+   "tokens": [
+    {
+     "t": "Никого́-то",
+     "lemma": "никто́",
+     "gloss": "no one (-то adds emphasis)",
+     "gram": "pronoun, genitive (after negative)"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative (direct address)"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "наха́живал",
+     "lemma": "наха́живать",
+     "gloss": "used to come across",
+     "gram": "verb, past, masc., repeated action",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "С кем бы си́лой богаты́рскою поме́риться;",
+   "en": "with whom he could measure his heroic strength;",
+   "literal": "With whom would by-strength heroic to-measure-up;",
+   "note": "«С кем бы + infinitive» means «someone with whom he could…». Богатырскою is an old, long instrumental ending (modern: богатырской).",
+   "tokens": [
+    {
+     "t": "С",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "кем",
+     "lemma": "кто",
+     "gloss": "whom",
+     "gram": "pronoun, instrumental"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would (conditional)",
+     "gram": "particle"
+    },
+    {
+     "t": "си́лой",
+     "lemma": "си́ла",
+     "gloss": "with strength",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "богаты́рскою",
+     "lemma": "богаты́рский",
+     "gloss": "heroic",
+     "gram": "adjective, fem., instrumental sg (old ending)",
+     "old": true
+    },
+    {
+     "t": "поме́риться",
+     "lemma": "поме́риться",
+     "gloss": "to measure oneself (against)",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А сам чу́ет в себе́ си́лу он вели́кую,",
+   "en": "yet he himself feels a great strength within himself,",
+   "literal": "And himself feels in himself strength he great,",
+   "note": "Poetic word order: the verb comes early and the adjective after the noun. Он repeats the subject for emphasis.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but, yet",
+     "gram": "conjunction"
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "himself",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "чу́ет",
+     "lemma": "чу́ять",
+     "gloss": "senses, feels",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "himself",
+     "gram": "reflexive pronoun, prepositional"
+    },
+    {
+     "t": "си́лу",
+     "lemma": "си́ла",
+     "gloss": "strength",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вели́кую",
+     "lemma": "вели́кий",
+     "gloss": "great",
+     "gram": "adjective, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Чу́ет — жи́вчиком по жи́лкам разлива́ется.",
+   "en": "He feels it spreading like a lively stream along his veins.",
+   "literal": "Feels — lively-thing along little-veins spreads.",
+   "note": "Живчик is a folk word for a lively thing, a quick pulse. The poetic image is strength running through the veins like a living current.",
+   "tokens": [
+    {
+     "t": "Чу́ет",
+     "lemma": "чу́ять",
+     "gloss": "feels",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "жи́вчиком",
+     "lemma": "жи́вчик",
+     "gloss": "like a lively pulse",
+     "gram": "noun, masc., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "жи́лкам",
+     "lemma": "жи́лка",
+     "gloss": "little veins",
+     "gram": "noun, fem., dative pl"
+    },
+    {
+     "t": "разлива́ется",
+     "lemma": "разлива́ться",
+     "gloss": "spreads, pours out",
+     "gram": "verb, present, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Гру́зно с си́лы Святого́ру, как от бре́мени.",
+   "en": "Svyatogor feels weighed down by his strength, as if by a burden.",
+   "literal": "Heavy from strength to-Svyatogor, as from burden.",
+   "note": "No verb: «Грузно… Святогору» is like «It is heavy for Svyatogor». The person who feels something goes in the dative.",
+   "tokens": [
+    {
+     "t": "Гру́зно",
+     "lemma": "гру́зно",
+     "gloss": "heavy, burdensome",
+     "gram": "adverb used as predicate"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, because of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "си́лы",
+     "lemma": "си́ла",
+     "gloss": "strength",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "Святого́ру",
+     "lemma": "Святого́р",
+     "gloss": "to Svyatogor",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "as, like",
+     "gram": "conjunction"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "бре́мени",
+     "lemma": "бре́мя",
+     "gloss": "burden",
+     "gram": "noun, neut., genitive sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "И промо́лвил Святого́р-свет похваля́ючись:",
+   "en": "And dear Svyatogor said, boasting:",
+   "literal": "And uttered Svyatogor-light boasting:",
+   "note": "«Свет» after a name is an old affectionate epithet, like «dear / bright». Похваляючись is an old form of the participle (modern: хвастаясь).",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "промо́лвил",
+     "lemma": "промо́лвить",
+     "gloss": "uttered, said",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "Святого́р-свет",
+     "lemma": "Святого́р-свет",
+     "gloss": "Svyatogor, dear one",
+     "gram": "name + affectionate epithet",
+     "old": true
+    },
+    {
+     "t": "похваля́ючись",
+     "lemma": "похваля́ться",
+     "gloss": "boasting",
+     "gram": "verbal adverb (gerund), reflexive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "«По мое́й ли да по си́ле богаты́рской",
+   "en": "«If, in keeping with my heroic strength,",
+   "literal": "By my whether and by strength heroic",
+   "note": "По + dative means «according to / in proportion to». Ли and да are padding words typical of folk verse.",
+   "tokens": [
+    {
+     "t": "По",
+     "lemma": "по",
+     "gloss": "according to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "мое́й",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., dative sg"
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "(filler particle)",
+     "gram": "particle",
+     "old": true
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and (filler)",
+     "gram": "conjunction",
+     "old": true
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "according to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "си́ле",
+     "lemma": "си́ла",
+     "gloss": "strength",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "богаты́рской",
+     "lemma": "богаты́рский",
+     "gloss": "heroic",
+     "gram": "adjective, fem., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Каб держа́ву мне найти́, всю зе́млю подня́л бы».",
+   "en": "I could only find something to grip, I would lift the whole earth.»",
+   "literal": "If-only hold to-me to-find, all earth lifted would.",
+   "note": "Каб is dialect for «кабы» (if only). Держава here means a point of support, something to take hold of. «Подня́л бы» is the conditional.",
+   "tokens": [
+    {
+     "t": "Каб",
+     "lemma": "каб",
+     "gloss": "if only",
+     "gram": "conjunction (dialect)",
+     "old": true
+    },
+    {
+     "t": "держа́ву",
+     "lemma": "держа́ва",
+     "gloss": "a hold, something to grip",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "найти́",
+     "lemma": "найти́",
+     "gloss": "to find",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "всю",
+     "lemma": "весь",
+     "gloss": "all, whole",
+     "gram": "pronoun, fem., accusative sg"
+    },
+    {
+     "t": "зе́млю",
+     "lemma": "земля́",
+     "gloss": "earth",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "lifted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "particle (conditional)"
+    }
+   ]
+  },
+  {
+   "ru": "С тех слов уви́дел Святого́р прохо́жего —",
+   "en": "At those words Svyatogor saw a passer-by;",
+   "literal": "From those words saw Svyatogor passer-by —",
+   "note": "«С тех слов» means «right after those words». Прохожего is accusative of an animate noun (same as genitive).",
+   "tokens": [
+    {
+     "t": "С",
+     "lemma": "с",
+     "gloss": "from, after",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "those",
+     "gram": "demonstrative, genitive pl"
+    },
+    {
+     "t": "слов",
+     "lemma": "сло́во",
+     "gloss": "words",
+     "gram": "noun, neut., genitive pl"
+    },
+    {
+     "t": "уви́дел",
+     "lemma": "уви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "прохо́жего",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., accusative (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Сдалека́ в степи́ идёт прохо́жий с су́мочкой, —",
+   "en": "from afar, in the steppe, a passer-by was walking with a little bag;",
+   "literal": "From-afar in steppe walks passer-by with little-bag —",
+   "note": "Идёт is present tense, but it is used to tell the story vividly. Сумочка is a small bag, here a peasant's bag carried over the shoulder.",
+   "tokens": [
+    {
+     "t": "Сдалека́",
+     "lemma": "сдалека́",
+     "gloss": "from afar",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "степи́",
+     "lemma": "степь",
+     "gloss": "steppe",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "идёт",
+     "lemma": "идти́",
+     "gloss": "walks, is walking",
+     "gram": "verb of motion, present, 3rd sg"
+    },
+    {
+     "t": "прохо́жий",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "су́мочкой",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "И пое́хал Святого́р к тому́ прохо́жему,",
+   "en": "and Svyatogor rode off toward that passer-by,",
+   "literal": "And set-off Svyatogor to that passer-by,",
+   "note": "По- on a verb of motion marks the start of the journey: поехал means «set off riding». К + dative means «toward».",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "пое́хал",
+     "lemma": "пое́хать",
+     "gloss": "set off (riding)",
+     "gram": "verb of motion, past, masc., perfective"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "тому́",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, masc., dative sg"
+    },
+    {
+     "t": "прохо́жему",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Е́дет ры́сью, всё прохо́жий идёт пе́редом, —",
+   "en": "he rides at a trot, but the passer-by keeps walking on ahead;",
+   "literal": "Rides at-a-trot, all-the-time passer-by walks ahead —",
+   "note": "Всё here means «all the time, still». Передом is dialect for «впереди» (ahead). Едет and идёт contrast riding with walking.",
+   "tokens": [
+    {
+     "t": "Е́дет",
+     "lemma": "е́хать",
+     "gloss": "rides",
+     "gram": "verb of motion, present, 3rd sg"
+    },
+    {
+     "t": "ры́сью",
+     "lemma": "рысь",
+     "gloss": "at a trot",
+     "gram": "noun, fem., instrumental sg (adverbial)"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "still, all the time",
+     "gram": "adverb"
+    },
+    {
+     "t": "прохо́жий",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "идёт",
+     "lemma": "идти́",
+     "gloss": "walks",
+     "gram": "verb of motion, present, 3rd sg"
+    },
+    {
+     "t": "пе́редом",
+     "lemma": "пе́редом",
+     "gloss": "ahead, in front",
+     "gram": "adverb (dialect)",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Во всю пры́ть не мо́жет он догна́ть прохо́жего.",
+   "en": "even at full speed he cannot catch up with the passer-by.",
+   "literal": "At all speed not can he to-catch-up passer-by.",
+   "note": "«Во всю прыть» means at full speed (прыть is an old word for «swiftness»). Мочь is used here with a perfective infinitive.",
+   "tokens": [
+    {
+     "t": "Во",
+     "lemma": "в",
+     "gloss": "at",
+     "gram": "preposition"
+    },
+    {
+     "t": "всю",
+     "lemma": "весь",
+     "gloss": "all, full",
+     "gram": "pronoun, fem., accusative sg"
+    },
+    {
+     "t": "прыть",
+     "lemma": "прыть",
+     "gloss": "speed, swiftness",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "мо́жет",
+     "lemma": "мочь",
+     "gloss": "can",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "догна́ть",
+     "lemma": "догна́ть",
+     "gloss": "to catch up with",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "прохо́жего",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., accusative (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Закрича́л тут Святого́р да гро́мким го́лосом:",
+   "en": "Then Svyatogor shouted in a loud voice:",
+   "literal": "Shouted then Svyatogor and with-loud voice:",
+   "note": "Да here is an old connecting word meaning «and». Закричал means «burst out shouting» (the prefix за- marks the start).",
+   "tokens": [
+    {
+     "t": "Закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "shouted, cried out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "тут",
+     "lemma": "тут",
+     "gloss": "then, at that point",
+     "gram": "adverb"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction",
+     "old": true
+    },
+    {
+     "t": "гро́мким",
+     "lemma": "гро́мкий",
+     "gloss": "loud",
+     "gram": "adjective, masc., instrumental sg"
+    },
+    {
+     "t": "го́лосом",
+     "lemma": "го́лос",
+     "gloss": "with a voice",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Гой, прохо́жий челове́к, пожди́ немно́жечко.",
+   "en": "«Hey, passer-by, wait a little.",
+   "literal": "Hey, passing person, wait a-little-bit.",
+   "note": "Гой is an old shout of greeting, like «hey». Пожди is a colloquial imperative of подождать. Немножечко is a cosy diminutive of немного.",
+   "tokens": [
+    {
+     "t": "Гой",
+     "lemma": "гой",
+     "gloss": "hey!",
+     "gram": "interjection",
+     "old": true
+    },
+    {
+     "t": "прохо́жий",
+     "lemma": "прохо́жий",
+     "gloss": "passing",
+     "gram": "adjective, masc., nominative (address)"
+    },
+    {
+     "t": "челове́к",
+     "lemma": "челове́к",
+     "gloss": "person, man",
+     "gram": "noun, masc., nominative (address)"
+    },
+    {
+     "t": "пожди́",
+     "lemma": "пожда́ть",
+     "gloss": "wait",
+     "gram": "verb, imperative",
+     "old": true
+    },
+    {
+     "t": "немно́жечко",
+     "lemma": "немно́жечко",
+     "gloss": "a little bit",
+     "gram": "adverb, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "Не могу́ догна́ть тебя́ я на до́бром коне́».",
+   "en": "I cannot catch up with you, even on my good horse.»",
+   "literal": "Not can to-catch-up you I on good horse.",
+   "note": "«На коне» means «on horseback»; конь is the poetic word for a horse. Prepositional case after на shows where someone is.",
+   "tokens": [
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "могу́",
+     "lemma": "мочь",
+     "gloss": "I can",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "догна́ть",
+     "lemma": "догна́ть",
+     "gloss": "to catch up with",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "до́бром",
+     "lemma": "до́брый",
+     "gloss": "good",
+     "gram": "adjective, masc., prepositional sg"
+    },
+    {
+     "t": "коне́",
+     "lemma": "конь",
+     "gloss": "horse",
+     "gram": "noun, masc., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Сдалека́ прохо́жий Святого́ра слу́шался,",
+   "en": "From afar the passer-by heard Svyatogor and obeyed,",
+   "literal": "From-afar passer-by of-Svyatogor listened-to,",
+   "note": "Слушаться takes the genitive and means «to obey, listen to». Here it describes the man responding to the call.",
+   "tokens": [
+    {
+     "t": "Сдалека́",
+     "lemma": "сдалека́",
+     "gloss": "from afar",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "прохо́жий",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "Святого́ра",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., genitive (object of слушаться)"
+    },
+    {
+     "t": "слу́шался",
+     "lemma": "слу́шаться",
+     "gloss": "listened to, obeyed",
+     "gram": "verb, past, masc., reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Станови́лся, с плеч на зе́млю броса́л су́мочку.",
+   "en": "stopped, and threw the little bag from his shoulders to the ground.",
+   "literal": "Became-standing, from shoulders onto earth threw little-bag.",
+   "note": "Становился means «stopped, came to a halt». The imperfective past in a story gives a sense of a process. С плеч is genitive plural: «from the shoulders».",
+   "tokens": [
+    {
+     "t": "Станови́лся",
+     "lemma": "станови́ться",
+     "gloss": "stopped, came to a halt",
+     "gram": "verb, past, masc., reflexive, imperfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "плеч",
+     "lemma": "плечо́",
+     "gloss": "shoulders",
+     "gram": "noun, neut., genitive pl"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "зе́млю",
+     "lemma": "земля́",
+     "gloss": "ground",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "броса́л",
+     "lemma": "броса́ть",
+     "gloss": "threw",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "су́мочку",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Наезжа́ет Святого́р на э́ту су́мочку.",
+   "en": "Svyatogor rides up to that little bag.",
+   "literal": "Rides-up Svyatogor onto this little-bag.",
+   "note": "Наезжать на + accusative means «to ride up to / run into something». The present tense is used for vivid storytelling.",
+   "tokens": [
+    {
+     "t": "Наезжа́ет",
+     "lemma": "наезжа́ть",
+     "gloss": "rides up to",
+     "gram": "verb, present, 3rd sg, imperfective"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, up to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "э́ту",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, fem., accusative sg"
+    },
+    {
+     "t": "су́мочку",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Свое́й плёточкой он су́мочку пощупова́л, —",
+   "en": "He prodded the little bag with his little whip;",
+   "literal": "With-his little-whip he little-bag prodded —",
+   "note": "Плёточка is a diminutive of плеть (whip), and the instrumental shows the tool. Пощупповал is a dialect variant of «пощупал» and here means «poked, prodded».",
+   "tokens": [
+    {
+     "t": "Свое́й",
+     "lemma": "свой",
+     "gloss": "his own",
+     "gram": "possessive, fem., instrumental sg"
+    },
+    {
+     "t": "плёточкой",
+     "lemma": "плёточка",
+     "gloss": "with a little whip",
+     "gram": "noun, fem., instrumental sg, diminutive"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "су́мочку",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "пощупова́л",
+     "lemma": "пощу́пывать",
+     "gloss": "prodded, poked",
+     "gram": "verb, past, masc.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Как уро́слая, та су́мочка не тро́нется.",
+   "en": "like something rooted in the ground, the little bag will not budge.",
+   "literal": "As grown-into-the-ground, that little-bag not will-move.",
+   "note": "Урослая is a dialect word meaning «grown into the ground». The future tense with не says that it will not move, and this is an emphatic folk way to say that something is hopeless.",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "as if, like",
+     "gram": "conjunction"
+    },
+    {
+     "t": "уро́слая",
+     "lemma": "уро́слый",
+     "gloss": "grown into the ground",
+     "gram": "adjective, fem., nominative",
+     "old": true
+    },
+    {
+     "t": "та",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, fem., nominative"
+    },
+    {
+     "t": "су́мочка",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "тро́нется",
+     "lemma": "тро́нуться",
+     "gloss": "will move, will stir",
+     "gram": "verb, future, 3rd sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Святого́р с коня́ персто́м её потро́гивал, —",
+   "en": "Svyatogor, from his horse, kept touching it with a finger;",
+   "literal": "Svyatogor from horse with-finger it touched —",
+   "note": "Перст is an old, elevated word for «finger». С коня means «from (on top of) the horse». Потрогивал is an imperfective frequentative, so he touched it again and again.",
+   "tokens": [
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "коня́",
+     "lemma": "конь",
+     "gloss": "horse",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "персто́м",
+     "lemma": "перст",
+     "gloss": "with a finger",
+     "gram": "noun, masc., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "потро́гивал",
+     "lemma": "потро́гивать",
+     "gloss": "kept touching",
+     "gram": "verb, past, masc., repeated",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Не сворохне́тся та су́мка, не шевельнётся.",
+   "en": "that bag will not stir, will not move.",
+   "literal": "Not will-budge that bag, not will-move.",
+   "note": "Своротиться (here своро́хнется) is a dialect word meaning «to shift». Two similar verbs are repeated for emphasis, a typical folk-verse device.",
+   "tokens": [
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "сворохне́тся",
+     "lemma": "своро́хнуться",
+     "gloss": "will budge",
+     "gram": "verb, future, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "та",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, fem., nominative"
+    },
+    {
+     "t": "су́мка",
+     "lemma": "су́мка",
+     "gloss": "bag",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "шевельнётся",
+     "lemma": "шевельну́ться",
+     "gloss": "will stir",
+     "gram": "verb, future, 3rd sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Святого́р с коня́ хвата́л рукой, потя́гивал, —",
+   "en": "Svyatogor, from his horse, grabbed it with his hand and tugged;",
+   "literal": "Svyatogor from horse grabbed with-hand, pulled —",
+   "note": "Two imperfective verbs in a row show repeated, unsuccessful attempts. «Рукой» is instrumental: grabbing with the hand.",
+   "tokens": [
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "коня́",
+     "lemma": "конь",
+     "gloss": "horse",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "хвата́л",
+     "lemma": "хвата́ть",
+     "gloss": "grabbed",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "рукой",
+     "lemma": "рука́",
+     "gloss": "with the hand",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "потя́гивал",
+     "lemma": "потя́гивать",
+     "gloss": "tugged, pulled",
+     "gram": "verb, past, masc., repeated"
+    }
+   ]
+  },
+  {
+   "ru": "Как уро́слая, та су́мка не подни́мется.",
+   "en": "like something rooted in the ground, that bag will not lift.",
+   "literal": "As grown-into-the-ground, that bag not will-rise.",
+   "note": "Подниматься is reflexive, so literally it means «raise itself». In English we say the bag will not be lifted, or will not budge.",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "as if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "уро́слая",
+     "lemma": "уро́слый",
+     "gloss": "grown into the ground",
+     "gram": "adjective, fem., nominative",
+     "old": true
+    },
+    {
+     "t": "та",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, fem., nominative"
+    },
+    {
+     "t": "су́мка",
+     "lemma": "су́мка",
+     "gloss": "bag",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "подни́мется",
+     "lemma": "подня́ться",
+     "gloss": "will rise, will lift",
+     "gram": "verb, future, 3rd sg, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Слез с коня́ тут Святого́р, взя́лся за су́мочку,",
+   "en": "Then Svyatogor climbed down from his horse and took hold of the little bag,",
+   "literal": "Climbed-down from horse then Svyatogor, took-hold by little-bag,",
+   "note": "In the source the text has a misprint («копя»), corrected here to «коня». Взяться за + accusative means «to take hold of / to set about».",
+   "tokens": [
+    {
+     "t": "Слез",
+     "lemma": "слезть",
+     "gloss": "climbed down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "коня́",
+     "lemma": "конь",
+     "gloss": "horse",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "тут",
+     "lemma": "тут",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "взя́лся",
+     "lemma": "взя́ться",
+     "gloss": "took hold",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "(hold) by",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "су́мочку",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он прила́дился, взя́лся рука́ми обе́ими,",
+   "en": "he got into position and took hold of it with both hands,",
+   "literal": "He adjusted-himself, took-hold with-hands both,",
+   "note": "Обеими is the instrumental of обе (both, feminine). Руки is plural, so «руками обеими» means «with both hands».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "прила́дился",
+     "lemma": "прила́диться",
+     "gloss": "got himself into position",
+     "gram": "verb, past, masc., reflexive",
+     "old": true
+    },
+    {
+     "t": "взя́лся",
+     "lemma": "взя́ться",
+     "gloss": "took hold",
+     "gram": "verb, past, masc., reflexive"
+    },
+    {
+     "t": "рука́ми",
+     "lemma": "рука́",
+     "gloss": "with hands",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "обе́ими",
+     "lemma": "о́бе",
+     "gloss": "both",
+     "gram": "numeral, fem., instrumental pl"
+    }
+   ]
+  },
+  {
+   "ru": "Во всю си́лу богаты́рску принату́жился, —",
+   "en": "he strained with all his heroic strength;",
+   "literal": "At all strength heroic strained —",
+   "note": "Богатырску is a poetic shortened form of «богатырскую». Принатужился means «strained, made a great effort».",
+   "tokens": [
+    {
+     "t": "Во",
+     "lemma": "в",
+     "gloss": "with",
+     "gram": "preposition"
+    },
+    {
+     "t": "всю",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, fem., accusative sg"
+    },
+    {
+     "t": "си́лу",
+     "lemma": "си́ла",
+     "gloss": "strength",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "богаты́рску",
+     "lemma": "богаты́рский",
+     "gloss": "heroic",
+     "gram": "adjective, fem., accusative (shortened poetic form)",
+     "old": true
+    },
+    {
+     "t": "принату́жился",
+     "lemma": "принату́житься",
+     "gloss": "strained himself",
+     "gram": "verb, past, masc., reflexive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "От нату́ги по бе́лу лицу́ а́ла кровь пошла́,",
+   "en": "from the strain, scarlet blood ran over his white face,",
+   "literal": "From strain along white face scarlet blood went,",
+   "note": "Бело (белу) and ала are old short forms for «белое» and «алая». По + dative means «over, across». «Кровь пошла» means «blood started to flow».",
+   "tokens": [
+    {
+     "t": "От",
+     "lemma": "от",
+     "gloss": "from, because of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "нату́ги",
+     "lemma": "нату́га",
+     "gloss": "strain, effort",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "over, across",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "бе́лу",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, neut., dative sg (shortened)",
+     "old": true
+    },
+    {
+     "t": "лицу́",
+     "lemma": "лицо́",
+     "gloss": "face",
+     "gram": "noun, neut., dative sg"
+    },
+    {
+     "t": "а́ла",
+     "lemma": "а́лый",
+     "gloss": "scarlet",
+     "gram": "adjective, fem., short form",
+     "old": true
+    },
+    {
+     "t": "кровь",
+     "lemma": "кровь",
+     "gloss": "blood",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "пошла́",
+     "lemma": "пойти́",
+     "gloss": "went, began to flow",
+     "gram": "verb of motion, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А подня́л суму́ от земи́ то́лько на во́лос.",
+   "en": "but he lifted the bag off the ground by only a hair's breadth.",
+   "literal": "But lifted bag from earth only by hair.",
+   "note": "Сума is an old word for a bag (here synonymous with сумка). «На волос» means «by a hair», meaning a tiny amount. Земи is an old genitive form of земля.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "lifted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "суму́",
+     "lemma": "сума́",
+     "gloss": "bag",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "земи́",
+     "lemma": "земля́",
+     "gloss": "the earth, ground",
+     "gram": "noun, fem., genitive sg (old form)",
+     "old": true
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "by",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "во́лос",
+     "lemma": "во́лос",
+     "gloss": "a hair",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "По коле́на ж сам он в мать сыру́ зе́млю угря́з.",
+   "en": "while he himself sank knee-deep into Mother Damp Earth.",
+   "literal": "To knees however himself he into mother damp earth sank-in.",
+   "note": "«По колена» means «up to the knees». Мать сыра земля, Mother Damp Earth, is a fixed folk name for the earth. Сыру is a shortened form of «сырую»; угряз is from угрязнуть, «to sink in».",
+   "tokens": [
+    {
+     "t": "По",
+     "lemma": "по",
+     "gloss": "up to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "коле́на",
+     "lemma": "коле́но",
+     "gloss": "knees",
+     "gram": "noun, neut., accusative pl (old form)",
+     "old": true
+    },
+    {
+     "t": "ж",
+     "lemma": "же",
+     "gloss": "however, but",
+     "gram": "particle"
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "himself",
+     "gram": "pronoun, masc."
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "сыру́",
+     "lemma": "сыро́й",
+     "gloss": "damp, moist",
+     "gram": "adjective, fem., accusative (shortened poetic form)",
+     "old": true
+    },
+    {
+     "t": "зе́млю",
+     "lemma": "земля́",
+     "gloss": "earth",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "угря́з",
+     "lemma": "угря́знуть",
+     "gloss": "sank in, got stuck",
+     "gram": "verb, past, masc.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Взговори́т ли Святого́р тут гро́мким го́лосом:",
+   "en": "Then Svyatogor spoke in a loud voice:",
+   "literal": "Will-speak whether Svyatogor then with-loud voice:",
+   "note": "Взговорит is an old, dialect verb meaning «will speak», but here it is used in the present form to tell about the past (the historic present). Ли is again just a filler word.",
+   "tokens": [
+    {
+     "t": "Взговори́т",
+     "lemma": "взговори́ть",
+     "gloss": "spoke up",
+     "gram": "verb, historic present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "(filler particle)",
+     "gram": "particle",
+     "old": true
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "тут",
+     "lemma": "тут",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "гро́мким",
+     "lemma": "гро́мкий",
+     "gloss": "loud",
+     "gram": "adjective, masc., instrumental sg"
+    },
+    {
+     "t": "го́лосом",
+     "lemma": "го́лос",
+     "gloss": "with a voice",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Ты скажи́ же мне, прохо́жий, пра́вду и́стинну,",
+   "en": "«Tell me, passer-by, the real truth,",
+   "literal": "You tell then to-me, passer-by, truth true,",
+   "note": "«Правду истинну» is a folk phrase meaning the real truth; истинну is an old accusative ending (modern: истинную). Скажи is imperative, and ты is added for emphasis.",
+   "tokens": [
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "скажи́",
+     "lemma": "сказа́ть",
+     "gloss": "tell",
+     "gram": "verb, imperative"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "then, do (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "прохо́жий",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., nominative (address)"
+    },
+    {
+     "t": "пра́вду",
+     "lemma": "пра́вда",
+     "gloss": "truth",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и́стинну",
+     "lemma": "и́стинный",
+     "gloss": "true",
+     "gram": "adjective, fem., accusative (old ending)",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А и что, скажи́ ты, в су́мочке накла́дено?»",
+   "en": "what exactly have you put in your little bag?»",
+   "literal": "And also what, tell you, in little-bag is-put?",
+   "note": "Накладено is a short passive participle meaning «has been put in». The question is impersonal in the passive (no agent). А и is filler, roughly «and just».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "also, even",
+     "gram": "particle"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "скажи́",
+     "lemma": "сказа́ть",
+     "gloss": "tell",
+     "gram": "verb, imperative"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "су́мочке",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "накла́дено",
+     "lemma": "накла́дено",
+     "gloss": "has been put in",
+     "gram": "short passive participle, neut.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Взговори́т ему́ прохо́жий да на те слова́:",
+   "en": "The passer-by replied to him at those words:",
+   "literal": "Will-speak to-him passer-by and to those words:",
+   "note": "Formula: «на те слова» means «in answer to those words». The historic present is used for the past.",
+   "tokens": [
+    {
+     "t": "Взговори́т",
+     "lemma": "взговори́ть",
+     "gloss": "spoke up",
+     "gram": "verb, historic present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "прохо́жий",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "in answer to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "те",
+     "lemma": "тот",
+     "gloss": "those",
+     "gram": "demonstrative, pl., accusative"
+    },
+    {
+     "t": "слова́",
+     "lemma": "сло́во",
+     "gloss": "words",
+     "gram": "noun, neut., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "«Тя́га в су́мочке от ма́тери сыро́й земли́».",
+   "en": "«In the little bag is the pull of Mother Damp Earth.»",
+   "literal": "Pull in little-bag from mother damp earth.",
+   "note": "No verb: «Тяга в сумочке» is «There is a pull in the bag». Тяга means weight or pull, a force that draws things down. Genitive nouns after от: the pull comes from the earth.",
+   "tokens": [
+    {
+     "t": "Тя́га",
+     "lemma": "тя́га",
+     "gloss": "pull, drag (of gravity)",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "су́мочке",
+     "lemma": "су́мочка",
+     "gloss": "little bag",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ма́тери",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "сыро́й",
+     "lemma": "сыро́й",
+     "gloss": "damp, moist",
+     "gram": "adjective, fem., genitive sg"
+    },
+    {
+     "t": "земли́",
+     "lemma": "земля́",
+     "gloss": "earth",
+     "gram": "noun, fem., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Взговори́т тут Святого́р да ко прохо́жему:",
+   "en": "Then Svyatogor said to the passer-by:",
+   "literal": "Will-speak then Svyatogor and to passer-by:",
+   "note": "Ко is the form of к before some consonant clusters. Взговорить ко + dative means «to speak to».",
+   "tokens": [
+    {
+     "t": "Взговори́т",
+     "lemma": "взговори́ть",
+     "gloss": "spoke up",
+     "gram": "verb, historic present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "тут",
+     "lemma": "тут",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "Святого́р",
+     "lemma": "Святого́р",
+     "gloss": "Svyatogor",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction",
+     "old": true
+    },
+    {
+     "t": "ко",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "прохо́жему",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "«А ты сам кто есть, как звать тебя́ по и́мени?»",
+   "en": "«And who are you yourself, what is your name?»",
+   "literal": "And you yourself who are, how to-call you by name?",
+   "note": "Есть (is/are) is used here for emphasis: «who exactly you are». «Как звать тебя?» is an impersonal infinitive question: «How is one to call you?»",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "yourself",
+     "gram": "pronoun, masc."
+    },
+    {
+     "t": "кто",
+     "lemma": "кто",
+     "gloss": "who",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "есть",
+     "lemma": "быть",
+     "gloss": "are (emphatic)",
+     "gram": "verb to be, present"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "звать",
+     "lemma": "звать",
+     "gloss": "to call",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "by",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "и́мени",
+     "lemma": "и́мя",
+     "gloss": "name",
+     "gram": "noun, neut., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Взговори́т ему́ прохо́жий ли на те слова́:",
+   "en": "The passer-by answered him at those words:",
+   "literal": "Will-speak to-him passer-by whether to those words:",
+   "note": "Ли is a filler particle again, and the historic present is used for the past.",
+   "tokens": [
+    {
+     "t": "Взговори́т",
+     "lemma": "взговори́ть",
+     "gloss": "spoke up",
+     "gram": "verb, historic present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "прохо́жий",
+     "lemma": "прохо́жий",
+     "gloss": "passer-by",
+     "gram": "noun, masc., nominative"
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "(filler particle)",
+     "gram": "particle",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "in answer to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "те",
+     "lemma": "тот",
+     "gloss": "those",
+     "gram": "demonstrative, pl., accusative"
+    },
+    {
+     "t": "слова́",
+     "lemma": "сло́во",
+     "gloss": "words",
+     "gram": "noun, neut., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "«Я Мику́ла есмь; мужи́к я, Селя́нинович,",
+   "en": "«I am Mikula; I am a peasant, Selyaninovich,",
+   "literal": "I Mikula am; peasant I, Selyaninovich,",
+   "note": "Есмь is an old form of «I am» (archaic: быть, 1st person). Мужик is a peasant. Селянинович is a patronymic: son of Selyanin (селянин means villager).",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "Мику́ла",
+     "lemma": "Мику́ла",
+     "gloss": "Mikula (peasant hero)",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "есмь",
+     "lemma": "быть",
+     "gloss": "am",
+     "gram": "verb to be, 1st sg (archaic)",
+     "old": true
+    },
+    {
+     "t": "мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "Селя́нинович",
+     "lemma": "Селя́нинович",
+     "gloss": "son of the villager",
+     "gram": "patronymic",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я Мику́ла, — меня́ лю́бит мать сыра́ земля́».",
+   "en": "I am Mikula, and Mother Damp Earth loves me.»",
+   "literal": "I Mikula, — me loves mother damp earth.",
+   "note": "Меня is accusative: «loves me». The subject comes after the verb («loves me mother earth»), as in poetry. Сыра is a short form of «сырая», the old poetic epithet.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "Мику́ла",
+     "lemma": "Мику́ла",
+     "gloss": "Mikula",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "лю́бит",
+     "lemma": "люби́ть",
+     "gloss": "loves",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сыра́",
+     "lemma": "сыро́й",
+     "gloss": "damp",
+     "gram": "adjective, fem., short form (poetic)",
+     "old": true
+    },
+    {
+     "t": "земля́",
+     "lemma": "земля́",
+     "gloss": "earth",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  }
+ ]
+}

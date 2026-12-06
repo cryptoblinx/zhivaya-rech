@@ -1,0 +1,2484 @@
+{
+ "id": "tolstoy-41",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Сказка",
+ "words": 334,
+ "titleRu": "Липуню́шка",
+ "titleEn": "Lipunyushka",
+ "level": 2,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "verbs of motion with prefixes",
+  "accusative",
+  "«у меня» (have)"
+ ],
+ "summaryEn": "A childless old woman bakes pancakes and wishes she had a son to take them to her husband. A tiny boy hatches out of a tuft of cotton and carries them to the field. He ploughs by himself, is sold to a landowner, and then escapes.",
+ "moral": "A clever little one can outwit a rich and powerful person. The story is a lighthearted folk tale and does not state a moral directly.",
+ "culture": [
+  {
+   "title": "Батюшка and матушка",
+   "text": "Peasant families used affectionate forms such as матушка and батюшка («dear mother», «dear father») for their parents. Diminutive endings (-ушка, -очек, -очка) show tenderness and are very common in folk tales. The hero's name, Липунюшка, is built in this way."
+  },
+  {
+   "title": "Ploughing and the barin",
+   "text": "Before 1861 most Russian peasants were serfs. They worked the land with a horse and a wooden plough (соха) and ate simple food such as блины. The барин was the landowner, and he could buy or sell people and goods. In the tale the poor мужик sells his own child for 100 rubles, which would have been a large sum to him."
+  },
+  {
+   "title": "Tiny children in folk tales",
+   "text": "Old childless couples who magically get a very small child are a classic motif in Russian folk tales, much like Tom Thumb in English. The tiny hero is usually clever and wins against the powerful. Here Липунюшка escapes from the landowner's pocket by his own wit."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Жил стари́к со стару́хою.",
+   "en": "There lived an old man with his old woman.",
+   "literal": "Lived old-man with old-woman.",
+   "note": "Fairy tales often begin with the verb. старуха here simply means «old wife»; стару́хою is an instrumental ending (with).",
+   "tokens": [
+    {
+     "t": "Жил",
+     "lemma": "жить",
+     "gloss": "lived",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "со",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "стару́хою",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., instrumental sg (old form of -ой)",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "У них не бы́ло дете́й.",
+   "en": "They had no children.",
+   "literal": "At them not was of-children.",
+   "note": "In negation, «have» takes the genitive (детей) and a neutral было.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at / by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was / there was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "ребёнок / дети",
+     "gloss": "children",
+     "gram": "noun, plural, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Стари́к пое́хал в по́ле паха́ть, а стару́ха оста́лась до́ма блины́ печь.",
+   "en": "The old man went off to the field to plough, and the old woman stayed at home to bake pancakes.",
+   "literal": "Old-man set-off-by-vehicle into field to-plough, and old-woman stayed at-home pancakes to-bake.",
+   "note": "пое́хал means he went by transport (here, a horse and plough). The infinitives паха́ть and печь show purpose.",
+   "tokens": [
+    {
+     "t": "Стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пое́хал",
+     "lemma": "пое́хать",
+     "gloss": "set off (by vehicle)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "по́ле",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "паха́ть",
+     "lemma": "паха́ть",
+     "gloss": "to plough",
+     "gram": "verb, infinitive",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and / while",
+     "gram": null
+    },
+    {
+     "t": "стару́ха",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "оста́лась",
+     "lemma": "оста́ться",
+     "gloss": "stayed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "до́ма",
+     "lemma": "до́ма",
+     "gloss": "at home",
+     "gram": "adverb"
+    },
+    {
+     "t": "блины́",
+     "lemma": "блин",
+     "gloss": "pancakes",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "печь",
+     "lemma": "печь",
+     "gloss": "to bake",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Стару́ха напекла́ блино́в и говори́т:",
+   "en": "The old woman baked a pile of pancakes and says:",
+   "literal": "Old-woman baked-up of-pancakes and says:",
+   "note": "блино́в is genitive of quantity (some pancakes). The tale switches to the present говорит for vividness.",
+   "tokens": [
+    {
+     "t": "Стару́ха",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "напекла́",
+     "lemma": "напе́чь",
+     "gloss": "baked (a quantity)",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "блино́в",
+     "lemma": "блин",
+     "gloss": "pancakes",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Е́сли бы был у нас сын, он бы отцу́ блино́в отнёс; а тепе́рь с кем я пошлю́?»",
+   "en": "«If we had a son, he would take some pancakes to his father; but now whom can I send with them?»",
+   "literal": "If would was at us son, he would to-father of-pancakes carry; and now with whom I will-send?",
+   "note": "если бы + past = «if … were». У нас был сын = we had a son. «с кем пошлю» means «by whose hand shall I send them».",
+   "tokens": [
+    {
+     "t": "Е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": null
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would (conditional)",
+     "gram": "particle"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was / were",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "нас",
+     "lemma": "мы",
+     "gloss": "us",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "сын",
+     "lemma": "сын",
+     "gloss": "son",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "particle"
+    },
+    {
+     "t": "отцу́",
+     "lemma": "оте́ц",
+     "gloss": "to the father",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "блино́в",
+     "lemma": "блин",
+     "gloss": "some pancakes",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "отнёс",
+     "lemma": "отнести́",
+     "gloss": "carried (took)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "кем",
+     "lemma": "кто",
+     "gloss": "whom",
+     "gram": "pronoun, instrumental"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "пошлю́",
+     "lemma": "посла́ть",
+     "gloss": "will send",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Вдруг из хло́пка вы́лез ма́ленький сыно́чек и говори́т:",
+   "en": "Suddenly a tiny little son crawled out of a tuft of cotton and says:",
+   "literal": "Suddenly out-of tuft crawled-out little little-son and says:",
+   "note": "хло́пок here is a soft tuft of cotton or wool. сыно́чек is a diminutive of сын.",
+   "tokens": [
+    {
+     "t": "Вдруг",
+     "lemma": "вдруг",
+     "gloss": "suddenly",
+     "gram": "adverb"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "хло́пка",
+     "lemma": "хло́пок",
+     "gloss": "cotton tuft",
+     "gram": "noun, masc., genitive sg",
+     "old": true
+    },
+    {
+     "t": "вы́лез",
+     "lemma": "вы́лезти",
+     "gloss": "crawled out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ма́ленький",
+     "lemma": "ма́ленький",
+     "gloss": "little",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "сыно́чек",
+     "lemma": "сыно́чек",
+     "gloss": "dear little son",
+     "gram": "noun, masc., diminutive",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Здра́вствуй, ма́тушка!..»",
+   "en": "«Hello, dear mother!..»",
+   "literal": "Hello, mother!",
+   "note": "ма́тушка is a warm, old-fashioned form of address.",
+   "tokens": [
+    {
+     "t": "Здра́вствуй",
+     "lemma": "здра́вствовать",
+     "gloss": "hello",
+     "gram": "verb, imperative, informal"
+    },
+    {
+     "t": "ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "dear mother",
+     "gram": "noun, fem., vocative use",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А стару́ха и говори́т:",
+   "en": "And the old woman says:",
+   "literal": "And old-woman and says:",
+   "note": "«и говорит» after «а» is a folk-tale rhythm device; it need not be translated.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стару́ха",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(filler) and",
+     "gram": "particle"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Отку́да ты, сыно́чек, взя́лся и как тебя́ звать?»",
+   "en": "«Where did you come from, little son, and what is your name?»",
+   "literal": "From-where you, little-son, appeared and how you to-call?",
+   "note": "как тебя звать literally means «how (do they) call you». The subject is left out, as in the English «what are you called».",
+   "tokens": [
+    {
+     "t": "Отку́да",
+     "lemma": "отку́да",
+     "gloss": "from where",
+     "gram": "adverb"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сыно́чек",
+     "lemma": "сыно́чек",
+     "gloss": "little son",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "взя́лся",
+     "lemma": "взя́ться",
+     "gloss": "came from / turned up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": null
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "звать",
+     "lemma": "звать",
+     "gloss": "to call",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "А сыно́чек и говори́т:",
+   "en": "And the little son says:",
+   "literal": "And little-son and says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сыно́чек",
+     "lemma": "сыно́чек",
+     "gloss": "little son",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(filler) and",
+     "gram": "particle"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Ты, ма́тушка, отпряла́ хлопо́чек и положи́ла в столбо́чек, я там и вы́велся.",
+   "en": "«You, mother, spun off a little tuft of cotton and put it in the little post, and I hatched out there.",
+   "literal": "You, mother, spun-off little-tuft and put in little-post, I there and hatched.",
+   "note": "положи́ла в + accusative answers «where to?» (it was placed into). вы́велся is a hatching verb, used for chicks. In a spinning wheel the столбо́чек is a little upright post holding the fibre.",
+   "tokens": [
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "dear mother",
+     "gram": "noun, fem., vocative use",
+     "old": true
+    },
+    {
+     "t": "отпряла́",
+     "lemma": "отпрясть",
+     "gloss": "finished spinning",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "хлопо́чек",
+     "lemma": "хлопо́чек",
+     "gloss": "little tuft of cotton",
+     "gram": "noun, masc., accusative sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "положи́ла",
+     "lemma": "положи́ть",
+     "gloss": "put (lying)",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "столбо́чек",
+     "lemma": "столбо́чек",
+     "gloss": "little post",
+     "gram": "noun, masc., accusative sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "там",
+     "lemma": "там",
+     "gloss": "there",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(emphasis) just",
+     "gram": "particle"
+    },
+    {
+     "t": "вы́велся",
+     "lemma": "вы́вестись",
+     "gloss": "hatched / came into being",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А звать меня́ Липуню́шкой.",
+   "en": "And my name is Lipunyushka.",
+   "literal": "And to-call me Lipunyushka.",
+   "note": "The Russian way to say «my name is»: «звать + accusative of person + instrumental of name». Here it is an impersonal construction.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "звать",
+     "lemma": "звать",
+     "gloss": "(they) call",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "Липуню́шкой",
+     "lemma": "Липуню́шка",
+     "gloss": "Lipunyushka",
+     "gram": "name, instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Дай, ма́тушка, я отнесу́ блино́в ба́тюшке».",
+   "en": "Let me, mother, take the pancakes to Father.»",
+   "literal": "Give, mother, I will-carry of-pancakes to-father.",
+   "note": "«Дай, я отнесу» means «let me carry». The imperative is followed directly by a future perfective.",
+   "tokens": [
+    {
+     "t": "Дай",
+     "lemma": "дать",
+     "gloss": "give / let",
+     "gram": "verb, imperative"
+    },
+    {
+     "t": "ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "dear mother",
+     "gram": "noun, fem., vocative use",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "отнесу́",
+     "lemma": "отнести́",
+     "gloss": "will carry (to)",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "блино́в",
+     "lemma": "блин",
+     "gloss": "pancakes",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "ба́тюшке",
+     "lemma": "ба́тюшка",
+     "gloss": "to dear father",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Стару́ха и говори́т:",
+   "en": "The old woman says:",
+   "literal": "Old-woman and says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Стару́ха",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(filler) and",
+     "gram": "particle"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Ты донесёшь ли, Липуню́шка?»",
+   "en": "«Will you manage to carry them all the way, Lipunyushka?»",
+   "literal": "You will-carry-to whether, Lipunyushka?",
+   "note": "ли after the verb makes a yes/no question; it is more bookish than «Ты донесёшь?». донести means to carry something all the way to its destination.",
+   "tokens": [
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun"
+    },
+    {
+     "t": "донесёшь",
+     "lemma": "донести́",
+     "gloss": "will carry all the way",
+     "gram": "verb, future, 2nd sg, perfective"
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "whether (question)",
+     "gram": "particle"
+    },
+    {
+     "t": "Липуню́шка",
+     "lemma": "Липуню́шка",
+     "gloss": "Lipunyushka",
+     "gram": "name, vocative use"
+    }
+   ]
+  },
+  {
+   "ru": "— Донесу́, ма́тушка…",
+   "en": "«I will, mother…»",
+   "literal": "Will-carry, mother…",
+   "note": "In Russian the answer repeats the verb, since there is no short «yes, I will».",
+   "tokens": [
+    {
+     "t": "Донесу́",
+     "lemma": "донести́",
+     "gloss": "I will carry it all the way",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "ма́тушка",
+     "lemma": "ма́тушка",
+     "gloss": "dear mother",
+     "gram": "noun, fem., vocative use",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Стару́ха завяза́ла блины́ в узело́к и дала́ сыно́чку.",
+   "en": "The old woman tied the pancakes up in a little bundle and gave it to her little son.",
+   "literal": "Old-woman tied pancakes into little-bundle and gave to-little-son.",
+   "note": "Both verbs are perfective past, so each action is completed. сыно́чку is dative (to whom).",
+   "tokens": [
+    {
+     "t": "Стару́ха",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "завяза́ла",
+     "lemma": "завяза́ть",
+     "gloss": "tied up",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "блины́",
+     "lemma": "блин",
+     "gloss": "pancakes",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "узело́к",
+     "lemma": "узело́к",
+     "gloss": "little bundle",
+     "gram": "noun, masc., accusative sg, diminutive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дала́",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "сыно́чку",
+     "lemma": "сыно́чек",
+     "gloss": "to the little son",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Липуню́шка взял у́зел и побежа́л в по́ле.",
+   "en": "Lipunyushka took the bundle and ran to the field.",
+   "literal": "Lipunyushka took bundle and ran into field.",
+   "note": "побежа́л means he set off running. The prefix по- marks the start of the action.",
+   "tokens": [
+    {
+     "t": "Липуню́шка",
+     "lemma": "Липуню́шка",
+     "gloss": "Lipunyushka",
+     "gram": "name, nominative"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "у́зел",
+     "lemma": "у́зел",
+     "gloss": "bundle",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "побежа́л",
+     "lemma": "побежа́ть",
+     "gloss": "ran off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into / to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "по́ле",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neuter, accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "В по́ле попа́лась ему́ на доро́ге ко́чка; он и кричи́т:",
+   "en": "In the field a tussock turned up in his path, and he shouts:",
+   "literal": "In field turned-up to-him on road tussock; he and shouts:",
+   "note": "попала́сь ему на дороге: «a tussock got in his way». The thing comes first and the person is in the dative, which is a typical Russian structure. кочка is a bump of earth or grass.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "по́ле",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neuter, prepositional sg"
+    },
+    {
+     "t": "попа́лась",
+     "lemma": "попа́сться",
+     "gloss": "came across / got in the way",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "доро́ге",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "ко́чка",
+     "lemma": "ко́чка",
+     "gloss": "tussock",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(filler) and",
+     "gram": "particle"
+    },
+    {
+     "t": "кричи́т",
+     "lemma": "кричать",
+     "gloss": "shouts",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Ба́тюшка, ба́тюшка, пересади́ меня́ че́рез ко́чку!",
+   "en": "«Father, Father, lift me over the tussock!",
+   "literal": "Father, father, transplant me across tussock!",
+   "note": "пересади́ть means to move something across, here to lift someone over an obstacle.",
+   "tokens": [
+    {
+     "t": "Ба́тюшка",
+     "lemma": "ба́тюшка",
+     "gloss": "dear father",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "ба́тюшка",
+     "lemma": "ба́тюшка",
+     "gloss": "dear father",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "пересади́",
+     "lemma": "пересади́ть",
+     "gloss": "set across / lift over",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "че́рез",
+     "lemma": "че́рез",
+     "gloss": "across / over",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ко́чку",
+     "lemma": "ко́чка",
+     "gloss": "tussock",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Я тебе́ блино́в принёс».",
+   "en": "I have brought you some pancakes.»",
+   "literal": "I to-you of-pancakes brought.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "блино́в",
+     "lemma": "блин",
+     "gloss": "some pancakes",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "принёс",
+     "lemma": "принести́",
+     "gloss": "brought",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Стари́к услыха́л с по́ля, кто́-то его́ зовёт, пошёл к сы́ну навстре́чу, пересади́л его́ че́рез ко́чку и говори́т:",
+   "en": "The old man heard from the field that someone was calling him, went to meet his son, lifted him over the tussock and says:",
+   "literal": "Old-man heard from field, someone him calls, went to son towards, lifted him across tussock and says:",
+   "note": "Direct speech is built into the sentence: «кто-то его зовёт» means «someone is calling him», with no word for «that». навстре́чу means «towards (to meet)».",
+   "tokens": [
+    {
+     "t": "Стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услыхать",
+     "gloss": "heard",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "по́ля",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neuter, genitive sg"
+    },
+    {
+     "t": "кто́-то",
+     "lemma": "кто́-то",
+     "gloss": "someone",
+     "gram": "pronoun, indefinite"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "зовёт",
+     "lemma": "звать",
+     "gloss": "is calling",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went (on foot)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "сы́ну",
+     "lemma": "сын",
+     "gloss": "son",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "навстре́чу",
+     "lemma": "навстре́чу",
+     "gloss": "to meet",
+     "gram": "adverb"
+    },
+    {
+     "t": "пересади́л",
+     "lemma": "пересади́ть",
+     "gloss": "lifted over",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "че́рез",
+     "lemma": "че́рез",
+     "gloss": "over",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ко́чку",
+     "lemma": "ко́чка",
+     "gloss": "tussock",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Отку́да ты, сыно́к?»",
+   "en": "«Where have you come from, son?»",
+   "literal": "From-where you, son?",
+   "note": "There is no verb in the Russian question, just as in the English one.",
+   "tokens": [
+    {
+     "t": "Отку́да",
+     "lemma": "отку́да",
+     "gloss": "from where",
+     "gram": "adverb"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun"
+    },
+    {
+     "t": "сыно́к",
+     "lemma": "сыно́к",
+     "gloss": "son (affectionate)",
+     "gram": "noun, masc., vocative use"
+    }
+   ]
+  },
+  {
+   "ru": "А ма́льчик говори́т:",
+   "en": "And the boy says:",
+   "literal": "And boy says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Я, ба́тюшка, в хлопо́чке вы́велся», и по́дал отцу́ блино́в.",
+   "en": "«I, Father, hatched in a little tuft of cotton», and he handed his father some pancakes.",
+   "literal": "I, father, in little-tuft hatched, and handed to-father of-pancakes.",
+   "note": "в хлопочке answers «where?» (prepositional). Compare в хлопочек (accusative), which answers «where to?».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "ба́тюшка",
+     "lemma": "ба́тюшка",
+     "gloss": "dear father",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "хлопо́чке",
+     "lemma": "хлопо́чек",
+     "gloss": "little tuft of cotton",
+     "gram": "noun, masc., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "вы́велся",
+     "lemma": "вы́вестись",
+     "gloss": "hatched",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "по́дал",
+     "lemma": "пода́ть",
+     "gloss": "handed over",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "отцу́",
+     "lemma": "оте́ц",
+     "gloss": "to his father",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "блино́в",
+     "lemma": "блин",
+     "gloss": "some pancakes",
+     "gram": "noun, masc., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Стари́к сел за́втракать, а ма́льчик говори́т:",
+   "en": "The old man sat down to have breakfast, and the boy says:",
+   "literal": "Old-man sat to-breakfast, and boy says:",
+   "note": "Here за́втракать is used for a mid-morning meal in the field, not only breakfast.",
+   "tokens": [
+    {
+     "t": "Стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сел",
+     "lemma": "сесть",
+     "gloss": "sat down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "за́втракать",
+     "lemma": "за́втракать",
+     "gloss": "to have breakfast",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Дай, ба́тюшка, я бу́ду паха́ть».",
+   "en": "«Let me plough, Father.»",
+   "literal": "Give, father, I will plough.",
+   "note": "бу́ду + infinitive makes the future of imperfective verbs.",
+   "tokens": [
+    {
+     "t": "Дай",
+     "lemma": "дать",
+     "gloss": "give / let",
+     "gram": "verb, imperative"
+    },
+    {
+     "t": "ба́тюшка",
+     "lemma": "ба́тюшка",
+     "gloss": "dear father",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "бу́ду",
+     "lemma": "быть",
+     "gloss": "will (be)",
+     "gram": "verb, future, 1st sg"
+    },
+    {
+     "t": "паха́ть",
+     "lemma": "паха́ть",
+     "gloss": "plough",
+     "gram": "verb, infinitive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А стари́к говори́т:",
+   "en": "But the old man says:",
+   "literal": "And old-man says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«У тебя́ си́лы недоста́нет паха́ть».",
+   "en": "«You won't have enough strength to plough.»",
+   "literal": "At you of-strength will-not-suffice to-plough.",
+   "note": "недоста́нет is an old-fashioned impersonal verb meaning «won't be enough». The thing that is lacking goes in the genitive (силы).",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "си́лы",
+     "lemma": "си́ла",
+     "gloss": "strength",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "недоста́нет",
+     "lemma": "недоста́ть",
+     "gloss": "will not be enough",
+     "gram": "verb, future, 3rd sg, perfective",
+     "old": true
+    },
+    {
+     "t": "паха́ть",
+     "lemma": "паха́ть",
+     "gloss": "to plough",
+     "gram": "verb, infinitive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А Липуню́шка взя́лся за соху́ и стал паха́ть.",
+   "en": "But Lipunyushka took hold of the plough and began to plough.",
+   "literal": "And Lipunyushka took-hold for plough and began to-plough.",
+   "note": "взя́ться за + accusative means «to set about / take hold of». стать + infinitive means «to begin to». The соха is the old wooden plough.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "Липуню́шка",
+     "lemma": "Липуню́шка",
+     "gloss": "Lipunyushka",
+     "gram": "name, nominative"
+    },
+    {
+     "t": "взя́лся",
+     "lemma": "взя́ться",
+     "gloss": "took hold",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by / hold of",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "соху́",
+     "lemma": "соха́",
+     "gloss": "wooden plough",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "паха́ть",
+     "lemma": "паха́ть",
+     "gloss": "to plough",
+     "gram": "verb, infinitive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Сам па́шет и сам пе́сни поёт.",
+   "en": "He ploughs all by himself and sings songs all by himself.",
+   "literal": "Himself ploughs and himself songs sings.",
+   "note": "сам is used for emphasis, «himself, on his own».",
+   "tokens": [
+    {
+     "t": "Сам",
+     "lemma": "сам",
+     "gloss": "by himself",
+     "gram": "pronoun, masc., emphatic"
+    },
+    {
+     "t": "па́шет",
+     "lemma": "паха́ть",
+     "gloss": "ploughs",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "by himself",
+     "gram": "pronoun, masc., emphatic"
+    },
+    {
+     "t": "пе́сни",
+     "lemma": "пе́сня",
+     "gloss": "songs",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "поёт",
+     "lemma": "петь",
+     "gloss": "sings",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Е́хал ми́мо э́того по́ля ба́рин и увида́л, что стари́к сиди́т за́втракает, а ло́шадь одна́ па́шет.",
+   "en": "A landowner was driving past this field and saw that the old man was sitting eating his breakfast while a horse was ploughing on its own.",
+   "literal": "Was-travelling past this field landowner and saw that old-man sits has-breakfast, and horse alone ploughs.",
+   "note": "Russian puts the verb first here, which is a storytelling word order. сидит за́втракает means «is sitting having breakfast», with two verbs side by side. одна́ means «alone».",
+   "tokens": [
+    {
+     "t": "Е́хал",
+     "lemma": "е́хать",
+     "gloss": "was travelling (by vehicle)",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "ми́мо",
+     "lemma": "ми́мо",
+     "gloss": "past",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "э́того",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, neuter, genitive"
+    },
+    {
+     "t": "по́ля",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neuter, genitive sg"
+    },
+    {
+     "t": "ба́рин",
+     "lemma": "ба́рин",
+     "gloss": "landowner / gentleman",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "увида́л",
+     "lemma": "увида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сиди́т",
+     "lemma": "сиде́ть",
+     "gloss": "is sitting",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "за́втракает",
+     "lemma": "за́втракать",
+     "gloss": "is having breakfast",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "while",
+     "gram": null
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "одна́",
+     "lemma": "оди́н",
+     "gloss": "alone",
+     "gram": "adjective, fem."
+    },
+    {
+     "t": "па́шет",
+     "lemma": "паха́ть",
+     "gloss": "ploughs",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Ба́рин вы́шел из каре́ты и говори́т старику́:",
+   "en": "The landowner got out of his carriage and says to the old man:",
+   "literal": "Landowner went-out from carriage and says to-old-man:",
+   "note": "вы́шел из + genitive means «went out of». старику́ is dative (to whom).",
+   "tokens": [
+    {
+     "t": "Ба́рин",
+     "lemma": "ба́рин",
+     "gloss": "landowner",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "вы́шел",
+     "lemma": "вы́йти",
+     "gloss": "went out / got out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "каре́ты",
+     "lemma": "каре́та",
+     "gloss": "carriage",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "старику́",
+     "lemma": "стари́к",
+     "gloss": "to the old man",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Как э́то у тебя́, стари́к, ло́шадь одна́ па́шет?»",
+   "en": "«How is it, old man, that your horse ploughs by itself?»",
+   "literal": "How this at you, old-man, horse alone ploughs?",
+   "note": "у тебя here means «on your land / in your case». The pronoun э́то adds surprise, like «how come».",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": null
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́то",
+     "gloss": "(this) — emphasis",
+     "gram": "particle"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at / with",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., vocative use"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "одна́",
+     "lemma": "оди́н",
+     "gloss": "alone",
+     "gram": "adjective, fem."
+    },
+    {
+     "t": "па́шет",
+     "lemma": "паха́ть",
+     "gloss": "ploughs",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А стари́к говори́т:",
+   "en": "And the old man says:",
+   "literal": "And old-man says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«У меня́ там ма́льчик па́шет, он и пе́сни поёт».",
+   "en": "«I have a boy ploughing over there, and he sings songs too.»",
+   "literal": "At me there boy ploughs, he and songs sings.",
+   "note": "«У меня ... мальчик» is the usual Russian way to say «I have a boy». Here the boy is the one who ploughs.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "там",
+     "lemma": "там",
+     "gloss": "there",
+     "gram": "adverb"
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "па́шет",
+     "lemma": "паха́ть",
+     "gloss": "ploughs",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and also",
+     "gram": "particle"
+    },
+    {
+     "t": "пе́сни",
+     "lemma": "пе́сня",
+     "gloss": "songs",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "поёт",
+     "lemma": "петь",
+     "gloss": "sings",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ба́рин подошёл бли́же, услыха́л пе́сни и увида́л Липуню́шку.",
+   "en": "The landowner came closer, heard the songs and saw Lipunyushka.",
+   "literal": "Landowner approached closer, heard songs and saw Lipunyushka.",
+   "note": "Липуню́шку is the accusative of a feminine-looking name for a male character. Look at the -у ending.",
+   "tokens": [
+    {
+     "t": "Ба́рин",
+     "lemma": "ба́рин",
+     "gloss": "landowner",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "подошёл",
+     "lemma": "подойти́",
+     "gloss": "came up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "бли́же",
+     "lemma": "бли́же",
+     "gloss": "closer",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услыхать",
+     "gloss": "heard",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "пе́сни",
+     "lemma": "пе́сня",
+     "gloss": "songs",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "увида́л",
+     "lemma": "увида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Липуню́шку",
+     "lemma": "Липуню́шка",
+     "gloss": "Lipunyushka",
+     "gram": "name, accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ба́рин и говори́т:",
+   "en": "The landowner says:",
+   "literal": "Landowner and says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Ба́рин",
+     "lemma": "ба́рин",
+     "gloss": "landowner",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(filler) and",
+     "gram": "particle"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Стари́к! прода́й мне ма́льчика».",
+   "en": "«Old man! Sell me the boy.»",
+   "literal": "Old-man! sell to-me boy.",
+   "note": "прода́ть takes the dative of the person who buys (мне) and the accusative of the thing sold (мальчика).",
+   "tokens": [
+    {
+     "t": "Стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., vocative use"
+    },
+    {
+     "t": "прода́й",
+     "lemma": "прода́ть",
+     "gloss": "sell",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "the boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "А стари́к говори́т:",
+   "en": "And the old man says:",
+   "literal": "And old-man says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Нет, мне нельзя́ прода́ть, у меня́ оди́н то́лько и есть».",
+   "en": "«No, I can't sell him; I have only the one.»",
+   "literal": "No, to-me impossible to-sell, at me one only and is.",
+   "note": "мне нельзя́ + infinitive means «I am not allowed / I can't». «У меня один только и есть» means «I have only one». The word есть expresses «have» here.",
+   "tokens": [
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "нельзя́",
+     "lemma": "нельзя́",
+     "gloss": "it is impossible / not allowed",
+     "gram": "predicate word"
+    },
+    {
+     "t": "прода́ть",
+     "lemma": "прода́ть",
+     "gloss": "to sell",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc."
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "(emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "есть",
+     "lemma": "быть",
+     "gloss": "there is / exists",
+     "gram": "verb, present of «to be»"
+    }
+   ]
+  },
+  {
+   "ru": "А Липуню́шка говори́т старику́:",
+   "en": "And Lipunyushka says to the old man:",
+   "literal": "And Lipunyushka says to-old-man:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "Липуню́шка",
+     "lemma": "Липуню́шка",
+     "gloss": "Lipunyushka",
+     "gram": "name, nominative"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "старику́",
+     "lemma": "стари́к",
+     "gloss": "to the old man",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Прода́й, ба́тюшка, я убегу́ от него́».",
+   "en": "«Sell me, Father, I will run away from him.»",
+   "literal": "Sell, father, I will-run-away from him.",
+   "note": "прода́й has no object here, so it is understood as «sell me». убегу́ is a perfective future with the prefix у-, meaning «run away».",
+   "tokens": [
+    {
+     "t": "Прода́й",
+     "lemma": "прода́ть",
+     "gloss": "sell (me)",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "ба́тюшка",
+     "lemma": "ба́тюшка",
+     "gloss": "dear father",
+     "gram": "noun, masc., vocative use",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "убегу́",
+     "lemma": "убежа́ть",
+     "gloss": "will run away",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    }
+   ]
+  },
+  {
+   "ru": "Мужи́к и про́дал ма́льчика за сто рубле́й.",
+   "en": "So the peasant sold the boy for a hundred rubles.",
+   "literal": "Peasant and sold boy for hundred of-rubles.",
+   "note": "After сто the noun is in the genitive plural (рублей). Here мужи́к means a peasant, not simply «man».",
+   "tokens": [
+    {
+     "t": "Мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and so",
+     "gram": "particle"
+    },
+    {
+     "t": "про́дал",
+     "lemma": "прода́ть",
+     "gloss": "sold",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "the boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for (price)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "сто",
+     "lemma": "сто",
+     "gloss": "hundred",
+     "gram": "numeral"
+    },
+    {
+     "t": "рубле́й",
+     "lemma": "рубль",
+     "gloss": "rubles",
+     "gram": "noun, masc., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Ба́рин о́тдал де́ньги, взял ма́льчика, заверну́л его́ в плато́чек и положи́л в карма́н.",
+   "en": "The landowner paid the money, took the boy, wrapped him in a little handkerchief and put him in his pocket.",
+   "literal": "Landowner gave-away money, took boy, wrapped him in little-handkerchief and put in pocket.",
+   "note": "Four perfective verbs in a row show four completed actions in sequence. After в, the accusative (в плато́чек, в карма́н) shows movement «into».",
+   "tokens": [
+    {
+     "t": "Ба́рин",
+     "lemma": "ба́рин",
+     "gloss": "landowner",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "о́тдал",
+     "lemma": "отда́ть",
+     "gloss": "paid / handed over",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "де́ньги",
+     "lemma": "де́ньги",
+     "gloss": "money",
+     "gram": "noun, plural, accusative"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "the boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "заверну́л",
+     "lemma": "заверну́ть",
+     "gloss": "wrapped up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "плато́чек",
+     "lemma": "плато́чек",
+     "gloss": "little handkerchief",
+     "gram": "noun, masc., accusative sg, diminutive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "положи́л",
+     "lemma": "положи́ть",
+     "gloss": "put",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "карма́н",
+     "lemma": "карма́н",
+     "gloss": "pocket",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ба́рин прие́хал домо́й и говори́т жене́:",
+   "en": "The landowner arrived home and says to his wife:",
+   "literal": "Landowner arrived home and says to-wife:",
+   "note": "домо́й means «(to) home» and answers «where to?». до́ма means «at home».",
+   "tokens": [
+    {
+     "t": "Ба́рин",
+     "lemma": "ба́рин",
+     "gloss": "landowner",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "прие́хал",
+     "lemma": "прие́хать",
+     "gloss": "arrived (by vehicle)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "жене́",
+     "lemma": "жена́",
+     "gloss": "to his wife",
+     "gram": "noun, fem., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Я тебе́ ра́дость привёз».",
+   "en": "«I have brought you a joy.»",
+   "literal": "I to-you joy brought.",
+   "note": "привезти́ is used for bringing something by transport; принести́ is used for carrying it by hand.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ра́дость",
+     "lemma": "ра́дость",
+     "gloss": "joy / a delight",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "привёз",
+     "lemma": "привезти́",
+     "gloss": "brought (by vehicle)",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А жена́ говори́т:",
+   "en": "And his wife says:",
+   "literal": "And wife says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "жена́",
+     "lemma": "жена́",
+     "gloss": "wife",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Покажи́, что тако́е?»",
+   "en": "«Show me — what is it?»",
+   "literal": "Show, what such?",
+   "note": "что тако́е? means «what is it?» (literally «what such?»), a very common colloquial question.",
+   "tokens": [
+    {
+     "t": "Покажи́",
+     "lemma": "показа́ть",
+     "gloss": "show",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun"
+    },
+    {
+     "t": "тако́е",
+     "lemma": "тако́й",
+     "gloss": "such (a thing)",
+     "gram": "pronoun, neuter"
+    }
+   ]
+  },
+  {
+   "ru": "Ба́рин доста́л плато́чек из карма́на, разверну́л его́, а в плато́чке ничего́ не́ту.",
+   "en": "The landowner took the handkerchief out of his pocket and unfolded it, but there was nothing in the handkerchief.",
+   "literal": "Landowner took-out handkerchief from pocket, unfolded it, and in handkerchief nothing there-is-not.",
+   "note": "ничего́ не́ту is a double negation, normal in Russian. не́ту is a colloquial form of нет, meaning «there is not». The bare genitive ничего́ goes with it.",
+   "tokens": [
+    {
+     "t": "Ба́рин",
+     "lemma": "ба́рин",
+     "gloss": "landowner",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "доста́л",
+     "lemma": "доста́ть",
+     "gloss": "took out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "плато́чек",
+     "lemma": "плато́чек",
+     "gloss": "little handkerchief",
+     "gram": "noun, masc., accusative sg, diminutive"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "карма́на",
+     "lemma": "карма́н",
+     "gloss": "pocket",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "разверну́л",
+     "lemma": "разверну́ть",
+     "gloss": "unfolded",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "плато́чке",
+     "lemma": "плато́чек",
+     "gloss": "little handkerchief",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничто́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "не́ту",
+     "lemma": "не́ту",
+     "gloss": "there is not (colloquial)",
+     "gram": "predicate word, colloquial",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Липуню́шка уж давно́ к отцу́ убежа́л.",
+   "en": "Lipunyushka had long since run back to his father.",
+   "literal": "Lipunyushka already long-ago to father ran-away.",
+   "note": "уж is a short colloquial form of уже («already»). The English past perfect («had run») is rendered with a simple past verb.",
+   "tokens": [
+    {
+     "t": "Липуню́шка",
+     "lemma": "Липуню́шка",
+     "gloss": "Lipunyushka",
+     "gram": "name, nominative"
+    },
+    {
+     "t": "уж",
+     "lemma": "уже́",
+     "gloss": "already",
+     "gram": "adverb, short form"
+    },
+    {
+     "t": "давно́",
+     "lemma": "давно́",
+     "gloss": "long ago",
+     "gram": "adverb"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to / towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "отцу́",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "убежа́л",
+     "lemma": "убежа́ть",
+     "gloss": "ran away",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  }
+ ]
+}

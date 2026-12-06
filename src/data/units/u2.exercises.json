@@ -1,0 +1,1549 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 39,
+   "instruction": "Put the verbs into the Present tense.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "думать: я ___",
+     "answers": [
+      "ду́маю"
+     ],
+     "en": "I think"
+    },
+    {
+     "prompt": "думать: ты ___",
+     "answers": [
+      "ду́маешь"
+     ],
+     "en": "you think"
+    },
+    {
+     "prompt": "думать: он / она́ ___",
+     "answers": [
+      "ду́мает"
+     ],
+     "en": "he / she thinks"
+    },
+    {
+     "prompt": "думать: мы ___",
+     "answers": [
+      "ду́маем"
+     ],
+     "en": "we think"
+    },
+    {
+     "prompt": "думать: вы ___",
+     "answers": [
+      "ду́маете"
+     ],
+     "en": "you think (plural/formal)"
+    },
+    {
+     "prompt": "думать: они́ ___",
+     "answers": [
+      "ду́мают"
+     ],
+     "en": "they think"
+    },
+    {
+     "prompt": "гулять: я ___",
+     "answers": [
+      "гуля́ю"
+     ],
+     "en": "I walk"
+    },
+    {
+     "prompt": "гулять: ты ___",
+     "answers": [
+      "гуля́ешь"
+     ],
+     "en": "you walk"
+    },
+    {
+     "prompt": "гулять: он / она́ ___",
+     "answers": [
+      "гуля́ет"
+     ],
+     "en": "he / she walks"
+    },
+    {
+     "prompt": "гулять: мы ___",
+     "answers": [
+      "гуля́ем"
+     ],
+     "en": "we walk"
+    },
+    {
+     "prompt": "гулять: вы ___",
+     "answers": [
+      "гуля́ете"
+     ],
+     "en": "you walk (plural/formal)"
+    },
+    {
+     "prompt": "гулять: они́ ___",
+     "answers": [
+      "гуля́ют"
+     ],
+     "en": "they walk"
+    },
+    {
+     "prompt": "читать: мы ___",
+     "answers": [
+      "чита́ем"
+     ],
+     "en": "we read"
+    },
+    {
+     "prompt": "читать: вы ___",
+     "answers": [
+      "чита́ете"
+     ],
+     "en": "you read (plural/formal)"
+    },
+    {
+     "prompt": "читать: она́ ___",
+     "answers": [
+      "чита́ет"
+     ],
+     "en": "she reads"
+    },
+    {
+     "prompt": "читать: я ___",
+     "answers": [
+      "чита́ю"
+     ],
+     "en": "I read"
+    },
+    {
+     "prompt": "читать: они́ ___",
+     "answers": [
+      "чита́ют"
+     ],
+     "en": "they read"
+    },
+    {
+     "prompt": "читать: ты ___",
+     "answers": [
+      "чита́ешь"
+     ],
+     "en": "you read"
+    },
+    {
+     "prompt": "читать: он ___",
+     "answers": [
+      "чита́ет"
+     ],
+     "en": "he reads"
+    },
+    {
+     "prompt": "знать: они́ ___",
+     "answers": [
+      "зна́ют"
+     ],
+     "en": "they know"
+    },
+    {
+     "prompt": "знать: я ___",
+     "answers": [
+      "зна́ю"
+     ],
+     "en": "I know"
+    },
+    {
+     "prompt": "знать: мы ___",
+     "answers": [
+      "зна́ем"
+     ],
+     "en": "we know"
+    },
+    {
+     "prompt": "знать: ты ___",
+     "answers": [
+      "зна́ешь"
+     ],
+     "en": "you know"
+    },
+    {
+     "prompt": "знать: вы ___",
+     "answers": [
+      "зна́ете"
+     ],
+     "en": "you know (plural/formal)"
+    },
+    {
+     "prompt": "знать: он ___",
+     "answers": [
+      "зна́ет"
+     ],
+     "en": "he knows"
+    },
+    {
+     "prompt": "знать: она́ ___",
+     "answers": [
+      "зна́ет"
+     ],
+     "en": "she knows"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 40,
+   "instruction": "Fill in a personal pronoun that matches the verb ending.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ за́втракает.",
+     "answers": [
+      "Он",
+      "Она́"
+     ],
+     "en": "He / She has breakfast."
+    },
+    {
+     "prompt": "___ отдыха́ем.",
+     "answers": [
+      "Мы"
+     ],
+     "en": "We are resting."
+    },
+    {
+     "prompt": "___ чита́ю.",
+     "answers": [
+      "Я"
+     ],
+     "en": "I read."
+    },
+    {
+     "prompt": "___ игра́ешь.",
+     "answers": [
+      "Ты"
+     ],
+     "en": "You play."
+    },
+    {
+     "prompt": "___ обе́дают.",
+     "answers": [
+      "Они́"
+     ],
+     "en": "They have lunch."
+    },
+    {
+     "prompt": "___ рабо́таете.",
+     "answers": [
+      "Вы"
+     ],
+     "en": "You work."
+    },
+    {
+     "prompt": "___ зна́ют.",
+     "answers": [
+      "Они́"
+     ],
+     "en": "They know."
+    },
+    {
+     "prompt": "___ понима́ю.",
+     "answers": [
+      "Я"
+     ],
+     "en": "I understand."
+    },
+    {
+     "prompt": "___ гуля́ем.",
+     "answers": [
+      "Мы"
+     ],
+     "en": "We walk."
+    },
+    {
+     "prompt": "___ де́лаешь.",
+     "answers": [
+      "Ты"
+     ],
+     "en": "You do."
+    },
+    {
+     "prompt": "___ слу́шает.",
+     "answers": [
+      "Он",
+      "Она́"
+     ],
+     "en": "He / She listens."
+    },
+    {
+     "prompt": "___ покупа́ю.",
+     "answers": [
+      "Я"
+     ],
+     "en": "I buy."
+    },
+    {
+     "prompt": "___ повторя́ете.",
+     "answers": [
+      "Вы"
+     ],
+     "en": "You repeat."
+    },
+    {
+     "prompt": "___ у́жинаем.",
+     "answers": [
+      "Мы"
+     ],
+     "en": "We have dinner."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 42,
+   "instruction": "Choose the correct verb ending.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ма́ма де́ла___ сала́т.",
+     "options": [
+      "-ю",
+      "-ет",
+      "-ешь"
+     ],
+     "answers": [
+      "-ет"
+     ],
+     "en": "Mom is making a salad."
+    },
+    {
+     "prompt": "Я чита́___ журна́л.",
+     "options": [
+      "-ют",
+      "-ем",
+      "-ю"
+     ],
+     "answers": [
+      "-ю"
+     ],
+     "en": "I am reading a magazine."
+    },
+    {
+     "prompt": "Ли́за и Анто́н обе́да___.",
+     "options": [
+      "-ешь",
+      "-ют",
+      "-ю"
+     ],
+     "answers": [
+      "-ют"
+     ],
+     "en": "Liza and Anton are having lunch."
+    },
+    {
+     "prompt": "Мы отдыха́___.",
+     "options": [
+      "-ем",
+      "-ет",
+      "-ете"
+     ],
+     "answers": [
+      "-ем"
+     ],
+     "en": "We are resting."
+    },
+    {
+     "prompt": "Магази́н не рабо́та___.",
+     "options": [
+      "-ешь",
+      "-ете",
+      "-ет"
+     ],
+     "answers": [
+      "-ет"
+     ],
+     "en": "The shop is not open."
+    },
+    {
+     "prompt": "Ты игра́___ в ша́хматы?",
+     "options": [
+      "-ешь",
+      "-ют",
+      "-ете"
+     ],
+     "answers": [
+      "-ешь"
+     ],
+     "en": "Do you play chess?"
+    },
+    {
+     "prompt": "Мари́на покупа́___ молоко́.",
+     "options": [
+      "-ем",
+      "-ете",
+      "-ет"
+     ],
+     "answers": [
+      "-ет"
+     ],
+     "en": "Marina is buying milk."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 42,
+   "instruction": "Fill in the blanks with the correct form of the verbs in brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Я ___ (чита́ть) журна́л.",
+     "answers": [
+      "чита́ю"
+     ],
+     "en": "I am reading a magazine."
+    },
+    {
+     "prompt": "Мы ___ (изуча́ть) ру́сский.",
+     "answers": [
+      "изуча́ем"
+     ],
+     "en": "We are studying Russian."
+    },
+    {
+     "prompt": "Она́ не ___ (знать), что э́то.",
+     "answers": [
+      "зна́ет"
+     ],
+     "en": "She doesn't know what this is."
+    },
+    {
+     "prompt": "Ната́ша и Анто́н ___ (рабо́тать).",
+     "answers": [
+      "рабо́тают"
+     ],
+     "en": "Natasha and Anton are working."
+    },
+    {
+     "prompt": "Све́та студе́нтка. Она́ ___ (изуча́ть) ма́ркетинг.",
+     "answers": [
+      "изуча́ет"
+     ],
+     "en": "Sveta is a student. She is studying marketing."
+    },
+    {
+     "prompt": "Извини́те, я не ___ (понима́ть).",
+     "answers": [
+      "понима́ю"
+     ],
+     "en": "Sorry, I don't understand."
+    },
+    {
+     "prompt": "Мы ___ (игра́ть) в те́ннис.",
+     "answers": [
+      "игра́ем"
+     ],
+     "en": "We are playing tennis."
+    },
+    {
+     "prompt": "Она́ не ___ (знать), что де́лать.",
+     "answers": [
+      "зна́ет"
+     ],
+     "en": "She doesn't know what to do."
+    },
+    {
+     "prompt": "Сейча́с уро́к? – Нет, сейча́с переры́в. Мы ___ (отдыха́ть).",
+     "answers": [
+      "отдыха́ем"
+     ],
+     "en": "Is it a lesson now? – No, it's a break now. We are resting."
+    },
+    {
+     "prompt": "Где де́ти? – Они́ ___ (гуля́ть).",
+     "answers": [
+      "гуля́ют"
+     ],
+     "en": "Where are the children? – They are walking."
+    },
+    {
+     "prompt": "Преподава́тель ___ (спра́шивать), а студе́нт ___ (отвеча́ть).",
+     "answers": [
+      "спра́шивает / отвеча́ет"
+     ],
+     "en": "The teacher asks and the student answers."
+    },
+    {
+     "prompt": "Мы ___ (покупа́ть) дом.",
+     "answers": [
+      "покупа́ем"
+     ],
+     "en": "We are buying a house."
+    },
+    {
+     "prompt": "Мы не ___ (знать), кто э́то.",
+     "answers": [
+      "зна́ем"
+     ],
+     "en": "We don't know who this is."
+    },
+    {
+     "prompt": "Метро́ не ___ (рабо́тать).",
+     "answers": [
+      "рабо́тает"
+     ],
+     "en": "The metro doesn't work."
+    },
+    {
+     "prompt": "Где Мари́на? – Она́ сейча́с ___ (за́втракать).",
+     "answers": [
+      "за́втракает"
+     ],
+     "en": "Where is Marina? – She is having breakfast now."
+    },
+    {
+     "prompt": "Вы ___ (спра́шивать), мы ___ (отвеча́ть)!",
+     "answers": [
+      "спра́шиваете / отвеча́ем"
+     ],
+     "en": "You ask, we answer!"
+    },
+    {
+     "prompt": "Ты здесь ___ (рабо́тать)? – Нет, я здесь ___ (изуча́ть) ру́сский.",
+     "answers": [
+      "рабо́таешь / изуча́ю"
+     ],
+     "en": "Do you work here? – No, I study Russian here."
+    },
+    {
+     "prompt": "Я не ___ (понима́ть), что э́то.",
+     "answers": [
+      "понима́ю"
+     ],
+     "en": "I don't understand what this is."
+    },
+    {
+     "prompt": "Никола́й и Анто́н ___ (игра́ть) в билья́рд.",
+     "answers": [
+      "игра́ют"
+     ],
+     "en": "Nikolay and Anton are playing billiards."
+    },
+    {
+     "prompt": "Где дире́ктор? – Он ___ (обе́дать).",
+     "answers": [
+      "обе́дает"
+     ],
+     "en": "Where is the director? – He is having lunch."
+    },
+    {
+     "prompt": "Ба́бушка ___ (де́лать) за́втрак.",
+     "answers": [
+      "де́лает"
+     ],
+     "en": "Grandmother is making breakfast."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 43,
+   "instruction": "Choose the verb most suitable in meaning.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Никола́й студе́нт. Он ___ ма́ркетинг.",
+     "options": [
+      "изуча́ет",
+      "рабо́тает",
+      "игра́ет"
+     ],
+     "answers": [
+      "изуча́ет"
+     ],
+     "en": "Nikolay is a student. He is studying marketing."
+    },
+    {
+     "prompt": "Метро́ сейча́с не ___.",
+     "options": [
+      "де́лает",
+      "рабо́тает",
+      "отвеча́ет"
+     ],
+     "answers": [
+      "рабо́тает"
+     ],
+     "en": "The metro is not working now."
+    },
+    {
+     "prompt": "Све́та ___ письмо́.",
+     "options": [
+      "чита́ет",
+      "за́втракает",
+      "де́лает"
+     ],
+     "answers": [
+      "чита́ет"
+     ],
+     "en": "Sveta is reading a letter."
+    },
+    {
+     "prompt": "Извини́те, я не ___.",
+     "options": [
+      "де́лаю",
+      "обе́даю",
+      "понима́ю"
+     ],
+     "answers": [
+      "понима́ю"
+     ],
+     "en": "Sorry, I don't understand."
+    },
+    {
+     "prompt": "Мари́на ___ ра́дио.",
+     "options": [
+      "слу́шает",
+      "отдыха́ет",
+      "чита́ет"
+     ],
+     "answers": [
+      "слу́шает"
+     ],
+     "en": "Marina is listening to the radio."
+    },
+    {
+     "prompt": "Де́ти ___ в футбо́л.",
+     "options": [
+      "отдыха́ют",
+      "игра́ют",
+      "де́лают"
+     ],
+     "answers": [
+      "игра́ют"
+     ],
+     "en": "The children are playing soccer."
+    },
+    {
+     "prompt": "Сейча́с переры́в. Мы ___.",
+     "options": [
+      "рабо́таем",
+      "покупа́ем",
+      "отдыха́ем"
+     ],
+     "answers": [
+      "отдыха́ем"
+     ],
+     "en": "It's a break now. We are resting."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 44,
+   "instruction": "Choose the correct verb form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ири́на, ты чита́ешь? – Да, ___.",
+     "options": [
+      "чита́ю",
+      "чита́ешь",
+      "чита́ет"
+     ],
+     "answers": [
+      "чита́ю"
+     ],
+     "en": "Irina, are you reading? – Yes, I am."
+    },
+    {
+     "prompt": "Де́ти игра́ют? – Да, ___.",
+     "options": [
+      "игра́ем",
+      "игра́ете",
+      "игра́ют"
+     ],
+     "answers": [
+      "игра́ют"
+     ],
+     "en": "Are the children playing? – Yes, they are."
+    },
+    {
+     "prompt": "И́горь рабо́тает? – Нет, не ___.",
+     "options": [
+      "рабо́таешь",
+      "рабо́тает",
+      "рабо́таем"
+     ],
+     "answers": [
+      "рабо́тает"
+     ],
+     "en": "Is Igor working? – No, he isn't."
+    },
+    {
+     "prompt": "Мари́на, Никола́й! Вы обе́даете? – Да, ___.",
+     "options": [
+      "обе́даем",
+      "обе́даете",
+      "обе́дают"
+     ],
+     "answers": [
+      "обе́даем"
+     ],
+     "en": "Marina, Nikolay! Are you having lunch? – Yes, we are."
+    },
+    {
+     "prompt": "Ива́н! Ты понима́ешь э́то? – Нет, не ___.",
+     "options": [
+      "понима́ю",
+      "понима́ешь",
+      "понима́ет"
+     ],
+     "answers": [
+      "понима́ю"
+     ],
+     "en": "Ivan! Do you understand this? – No, I don't."
+    },
+    {
+     "prompt": "Анто́н и Никола́й гуля́ют? – Да, ___.",
+     "options": [
+      "гуля́ем",
+      "гуля́ете",
+      "гуля́ют"
+     ],
+     "answers": [
+      "гуля́ют"
+     ],
+     "en": "Are Anton and Nikolay walking? – Yes, they are."
+    },
+    {
+     "prompt": "И́горь, Ната́ша! Вы у́жинаете? – Нет, не ___.",
+     "options": [
+      "у́жинаем",
+      "у́жинаете",
+      "у́жинают"
+     ],
+     "answers": [
+      "у́жинаем"
+     ],
+     "en": "Igor, Natasha! Are you having dinner? – No, we aren't."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 46,
+   "instruction": "Fill in the blanks with the correct (object) form of the words in brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Извини́те, я не понима́ю ___ (Вы).",
+     "answers": [
+      "Вас",
+      "вас"
+     ],
+     "en": "Sorry, I don't understand you."
+    },
+    {
+     "prompt": "Она́ не слу́шает ___ (он).",
+     "answers": [
+      "его́"
+     ],
+     "en": "She doesn't listen to him."
+    },
+    {
+     "prompt": "Я зна́ю ___ (они́). Э́то То́мас и Мари́на.",
+     "answers": [
+      "их"
+     ],
+     "en": "I know them. This is Thomas and Marina."
+    },
+    {
+     "prompt": "Извини́те, Вы спра́шиваете ___ (я)? – Да, я спра́шиваю ___ (Вы).",
+     "answers": [
+      "меня́ / Вас",
+      "меня́ / вас"
+     ],
+     "en": "Excuse me, are you asking me? – Yes, I am asking you."
+    },
+    {
+     "prompt": "Мы зна́ем ___ (она́). Э́то Мари́на. Она́ секрета́рь.",
+     "answers": [
+      "её"
+     ],
+     "en": "We know her. This is Marina. She is a secretary."
+    },
+    {
+     "prompt": "Вы понима́ете ___ (мы)? – Да.",
+     "answers": [
+      "нас"
+     ],
+     "en": "Do you understand us? – Yes."
+    },
+    {
+     "prompt": "Де́ти не слу́шают ___ (я)!",
+     "answers": [
+      "меня́"
+     ],
+     "en": "The children don't listen to me!"
+    },
+    {
+     "prompt": "Вы зна́ете ___ (они́), но они́ не зна́ют ___ (вы).",
+     "answers": [
+      "их / вас"
+     ],
+     "en": "You know them, but they don't know you."
+    },
+    {
+     "prompt": "Ты зна́ешь ___ (он)? – Да, зна́ю. Э́то Ива́н. Он шофёр.",
+     "answers": [
+      "его́"
+     ],
+     "en": "Do you know him? – Yes, I do. This is Ivan. He is a driver."
+    },
+    {
+     "prompt": "Ты слу́шаешь ___ (мы)? – Нет. Я рабо́таю.",
+     "answers": [
+      "нас"
+     ],
+     "en": "Are you listening to us? – No. I am working."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 48,
+   "instruction": "Fill in the blanks with the correct form of the words in brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Алло́! Я ___ (Вы) ___ (слу́шать).",
+     "answers": [
+      "Вас / слу́шаю"
+     ],
+     "en": "Hello! I'm listening to you."
+    },
+    {
+     "prompt": "Ната́ша! ___ (Ты) ___ (спра́шивать) дире́ктор.",
+     "answers": [
+      "Тебя́ / спра́шивает"
+     ],
+     "en": "Natasha! The director is asking for you."
+    },
+    {
+     "prompt": "Они́ ___ (мы) не ___ (понима́ть). – Я то́же так ___ (ду́мать).",
+     "answers": [
+      "нас / понима́ют / ду́маю"
+     ],
+     "en": "They don't understand us. – I think so too."
+    },
+    {
+     "prompt": "Он ___ (знать) ___ (они́).",
+     "answers": [
+      "зна́ет / их"
+     ],
+     "en": "He knows them."
+    },
+    {
+     "prompt": "Она́ не ___ (понима́ть) ___ (он), а он не ___ (понима́ть) ___ (она́).",
+     "answers": [
+      "понима́ет / его́ / понима́ет / её"
+     ],
+     "en": "She doesn't understand him, and he doesn't understand her."
+    },
+    {
+     "prompt": "Де́ти не ___ (слу́шать) ___ (я).",
+     "answers": [
+      "слу́шают / меня́"
+     ],
+     "en": "The children don't listen to me."
+    },
+    {
+     "prompt": "Мы ___ (вы) не ___ (знать).",
+     "answers": [
+      "вас / зна́ем"
+     ],
+     "en": "We don't know you."
+    },
+    {
+     "prompt": "Я ___ (она́) ___ (понима́ть). Я то́же так ___ (ду́мать).",
+     "answers": [
+      "её / понима́ю / ду́маю"
+     ],
+     "en": "I understand her. I think so too."
+    },
+    {
+     "prompt": "Здесь мы ___ (знать) то́лько ___ (вы).",
+     "answers": [
+      "зна́ем / вас"
+     ],
+     "en": "Here we only know you."
+    },
+    {
+     "prompt": "Я ___ (ду́мать), ты ___ (знать), кто э́то. – Нет, я ___ (он) не ___ (знать).",
+     "answers": [
+      "ду́маю / зна́ешь / его́ / зна́ю"
+     ],
+     "en": "I think you know who this is. – No, I don't know him."
+    },
+    {
+     "prompt": "Мы ___ (ду́мать), она́ ___ (мы) не ___ (знать).",
+     "answers": [
+      "ду́маем / нас / зна́ет"
+     ],
+     "en": "We think she doesn't know us."
+    },
+    {
+     "prompt": "Вы ___ (знать) ___ (он), но он не ___ (знать) ___ (вы).",
+     "answers": [
+      "зна́ете / его́ / зна́ет / вас"
+     ],
+     "en": "You know him, but he doesn't know you."
+    },
+    {
+     "prompt": "Она́ ___ (понима́ть) ___ (ты), но ты не ___ (понима́ть) ___ (она́).",
+     "answers": [
+      "понима́ет / тебя́ / понима́ешь / её"
+     ],
+     "en": "She understands you, but you don't understand her."
+    },
+    {
+     "prompt": "Ната́ша! Ты ___ (мы) не ___ (слу́шать)!",
+     "answers": [
+      "нас / слу́шаешь"
+     ],
+     "en": "Natasha! You aren't listening to us!"
+    },
+    {
+     "prompt": "Я так не ___ (ду́мать).",
+     "answers": [
+      "ду́маю"
+     ],
+     "en": "I don't think so."
+    },
+    {
+     "prompt": "Ива́н Петро́вич! ___ (Вы) ___ (спра́шивать) жена́.",
+     "answers": [
+      "Вас / спра́шивает"
+     ],
+     "en": "Ivan Petrovich! Your wife is asking for you."
+    },
+    {
+     "prompt": "Ири́на, ты ___ (я) ___ (слу́шать)? – Извини́, нет. Я ___ (чита́ть).",
+     "answers": [
+      "меня́ / слу́шаешь / чита́ю"
+     ],
+     "en": "Irina, are you listening to me? – Sorry, no. I am reading."
+    },
+    {
+     "prompt": "Ты не ___ (знать), где Ива́н? – Нет. А что? – ___ (Он) ___ (спра́шивать) дире́ктор.",
+     "answers": [
+      "зна́ешь / Его́ / спра́шивает"
+     ],
+     "en": "Do you know where Ivan is? – No. Why? – The director is asking for him."
+    },
+    {
+     "prompt": "Они́ ___ (я) не ___ (слу́шать). – Я так не ___ (ду́мать). Они́ ___ (слу́шать), но не ___ (понима́ть) ___ (ты).",
+     "answers": [
+      "меня́ / слу́шают / ду́маю / слу́шают / понима́ют / тебя́"
+     ],
+     "en": "They don't listen to me. – I don't think so. They listen, but they don't understand you."
+    },
+    {
+     "prompt": "Ты не ___ (знать), где Анто́н и Макси́м? – Они́ ___ (обе́дать). А что? – ___ (Они́) ___ (спра́шивать) ре́ктор.",
+     "answers": [
+      "зна́ешь / обе́дают / Их / спра́шивает"
+     ],
+     "en": "Do you know where Anton and Maxim are? – They are having lunch. Why? – The rector is asking for them."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 54,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "___ он здесь зна́ет? – То́лько меня́.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кого́"
+     ],
+     "en": "Whom does he know here? – Only me."
+    },
+    {
+     "prompt": "___ здесь? – Мы!",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is here? – We are!"
+    },
+    {
+     "prompt": "___ э́то? – Э́то Ната́ша.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is Natasha."
+    },
+    {
+     "prompt": "Вы не зна́ете, ___ здесь метро́?",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Do you know where the metro is here?"
+    },
+    {
+     "prompt": "Ты не зна́ешь, ___ э́то? – Зна́ю. Э́то Анто́н. Он студе́нт.",
+     "options": [
+      "кто",
+      "кого́"
+     ],
+     "answers": [
+      "кто"
+     ],
+     "en": "Do you know who this is? – I do. It's Anton. He is a student."
+    },
+    {
+     "prompt": "Ты не зна́ешь, ___ она́ спра́шивает? – Тебя́.",
+     "options": [
+      "кто",
+      "кого́"
+     ],
+     "answers": [
+      "кого́"
+     ],
+     "en": "Do you know whom she is asking? – You."
+    },
+    {
+     "prompt": "___ он чита́ет? – Журна́л.",
+     "options": [
+      "Что",
+      "Что де́лает"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What is he reading? – A magazine."
+    },
+    {
+     "prompt": "Ты не зна́ешь, ___ Анто́н? – Чита́ет.",
+     "options": [
+      "что",
+      "что де́лает"
+     ],
+     "answers": [
+      "что де́лает"
+     ],
+     "en": "Do you know what Anton is doing? – Reading."
+    },
+    {
+     "prompt": "Ты не зна́ешь, ___ не рабо́тает компью́тер? – Не зна́ю.",
+     "options": [
+      "что",
+      "почему́"
+     ],
+     "answers": [
+      "почему́"
+     ],
+     "en": "Do you know why the computer doesn't work? – I don't know."
+    },
+    {
+     "prompt": "То́мас, Ри́чард! ___ вы изуча́ете? – Ру́сский.",
+     "options": [
+      "Что",
+      "Что де́лаете"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "Thomas, Richard! What are you studying? – Russian."
+    },
+    {
+     "prompt": "___ де́лает за́втрак? – Ба́бушка.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is making breakfast? – Grandmother."
+    },
+    {
+     "prompt": "___ ты сейча́с слу́шаешь? – Я слу́шаю джаз.",
+     "options": [
+      "Кто",
+      "Что"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What are you listening to now? – I'm listening to jazz."
+    },
+    {
+     "prompt": "Вы ___? – Мы здесь!",
+     "options": [
+      "кто",
+      "где"
+     ],
+     "answers": [
+      "где"
+     ],
+     "en": "Where are you? – We are here!"
+    },
+    {
+     "prompt": "Кого́ он не понима́ет? – ___.",
+     "options": [
+      "Ты",
+      "Тебя́"
+     ],
+     "answers": [
+      "Тебя́"
+     ],
+     "en": "Whom doesn't he understand? – You."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то ___.",
+     "options": [
+      "Я",
+      "меня́"
+     ],
+     "answers": [
+      "Я"
+     ],
+     "en": "Who is this? – It's me."
+    },
+    {
+     "prompt": "Кого́ де́ти не слу́шают? – ___.",
+     "options": [
+      "Я",
+      "Меня́"
+     ],
+     "answers": [
+      "Меня́"
+     ],
+     "en": "Whom don't the children listen to? – Me."
+    },
+    {
+     "prompt": "___ меня́ спра́шивает? – Дире́ктор.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is asking for me? – The director."
+    },
+    {
+     "prompt": "___ де́ти? – Игра́ют в футбо́л.",
+     "options": [
+      "Что",
+      "Что де́лают"
+     ],
+     "answers": [
+      "Что де́лают"
+     ],
+     "en": "What are the children doing? – Playing soccer."
+    },
+    {
+     "prompt": "___ слу́шает ра́дио? – Де́душка.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is listening to the radio? – Grandfather."
+    },
+    {
+     "prompt": "___ ты чита́ешь? – Письмо́.",
+     "options": [
+      "Что",
+      "Что де́лаешь"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What are you reading? – A letter."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 55,
+   "instruction": "Fill in the blanks with the correct form of the words in brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ты не ___ (знать), метро́ сейча́с ___ (рабо́тать)? – Нет, не ___ (рабо́тать).",
+     "answers": [
+      "зна́ешь / рабо́тает / рабо́тает"
+     ],
+     "en": "Do you know if the metro is working now? – No, it isn't."
+    },
+    {
+     "prompt": "Почему́ он не ___ (отвеча́ть)? – Потому́ что он не ___ (понима́ть) ___ (ты).",
+     "answers": [
+      "отвеча́ет / понима́ет / тебя́"
+     ],
+     "en": "Why doesn't he answer? – Because he doesn't understand you."
+    },
+    {
+     "prompt": "Алло́! Я ___ (Вы) ___ (слу́шать). – При́вет! Э́то Никола́й. Что ты сейча́с ___ (де́лать)? – Я ___ (за́втракать).",
+     "answers": [
+      "Вас / слу́шаю / де́лаешь / за́втракаю"
+     ],
+     "en": "Hello! I'm listening to you. – Hi! It's Nikolay. What are you doing now? – I'm having breakfast."
+    },
+    {
+     "prompt": "Что ___ (де́лать) де́ти? – ___ (Гуля́ть).",
+     "answers": [
+      "де́лают / гуля́ют"
+     ],
+     "en": "What are the children doing? – They are walking."
+    },
+    {
+     "prompt": "Что ты ___ (де́лать)? – ___ (Чита́ть). – А что ты ___ (чита́ть)? – Журна́л.",
+     "answers": [
+      "де́лаешь / чита́ю / чита́ешь"
+     ],
+     "en": "What are you doing? – Reading. – And what are you reading? – A magazine."
+    },
+    {
+     "prompt": "Где Мари́на? – Она́ ___ (покупа́ть) молоко́ и чай.",
+     "answers": [
+      "покупа́ет"
+     ],
+     "en": "Where is Marina? – She is buying milk and tea."
+    },
+    {
+     "prompt": "Кого́ он ___ (спра́шивать)? – ___ (Ты).",
+     "answers": [
+      "спра́шивает / Тебя́"
+     ],
+     "en": "Whom is he asking? – You."
+    },
+    {
+     "prompt": "Ты то́же так ___ (ду́мать)? – Да, я то́же так ___ (ду́мать).",
+     "answers": [
+      "ду́маешь / ду́маю"
+     ],
+     "en": "Do you think so too? – Yes, I think so too."
+    },
+    {
+     "prompt": "Де́ти, что вы ___ (де́лать)? – Мы ___ (игра́ть) в ша́хматы.",
+     "answers": [
+      "де́лаете / игра́ем"
+     ],
+     "en": "Children, what are you doing? – We are playing chess."
+    },
+    {
+     "prompt": "Я ___ (ду́мать), он ___ (она́) не ___ (понима́ть).",
+     "answers": [
+      "ду́маю / её / понима́ет"
+     ],
+     "en": "I think he doesn't understand her."
+    },
+    {
+     "prompt": "Он не ___ (знать), что де́лать.",
+     "answers": [
+      "зна́ет"
+     ],
+     "en": "He doesn't know what to do."
+    },
+    {
+     "prompt": "Кто э́то? Ты ___ (они́) ___ (знать)? Что они́ здесь ___ (де́лать)?",
+     "answers": [
+      "их / зна́ешь / де́лают"
+     ],
+     "en": "Who is this? Do you know them? What are they doing here?"
+    },
+    {
+     "prompt": "Что сейча́с ___ (де́лать) Та́ня? – Она́ сейча́с ___ (обе́дать).",
+     "answers": [
+      "де́лает / обе́дает"
+     ],
+     "en": "What is Tanya doing now? – She is having lunch now."
+    },
+    {
+     "prompt": "Анто́н студе́нт. – А что он ___ (изуча́ть)? – Ма́ркетинг.",
+     "answers": [
+      "изуча́ет"
+     ],
+     "en": "Anton is a student. – And what is he studying? – Marketing."
+    },
+    {
+     "prompt": "Они́ ___ (я) не ___ (понима́ть).",
+     "answers": [
+      "меня́ / понима́ют"
+     ],
+     "en": "They don't understand me."
+    },
+    {
+     "prompt": "Где Ива́н и Серге́й? ___ (Они́) ___ (спра́шивать) дире́ктор.",
+     "answers": [
+      "Их / спра́шивает"
+     ],
+     "en": "Where are Ivan and Sergey? The director is asking for them."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "page": 57,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Как ___ зову́т? – Никола́й.",
+     "options": [
+      "ты",
+      "тебя́"
+     ],
+     "answers": [
+      "тебя́"
+     ],
+     "en": "What is your name? – Nikolay."
+    },
+    {
+     "prompt": "Что ___ де́лаешь? – Рабо́таю.",
+     "options": [
+      "ты",
+      "тебя́"
+     ],
+     "answers": [
+      "ты"
+     ],
+     "en": "What are you doing? – Working."
+    },
+    {
+     "prompt": "Э́то брат и сестра́. ___ зову́т Мари́на и То́мас.",
+     "options": [
+      "Они́",
+      "Их"
+     ],
+     "answers": [
+      "Их"
+     ],
+     "en": "These are a brother and a sister. Their names are Marina and Thomas."
+    },
+    {
+     "prompt": "Кто ___? – Секрета́рь.",
+     "options": [
+      "она́",
+      "её"
+     ],
+     "answers": [
+      "она́"
+     ],
+     "en": "Who is she? – A secretary."
+    },
+    {
+     "prompt": "Как ___ зову́т? – Све́та.",
+     "options": [
+      "она́",
+      "её"
+     ],
+     "answers": [
+      "её"
+     ],
+     "en": "What is her name? – Sveta."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то ___.",
+     "options": [
+      "я",
+      "меня́"
+     ],
+     "answers": [
+      "я"
+     ],
+     "en": "Who is this? – It's me."
+    },
+    {
+     "prompt": "___ зову́т Макси́м.",
+     "options": [
+      "Я",
+      "Меня́"
+     ],
+     "answers": [
+      "Меня́"
+     ],
+     "en": "My name is Maxim."
+    },
+    {
+     "prompt": "___ музыка́нт.",
+     "options": [
+      "Он",
+      "Его́"
+     ],
+     "answers": [
+      "Он"
+     ],
+     "en": "He is a musician."
+    },
+    {
+     "prompt": "___ зову́т Анто́н.",
+     "options": [
+      "Он",
+      "Его́"
+     ],
+     "answers": [
+      "Его́"
+     ],
+     "en": "His name is Anton."
+    },
+    {
+     "prompt": "Кто ___? – Я бизнесме́н.",
+     "options": [
+      "Вы",
+      "Вас"
+     ],
+     "answers": [
+      "Вы"
+     ],
+     "en": "Who are you? – I am a businessman."
+    },
+    {
+     "prompt": "Как ___ зову́т? – Никола́й Петро́вич.",
+     "options": [
+      "Вы",
+      "Вас"
+     ],
+     "answers": [
+      "Вас"
+     ],
+     "en": "What is your name? – Nikolay Petrovich."
+    },
+    {
+     "prompt": "Здесь ___ рабо́таем.",
+     "options": [
+      "мы",
+      "нас"
+     ],
+     "answers": [
+      "мы"
+     ],
+     "en": "We work here."
+    },
+    {
+     "prompt": "Э́то я и брат. ___ зову́т Пётр и Макси́м.",
+     "options": [
+      "Мы",
+      "Нас"
+     ],
+     "answers": [
+      "Нас"
+     ],
+     "en": "This is me and my brother. Our names are Pyotr and Maxim."
+    },
+    {
+     "prompt": "Как Вас зову́т? – ___ зову́т Бонд. Дже́ймс Бонд.",
+     "options": [
+      "Я",
+      "Меня́"
+     ],
+     "answers": [
+      "Меня́"
+     ],
+     "en": "What is your name? – My name is Bond. James Bond."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "page": 58,
+   "instruction": "Fill in the blanks with the correct form of the words in brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Э́то брат и сестра́. ___ (Они́) зову́т Ма́ша и Кири́лл.",
+     "answers": [
+      "Их"
+     ],
+     "en": "These are a brother and sister. Their names are Masha and Kirill."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то охра́нник. – Как ___ (он) зову́т? – Константи́н.",
+     "answers": [
+      "его́"
+     ],
+     "en": "Who is this? – It's a security guard. – What is his name? – Konstantin."
+    },
+    {
+     "prompt": "Э́то ба́бушка. ___ (Она́) зову́т Мари́я Ива́новна.",
+     "answers": [
+      "Её"
+     ],
+     "en": "This is grandmother. Her name is Maria Ivanovna."
+    },
+    {
+     "prompt": "Э́то я и брат. ___ (Мы) зову́т Михаи́л и Влади́мир.",
+     "answers": [
+      "Нас"
+     ],
+     "en": "This is me and my brother. Our names are Mikhail and Vladimir."
+    },
+    {
+     "prompt": "Кто они́? – Они́ муж и жена́. – Как ___ (они́) зову́т? – Ната́ша и Бори́с.",
+     "answers": [
+      "их"
+     ],
+     "en": "Who are they? – They are husband and wife. – What are their names? – Natasha and Boris."
+    },
+    {
+     "prompt": "Де́вочка, как ___ (ты) зову́т? – ___ (Я) зову́т Све́та.",
+     "answers": [
+      "тебя́ / Меня́"
+     ],
+     "en": "Girl, what is your name? – My name is Sveta."
+    },
+    {
+     "prompt": "Ты не зна́ешь, как ___ (она́) зову́т? – ___ (Она́) зову́т Ка́тя. – А кто она́? – Она́ врач.",
+     "answers": [
+      "её / Её"
+     ],
+     "en": "Do you know what her name is? – Her name is Katya. – And who is she? – She is a doctor."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то шофёр. – Как ___ (он) зову́т? – Васи́лий.",
+     "answers": [
+      "его́"
+     ],
+     "en": "Who is this? – It's a driver. – What is his name? – Vasily."
+    },
+    {
+     "prompt": "Э́то муж и жена́. ___ (Он) зову́т Бред, а ___ (она́) – Анджели́на.",
+     "answers": [
+      "Его́ / её"
+     ],
+     "en": "This is a husband and wife. His name is Brad, and hers is Angelina."
+    },
+    {
+     "prompt": "Ма́льчик, как ___ (ты) зову́т? – ___ (Я) зову́т Анто́н.",
+     "answers": [
+      "тебя́ / Меня́"
+     ],
+     "en": "Boy, what is your name? – My name is Anton."
+    }
+   ]
+  }
+ ]
+}

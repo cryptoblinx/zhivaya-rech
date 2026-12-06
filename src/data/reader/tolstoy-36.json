@@ -1,0 +1,395 @@
+{
+ "id": "tolstoy-36",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 52,
+ "titleRu": "Дойна́я коро́ва",
+ "titleEn": "The Milk Cow",
+ "level": 3,
+ "summaryEn": "A man's cow gives a pot of milk every day. Wanting extra milk for his guests, he stops milking her for ten days, but this has the opposite effect.",
+ "moral": "Trying to get more by a clever shortcut can leave you with less. Some things, like milking a cow, have to be done regularly and can't be saved up.",
+ "culture": [
+  {
+   "title": "The cow in a peasant household",
+   "text": "In old rural Russia a cow was often a family's most valuable animal, and people called her the «корми́лица» (\"breadwinner, one who feeds\"). She was milked by hand, usually twice a day, and the milk was drunk fresh or turned into sour cream, cottage cheese (тво́рог) and butter. A family without a cow was considered very poor."
+  },
+  {
+   "title": "Hospitality",
+   "text": "Russians traditionally take great pride in hospitality (гостеприи́мство), and guests are expected to be fed generously. The man's wish to have extra milk for his guests would have seemed natural to Tolstoy's readers. The fable shows how good intentions can go wrong."
+  },
+  {
+   "title": "Tolstoy's fables for children",
+   "text": "Tolstoy wrote short stories and fables like this one for his village school at Yasnaya Polyana and collected them in his «Азбука» (ABC Book, 1872) and later readers. He wrote them in very simple, direct language. Many of the stories end with a plain practical lesson, and some have no explicit moral at all."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У одного́ челове́ка была́ коро́ва;",
+   "en": "A man had a cow;",
+   "literal": "At one man was cow;",
+   "note": "Russian has no verb 'to have' here. «У + genitive» plus «был/была/было» says who has something, the same pattern as «у меня есть», but in the past tense. The verb agrees with the thing owned (коро́ва, feminine, so была́).",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by (used for possession)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "одного́",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral/adjective, masc., genitive sg"
+    },
+    {
+     "t": "челове́ка",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "коро́ва",
+     "lemma": "коро́ва",
+     "gloss": "cow",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "она́ дава́ла ка́ждый день горшо́к молока́.",
+   "en": "she gave a pot of milk every day.",
+   "literal": "she gave every day pot of milk.",
+   "note": "«Ка́ждый день» is an accusative time expression meaning 'every day', with no preposition. «Горшо́к молока́» is 'a pot of milk', with the genitive showing what the pot contains. The imperfective «дава́ла» means she did this repeatedly.",
+   "tokens": [
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "дава́ла",
+     "lemma": "дава́ть",
+     "gloss": "gave, used to give",
+     "gram": "verb, imperfective, past, fem."
+    },
+    {
+     "t": "ка́ждый",
+     "lemma": "ка́ждый",
+     "gloss": "every",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "день",
+     "lemma": "день",
+     "gloss": "day",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "горшо́к",
+     "lemma": "горшо́к",
+     "gloss": "pot (clay pot)",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "молока́",
+     "lemma": "молоко́",
+     "gloss": "of milk",
+     "gram": "noun, neut., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Челове́к позва́л госте́й;",
+   "en": "The man invited guests;",
+   "literal": "Man invited guests;",
+   "note": "There are no articles in Russian, so «челове́к» can mean 'a man' or 'the man'. «Госте́й» is accusative plural. For animate nouns it looks like the genitive plural.",
+   "tokens": [
+    {
+     "t": "Челове́к",
+     "lemma": "челове́к",
+     "gloss": "the man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "позва́л",
+     "lemma": "позва́ть",
+     "gloss": "invited, called",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "госте́й",
+     "lemma": "гость",
+     "gloss": "guests",
+     "gram": "noun, masc., accusative pl (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "и что́бы набра́ть для госте́й бо́льше молока́, он де́сять дней не дои́л коро́вы.",
+   "en": "and in order to collect more milk for the guests, he did not milk the cow for ten days.",
+   "literal": "and in-order-to collect for guests more of-milk, he ten days not milked of-cow.",
+   "note": "«Что́бы» + infinitive means 'in order to'. After «бо́льше» (more), the thing is in the genitive (молока́). After «не» the object often switches to the genitive (коро́вы). «Де́сять дней» (ten days) answers 'for how long?' and takes the genitive plural.",
+   "tokens": [
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "набра́ть",
+     "lemma": "набра́ть",
+     "gloss": "to collect, to gather",
+     "gram": "verb, perfective, infinitive"
+    },
+    {
+     "t": "для",
+     "lemma": "для",
+     "gloss": "for",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "госте́й",
+     "lemma": "гость",
+     "gloss": "guests",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "бо́льше",
+     "lemma": "бо́льше",
+     "gloss": "more",
+     "gram": "comparative adverb"
+    },
+    {
+     "t": "молока́",
+     "lemma": "молоко́",
+     "gloss": "of milk",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "де́сять",
+     "lemma": "де́сять",
+     "gloss": "ten",
+     "gram": "numeral"
+    },
+    {
+     "t": "дней",
+     "lemma": "день",
+     "gloss": "days",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "дои́л",
+     "lemma": "до́ить",
+     "gloss": "milked",
+     "gram": "verb, imperfective, past, masc."
+    },
+    {
+     "t": "коро́вы",
+     "lemma": "коро́ва",
+     "gloss": "the cow",
+     "gram": "noun, fem., genitive sg (after negation)"
+    }
+   ]
+  },
+  {
+   "ru": "Он ду́мал, что на деся́тый день коро́ва даст ему́ де́сять кувши́нов молока́.",
+   "en": "He thought that on the tenth day the cow would give him ten jugs of milk.",
+   "literal": "He thought, that on tenth day cow will-give to-him ten jugs of-milk.",
+   "note": "«На деся́тый день» means 'on the tenth day', with «на» + accusative for a point in time. Russian keeps the original tense in reported thought: he thought the cow «даст» ('will give'), where English says 'would give'. «Ему́» is dative ('to him'). Ten (де́сять) takes the genitive plural: кувши́нов.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ду́мал",
+     "lemma": "ду́мать",
+     "gloss": "thought",
+     "gram": "verb, imperfective, past, masc."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + accusative (time)"
+    },
+    {
+     "t": "деся́тый",
+     "lemma": "деся́тый",
+     "gloss": "tenth",
+     "gram": "ordinal adjective, masc., accusative sg"
+    },
+    {
+     "t": "день",
+     "lemma": "день",
+     "gloss": "day",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "коро́ва",
+     "lemma": "коро́ва",
+     "gloss": "cow",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "даст",
+     "lemma": "дать",
+     "gloss": "will give",
+     "gram": "verb, perfective, future, 3rd sg"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "де́сять",
+     "lemma": "де́сять",
+     "gloss": "ten",
+     "gram": "numeral"
+    },
+    {
+     "t": "кувши́нов",
+     "lemma": "кувши́н",
+     "gloss": "jugs",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "молока́",
+     "lemma": "молоко́",
+     "gloss": "of milk",
+     "gram": "noun, neut., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Но в коро́ве перегоре́ло всё молоко́, и она́ дала́ ме́ньше молока́, чем пре́жде.",
+   "en": "But all the milk in the cow had spoiled, and she gave less milk than before.",
+   "literal": "But in cow burned-out all milk, and she gave less of-milk, than before.",
+   "note": "«В коро́ве» is prepositional ('in the cow'). «Перегоре́ть» literally means 'to burn out'. Here it describes milk drying up or spoiling inside the cow, a rural expression. In modern Russian «всё» is spelled with ё; older texts often print «все». «Чем» means 'than'.",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "коро́ве",
+     "lemma": "коро́ва",
+     "gloss": "cow",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "перегоре́ло",
+     "lemma": "перегоре́ть",
+     "gloss": "burned out, went bad",
+     "gram": "verb, perfective, past, neut.",
+     "old": true
+    },
+    {
+     "t": "всё",
+     "lemma": "весь",
+     "gloss": "all, all the",
+     "gram": "pronoun/adjective, neut., nominative sg"
+    },
+    {
+     "t": "молоко́",
+     "lemma": "молоко́",
+     "gloss": "milk",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "дала́",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, perfective, past, fem."
+    },
+    {
+     "t": "ме́ньше",
+     "lemma": "ме́ньше",
+     "gloss": "less",
+     "gram": "comparative adverb"
+    },
+    {
+     "t": "молока́",
+     "lemma": "молоко́",
+     "gloss": "of milk",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "чем",
+     "lemma": "чем",
+     "gloss": "than",
+     "gram": "conjunction"
+    },
+    {
+     "t": "пре́жде",
+     "lemma": "пре́жде",
+     "gloss": "before, previously",
+     "gram": "adverb"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "The past tense (был, давала, позвал, дала)",
+  "The accusative of nouns (горшок, гостей)",
+  "Cardinal numbers with nouns (десять дней, десять кувшинов)",
+  "Comparison with меньше… чем"
+ ]
+}

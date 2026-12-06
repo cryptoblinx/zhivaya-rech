@@ -1,0 +1,100 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>Illustration style options, round 2</title>
+<style>
+  body { background: #000; color: #e6e1e6; font-family: system-ui, sans-serif; margin: 24px; }
+  .row { display: grid; grid-template-columns: 80px repeat(4, 150px); gap: 14px; align-items: center; margin-bottom: 14px; }
+  .row svg { width: 150px; height: 150px; }
+  .small svg { width: 48px; height: 48px; margin-right: 4px; }
+  h3 { margin: 0; font-weight: 500; font-size: 14px; color: #b98cff; }
+</style>
+
+<div class="row"><div></div><h3>A · Flat bold</h3><h3>D · Sticker</h3><h3>E · Neon line</h3><h3>F · Duotone</h3></div>
+<div class="row" id="cat"><div>кошка</div></div>
+<div class="row" id="coffee"><div>кофе</div></div>
+<p>At list size (48px):</p>
+<div class="small" id="small"></div>
+
+<script>
+  const WARM = { tile: "#1d1433", shadow: "#140d24", main: "#ffc857", light: "#f3e9d2", accent: "#ff8a65", ink: "#0e0a18", soft: "#d9c6ff", deep: "#b98cff", brown: "#8b5e3c" };
+  const DUO = { tile: "#1a0f2e", shadow: "#120a20", main: "#9b6bff", light: "#e4d4ff", accent: "#ffc857", ink: "#12082a", soft: "#7a4fd6", deep: "#c9a8ff", brown: "#4a2a8a" };
+
+  const cat = (p) => `
+    <path d="M86 98c20 0 22-24 10-32" stroke="${p.main}" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <ellipse cx="62" cy="82" rx="26" ry="24" fill="${p.main}"/>
+    <ellipse cx="62" cy="86" rx="12" ry="15" fill="${p.light}"/>
+    <polygon points="45,40 44,20 60,32" fill="${p.main}"/>
+    <polygon points="83,40 84,20 68,32" fill="${p.main}"/>
+    <circle cx="64" cy="50" r="21" fill="${p.main}"/>
+    <ellipse cx="53" cy="104" rx="8" ry="4.5" fill="${p.light}"/>
+    <ellipse cx="71" cy="104" rx="8" ry="4.5" fill="${p.light}"/>`;
+  const catFace = (p) => `
+    <polygon points="48,36 47,25 56,32" fill="${p.accent}"/>
+    <polygon points="80,36 81,25 72,32" fill="${p.accent}"/>
+    <ellipse cx="56" cy="50" rx="3" ry="4" fill="${p.ink}"/>
+    <ellipse cx="72" cy="50" rx="3" ry="4" fill="${p.ink}"/>
+    <circle cx="57" cy="48.5" r="1" fill="#fff"/>
+    <circle cx="73" cy="48.5" r="1" fill="#fff"/>
+    <polygon points="61,57 67,57 64,60.5" fill="${p.accent}"/>
+    <path d="M64 60.5q-3 3.5-7 1.5M64 60.5q3 3.5 7 1.5" stroke="${p.ink}" stroke-width="1.8" stroke-linecap="round" fill="none"/>`;
+  const coffee = (p) => `
+    <ellipse cx="64" cy="98" rx="38" ry="9" fill="${p.soft === WARM.soft ? p.soft : p.deep}"/>
+    <ellipse cx="64" cy="96" rx="26" ry="5" fill="${p.soft === WARM.soft ? p.deep : p.soft}"/>
+    <path d="M90 64a11 11 0 0 1 0 22" stroke="${p.light}" stroke-width="7" fill="none"/>
+    <path d="M38 56h52v20a26 22 0 0 1-52 0z" fill="${p.light}"/>
+    <ellipse cx="64" cy="56" rx="26" ry="6" fill="${p.brown}"/>
+    <path d="M44 68h40" stroke="${p.accent}" stroke-width="5" stroke-linecap="round"/>`;
+  const steam = (c) => `<path d="M54 46c-7-6 7-11 0-19M70 46c-7-6 7-11 0-19" stroke="${c}" stroke-width="4.5" stroke-linecap="round" fill="none" opacity=".85"/>`;
+
+  const tile = (fill) => `<rect width="128" height="128" rx="28" fill="${fill}"/>`;
+  const svg = (body, id) => `<svg viewBox="0 0 128 128"><defs>
+      <filter id="die${id}" filterUnits="userSpaceOnUse" x="0" y="0" width="128" height="128">
+        <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="d"/>
+        <feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="w"/>
+        <feOffset in="d" dy="3" result="o"/><feFlood flood-color="#000" flood-opacity=".5"/><feComposite in2="o" operator="in" result="s"/>
+        <feMerge><feMergeNode in="s"/><feMergeNode in="w"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+      <filter id="glow${id}" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="2.5" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter></defs>${body}</svg>`;
+
+  const outline = (s) => `<g stroke="#0e0a18" stroke-width="3.5" stroke-linejoin="round" paint-order="stroke">${s}</g>`;
+
+  const neonCat = `<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <g stroke="#ffc857">
+      <path d="M86 98c20 0 22-24 10-32"/>
+      <path d="M47 64c-8 6-11 14-11 20 0 13 12 22 26 22s26-9 26-22c0-6-3-14-11-20"/>
+      <path d="M47 40l-3-20 16 12a21 21 0 0 1 8 0l16-12-3 20a21 21 0 1 1-34 0z"/>
+    </g>
+    <g stroke="#ff8a65"><path d="M50 104h8M66 104h8"/><path d="M61 57h6l-3 3.5z"/></g>
+    <g stroke="#d9c6ff"><path d="M64 60.5q-3 3.5-7 1.5M64 60.5q3 3.5 7 1.5"/><path d="M46 56h-12M46 60l-11 3M82 56h12M82 60l11 3" stroke-width="2"/></g>
+    <g stroke="#fff"><path d="M56 48v4M72 48v4"/></g></g>`;
+  const neonCoffee = `<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <g stroke="#d9c6ff"><path d="M54 46c-7-6 7-11 0-19M70 46c-7-6 7-11 0-19"/></g>
+    <g stroke="#b98cff"><path d="M28 96c4 6 18 9 36 9s32-3 36-9"/></g>
+    <g stroke="#f3e9d2"><path d="M38 56v20a26 22 0 0 0 52 0V56"/><ellipse cx="64" cy="56" rx="26" ry="6"/><path d="M90 64a11 11 0 0 1 0 22"/></g>
+    <g stroke="#ff8a65"><path d="M44 68h40"/></g></g>`;
+
+  const STYLES = {
+    cat: [
+      tile(WARM.tile) + `<ellipse cx="64" cy="106" rx="36" ry="6" fill="${WARM.shadow}"/>` + cat(WARM) + catFace(WARM),
+      tile("#2a1d48") + `<g filter="url(#dieD1)" transform="rotate(-5 64 64)">${outline(cat(WARM))}${catFace(WARM)}</g>`,
+      tile("#0b0614") + `<g filter="url(#glowE1)">${neonCat}</g>`,
+      tile(DUO.tile) + `<ellipse cx="64" cy="106" rx="36" ry="6" fill="${DUO.shadow}"/>` + cat(DUO) + catFace(DUO),
+    ],
+    coffee: [
+      tile(WARM.tile) + steam(WARM.soft) + coffee(WARM),
+      tile("#2a1d48") + steam(WARM.soft) + `<g filter="url(#dieD2)" transform="rotate(4 64 64)">${outline(coffee(WARM))}</g>`,
+      tile("#0b0614") + `<g filter="url(#glowE2)">${neonCoffee}</g>`,
+      tile(DUO.tile) + steam(DUO.deep) + coffee(DUO),
+    ],
+  };
+  const ids = ["A", "D", "E", "F"];
+  for (const [name, list] of Object.entries(STYLES)) {
+    const row = document.getElementById(name);
+    const n = name === "cat" ? 1 : 2;
+    list.forEach((body, i) => row.insertAdjacentHTML("beforeend", svg(body, ids[i] + n)));
+  }
+  for (const s of document.querySelectorAll(".row svg")) small.appendChild(s.cloneNode(true));
+</script>

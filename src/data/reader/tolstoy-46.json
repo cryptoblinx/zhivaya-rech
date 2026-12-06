@@ -1,0 +1,1086 @@
+{
+ "id": "tolstoy-46",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 153,
+ "titleRu": "Мужи́к и ло́шадь",
+ "titleEn": "The Peasant and the Horse",
+ "level": 2,
+ "unit": 9,
+ "grammar": [
+  "past tense",
+  "prefixed verbs of motion (по-, вы-, под-, при-)",
+  "conditional with бы",
+  "accusative"
+ ],
+ "summaryEn": "A peasant drives his horse to town to buy oats. All the way there, the horse complains in its thoughts that the peasant is foolish, and at the end it says they should have stayed at home.",
+ "moral": "A fable about short-sighted judgment. The horse sees only the effort of the trip and not its purpose (oats for the horse itself), so it thinks the peasant is stupid.",
+ "culture": [
+  {
+   "title": "The horse in peasant life",
+   "text": "In 19th-century Russia a horse was the most important working animal in a village. It pulled the plough and the cart, and a family without one was very poor. Oats were the horse's main feed, so the trip to town in this fable is for the horse's own good."
+  },
+  {
+   "title": "The Russian stove (печь)",
+   "text": "A traditional peasant house (изба) was built around a huge brick stove. It was used for cooking and heating, and people slept on top of it in winter. When the horse imagines the peasant «sitting on the stove», it means he would be warm and idle at home."
+  },
+  {
+   "title": "Tolstoy and his primers",
+   "text": "In the 1870s Tolstoy set up a school for peasant children at Yasnaya Polyana and wrote his own “Азбука” (ABC book) with short stories and fables. His language is simple and close to spoken Russian. That is why this text is good for learners, even though some words are rural or dated."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Пое́хал мужи́к в го́род за овсо́м для ло́шади.",
+   "en": "A peasant went to town for oats for his horse.",
+   "literal": "Went [by vehicle] peasant to town after oats for horse.",
+   "note": "The verb comes first, which is common in storytelling. За + instrumental here means going to fetch something. The prefix по- with the verb ехать marks the start of a journey.",
+   "tokens": [
+    {
+     "t": "Пое́хал",
+     "lemma": "пое́хать",
+     "gloss": "set off, went (by vehicle)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "to, into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "го́род",
+     "lemma": "го́род",
+     "gloss": "town, city",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, to fetch",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "овсо́м",
+     "lemma": "овёс",
+     "gloss": "oats",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "для",
+     "lemma": "для",
+     "gloss": "for",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ло́шади",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "То́лько что вы́ехал из дере́вни, ло́шадь ста́ла завора́чивать наза́д к до́му.",
+   "en": "He had only just left the village when the horse began to turn back towards the house.",
+   "literal": "Only just left from village, horse began to turn back to house.",
+   "note": "«Только что» means «just now». The subject of «выехал» (the peasant) is understood and not stated. «Стала + infinitive» means «began to do».",
+   "tokens": [
+    {
+     "t": "То́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "adverb/particle"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "just (in «только что»)",
+     "gram": "part of fixed phrase"
+    },
+    {
+     "t": "вы́ехал",
+     "lemma": "вы́ехать",
+     "gloss": "drove out, left",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "дере́вни",
+     "lemma": "дере́вня",
+     "gloss": "village",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "завора́чивать",
+     "lemma": "завора́чивать",
+     "gloss": "to turn (round)",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "до́му",
+     "lemma": "дом",
+     "gloss": "house, home",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мужи́к уда́рил ло́шадь кнуто́м.",
+   "en": "The peasant hit the horse with a whip.",
+   "literal": "Peasant hit horse whip-with.",
+   "note": "The instrumental case «кнутом» means «with a whip», so English «with» is built into the ending.",
+   "tokens": [
+    {
+     "t": "Мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "уда́рил",
+     "lemma": "уда́рить",
+     "gloss": "hit, struck",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "кнуто́м",
+     "lemma": "кнут",
+     "gloss": "with a whip",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ пошла́ и ду́мает про мужика́: «Куда́ он, дура́к, меня́ го́нит; лу́чше бы домо́й».",
+   "en": "She went on and thinks about the peasant: «Where is he driving me, the fool? It would be better to go home.»",
+   "literal": "She went and thinks about peasant: «Where he, fool, me drives; better would home».",
+   "note": "Tolstoy switches from past («пошла») to present («думает») to make the story vivid. «Лучше бы домой» has no verb. It means «it would be better (to go) home». «Домой» means «to home» (direction).",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she (the horse)",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "пошла́",
+     "lemma": "пойти́",
+     "gloss": "set off, went on",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ду́мает",
+     "lemma": "ду́мать",
+     "gloss": "thinks",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "про",
+     "lemma": "про",
+     "gloss": "about",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "мужика́",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., accusative sg (animate)",
+     "old": true
+    },
+    {
+     "t": "Куда́",
+     "lemma": "куда́",
+     "gloss": "where to",
+     "gram": "question word, direction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "дура́к",
+     "lemma": "дура́к",
+     "gloss": "fool",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "го́нит",
+     "lemma": "гнать",
+     "gloss": "drives, urges on",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "лу́чше",
+     "lemma": "лу́чше",
+     "gloss": "better",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "conditional particle"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "(to) home",
+     "gram": "adverb, direction"
+    }
+   ]
+  },
+  {
+   "ru": "Не доезжа́я до го́рода, мужи́к ви́дит, что ло́шади тяжело́ по гря́зи, свороти́л на мостову́ю, а ло́шадь воро́тит прочь от мостово́й.",
+   "en": "Before reaching the town, the peasant sees that it is hard going for the horse in the mud, turns onto the paved road, but the horse turns away from the paved road.",
+   "literal": "Not reaching to town, peasant sees that to-horse hard through mud, turned onto pavement, but horse turns away from pavement.",
+   "note": "«Не доезжая до города» is an adverbial participle («not having reached»). «Лошади тяжело» is a dative construction: literally «to the horse (it is) hard». «Мостовая» is a road paved with stones. Tolstoy mixes tenses here («видит», «свороти́л», «воротит»), which is a spoken-style feature.",
+   "tokens": [
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negative particle"
+    },
+    {
+     "t": "доезжа́я",
+     "lemma": "доезжа́ть",
+     "gloss": "(not) reaching, (not) driving as far as",
+     "gram": "adverbial participle, imperfective"
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "as far as, up to",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "го́рода",
+     "lemma": "го́род",
+     "gloss": "town",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "ви́дит",
+     "lemma": "ви́деть",
+     "gloss": "sees",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ло́шади",
+     "lemma": "ло́шадь",
+     "gloss": "for the horse",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "тяжело́",
+     "lemma": "тяжело́",
+     "gloss": "hard, heavy-going",
+     "gram": "predicative adverb"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "through, over",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "гря́зи",
+     "lemma": "грязь",
+     "gloss": "mud",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "свороти́л",
+     "lemma": "своротить",
+     "gloss": "turned aside",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "мостову́ю",
+     "lemma": "мостова́я",
+     "gloss": "paved road",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, while",
+     "gram": "contrast conjunction"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "воро́тит",
+     "lemma": "воротить",
+     "gloss": "turns (away)",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "прочь",
+     "lemma": "прочь",
+     "gloss": "away",
+     "gram": "adverb"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, away from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "мостово́й",
+     "lemma": "мостова́я",
+     "gloss": "paved road",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Мужи́к уда́рил кнуто́м и дёрнул ло́шадь: она́ пошла́ на мостову́ю и ду́мает: «Заче́м он меня́ поверну́л на мостову́ю, то́лько копы́та облома́ешь.",
+   "en": "The peasant struck with the whip and yanked the horse. She went onto the paved road and thinks: «Why did he turn me onto the paved road? You'll only break your hooves.",
+   "literal": "Peasant hit whip-with and yanked horse: she went onto pavement and thinks: «Why he me turned onto pavement, only hooves you-will-break.",
+   "note": "«Обломаешь» uses «you» in a general sense, like English «one» or «you». The Russian verb has no subject pronoun.",
+   "tokens": [
+    {
+     "t": "Мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "уда́рил",
+     "lemma": "уда́рить",
+     "gloss": "struck",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "кнуто́м",
+     "lemma": "кнут",
+     "gloss": "with the whip",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дёрнул",
+     "lemma": "дёрнуть",
+     "gloss": "yanked, jerked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "пошла́",
+     "lemma": "пойти́",
+     "gloss": "went",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "мостову́ю",
+     "lemma": "мостова́я",
+     "gloss": "paved road",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ду́мает",
+     "lemma": "ду́мать",
+     "gloss": "thinks",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Заче́м",
+     "lemma": "заче́м",
+     "gloss": "why, what for",
+     "gram": "question word"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "поверну́л",
+     "lemma": "поверну́ть",
+     "gloss": "turned",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "мостову́ю",
+     "lemma": "мостова́я",
+     "gloss": "paved road",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "копы́та",
+     "lemma": "копы́то",
+     "gloss": "hooves",
+     "gram": "noun, neut., accusative pl"
+    },
+    {
+     "t": "облома́ешь",
+     "lemma": "облома́ть",
+     "gloss": "you will break off",
+     "gram": "verb, future, 2nd sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Тут под нога́ми жёстко».",
+   "en": "It's hard underfoot here.»",
+   "literal": "Here under feet hard.»",
+   "note": "There is no verb «to be». «Жёстко» is a predicate adverb meaning «it is hard (to the touch)». «Под ногами» means «under (one's) feet» (instrumental).",
+   "tokens": [
+    {
+     "t": "Тут",
+     "lemma": "тут",
+     "gloss": "here",
+     "gram": "adverb"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition + instrumental (position)"
+    },
+    {
+     "t": "нога́ми",
+     "lemma": "нога́",
+     "gloss": "feet, legs",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "жёстко",
+     "lemma": "жёстко",
+     "gloss": "hard, rough",
+     "gram": "predicative adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Мужи́к подъе́хал к ла́вке, купи́л овса́ и пое́хал домо́й.",
+   "en": "The peasant drove up to a shop, bought some oats and drove home.",
+   "literal": "Peasant drove-up to shop, bought oats and set-off home.",
+   "note": "«Овса» is genitive and means «some oats» (a part of a whole). «Подъехать» means to arrive and stop next to something, and it is used with «к» + dative.",
+   "tokens": [
+    {
+     "t": "Мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "подъе́хал",
+     "lemma": "подъе́хать",
+     "gloss": "drove up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, up to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ла́вке",
+     "lemma": "ла́вка",
+     "gloss": "shop",
+     "gram": "noun, fem., dative sg",
+     "old": true
+    },
+    {
+     "t": "купи́л",
+     "lemma": "купи́ть",
+     "gloss": "bought",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "овса́",
+     "lemma": "овёс",
+     "gloss": "(some) oats",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пое́хал",
+     "lemma": "пое́хать",
+     "gloss": "set off, drove",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "(to) home",
+     "gram": "adverb, direction"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ прие́хал домо́й, дал ло́шади овса́.",
+   "en": "When he got home, he gave the horse some oats.",
+   "literal": "When arrived home, gave to-horse oats.",
+   "note": "The subject «he» is not stated, because the verb ending already shows it. «Лошади» is dative here (the recipient).",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "прие́хал",
+     "lemma": "прие́хать",
+     "gloss": "arrived (by vehicle)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home",
+     "gram": "adverb, direction"
+    },
+    {
+     "t": "дал",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ло́шади",
+     "lemma": "ло́шадь",
+     "gloss": "to the horse",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "овса́",
+     "lemma": "овёс",
+     "gloss": "(some) oats",
+     "gram": "noun, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ло́шадь ста́ла есть и ду́мает: «Каки́е лю́ди глу́пые!",
+   "en": "The horse began to eat and thinks: «How stupid people are!",
+   "literal": "Horse began to eat and thinks: «What people stupid!",
+   "note": "«Какие» in an exclamation means «what / how». «Стала есть» is «began to eat». «Люди» is a plural noun, so the adjective «глупые» is plural too.",
+   "tokens": [
+    {
+     "t": "Ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "to eat",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ду́мает",
+     "lemma": "ду́мать",
+     "gloss": "thinks",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Каки́е",
+     "lemma": "како́й",
+     "gloss": "what, how",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "лю́ди",
+     "lemma": "лю́ди",
+     "gloss": "people",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "глу́пые",
+     "lemma": "глу́пый",
+     "gloss": "stupid",
+     "gram": "adjective, nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "То́лько лю́бят над на́ми у́мничать, а ума́ у них ме́ньше на́шего.",
+   "en": "They only like to play the clever one over us, but they have less brains than we do.",
+   "literal": "Only love over us to-act-clever, but mind at them less ours.",
+   "note": "«Умничать над кем-то» means to act smart and lord it over someone. «У них меньше ума» is the «у + genitive» way of saying «they have». «Нашего» (genitive) means «than ours», with the comparison understood.",
+   "tokens": [
+    {
+     "t": "То́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "лю́бят",
+     "lemma": "люби́ть",
+     "gloss": "like, love",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "над",
+     "lemma": "над",
+     "gloss": "over",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "на́ми",
+     "lemma": "мы",
+     "gloss": "us",
+     "gram": "pronoun, instrumental"
+    },
+    {
+     "t": "у́мничать",
+     "lemma": "у́мничать",
+     "gloss": "to act clever, to show off one's wisdom",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": "contrast conjunction"
+    },
+    {
+     "t": "ума́",
+     "lemma": "ум",
+     "gloss": "brains, intelligence",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, (they) have",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "ме́ньше",
+     "lemma": "ме́ньше",
+     "gloss": "less",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "на́шего",
+     "lemma": "наш",
+     "gloss": "than ours",
+     "gram": "possessive pronoun, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "О чём он хлопота́л?",
+   "en": "What was he fussing about?",
+   "literal": "About what he bustled?",
+   "note": "«О чём» is a question with the prepositional case. «Хлопотать» means to busy oneself or fuss, often to no useful end.",
+   "tokens": [
+    {
+     "t": "О",
+     "lemma": "о",
+     "gloss": "about",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "чём",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, prepositional"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "хлопота́л",
+     "lemma": "хлопота́ть",
+     "gloss": "bustled, fussed",
+     "gram": "verb, past, masc., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Куда́-то е́здил и гоня́л меня́.",
+   "en": "He went off somewhere and drove me around.",
+   "literal": "Somewhere-to travelled and drove me.",
+   "note": "The imperfective past «ездил» describes a round trip (went and came back). The particle «-то» makes «куда» mean «somewhere (unknown)».",
+   "tokens": [
+    {
+     "t": "Куда́-то",
+     "lemma": "куда́-то",
+     "gloss": "(to) somewhere",
+     "gram": "adverb, direction"
+    },
+    {
+     "t": "е́здил",
+     "lemma": "е́здить",
+     "gloss": "travelled, went (and came back)",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "гоня́л",
+     "lemma": "гоня́ть",
+     "gloss": "drove (around), chased",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Ско́лько мы ни е́здили, а верну́лись же домо́й.",
+   "en": "However much we travelled, we still came back home.",
+   "literal": "How-much we ever travelled, but returned after-all home.",
+   "note": "«Сколько ни + past verb» means «no matter how much». The particle «же» adds emphasis, like «after all».",
+   "tokens": [
+    {
+     "t": "Ско́лько",
+     "lemma": "ско́лько",
+     "gloss": "how much",
+     "gram": "question word"
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ни",
+     "lemma": "ни",
+     "gloss": "ever (in «сколько ни»)",
+     "gram": "particle"
+    },
+    {
+     "t": "е́здили",
+     "lemma": "е́здить",
+     "gloss": "travelled",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, yet",
+     "gram": "contrast conjunction"
+    },
+    {
+     "t": "верну́лись",
+     "lemma": "верну́ться",
+     "gloss": "returned",
+     "gram": "verb, past, plural, perfective, reflexive"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "after all, still",
+     "gram": "emphatic particle"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "(to) home",
+     "gram": "adverb, direction"
+    }
+   ]
+  },
+  {
+   "ru": "Лу́чше бы с са́мого нача́ла остава́ться нам с ни́м до́ма; он бы сиде́л на печи́, а я бы е́ла овёс».",
+   "en": "It would have been better for us to stay at home with him from the very beginning; he would have sat on the stove and I would have eaten oats.»",
+   "literal": "Better would from very beginning to-stay to-us with him at-home; he would sat on stove, and I would ate oats.»",
+   "note": "«Бы» + past tense (or an infinitive) expresses what would be or would have been. «Нам» (dative) shows who should stay: «for us». «Дома» means «at home» (no motion), unlike «домой».",
+   "tokens": [
+    {
+     "t": "Лу́чше",
+     "lemma": "лу́чше",
+     "gloss": "better",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "conditional particle"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, since",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "са́мого",
+     "lemma": "са́мый",
+     "gloss": "very",
+     "gram": "pronoun, masc., genitive"
+    },
+    {
+     "t": "нача́ла",
+     "lemma": "нача́ло",
+     "gloss": "beginning",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "остава́ться",
+     "lemma": "остава́ться",
+     "gloss": "to stay, to remain",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "нам",
+     "lemma": "мы",
+     "gloss": "(for) us",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ним",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, instrumental (after preposition)"
+    },
+    {
+     "t": "до́ма",
+     "lemma": "до́ма",
+     "gloss": "at home",
+     "gram": "adverb, location"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "conditional particle"
+    },
+    {
+     "t": "сиде́л",
+     "lemma": "сиде́ть",
+     "gloss": "sat, would sit",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "печи́",
+     "lemma": "печь",
+     "gloss": "(Russian) stove",
+     "gram": "noun, fem., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "contrast conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would",
+     "gram": "conditional particle"
+    },
+    {
+     "t": "е́ла",
+     "lemma": "есть",
+     "gloss": "ate, would eat",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "овёс",
+     "lemma": "овёс",
+     "gloss": "oats",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  }
+ ]
+}

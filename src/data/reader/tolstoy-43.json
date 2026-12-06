@@ -1,0 +1,1846 @@
+{
+ "id": "tolstoy-43",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 273,
+ "titleRu": "Котёнок",
+ "titleEn": "The Kitten",
+ "level": 3,
+ "summaryEn": "Two children, Vasya and Katya, find their lost cat with a litter of kittens in a barn and keep one kitten. One day they take it out to the road and forget about it. When hunting dogs rush at the kitten, Vasya throws himself over it to protect it.",
+ "moral": "Real courage means protecting someone small and helpless, even when you are afraid. The story also shows that a young creature needs looking after and must not be forgotten.",
+ "culture": [
+  {
+   "title": "«Быль» – a true story",
+   "text": "Tolstoy labelled this text «быль», meaning 'a true story' or 'something that really happened'. He used it for short tales that sounded like real village life, as opposed to «сказка» (a fairy tale) or «басня» (a fable). Such texts appeared in his reading books for peasant children, where learning to read and learning moral lessons went together."
+  },
+  {
+   "title": "Names with diminutives",
+   "text": "Вася and Катя are short, affectionate forms of the full names Василий and Екатерина. Russians use these pet forms constantly with family, friends and children, and the full name sounds formal. A Russian child will also hear forms like Катюша or Васенька. Small animals get the same treatment: «котёнок» (kitten) and «котята» come from «кот», and «лапка» (little paw) comes from «лапа»."
+  },
+  {
+   "title": "Village life: barns, cats and sorrel",
+   "text": "In a Russian village a cat was a working animal that caught mice and often lived in the barn («амбар») rather than in the house. That is why the kittens are born under the roof of the barn and the children bring one into the house only later. «Щавель» (sorrel) is a sour wild plant that grows by roads and in meadows. Country children picked it and ate it, and it is still used for the traditional green sorrel soup, «зелёные щи»."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Бы́ли брат и сестра́ — Ва́ся и Ка́тя; и у них была́ ко́шка.",
+   "en": "There were a brother and sister, Vasya and Katya, and they had a cat.",
+   "literal": "Were brother and sister — Vasya and Katya; and at them was cat.",
+   "note": "«У них была кошка» is the past tense of «у них есть кошка»: the thing owned is the subject and «была» agrees with it (feminine, like «кошка»).",
+   "tokens": [
+    {
+     "t": "Бы́ли",
+     "lemma": "быть",
+     "gloss": "there were",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "брат",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сестра́",
+     "lemma": "сестра́",
+     "gloss": "sister",
+     "gram": "noun, fem., nominative sg."
+    },
+    {
+     "t": "Ва́ся",
+     "lemma": "Ва́ся",
+     "gloss": "Vasya (short for Vasily)",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "Ка́тя",
+     "lemma": "Ка́тя",
+     "gloss": "Katya (short for Yekaterina)",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by (used for possession)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive (after у)"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "ко́шка",
+     "lemma": "ко́шка",
+     "gloss": "cat",
+     "gram": "noun, fem., nominative sg."
+    }
+   ]
+  },
+  {
+   "ru": "Весно́й ко́шка пропа́ла.",
+   "en": "In the spring the cat disappeared.",
+   "literal": "Spring-in cat disappeared.",
+   "note": "«Весной» (instrumental case of «весна») works as an adverb meaning 'in spring'. Learn it as a ready-made word.",
+   "tokens": [
+    {
+     "t": "Весно́й",
+     "lemma": "весна́",
+     "gloss": "in spring",
+     "gram": "noun used as adverb (instrumental)"
+    },
+    {
+     "t": "ко́шка",
+     "lemma": "ко́шка",
+     "gloss": "cat",
+     "gram": "noun, fem., nominative sg."
+    },
+    {
+     "t": "пропа́ла",
+     "lemma": "пропа́сть",
+     "gloss": "disappeared, went missing",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Де́ти иска́ли её везде́, но не могли́ найти́.",
+   "en": "The children looked for her everywhere but could not find her.",
+   "literal": "Children looked-for her everywhere, but not could find.",
+   "note": "«Дети» is the plural of «ребёнок» (child) and is irregular. «Искать» (to look for, imperfective) and «найти» (to find, perfective) are an aspect pair: the search is a process, the finding is a result.",
+   "tokens": [
+    {
+     "t": "Де́ти",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "иска́ли",
+     "lemma": "иска́ть",
+     "gloss": "looked for",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "везде́",
+     "lemma": "везде́",
+     "gloss": "everywhere",
+     "gram": "adverb"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "могли́",
+     "lemma": "мочь",
+     "gloss": "were able to",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "найти́",
+     "lemma": "найти́",
+     "gloss": "to find",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н раз они́ игра́ли по́дле амба́ра и услыха́ли, над голово́й что́-то мяу́чит то́нкими голоса́ми.",
+   "en": "One day they were playing near the barn and heard something mewing in thin voices over their heads.",
+   "literal": "One time they played near barn and heard, above head something meows thin voices-with.",
+   "note": "There is no «что» after «услыхали»: the Russian simply says 'heard — something is mewing overhead'. «Тонкими голосами» is instrumental plural, 'in/with thin voices'. «Один раз» means 'once, one day'.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., accusative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc., accusative sg."
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative plural"
+    },
+    {
+     "t": "игра́ли",
+     "lemma": "игра́ть",
+     "gloss": "were playing",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "по́дле",
+     "lemma": "по́дле",
+     "gloss": "next to, near",
+     "gram": "preposition + genitive",
+     "old": true
+    },
+    {
+     "t": "амба́ра",
+     "lemma": "амба́р",
+     "gloss": "barn, storehouse",
+     "gram": "noun, masc., genitive sg.",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "услыха́ли",
+     "lemma": "услыха́ть",
+     "gloss": "heard",
+     "gram": "verb, past, plural, perfective",
+     "old": true
+    },
+    {
+     "t": "над",
+     "lemma": "над",
+     "gloss": "above, over",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "голово́й",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., instrumental sg."
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun"
+    },
+    {
+     "t": "мяу́чит",
+     "lemma": "мяу́чить",
+     "gloss": "mews, meows",
+     "gram": "verb, present, 3rd sg., 2nd conj. (colloquial)"
+    },
+    {
+     "t": "то́нкими",
+     "lemma": "то́нкий",
+     "gloss": "thin, high",
+     "gram": "adjective, instrumental plural"
+    },
+    {
+     "t": "голоса́ми",
+     "lemma": "го́лос",
+     "gloss": "voices",
+     "gram": "noun, masc., instrumental plural"
+    }
+   ]
+  },
+  {
+   "ru": "Ва́ся влез по ле́стнице под кры́шу амба́ра.",
+   "en": "Vasya climbed up the ladder under the roof of the barn.",
+   "literal": "Vasya climbed-in along ladder under roof barn's.",
+   "note": "«Под крышу» is accusative because it answers 'where to?' (he climbed up to the space under the roof). «Амбара» is genitive: 'the roof of the barn'.",
+   "tokens": [
+    {
+     "t": "Ва́ся",
+     "lemma": "Ва́ся",
+     "gloss": "Vasya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "влез",
+     "lemma": "влезть",
+     "gloss": "climbed in/up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along, up",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ле́стнице",
+     "lemma": "ле́стница",
+     "gloss": "ladder, stairs",
+     "gram": "noun, fem., dative sg."
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "кры́шу",
+     "lemma": "кры́ша",
+     "gloss": "roof",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "амба́ра",
+     "lemma": "амба́р",
+     "gloss": "of the barn",
+     "gram": "noun, masc., genitive sg.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А Ка́тя стоя́ла внизу́ и всё спра́шивала: «Нашёл? Нашёл?»",
+   "en": "And Katya stood below and kept asking, \"Have you found them? Have you found them?\"",
+   "literal": "And Katya stood below and all asked: \"Found? Found?\"",
+   "note": "«Всё» before an imperfective verb means 'kept on, all the time'. «Нашёл?» is just the past tense with no subject: 'Did you find (it)?'. The 'you' is clear from context.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": null
+    },
+    {
+     "t": "Ка́тя",
+     "lemma": "Ка́тя",
+     "gloss": "Katya",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "стоя́ла",
+     "lemma": "стоя́ть",
+     "gloss": "stood",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "внизу́",
+     "lemma": "вни́зу",
+     "gloss": "below, downstairs",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all the time, kept on",
+     "gram": "adverb"
+    },
+    {
+     "t": "спра́шивала",
+     "lemma": "спра́шивать",
+     "gloss": "asked",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "Нашёл",
+     "lemma": "найти́",
+     "gloss": "found",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Нашёл",
+     "lemma": "найти́",
+     "gloss": "found",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Но Ва́ся не отвеча́л ей.",
+   "en": "But Vasya did not answer her.",
+   "literal": "But Vasya not answered her.",
+   "note": "«Отвечать» takes the dative for the person answered: «отвечать ей» (to answer her).",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "Ва́ся",
+     "lemma": "Ва́ся",
+     "gloss": "Vasya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "отвеча́л",
+     "lemma": "отвеча́ть",
+     "gloss": "answered",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "to her",
+     "gram": "pronoun, dative"
+    }
+   ]
+  },
+  {
+   "ru": "Наконе́ц, Ва́ся закрича́л ей: «Нашёл! на́ша ко́шка… и у неё котя́та; таки́е чуде́сные; иди́ сюда́ скоре́е».",
+   "en": "At last Vasya shouted to her, \"I've found them! It's our cat... and she has kittens; they're so wonderful; come here quickly.\"",
+   "literal": "Finally Vasya shouted to-her: \"Found! our cat… and at her kittens; such wonderful; go here quicker.\"",
+   "note": "«У неё котята» means 'she has kittens', the same «у + genitive» pattern as «у меня есть», with «есть» left out. «Неё» has an н- because it follows a preposition. «Иди́» is the command form of «идти́».",
+   "tokens": [
+    {
+     "t": "Наконе́ц",
+     "lemma": "нако́нец",
+     "gloss": "at last, finally",
+     "gram": "adverb"
+    },
+    {
+     "t": "Ва́ся",
+     "lemma": "Ва́ся",
+     "gloss": "Vasya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "shouted, cried out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "to her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "Нашёл",
+     "lemma": "найти́",
+     "gloss": "(I) found (it)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на́ша",
+     "lemma": "наш",
+     "gloss": "our",
+     "gram": "possessive, fem., nominative"
+    },
+    {
+     "t": "ко́шка",
+     "lemma": "ко́шка",
+     "gloss": "cat",
+     "gram": "noun, fem., nominative sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by (possession)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "неё",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, genitive (after у)"
+    },
+    {
+     "t": "котя́та",
+     "lemma": "котёнок",
+     "gloss": "kittens",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "таки́е",
+     "lemma": "тако́й",
+     "gloss": "such, so",
+     "gram": "adjective, plural"
+    },
+    {
+     "t": "чуде́сные",
+     "lemma": "чуде́сный",
+     "gloss": "wonderful",
+     "gram": "adjective, plural"
+    },
+    {
+     "t": "иди́",
+     "lemma": "идти́",
+     "gloss": "come, go",
+     "gram": "verb, imperative, singular"
+    },
+    {
+     "t": "сюда́",
+     "lemma": "сюда́",
+     "gloss": "(to) here",
+     "gram": "adverb"
+    },
+    {
+     "t": "скоре́е",
+     "lemma": "скоре́е",
+     "gloss": "faster, quickly",
+     "gram": "adverb, comparative"
+    }
+   ]
+  },
+  {
+   "ru": "Ка́тя побежа́ла домо́й, доста́ла молока́ и принесла́ ко́шке.",
+   "en": "Katya ran home, got some milk and brought it to the cat.",
+   "literal": "Katya ran home, got milk and brought cat-to.",
+   "note": "«Молока» is genitive and means 'some milk' (a part of the whole). «Кошке» is dative: 'to the cat'. «Домой» means 'homewards, to home'.",
+   "tokens": [
+    {
+     "t": "Ка́тя",
+     "lemma": "Ка́тя",
+     "gloss": "Katya",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "побежа́ла",
+     "lemma": "побежа́ть",
+     "gloss": "ran off",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    },
+    {
+     "t": "доста́ла",
+     "lemma": "доста́ть",
+     "gloss": "got, fetched",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "молока́",
+     "lemma": "молоко́",
+     "gloss": "some milk",
+     "gram": "noun, neut., genitive sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "принесла́",
+     "lemma": "принести́",
+     "gloss": "brought",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ко́шке",
+     "lemma": "ко́шка",
+     "gloss": "to the cat",
+     "gram": "noun, fem., dative sg."
+    }
+   ]
+  },
+  {
+   "ru": "Котя́т бы́ло пять.",
+   "en": "There were five kittens.",
+   "literal": "Kittens was five.",
+   "note": "After «пять» the noun goes into the genitive plural («котят»), and the verb takes the neutral form «было», not a plural form.",
+   "tokens": [
+    {
+     "t": "Котя́т",
+     "lemma": "котёнок",
+     "gloss": "kittens",
+     "gram": "noun, genitive plural (after пять)"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "there were",
+     "gram": "verb, past, neuter (impersonal)"
+    },
+    {
+     "t": "пять",
+     "lemma": "пять",
+     "gloss": "five",
+     "gram": "numeral"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ они́ вы́росли немно́жко и ста́ли вылеза́ть из-под угла́, где вы́велись, де́ти вы́брали себе́ одного́ котёнка, се́рого с бе́лыми ла́пками, и принесли́ в дом.",
+   "en": "When they had grown a little and began to crawl out from the corner where they were born, the children chose one kitten for themselves, a grey one with white paws, and carried it into the house.",
+   "literal": "When they grew-up a-little and began to-crawl-out from-under corner, where were-hatched, children chose to-themselves one kitten, grey with white paws, and carried into house.",
+   "note": "«Из-под угла» is a double preposition, 'from under the corner'. «Вывелись» is used for young animals that were born or hatched. «Выбрали себе» (chose for themselves) uses the dative «себе». «Серого» is accusative, and animate masculine nouns use the genitive form for the accusative.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative plural"
+    },
+    {
+     "t": "вы́росли",
+     "lemma": "вы́расти",
+     "gloss": "grew up",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "немно́жко",
+     "lemma": "немно́жко",
+     "gloss": "a little",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "вылеза́ть",
+     "lemma": "вылеза́ть",
+     "gloss": "to crawl out",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "из-под",
+     "lemma": "из-под",
+     "gloss": "from under",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "угла́",
+     "lemma": "у́гол",
+     "gloss": "corner",
+     "gram": "noun, masc., genitive sg."
+    },
+    {
+     "t": "где",
+     "lemma": "где",
+     "gloss": "where",
+     "gram": null
+    },
+    {
+     "t": "вы́велись",
+     "lemma": "вы́вестись",
+     "gloss": "were born, were hatched",
+     "gram": "verb, past, plural, reflexive, perfective"
+    },
+    {
+     "t": "де́ти",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "вы́брали",
+     "lemma": "вы́брать",
+     "gloss": "chose",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "for themselves",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "одного́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., accusative (animate)"
+    },
+    {
+     "t": "котёнка",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., accusative (animate)"
+    },
+    {
+     "t": "се́рого",
+     "lemma": "се́рый",
+     "gloss": "grey",
+     "gram": "adjective, masc., accusative (animate)"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "бе́лыми",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, instrumental plural"
+    },
+    {
+     "t": "ла́пками",
+     "lemma": "ла́пка",
+     "gloss": "little paws",
+     "gram": "noun, fem., instrumental plural (diminutive)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "принесли́",
+     "lemma": "принести́",
+     "gloss": "carried, brought",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., accusative sg."
+    }
+   ]
+  },
+  {
+   "ru": "Мать раздала́ всех остальны́х котя́т, а э́того оста́вила де́тям.",
+   "en": "The mother gave away all the other kittens but left this one for the children.",
+   "literal": "Mother gave-away all remaining kittens, and this-one left to-children.",
+   "note": "«Мать» here means the mother of the children, not the cat. «Всех остальных котят» is accusative plural of animate nouns, which looks the same as the genitive. «Этого» is also animate accusative.",
+   "tokens": [
+    {
+     "t": "Мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg."
+    },
+    {
+     "t": "раздала́",
+     "lemma": "разда́ть",
+     "gloss": "gave away",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "всех",
+     "lemma": "все",
+     "gloss": "all",
+     "gram": "pronoun, accusative plural (animate)"
+    },
+    {
+     "t": "остальны́х",
+     "lemma": "оста́льной",
+     "gloss": "remaining, other",
+     "gram": "adjective, accusative plural (animate)"
+    },
+    {
+     "t": "котя́т",
+     "lemma": "котёнок",
+     "gloss": "kittens",
+     "gram": "noun, accusative plural (animate)"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": null
+    },
+    {
+     "t": "э́того",
+     "lemma": "э́тот",
+     "gloss": "this one",
+     "gram": "pronoun, masc., accusative (animate)"
+    },
+    {
+     "t": "оста́вила",
+     "lemma": "оста́вить",
+     "gloss": "left",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "де́тям",
+     "lemma": "де́ти",
+     "gloss": "for the children",
+     "gram": "noun, dative plural"
+    }
+   ]
+  },
+  {
+   "ru": "Де́ти корми́ли его́, игра́ли с ним и кла́ли с собо́й спать.",
+   "en": "The children fed it, played with it and put it to sleep beside them.",
+   "literal": "Children fed it, played with it and put with themselves to-sleep.",
+   "note": "The imperfective past tense (кормили, играли, клали) shows repeated, habitual actions, 'they would feed it, play with it...'. «С собой» means 'with themselves', here 'in their beds'. «Клали» is an old-fashioned form for «клали/укладывали».",
+   "tokens": [
+    {
+     "t": "Де́ти",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "корми́ли",
+     "lemma": "корми́ть",
+     "gloss": "fed",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it, him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "игра́ли",
+     "lemma": "игра́ть",
+     "gloss": "played",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ним",
+     "lemma": "он",
+     "gloss": "it, him",
+     "gram": "pronoun, instrumental (after preposition)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "кла́ли",
+     "lemma": "класть",
+     "gloss": "put, laid",
+     "gram": "verb, past, plural, imperfective",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "собо́й",
+     "lemma": "себя́",
+     "gloss": "themselves",
+     "gram": "reflexive pronoun, instrumental"
+    },
+    {
+     "t": "спать",
+     "lemma": "спать",
+     "gloss": "to sleep",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н раз де́ти пошли́ игра́ть на доро́гу и взя́ли с собо́й котёнка.",
+   "en": "One day the children went to play on the road and took the kitten with them.",
+   "literal": "One time children went to-play on road and took with themselves kitten.",
+   "note": "«На дорогу» is accusative because it shows direction ('onto the road'). «Дорога» in the prepositional case would be «на дороге» and would mean 'on the road' (no movement).",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., accusative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc., accusative sg."
+    },
+    {
+     "t": "де́ти",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "пошли́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "игра́ть",
+     "lemma": "игра́ть",
+     "gloss": "to play",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "доро́гу",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "взя́ли",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "собо́й",
+     "lemma": "себя́",
+     "gloss": "themselves",
+     "gram": "reflexive pronoun, instrumental"
+    },
+    {
+     "t": "котёнка",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., accusative (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Ве́тер шевели́л соло́му по доро́ге, а котёнок игра́л с соло́мой, и де́ти ра́довались на него́.",
+   "en": "The wind was stirring the straw along the road, and the kitten was playing with the straw, and the children were delighted watching it.",
+   "literal": "Wind stirred straw along road, and kitten played with straw, and children rejoiced at him.",
+   "note": "«По дороге» (dative case here, not prepositional) means 'along the road'. «Радоваться на + accusative» is an older idiom meaning 'to take delight in looking at'. Modern Russian would more often say «радовались, глядя на него».",
+   "tokens": [
+    {
+     "t": "Ве́тер",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "шевели́л",
+     "lemma": "шевели́ть",
+     "gloss": "stirred, moved",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "соло́му",
+     "lemma": "соло́ма",
+     "gloss": "straw",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "доро́ге",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., dative sg."
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": null
+    },
+    {
+     "t": "котёнок",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "игра́л",
+     "lemma": "игра́ть",
+     "gloss": "played",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "соло́мой",
+     "lemma": "соло́ма",
+     "gloss": "straw",
+     "gram": "noun, fem., instrumental sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "де́ти",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural, nominative"
+    },
+    {
+     "t": "ра́довались",
+     "lemma": "ра́доваться",
+     "gloss": "were delighted, rejoiced",
+     "gram": "verb, past, plural, reflexive, imperfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at (looking at)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him, it",
+     "gram": "pronoun, accusative (after preposition)"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м они́ нашли́ по́дле доро́ги щаве́ль, пошли́ собира́ть его́ и забы́ли про котёнка.",
+   "en": "Then they found some sorrel beside the road, went to pick it and forgot about the kitten.",
+   "literal": "Then they found near road sorrel, went to-gather it and forgot about kitten.",
+   "note": "«Щавель» is sorrel, a sour wild green. «Про» + accusative means 'about', as in «забыли про котёнка», 'forgot about the kitten'.",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, afterwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative plural"
+    },
+    {
+     "t": "нашли́",
+     "lemma": "найти́",
+     "gloss": "found",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "по́дле",
+     "lemma": "по́дле",
+     "gloss": "next to, beside",
+     "gram": "preposition + genitive",
+     "old": true
+    },
+    {
+     "t": "доро́ги",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., genitive sg."
+    },
+    {
+     "t": "щаве́ль",
+     "lemma": "щаве́ль",
+     "gloss": "sorrel (wild edible plant)",
+     "gram": "noun, masc., accusative sg."
+    },
+    {
+     "t": "пошли́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "собира́ть",
+     "lemma": "собира́ть",
+     "gloss": "to gather, pick",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "забы́ли",
+     "lemma": "забы́ть",
+     "gloss": "forgot",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "про",
+     "lemma": "про",
+     "gloss": "about",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "котёнка",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., accusative (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Вдруг они́ услыха́ли, что кто́-то гро́мко кричи́т: «Наза́д, наза́д!» — и увида́ли, что ска́чет охо́тник, а впереди́ его́ две соба́ки увида́ли котёнка и хотя́т схвати́ть его́.",
+   "en": "Suddenly they heard someone shouting loudly, \"Back, back!\", and they saw a hunter galloping up, and in front of him two dogs had seen the kitten and wanted to seize it.",
+   "literal": "Suddenly they heard that someone loudly shouts: \"Back, back!\" — and saw that gallops hunter, and ahead of-him two dogs saw kitten and want to-seize it.",
+   "note": "After past verbs of perceiving, Russian often keeps the present tense inside the clause (что кричит, что скачет). It reports what they saw and heard as it was happening, and English uses the past instead. «Впереди его» is old usage for modern «впереди него». «Две» is the feminine form of 'two', used with «собаки».",
+   "tokens": [
+    {
+     "t": "Вдруг",
+     "lemma": "вдруг",
+     "gloss": "suddenly",
+     "gram": "adverb"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative plural"
+    },
+    {
+     "t": "услыха́ли",
+     "lemma": "услыха́ть",
+     "gloss": "heard",
+     "gram": "verb, past, plural, perfective",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "кто́-то",
+     "lemma": "кто́-то",
+     "gloss": "someone",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "гро́мко",
+     "lemma": "гро́мко",
+     "gloss": "loudly",
+     "gram": "adverb"
+    },
+    {
+     "t": "кричи́т",
+     "lemma": "крича́ть",
+     "gloss": "is shouting",
+     "gram": "verb, present, 3rd sg., 2nd conj."
+    },
+    {
+     "t": "Наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "увида́ли",
+     "lemma": "увида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, plural, perfective",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ска́чет",
+     "lemma": "скака́ть",
+     "gloss": "gallops",
+     "gram": "verb, present, 3rd sg., 1st conj."
+    },
+    {
+     "t": "охо́тник",
+     "lemma": "охо́тник",
+     "gloss": "hunter",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": null
+    },
+    {
+     "t": "впереди́",
+     "lemma": "впереди́",
+     "gloss": "in front of, ahead of",
+     "gram": "adverb used as preposition"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "две",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral, fem."
+    },
+    {
+     "t": "соба́ки",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., nominative plural"
+    },
+    {
+     "t": "увида́ли",
+     "lemma": "увида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, plural, perfective",
+     "old": true
+    },
+    {
+     "t": "котёнка",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., accusative (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хотя́т",
+     "lemma": "хоте́ть",
+     "gloss": "want",
+     "gram": "verb, present, 3rd plural (irregular)"
+    },
+    {
+     "t": "схвати́ть",
+     "lemma": "схвати́ть",
+     "gloss": "to seize, grab",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "А котёнок глу́пый, вме́сто того́ что́бы бежа́ть, присе́л к земле́, сго́рбил спи́ну и смо́трит на соба́к.",
+   "en": "But the kitten, being silly, instead of running away, crouched down to the ground, arched its back and stared at the dogs.",
+   "literal": "And kitten foolish, instead of that in-order-to run, sat-down to ground, hunched back and looks at dogs.",
+   "note": "«Вместо того чтобы + infinitive» means 'instead of doing something'. «Глупый» is a short aside describing the kitten, with «is» left out. The sentence switches from past to present («смотрит») to make the scene vivid, and English keeps the past tense. «Смотреть на» + accusative means 'to look at'.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": null
+    },
+    {
+     "t": "котёнок",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "глу́пый",
+     "lemma": "глу́пый",
+     "gloss": "foolish, silly",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "вме́сто",
+     "lemma": "вме́сто",
+     "gloss": "instead of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "того́",
+     "lemma": "то",
+     "gloss": "that",
+     "gram": "pronoun, neut., genitive"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "бежа́ть",
+     "lemma": "бежа́ть",
+     "gloss": "to run",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "присе́л",
+     "lemma": "присе́сть",
+     "gloss": "crouched down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "земле́",
+     "lemma": "земля́",
+     "gloss": "ground, earth",
+     "gram": "noun, fem., dative sg."
+    },
+    {
+     "t": "сго́рбил",
+     "lemma": "сго́рбить",
+     "gloss": "hunched, arched",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "спи́ну",
+     "lemma": "спи́на",
+     "gloss": "back",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "смо́трит",
+     "lemma": "смотре́ть",
+     "gloss": "looks, stares",
+     "gram": "verb, present, 3rd sg., 2nd conj."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "соба́к",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, accusative plural (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Ка́тя испуга́лась соба́к, закрича́ла и побежа́ла прочь от них.",
+   "en": "Katya was frightened of the dogs, screamed and ran away from them.",
+   "literal": "Katya got-frightened dogs, cried-out and ran away from them.",
+   "note": "«Испугаться» takes the genitive: «испугалась собак», 'got frightened of the dogs'. «Прочь» means 'away'.",
+   "tokens": [
+    {
+     "t": "Ка́тя",
+     "lemma": "Ка́тя",
+     "gloss": "Katya",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "испуга́лась",
+     "lemma": "испуга́ться",
+     "gloss": "got frightened (of)",
+     "gram": "verb, past, fem., reflexive, perfective"
+    },
+    {
+     "t": "соба́к",
+     "lemma": "соба́ка",
+     "gloss": "of the dogs",
+     "gram": "noun, genitive plural"
+    },
+    {
+     "t": "закрича́ла",
+     "lemma": "закрича́ть",
+     "gloss": "cried out, screamed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "побежа́ла",
+     "lemma": "побежа́ть",
+     "gloss": "ran off",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "прочь",
+     "lemma": "прочь",
+     "gloss": "away",
+     "gram": "adverb"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive (after preposition)"
+    }
+   ]
+  },
+  {
+   "ru": "А Ва́ся что бы́ло ду́ху пусти́лся к котёнку и в одно́ вре́мя с соба́ками подбежа́л к нему́.",
+   "en": "But Vasya set off as fast as he could toward the kitten and reached it at the same moment as the dogs.",
+   "literal": "And Vasya what was of-spirit set-off to kitten and in one time with dogs ran-up to it.",
+   "note": "«Что было духу» is an idiom meaning 'with all one's might, as fast as one could', and the words are not meant to be translated one by one. «В одно время с» + instrumental means 'at the same time as'. «К» is followed by the dative: «к котёнку», «к нему».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": null
+    },
+    {
+     "t": "Ва́ся",
+     "lemma": "Ва́ся",
+     "gloss": "Vasya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "(idiom) as much as",
+     "gram": "pronoun"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "there was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "ду́ху",
+     "lemma": "дух",
+     "gloss": "breath, spirit, strength",
+     "gram": "noun, masc., genitive sg."
+    },
+    {
+     "t": "пусти́лся",
+     "lemma": "пусти́ться",
+     "gloss": "set off, dashed",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "котёнку",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., dative sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "at, in",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "одно́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, neut., accusative"
+    },
+    {
+     "t": "вре́мя",
+     "lemma": "вре́мя",
+     "gloss": "time",
+     "gram": "noun, neut., accusative sg."
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "соба́ками",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., instrumental plural"
+    },
+    {
+     "t": "подбежа́л",
+     "lemma": "подбежа́ть",
+     "gloss": "ran up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "нему́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, dative (after preposition)"
+    }
+   ]
+  },
+  {
+   "ru": "Соба́ки хоте́ли схвати́ть котёнка, но Ва́ся упа́л живото́м на котёнка и закры́л его́ от соба́к.",
+   "en": "The dogs wanted to seize the kitten, but Vasya fell with his stomach on the kitten and shielded it from the dogs.",
+   "literal": "Dogs wanted to-seize kitten, but Vasya fell stomach-with onto kitten and covered it from dogs.",
+   "note": "«Животом» is instrumental: 'with/on his belly'. «Упал на» + accusative means 'fell onto'. «Закрыть от» + genitive means 'to shield from'.",
+   "tokens": [
+    {
+     "t": "Соба́ки",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., nominative plural"
+    },
+    {
+     "t": "хоте́ли",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "схвати́ть",
+     "lemma": "схвати́ть",
+     "gloss": "to seize, grab",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "котёнка",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., accusative (animate)"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "Ва́ся",
+     "lemma": "Ва́ся",
+     "gloss": "Vasya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "упа́л",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "живото́м",
+     "lemma": "живо́т",
+     "gloss": "with his stomach",
+     "gram": "noun, masc., instrumental sg."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "котёнка",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., accusative (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "закры́л",
+     "lemma": "закры́ть",
+     "gloss": "covered, shielded",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "соба́к",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, genitive plural"
+    }
+   ]
+  },
+  {
+   "ru": "Охо́тник подскака́л и отогна́л соба́к; а Ва́ся принёс домо́й котёнка и уж бо́льше не брал его́ с собо́й в по́ле.",
+   "en": "The hunter galloped up and drove the dogs off; and Vasya carried the kitten home and never again took it with him to the field.",
+   "literal": "Hunter galloped-up and drove-away dogs; and Vasya brought home kitten and already more not took it with himself in field.",
+   "note": "«Не брал больше» means 'no longer took, never took again'. «Уж» is a colloquial short form of «уже». «В поле» looks like the prepositional case (-е), but here it is actually the accusative (direction, 'into the field'), and neuter accusative looks the same as the nominative, «поле».",
+   "tokens": [
+    {
+     "t": "Охо́тник",
+     "lemma": "охо́тник",
+     "gloss": "hunter",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "подскака́л",
+     "lemma": "подскака́ть",
+     "gloss": "galloped up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "отогна́л",
+     "lemma": "отогна́ть",
+     "gloss": "drove away",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "соба́к",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, accusative plural (animate)"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": null
+    },
+    {
+     "t": "Ва́ся",
+     "lemma": "Ва́ся",
+     "gloss": "Vasya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "принёс",
+     "lemma": "принести́",
+     "gloss": "brought, carried",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    },
+    {
+     "t": "котёнка",
+     "lemma": "котёнок",
+     "gloss": "kitten",
+     "gram": "noun, masc., accusative (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "уж",
+     "lemma": "уж",
+     "gloss": "already, any more",
+     "gram": "particle (short for уже)",
+     "old": true
+    },
+    {
+     "t": "бо́льше",
+     "lemma": "бо́льше",
+     "gloss": "any more, again",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "брал",
+     "lemma": "брать",
+     "gloss": "took",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "собо́й",
+     "lemma": "себя́",
+     "gloss": "himself",
+     "gram": "reflexive pronoun, instrumental"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "по́ле",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neut., accusative sg."
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (masculine, feminine, neuter, plural)",
+  "Accusative case of nouns (дом, доро́гу, котёнка)",
+  "Object forms of personal pronouns (её, его, ей)",
+  "Verbs of motion: пойти / побежать / идти"
+ ]
+}

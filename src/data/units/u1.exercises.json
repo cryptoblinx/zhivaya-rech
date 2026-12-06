@@ -1,0 +1,1093 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 28,
+   "instruction": "Fill in the gaps with the question words КТО or ЧТО.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "– ___ э́то? – Это словарь.",
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – This is a dictionary."
+    },
+    {
+     "prompt": "– ___ э́то? – Это ба́бушка и де́душка.",
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is a grandmother and grandfather."
+    },
+    {
+     "prompt": "– ___ э́то? – Это соба́ка.",
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is a dog."
+    },
+    {
+     "prompt": "– ___ э́то? – Это газе́та.",
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – This is a newspaper."
+    },
+    {
+     "prompt": "– ___ э́то? – Это ру́чка.",
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – This is a pen."
+    },
+    {
+     "prompt": "– ___ э́то? – Это журна́л.",
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – This is a magazine."
+    },
+    {
+     "prompt": "– ___ э́то? – Это ма́льчик.",
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is a boy."
+    },
+    {
+     "prompt": "– ___ э́то? – Это сестра́ и брат.",
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is a sister and brother."
+    },
+    {
+     "prompt": "– ___ э́то? – Это молоко́.",
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – This is milk."
+    },
+    {
+     "prompt": "– ___ э́то? – Это дире́ктор.",
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is a director."
+    },
+    {
+     "prompt": "– ___ э́то? – Это о́зеро.",
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – This is a lake."
+    },
+    {
+     "prompt": "– ___ э́то? – Это сыр.",
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – This is cheese."
+    },
+    {
+     "prompt": "– ___ э́то? – Это Ива́н.",
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is Ivan."
+    },
+    {
+     "prompt": "– ___ э́то? – Это ко́шка.",
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is a cat."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 30,
+   "instruction": "Determine the genders of the nouns (m. = masculine, f. = feminine, n. = neuter).",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "кни́га",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "book – feminine"
+    },
+    {
+     "prompt": "молоко́",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "milk – neuter"
+    },
+    {
+     "prompt": "дере́вня",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "village – feminine"
+    },
+    {
+     "prompt": "врач",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "doctor – masculine"
+    },
+    {
+     "prompt": "исключе́ние",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "exception – neuter"
+    },
+    {
+     "prompt": "чай",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "tea – masculine"
+    },
+    {
+     "prompt": "студе́нтка",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "female student – feminine"
+    },
+    {
+     "prompt": "друг",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "friend – masculine"
+    },
+    {
+     "prompt": "зада́ние",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "task – neuter"
+    },
+    {
+     "prompt": "попуга́й",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "parrot – masculine"
+    },
+    {
+     "prompt": "музе́й",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "museum – masculine"
+    },
+    {
+     "prompt": "реше́ние",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "decision – neuter"
+    },
+    {
+     "prompt": "семья́",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "family – feminine"
+    },
+    {
+     "prompt": "сын",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "son – masculine"
+    },
+    {
+     "prompt": "пи́во",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "beer – neuter"
+    },
+    {
+     "prompt": "Аме́рика",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "America – feminine"
+    },
+    {
+     "prompt": "статья́",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "article – feminine"
+    },
+    {
+     "prompt": "собы́тие",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "event – neuter"
+    },
+    {
+     "prompt": "студе́нт",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "student – masculine"
+    },
+    {
+     "prompt": "подру́га",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "female friend – feminine"
+    },
+    {
+     "prompt": "Кита́й",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "China – masculine"
+    },
+    {
+     "prompt": "Берли́н",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "Berlin – masculine"
+    },
+    {
+     "prompt": "газе́та",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "newspaper – feminine"
+    },
+    {
+     "prompt": "экску́рсия",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "excursion – feminine"
+    },
+    {
+     "prompt": "метро́",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "subway – neuter"
+    },
+    {
+     "prompt": "Росси́я",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "Russia – feminine"
+    },
+    {
+     "prompt": "да́ча",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "summer cottage – feminine"
+    },
+    {
+     "prompt": "пра́во",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "right / law – neuter"
+    },
+    {
+     "prompt": "трамва́й",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "tram – masculine"
+    },
+    {
+     "prompt": "река́",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "river – feminine"
+    },
+    {
+     "prompt": "о́зеро",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "lake – neuter"
+    },
+    {
+     "prompt": "мо́ре",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "sea – neuter"
+    },
+    {
+     "prompt": "апте́ка",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "pharmacy – feminine"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 31,
+   "instruction": "Find the exceptions in the list and determine their genders (m./f./n.). Only the exception words are listed; the rest of the book's list follows the regular endings.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "мужчи́на",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "man – masculine"
+    },
+    {
+     "prompt": "де́душка",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "grandfather – masculine"
+    },
+    {
+     "prompt": "вре́мя",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "time – neuter"
+    },
+    {
+     "prompt": "дя́дя",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "uncle – masculine"
+    },
+    {
+     "prompt": "и́мя",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "n."
+     ],
+     "en": "name – neuter"
+    },
+    {
+     "prompt": "па́па",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "father – masculine"
+    },
+    {
+     "prompt": "ко́фе",
+     "options": [
+      "m.",
+      "f.",
+      "n."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "coffee – masculine"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 31,
+   "instruction": "Determine the genders of nouns with a Ь at the end of the word (m./f.).",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "ночь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "night – feminine"
+    },
+    {
+     "prompt": "день",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "day – masculine"
+    },
+    {
+     "prompt": "календа́рь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "calendar – masculine"
+    },
+    {
+     "prompt": "но́вость",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "news – feminine"
+    },
+    {
+     "prompt": "дождь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "rain – masculine"
+    },
+    {
+     "prompt": "любо́вь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "love – feminine"
+    },
+    {
+     "prompt": "жи́тель",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "resident – masculine"
+    },
+    {
+     "prompt": "писа́тель",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "writer – masculine"
+    },
+    {
+     "prompt": "морко́вь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "carrot – feminine"
+    },
+    {
+     "prompt": "актуа́льность",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "relevance – feminine"
+    },
+    {
+     "prompt": "вещь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "thing – feminine"
+    },
+    {
+     "prompt": "янва́рь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "January – masculine"
+    },
+    {
+     "prompt": "секрета́рь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "secretary – masculine"
+    },
+    {
+     "prompt": "учи́тель",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "teacher – masculine"
+    },
+    {
+     "prompt": "це́рковь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "church – feminine"
+    },
+    {
+     "prompt": "пло́щадь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "square – feminine"
+    },
+    {
+     "prompt": "чита́тель",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "reader – masculine"
+    },
+    {
+     "prompt": "о́бувь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "shoes – feminine"
+    },
+    {
+     "prompt": "строи́тель",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "builder – masculine"
+    },
+    {
+     "prompt": "слова́рь",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "m."
+     ],
+     "en": "dictionary – masculine"
+    },
+    {
+     "prompt": "опа́сность",
+     "options": [
+      "m.",
+      "f."
+     ],
+     "answers": [
+      "f."
+     ],
+     "en": "danger – feminine"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 35,
+   "instruction": "Choose the correct question for the given answer.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "___ ? – Это Ли́за.",
+     "options": [
+      "Кто она́?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Кто э́то?"
+     ],
+     "en": "Who is this? – This is Liza."
+    },
+    {
+     "prompt": "___ ? – Она́ секрета́рь.",
+     "options": [
+      "Кто она́?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Кто она́?"
+     ],
+     "en": "Who is she? – She is a secretary."
+    },
+    {
+     "prompt": "___ ? – Это ме́неджер.",
+     "options": [
+      "Кто он?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Кто э́то?"
+     ],
+     "en": "Who is this? – This is a manager."
+    },
+    {
+     "prompt": "___ ? – Это компью́тер.",
+     "options": [
+      "Кто он?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Что э́то?"
+     ],
+     "en": "What is this? – This is a computer."
+    },
+    {
+     "prompt": "___ ? – Он студе́нт.",
+     "options": [
+      "Кто он?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Кто он?"
+     ],
+     "en": "Who is he? – He is a student."
+    },
+    {
+     "prompt": "___ ? – Это попуга́й.",
+     "options": [
+      "Кто она́?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Кто э́то?"
+     ],
+     "en": "Who is this? – This is a parrot."
+    },
+    {
+     "prompt": "___ ? – Это И́горь.",
+     "options": [
+      "Кто он?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Кто э́то?"
+     ],
+     "en": "Who is this? – This is Igor."
+    },
+    {
+     "prompt": "___ ? – Это Окса́на.",
+     "options": [
+      "Кто она́?",
+      "Кто он?",
+      "Кто э́то?"
+     ],
+     "answers": [
+      "Кто э́то?"
+     ],
+     "en": "Who is this? – This is Oksana."
+    },
+    {
+     "prompt": "___ ? – Она́ студе́нтка.",
+     "options": [
+      "Кто она́?",
+      "Кто он?",
+      "Кто э́то?"
+     ],
+     "answers": [
+      "Кто она́?"
+     ],
+     "en": "Who is she? – She is a student."
+    },
+    {
+     "prompt": "___ ? – Это сыр.",
+     "options": [
+      "Кто он?",
+      "Кто э́то?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Что э́то?"
+     ],
+     "en": "What is this? – This is cheese."
+    },
+    {
+     "prompt": "___ ? – Это Ива́н и Анто́н.",
+     "options": [
+      "Кто э́то?",
+      "Кто они́?",
+      "Кто он?"
+     ],
+     "answers": [
+      "Кто э́то?"
+     ],
+     "en": "Who is this? – This is Ivan and Anton."
+    },
+    {
+     "prompt": "___ ? – Она́ дире́ктор.",
+     "options": [
+      "Кто он?",
+      "Кто она́?",
+      "Кто э́то?"
+     ],
+     "answers": [
+      "Кто она́?"
+     ],
+     "en": "Who is she? – She is a director."
+    },
+    {
+     "prompt": "___ ? – Это вода́.",
+     "options": [
+      "Что э́то?",
+      "Кто э́то?",
+      "Кто она́?"
+     ],
+     "answers": [
+      "Что э́то?"
+     ],
+     "en": "What is this? – This is water."
+    },
+    {
+     "prompt": "___ ? – Я архите́ктор.",
+     "options": [
+      "Кто Вы?",
+      "Кто я?",
+      "Кто э́то?"
+     ],
+     "answers": [
+      "Кто Вы?"
+     ],
+     "en": "Who are you? – I am an architect."
+    },
+    {
+     "prompt": "___ ? – Мы здесь.",
+     "options": [
+      "Кто э́то?",
+      "Что здесь?",
+      "Где вы?"
+     ],
+     "answers": [
+      "Где вы?"
+     ],
+     "en": "Where are you? – We are here."
+    },
+    {
+     "prompt": "___ ? – Там теа́тр.",
+     "options": [
+      "Что там?",
+      "Кто там?",
+      "Что э́то?"
+     ],
+     "answers": [
+      "Что там?"
+     ],
+     "en": "What is there? – There is a theater."
+    },
+    {
+     "prompt": "___ ? – Да, он шофёр.",
+     "options": [
+      "Кто он?",
+      "Он шофёр?",
+      "Кто э́то?"
+     ],
+     "answers": [
+      "Он шофёр?"
+     ],
+     "en": "Is he a driver? – Yes, he is a driver."
+    },
+    {
+     "prompt": "___ ? – Он врач.",
+     "options": [
+      "Он врач?",
+      "Кто он?",
+      "Кто э́то?"
+     ],
+     "answers": [
+      "Кто он?"
+     ],
+     "en": "Who is he? – He is a doctor."
+    },
+    {
+     "prompt": "___ ? – Здесь кафе́.",
+     "options": [
+      "Что здесь?",
+      "Что э́то?",
+      "Это кафе́?"
+     ],
+     "answers": [
+      "Что здесь?"
+     ],
+     "en": "What is here? – Here is a cafe."
+    },
+    {
+     "prompt": "___ ? – Нет, сейча́с переры́в.",
+     "options": [
+      "Что э́то?",
+      "Сейча́с уро́к?",
+      "Это уро́к?"
+     ],
+     "answers": [
+      "Сейча́с уро́к?"
+     ],
+     "en": "Is it a lesson now? – No, it's a break now."
+    }
+   ]
+  }
+ ]
+}

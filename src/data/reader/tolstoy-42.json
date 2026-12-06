@@ -1,0 +1,525 @@
+{
+ "id": "tolstoy-42",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 76,
+ "titleRu": "Волк и стару́ха",
+ "titleEn": "The Wolf and the Old Woman",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "past tense",
+  "future tense",
+  "dative (to the wolf)",
+  "accusative"
+ ],
+ "summaryEn": "A hungry wolf hears an old woman threaten to give a crying boy to the wolf, so he waits all night. Later she says she will never give the boy away, and the wolf leaves.",
+ "moral": "Words and deeds do not always match. People often say one thing and do another, so do not believe empty threats or promises.",
+ "culture": [
+  {
+   "title": "The wolf as a bogeyman",
+   "text": "In Russian villages, wolves were a real danger, and they were also a standard figure used to scare children. A well-known lullaby warns that a grey wolf will come and bite the child's side if the child does not sleep. The old woman's threat in this story is a typical piece of folk child-rearing."
+  },
+  {
+   "title": "The izba and village life",
+   "text": "An изба́ is a traditional wooden peasant house, usually one main room with a stove. The whole family lived there close together, so the wolf could hear everything from outside. Tolstoy wrote for village children and knew this world well."
+  },
+  {
+   "title": "Tolstoy's fables for children",
+   "text": "Tolstoy included short tales like this one in his «Азбука» (ABC book, 1872) and later reading books. He wrote them in very simple language and often used folk stories. Russian schoolchildren still read them today."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Голо́дный волк разы́скивал добы́чу.",
+   "en": "A hungry wolf was searching for prey.",
+   "literal": "Hungry wolf searched-for prey.",
+   "note": "There are no articles in Russian, so «волк» can mean «a wolf» or «the wolf». Добычу is accusative because it is the object of the verb.",
+   "tokens": [
+    {
+     "t": "Голо́дный",
+     "lemma": "голо́дный",
+     "gloss": "hungry",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "волк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "разы́скивал",
+     "lemma": "разы́скивать",
+     "gloss": "was searching for",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "добы́чу",
+     "lemma": "добы́ча",
+     "gloss": "prey",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "На краю́ дере́вни он услыха́л — в избе́ пла́чет ма́льчик, и стару́ха говори́т:",
+   "en": "At the edge of the village he heard that in a hut a boy was crying, and an old woman was saying:",
+   "literal": "On edge of-village he heard — in hut cries boy, and old-woman says:",
+   "note": "«На краю́» is a special prepositional ending (-ю́) used after «на» for «край». Russian puts the verb before the subject here («пла́чет ма́льчик»). Услыхал is the old/colloquial form of услышал.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on, at",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "краю́",
+     "lemma": "край",
+     "gloss": "edge",
+     "gram": "noun, masc., prepositional sg (special -ю́ ending)"
+    },
+    {
+     "t": "дере́вни",
+     "lemma": "дере́вня",
+     "gloss": "of the village",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услы́хать",
+     "gloss": "heard",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "избе́",
+     "lemma": "изба́",
+     "gloss": "peasant hut",
+     "gram": "noun, fem., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "пла́чет",
+     "lemma": "пла́кать",
+     "gloss": "is crying",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стару́ха",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "— Не перестанешь пла́кать, я тебя́ во́лку отда́м.",
+   "en": "If you don't stop crying, I'll give you to the wolf.",
+   "literal": "Not you-stop to-cry, I you to-wolf I-will-give-away.",
+   "note": "Russian can say «if» without the word «если». The future tense «не перестанешь» carries the meaning «if you don't stop». «Волку» is dative (to whom?). «Отдам» is a perfective future: a single completed act.",
+   "tokens": [
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "перестанешь",
+     "lemma": "переста́ть",
+     "gloss": "you stop",
+     "gram": "verb, future, 2nd sg, perfective"
+    },
+    {
+     "t": "пла́кать",
+     "lemma": "пла́кать",
+     "gloss": "to cry",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "во́лку",
+     "lemma": "волк",
+     "gloss": "to the wolf",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "отда́м",
+     "lemma": "отда́ть",
+     "gloss": "I will give away",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Волк не пошёл да́льше и стал дожида́ться, когда́ ему́ отдаду́т ма́льчика.",
+   "en": "The wolf did not go any further and began to wait until they gave him the boy.",
+   "literal": "Wolf not went further and began to-wait, when to-him they-will-give-away boy.",
+   "note": "«Отдадут» (they will give) is used with no specific subject, like English «they». «Мальчика» looks like the genitive because animate masculine nouns take the genitive form in the accusative. «Стал + infinitive» means «began to».",
+   "tokens": [
+    {
+     "t": "Волк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "да́льше",
+     "lemma": "да́льше",
+     "gloss": "further",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "дожида́ться",
+     "lemma": "дожида́ться",
+     "gloss": "to wait (until)",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "отдаду́т",
+     "lemma": "отда́ть",
+     "gloss": "they will give away",
+     "gram": "verb, future, 3rd pl, perfective"
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "the boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Вот пришла́ ночь; он всё ждёт и слы́шит — стару́ха опя́ть приговаривает:",
+   "en": "Then night came; he is still waiting and hears the old woman say again:",
+   "literal": "Here came night; he all waits and hears — old-woman again says:",
+   "note": "«Пришла» is feminine because «ночь» is feminine. The present tense «ждёт, слышит» makes the story feel more vivid. «Всё» here means «still, all the time». «Приговаривать» means to keep saying something while doing something else, here soothing the child.",
+   "tokens": [
+    {
+     "t": "Вот",
+     "lemma": "вот",
+     "gloss": "so, then, here",
+     "gram": "particle"
+    },
+    {
+     "t": "пришла́",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ночь",
+     "lemma": "ночь",
+     "gloss": "night",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "still, all the time",
+     "gram": "adverb in this use"
+    },
+    {
+     "t": "ждёт",
+     "lemma": "ждать",
+     "gloss": "waits",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "слы́шит",
+     "lemma": "слы́шать",
+     "gloss": "hears",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "стару́ха",
+     "lemma": "стару́ха",
+     "gloss": "old woman",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "приговари́вает",
+     "lemma": "приговари́вать",
+     "gloss": "keeps saying",
+     "gram": "verb, present, 3rd sg, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "— Не плачь, ди́тятко; не отда́м тебя́ во́лку; то́лько приди́ волк, убьём его́.",
+   "en": "Don't cry, little one; I won't give you to the wolf; if only the wolf comes, we'll kill him.",
+   "literal": "Not cry, little-child; not I-will-give you to-wolf; only come wolf, we-will-kill him.",
+   "note": "«Не плачь» is a negative imperative with the imperfective verb. «Только приди волк» uses a command form to mean «if the wolf should only come». «Дитятко» is an affectionate, folksy form of «дитя́» (child).",
+   "tokens": [
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "плачь",
+     "lemma": "пла́кать",
+     "gloss": "cry",
+     "gram": "verb, imperative, 2nd sg"
+    },
+    {
+     "t": "ди́тятко",
+     "lemma": "ди́тятко",
+     "gloss": "little child (affectionate)",
+     "gram": "noun, neut., vocative use",
+     "old": true
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "отда́м",
+     "lemma": "отда́ть",
+     "gloss": "I will give away",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "во́лку",
+     "lemma": "волк",
+     "gloss": "to the wolf",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only, if only",
+     "gram": "particle"
+    },
+    {
+     "t": "приди́",
+     "lemma": "прийти́",
+     "gloss": "should come",
+     "gram": "verb, imperative, 2nd sg, perfective"
+    },
+    {
+     "t": "волк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "убьём",
+     "lemma": "убить",
+     "gloss": "we will kill",
+     "gram": "verb, future, 1st pl, perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Волк и поду́мал: ви́дно, тут говоря́т одно́, а де́лают друго́е; и пошёл прочь от дере́вни.",
+   "en": "And the wolf thought: it seems they say one thing here and do another; and he went away from the village.",
+   "literal": "Wolf and thought: evidently, here they-say one, but they-do other; and went away from village.",
+   "note": "«Говорят» and «делают» are used without a specific subject, like English «they». «Одно» and «другое» are neuter, meaning «one thing» and «another thing». «Прочь от» means «away from».",
+   "tokens": [
+    {
+     "t": "Волк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and (so)",
+     "gram": null
+    },
+    {
+     "t": "поду́мал",
+     "lemma": "поду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ви́дно",
+     "lemma": "ви́дно",
+     "gloss": "evidently, it seems",
+     "gram": "adverb/predicate"
+    },
+    {
+     "t": "тут",
+     "lemma": "тут",
+     "gloss": "here",
+     "gram": "adverb"
+    },
+    {
+     "t": "говоря́т",
+     "lemma": "говори́ть",
+     "gloss": "they say",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "одно́",
+     "lemma": "оди́н",
+     "gloss": "one thing",
+     "gram": "numeral/pronoun, neut., accusative"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "де́лают",
+     "lemma": "де́лать",
+     "gloss": "they do",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "друго́е",
+     "lemma": "друго́й",
+     "gloss": "another thing",
+     "gram": "adjective used as noun, neut., accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "прочь",
+     "lemma": "прочь",
+     "gloss": "away",
+     "gram": "adverb"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition (+ genitive)"
+    },
+    {
+     "t": "дере́вни",
+     "lemma": "дере́вня",
+     "gloss": "the village",
+     "gram": "noun, fem., genitive sg"
+    }
+   ]
+  }
+ ]
+}

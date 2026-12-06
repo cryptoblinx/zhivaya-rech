@@ -1,0 +1,1634 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 82,
+   "instruction": "Complete the task according to the model: put the word in brackets into the prepositional case to answer «Где?».",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Где? – В ___ (фильм).",
+     "answers": [
+      "фи́льме"
+     ],
+     "en": "Where? – In a film."
+    },
+    {
+     "prompt": "Где? – В ___ (книга).",
+     "answers": [
+      "кни́ге"
+     ],
+     "en": "Where? – In a book."
+    },
+    {
+     "prompt": "Где? – В ___ (Африка).",
+     "answers": [
+      "А́фрике"
+     ],
+     "en": "Where? – In Africa."
+    },
+    {
+     "prompt": "Где? – На ___ (озеро).",
+     "answers": [
+      "о́зере"
+     ],
+     "en": "Where? – On a lake."
+    },
+    {
+     "prompt": "Где? – В ___ (музей) на ___ (выставка).",
+     "answers": [
+      "музе́е / вы́ставке"
+     ],
+     "en": "Where? – In a museum at an exhibition."
+    },
+    {
+     "prompt": "Где? – В ___ (словарь).",
+     "answers": [
+      "словаре́"
+     ],
+     "en": "Where? – In a dictionary."
+    },
+    {
+     "prompt": "Где? – На ___ (место).",
+     "answers": [
+      "ме́сте"
+     ],
+     "en": "Where? – In place (there)."
+    },
+    {
+     "prompt": "Где? – В ___ (кафе) на ___ (обед).",
+     "answers": [
+      "кафе́ / обе́де"
+     ],
+     "en": "Where? – In a café at lunch."
+    },
+    {
+     "prompt": "Где? – В ___ (Китай) в ___ (Пекин).",
+     "answers": [
+      "Кита́е / Пеки́не"
+     ],
+     "en": "Where? – In China in Beijing."
+    },
+    {
+     "prompt": "Где? – На ___ (дача) в ___ (сад).",
+     "answers": [
+      "да́че / саду́"
+     ],
+     "en": "Where? – At the dacha in the garden."
+    },
+    {
+     "prompt": "Где? – ___ (Дом).",
+     "answers": [
+      "До́ма"
+     ],
+     "en": "Where? – At home."
+    },
+    {
+     "prompt": "Где? – В ___ (лес).",
+     "answers": [
+      "лесу́"
+     ],
+     "en": "Where? – In a forest."
+    },
+    {
+     "prompt": "Где? – В ___ (статья).",
+     "answers": [
+      "статье́"
+     ],
+     "en": "Where? – In an article."
+    },
+    {
+     "prompt": "Где? – В ___ (деревня) на ___ (дача).",
+     "answers": [
+      "дере́вне / да́че"
+     ],
+     "en": "Where? – In a village at the dacha."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 83,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "И́горь рабо́тает в ___ .",
+     "options": [
+      "шко́ле",
+      "шко́лы",
+      "шко́ла"
+     ],
+     "answers": [
+      "шко́ле"
+     ],
+     "en": "Igor works at a school."
+    },
+    {
+     "prompt": "Све́та рабо́тает в ___ .",
+     "options": [
+      "бар",
+      "ба́ре",
+      "ба́ры"
+     ],
+     "answers": [
+      "ба́ре"
+     ],
+     "en": "Sveta works in a bar."
+    },
+    {
+     "prompt": "Де́ти гуля́ют в ___ .",
+     "options": [
+      "па́рки",
+      "парк",
+      "па́рке"
+     ],
+     "answers": [
+      "па́рке"
+     ],
+     "en": "The children are walking in the park."
+    },
+    {
+     "prompt": "Мы отдыха́ем на ___ .",
+     "options": [
+      "о́зере",
+      "о́зеро",
+      "озёра"
+     ],
+     "answers": [
+      "о́зере"
+     ],
+     "en": "We are relaxing at the lake."
+    },
+    {
+     "prompt": "Друзья́ игра́ют в футбо́л на ___ .",
+     "options": [
+      "стадио́не",
+      "стадио́н",
+      "стадио́ны"
+     ],
+     "answers": [
+      "стадио́не"
+     ],
+     "en": "The friends are playing football at the stadium."
+    },
+    {
+     "prompt": "Мари́на у́жинает в ___ .",
+     "options": [
+      "рестора́ны",
+      "рестора́не",
+      "рестора́н"
+     ],
+     "answers": [
+      "рестора́не"
+     ],
+     "en": "Marina is having dinner in a restaurant."
+    },
+    {
+     "prompt": "Мы сейча́с в ___ .",
+     "options": [
+      "клу́бе",
+      "клуб",
+      "клу́бы"
+     ],
+     "answers": [
+      "клу́бе"
+     ],
+     "en": "We are in a club now."
+    },
+    {
+     "prompt": "Он рабо́тает ___ .",
+     "options": [
+      "дом",
+      "до́ме",
+      "до́ма"
+     ],
+     "answers": [
+      "до́ма"
+     ],
+     "en": "He works at home."
+    },
+    {
+     "prompt": "– Где Анто́н? – Он в ___ .",
+     "options": [
+      "магази́н",
+      "магази́не",
+      "магази́ны"
+     ],
+     "answers": [
+      "магази́не"
+     ],
+     "en": "Where is Anton? – He is in the shop."
+    },
+    {
+     "prompt": "– Где де́ти? – Они́ в ___ .",
+     "options": [
+      "саду́",
+      "сад",
+      "сады́"
+     ],
+     "answers": [
+      "саду́"
+     ],
+     "en": "Where are the children? – They are in the garden."
+    },
+    {
+     "prompt": "– Где Све́та? – Она́ в ___ .",
+     "options": [
+      "о́фис",
+      "о́фисе",
+      "о́фисы"
+     ],
+     "answers": [
+      "о́фисе"
+     ],
+     "en": "Where is Sveta? – She is in the office."
+    },
+    {
+     "prompt": "– Где Ива́н? – Он в ___ .",
+     "options": [
+      "музе́й",
+      "музе́е",
+      "музе́и"
+     ],
+     "answers": [
+      "музе́е"
+     ],
+     "en": "Where is Ivan? – He is in the museum."
+    },
+    {
+     "prompt": "Сейча́с тури́сты в ___ .",
+     "options": [
+      "аэропо́рт",
+      "аэропо́рты",
+      "аэропорту́"
+     ],
+     "answers": [
+      "аэропорту́"
+     ],
+     "en": "The tourists are at the airport now."
+    },
+    {
+     "prompt": "Мы отдыха́ем в ___ .",
+     "options": [
+      "дере́вня",
+      "дере́вни",
+      "дере́вне"
+     ],
+     "answers": [
+      "дере́вне"
+     ],
+     "en": "We are relaxing in the village."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 84,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ната́ша гуля́ет в ___ (парк).",
+     "answers": [
+      "па́рке"
+     ],
+     "en": "Natasha is walking in the park."
+    },
+    {
+     "prompt": "Где слова́рь? – Слова́рь на ___ (стол).",
+     "answers": [
+      "столе́"
+     ],
+     "en": "Where is the dictionary? – The dictionary is on the table."
+    },
+    {
+     "prompt": "Андре́й рабо́тает в ___ (институ́т).",
+     "answers": [
+      "институ́те"
+     ],
+     "en": "Andrey works at an institute."
+    },
+    {
+     "prompt": "Све́та чита́ет журна́л в ___ (библиоте́ка).",
+     "answers": [
+      "библиоте́ке"
+     ],
+     "en": "Sveta is reading a magazine in the library."
+    },
+    {
+     "prompt": "Где де́ти? – Они́ гуля́ют на ___ (у́лица).",
+     "answers": [
+      "у́лице"
+     ],
+     "en": "Where are the children? – They are walking outside."
+    },
+    {
+     "prompt": "Ива́н обе́дает в ___ (кафе́).",
+     "answers": [
+      "кафе́"
+     ],
+     "en": "Ivan is having lunch in a café."
+    },
+    {
+     "prompt": "Никола́й рабо́тает в ___ (банк).",
+     "answers": [
+      "ба́нке"
+     ],
+     "en": "Nikolay works in a bank."
+    },
+    {
+     "prompt": "Где Ри́чард? – Он сейча́с ку́рит на ___ (у́лица).",
+     "answers": [
+      "у́лице"
+     ],
+     "en": "Where is Richard? – He is smoking outside now."
+    },
+    {
+     "prompt": "Диа́на отдыха́ет на ___ (Ма́льта).",
+     "answers": [
+      "Ма́льте"
+     ],
+     "en": "Diana is on holiday in Malta."
+    },
+    {
+     "prompt": "Анто́н и Ната́ша сейча́с в ___ (клуб).",
+     "answers": [
+      "клу́бе"
+     ],
+     "en": "Anton and Natasha are in a club now."
+    },
+    {
+     "prompt": "И́горь рабо́тает на ___ (компью́тер).",
+     "answers": [
+      "компью́тере"
+     ],
+     "en": "Igor is working on the computer."
+    },
+    {
+     "prompt": "Ната́ша смо́трит но́вости в ___ (интерне́т).",
+     "answers": [
+      "интерне́те"
+     ],
+     "en": "Natasha watches the news on the internet."
+    },
+    {
+     "prompt": "Где секрета́рь? – Она́ обе́дает в ___ (бар).",
+     "answers": [
+      "ба́ре"
+     ],
+     "en": "Where is the secretary? – She is having lunch in a bar."
+    },
+    {
+     "prompt": "Де́ти игра́ют в футбо́л на ___ (стадио́н).",
+     "answers": [
+      "стадио́не"
+     ],
+     "en": "The children are playing football at the stadium."
+    },
+    {
+     "prompt": "Бори́с за́втракает в ___ (Макдо́нальдс).",
+     "answers": [
+      "Макдо́нальдсе"
+     ],
+     "en": "Boris is having breakfast at McDonald's."
+    },
+    {
+     "prompt": "Дже́ймс рабо́тает в ___ (министе́рство).",
+     "answers": [
+      "министе́рстве"
+     ],
+     "en": "James works in a ministry."
+    },
+    {
+     "prompt": "Алекса́ндр у́жинает в ___ (рестора́н).",
+     "answers": [
+      "рестора́не"
+     ],
+     "en": "Alexander is having dinner in a restaurant."
+    },
+    {
+     "prompt": "Ли́да рабо́тает в ___ (фи́рма «ПЛЮС»).",
+     "answers": [
+      "фи́рме «Плюс»"
+     ],
+     "en": "Lida works at the firm «PLUS»."
+    },
+    {
+     "prompt": "Где Ива́н? – Он покупа́ет газе́ты в ___ (кио́ск).",
+     "answers": [
+      "кио́ске"
+     ],
+     "en": "Where is Ivan? – He is buying newspapers at a kiosk."
+    },
+    {
+     "prompt": "Сего́дня на ___ (у́лица) о́чень хо́лодно.",
+     "answers": [
+      "у́лице"
+     ],
+     "en": "It is very cold outside today."
+    },
+    {
+     "prompt": "Никола́й перево́дчик. Он рабо́тает в ___ (музе́й).",
+     "answers": [
+      "музе́е"
+     ],
+     "en": "Nikolay is a translator. He works in a museum."
+    },
+    {
+     "prompt": "Мы отдыха́ем на ___ (мо́ре) в ___ (Ту́нис).",
+     "answers": [
+      "мо́ре / Ту́нисе"
+     ],
+     "en": "We are relaxing at the sea in Tunisia."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 85,
+   "instruction": "Choose the correct question word (Что / Где).",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "– ___ э́то? – Э́то магази́н.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – It is a shop."
+    },
+    {
+     "prompt": "– ___ ты покупа́ешь фру́кты? – Я покупа́ю фру́кты в магази́не.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where do you buy fruit? – I buy fruit in the shop."
+    },
+    {
+     "prompt": "– ___ ты изуча́ешь ру́сский? – Я изуча́ю ру́сский в шко́ле.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where do you study Russian? – I study Russian at school."
+    },
+    {
+     "prompt": "– ___ э́то? – Э́то шко́ла.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – It is a school."
+    },
+    {
+     "prompt": "– ___ Вы рабо́таете? – Я рабо́таю в рестора́не.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where do you work? – I work in a restaurant."
+    },
+    {
+     "prompt": "– ___ э́то? – Э́то рестора́н.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – It is a restaurant."
+    },
+    {
+     "prompt": "– ___ А́нна? – Она́ в теа́тре.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where is Anna? – She is at the theatre."
+    },
+    {
+     "prompt": "– ___ э́то? – Э́то теа́тр.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – It is a theatre."
+    },
+    {
+     "prompt": "– ___ э́то? – Э́то о́фис.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Что"
+     ],
+     "en": "What is this? – It is an office."
+    },
+    {
+     "prompt": "– ___ секрета́рь? – Она́ в о́фисе.",
+     "options": [
+      "Что",
+      "Где"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where is the secretary? – She is in the office."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 85,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Э́то ___ .",
+     "options": [
+      "библиоте́ка",
+      "в библиоте́ке"
+     ],
+     "answers": [
+      "библиоте́ка"
+     ],
+     "en": "This is a library."
+    },
+    {
+     "prompt": "Мы чита́ем журна́лы ___",
+     "options": [
+      "библиоте́ка",
+      "в библиоте́ке"
+     ],
+     "answers": [
+      "в библиоте́ке"
+     ],
+     "en": "We read magazines in the library."
+    },
+    {
+     "prompt": "Вы изуча́ете ру́сский ___ ?",
+     "options": [
+      "шко́ла",
+      "в шко́ле"
+     ],
+     "answers": [
+      "в шко́ле"
+     ],
+     "en": "Do you study Russian at school?"
+    },
+    {
+     "prompt": "Макси́м сейча́с ___",
+     "options": [
+      "до́ма",
+      "дом"
+     ],
+     "answers": [
+      "до́ма"
+     ],
+     "en": "Maxim is at home now."
+    },
+    {
+     "prompt": "Извини́те, э́то ___ ?",
+     "options": [
+      "фи́рма «Лагу́на»?",
+      "в фи́рме «Лагу́на»?"
+     ],
+     "answers": [
+      "фи́рма «Лагу́на»?"
+     ],
+     "en": "Excuse me, is this the firm «Laguna»?"
+    },
+    {
+     "prompt": "Мы покупа́ем газе́ты ___ .",
+     "options": [
+      "кио́ск",
+      "в кио́ске"
+     ],
+     "answers": [
+      "в кио́ске"
+     ],
+     "en": "We buy newspapers at a kiosk."
+    },
+    {
+     "prompt": "Извини́те, где здесь ___ ?",
+     "options": [
+      "банк «Санкт-Петербу́рг»",
+      "в ба́нке «Санкт-Петербу́рг»"
+     ],
+     "answers": [
+      "банк «Санкт-Петербу́рг»"
+     ],
+     "en": "Excuse me, where is the bank «Saint Petersburg» here?"
+    },
+    {
+     "prompt": "Вы рабо́таете ___ ?",
+     "options": [
+      "банк «Санкт-Петербу́рг»",
+      "в ба́нке «Санкт-Петербу́рг»"
+     ],
+     "answers": [
+      "в ба́нке «Санкт-Петербу́рг»"
+     ],
+     "en": "Do you work at the bank «Saint Petersburg»?"
+    },
+    {
+     "prompt": "Ната́ша рабо́тает ___ .",
+     "options": [
+      "теа́тр «Экспериме́нт»?",
+      "в теа́тре «Экспериме́нт»"
+     ],
+     "answers": [
+      "в теа́тре «Экспериме́нт»"
+     ],
+     "en": "Natasha works at the theatre «Experiment»."
+    },
+    {
+     "prompt": "Извини́те, где здесь ___ ?",
+     "options": [
+      "теа́тр «Экспериме́нт»",
+      "в теа́тре «Экспериме́нт»"
+     ],
+     "answers": [
+      "теа́тр «Экспериме́нт»"
+     ],
+     "en": "Excuse me, where is the theatre «Experiment» here?"
+    },
+    {
+     "prompt": "Макси́м сейча́с ___ .",
+     "options": [
+      "клуб «Гава́на»",
+      "в клу́бе «Гава́на»"
+     ],
+     "answers": [
+      "в клу́бе «Гава́на»"
+     ],
+     "en": "Maxim is at the club «Havana» now."
+    },
+    {
+     "prompt": "Э́то ___ .",
+     "options": [
+      "клуб «Гава́на»",
+      "в клу́бе «Гава́на»"
+     ],
+     "answers": [
+      "клуб «Гава́на»"
+     ],
+     "en": "This is the club «Havana»."
+    },
+    {
+     "prompt": "Извини́те, э́то ___ ?",
+     "options": [
+      "о́фис № 8",
+      "в о́фисе № 8"
+     ],
+     "answers": [
+      "о́фис № 8"
+     ],
+     "en": "Excuse me, is this office No. 8?"
+    },
+    {
+     "prompt": "Дире́ктор сейча́с ___ .",
+     "options": [
+      "о́фис № 8",
+      "в о́фисе № 8"
+     ],
+     "answers": [
+      "в о́фисе № 8"
+     ],
+     "en": "The director is in office No. 8 now."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 87,
+   "instruction": "Fill in the blanks with the correct form of the verb ЖИТЬ.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Све́та ___ в Москве́.",
+     "answers": [
+      "живёт"
+     ],
+     "en": "Sveta lives in Moscow."
+    },
+    {
+     "prompt": "Мы ___ в Пари́же.",
+     "answers": [
+      "живём"
+     ],
+     "en": "We live in Paris."
+    },
+    {
+     "prompt": "Ви́ктор и Мари́на ___ в Но́вгороде.",
+     "answers": [
+      "живу́т"
+     ],
+     "en": "Viktor and Marina live in Novgorod."
+    },
+    {
+     "prompt": "Сейча́с я ___ и рабо́таю в Петербу́рге.",
+     "answers": [
+      "живу́"
+     ],
+     "en": "Now I live and work in Petersburg."
+    },
+    {
+     "prompt": "У меня́ есть сестра́. Её зову́т Ли́за. Она́ экономи́ст. Ли́за ___ в Ло́ндоне и рабо́тает в ба́нке.",
+     "answers": [
+      "живёт"
+     ],
+     "en": "I have a sister. Her name is Liza. She is an economist. Liza lives in London and works in a bank."
+    },
+    {
+     "prompt": "Где Вы ___ ? – Я ___ в Стокго́льме.",
+     "answers": [
+      "живёте / живу́"
+     ],
+     "en": "Where do you live? – I live in Stockholm."
+    },
+    {
+     "prompt": "У меня́ есть брат. Его́ зову́т Дже́ймс. Он ___ в Жене́ве.",
+     "answers": [
+      "живёт"
+     ],
+     "en": "I have a brother. His name is James. He lives in Geneva."
+    },
+    {
+     "prompt": "Где ты ___ ? – Я ___ в Вашингто́не.",
+     "answers": [
+      "живёшь / живу́"
+     ],
+     "en": "Where do you live? – I live in Washington."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 88,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets (answering «Где?»).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Где? – В ___ (Герма́ния) в ___ (Берли́н).",
+     "answers": [
+      "Герма́нии / Берли́не"
+     ],
+     "en": "Where? – In Germany in Berlin."
+    },
+    {
+     "prompt": "Где? – В ___ (музе́й) на ___ (экску́рсия).",
+     "answers": [
+      "музе́е / экску́рсии"
+     ],
+     "en": "Where? – In a museum on an excursion."
+    },
+    {
+     "prompt": "Где? – В ___ (А́встрия) в ___ (Ве́на).",
+     "answers": [
+      "А́встрии / Ве́не"
+     ],
+     "en": "Where? – In Austria in Vienna."
+    },
+    {
+     "prompt": "Где? – В ___ (Ита́лия) в ___ (Вене́ция).",
+     "answers": [
+      "Ита́лии / Вене́ции"
+     ],
+     "en": "Where? – In Italy in Venice."
+    },
+    {
+     "prompt": "Где? – В ___ (мэ́рия) на ___ (встре́ча).",
+     "answers": [
+      "мэ́рии / встре́че"
+     ],
+     "en": "Where? – In the city hall at a meeting."
+    },
+    {
+     "prompt": "Где? – В ___ (семья́).",
+     "answers": [
+      "семье́"
+     ],
+     "en": "Where? – In a family."
+    },
+    {
+     "prompt": "Где? – В ___ (статья́).",
+     "answers": [
+      "статье́"
+     ],
+     "en": "Where? – In an article."
+    },
+    {
+     "prompt": "Где? – В ___ (дере́вня).",
+     "answers": [
+      "дере́вне"
+     ],
+     "en": "Where? – In a village."
+    },
+    {
+     "prompt": "Где? – В ___ (А́нглия) в ___ (Ло́ндон).",
+     "answers": [
+      "А́нглии / Ло́ндоне"
+     ],
+     "en": "Where? – In England in London."
+    },
+    {
+     "prompt": "Где? – В ___ (Швейца́рия) в ___ (Жене́ва).",
+     "answers": [
+      "Швейца́рии / Жене́ве"
+     ],
+     "en": "Where? – In Switzerland in Geneva."
+    },
+    {
+     "prompt": "Где? – В ___ (аудито́рия).",
+     "answers": [
+      "аудито́рии"
+     ],
+     "en": "Where? – In a lecture room."
+    },
+    {
+     "prompt": "Где? – В ___ (Эрмита́ж) на ___ (вы́ставка).",
+     "answers": [
+      "Эрмита́же / вы́ставке"
+     ],
+     "en": "Where? – In the Hermitage at an exhibition."
+    },
+    {
+     "prompt": "Где? – Во ___ (Фра́нция) в ___ (Пари́ж).",
+     "answers": [
+      "Фра́нции / Пари́же"
+     ],
+     "en": "Where? – In France in Paris."
+    },
+    {
+     "prompt": "Где? – В ___ (Испа́ния) в ___ (Мадри́д).",
+     "answers": [
+      "Испа́нии / Мадри́де"
+     ],
+     "en": "Where? – In Spain in Madrid."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 88,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Никола́й ___ (жить) ___ (Герма́ния) ___ (Берли́н).",
+     "answers": [
+      "живёт / в Герма́нии / в Берли́не"
+     ],
+     "en": "Nikolay lives in Germany in Berlin."
+    },
+    {
+     "prompt": "Све́та сейча́с отдыха́ет ___ (Ита́лия) ___ (Вене́ция).",
+     "answers": [
+      "в Ита́лии / в Вене́ции"
+     ],
+     "en": "Sveta is on holiday in Italy in Venice now."
+    },
+    {
+     "prompt": "Ива́н изуча́ет англи́йский ___ (А́нглия) ___ (Ло́ндон).",
+     "answers": [
+      "в А́нглии / в Ло́ндоне"
+     ],
+     "en": "Ivan studies English in England in London."
+    },
+    {
+     "prompt": "Андре́й сейча́с рабо́тает ___ (Кита́й) ___ (Пеки́н).",
+     "answers": [
+      "в Кита́е / в Пеки́не"
+     ],
+     "en": "Andrey is working in China in Beijing now."
+    },
+    {
+     "prompt": "У меня́ есть друзья́. Они́ ___ (жить) ___ (Аме́рика) ___ (Калифо́рния).",
+     "answers": [
+      "живу́т / в Аме́рике / в Калифо́рнии"
+     ],
+     "en": "I have friends. They live in America in California."
+    },
+    {
+     "prompt": "Ро́берт сейча́с ___ (жить) ___ (Ту́рция) ___ (Стамбу́л).",
+     "answers": [
+      "живёт / в Ту́рции / в Стамбу́ле"
+     ],
+     "en": "Robert lives in Turkey in Istanbul now."
+    },
+    {
+     "prompt": "Анто́н рабо́тает ___ (компа́ния «Газпро́м») ___ (Москва́).",
+     "answers": [
+      "в компа́нии «Газпро́м» / в Москве́"
+     ],
+     "en": "Anton works at the company «Gazprom» in Moscow."
+    },
+    {
+     "prompt": "У меня́ есть друзья́ ___ (Испа́ния). Они́ ___ (жить) ___ (Барсело́на).",
+     "answers": [
+      "в Испа́нии / живу́т / в Барсело́не"
+     ],
+     "en": "I have friends in Spain. They live in Barcelona."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 90,
+   "instruction": "Choose the correct preposition (в or на).",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Никола́й рабо́тает ___ институ́те.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "Nikolay works at an institute."
+    },
+    {
+     "prompt": "Све́та сейча́с ___ премье́ре.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Sveta is at a premiere now."
+    },
+    {
+     "prompt": "Де́ти изуча́ют неме́цкий ___ шко́ле.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "The children study German at school."
+    },
+    {
+     "prompt": "Са́ша сейча́с ___ о́пере.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Sasha is at the opera now."
+    },
+    {
+     "prompt": "Друзья́ отдыха́ют ___ мо́ре.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "The friends are on holiday at the seaside."
+    },
+    {
+     "prompt": "Студе́нты сейча́с ___ музе́е.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "The students are in the museum now."
+    },
+    {
+     "prompt": "И́горь сейча́с ___ вы́ставке.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Igor is at an exhibition now."
+    },
+    {
+     "prompt": "Оле́г сейча́с ___ фи́тнес-клу́бе.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "Oleg is at the fitness club now."
+    },
+    {
+     "prompt": "Верони́ка сейча́с ___ пля́же.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Veronika is on the beach now."
+    },
+    {
+     "prompt": "Студе́нты сейча́с ___ уро́ке.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "The students are at a lesson now."
+    },
+    {
+     "prompt": "Мари́на сейча́с ___ трениро́вке.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Marina is at training now."
+    },
+    {
+     "prompt": "Лора́н сейча́с ___ экза́мене.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Laurent is at an exam now."
+    },
+    {
+     "prompt": "Ви́ктор слу́шает конце́рт ___ джаз-клу́бе.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "Viktor is listening to a concert in a jazz club."
+    },
+    {
+     "prompt": "Де́ти игра́ют ___ па́рке.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "The children are playing in the park."
+    },
+    {
+     "prompt": "Мы сейча́с ___ да́че.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "We are at the dacha now."
+    },
+    {
+     "prompt": "Ма́ма сейча́с ___ рабо́те.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Mum is at work now."
+    },
+    {
+     "prompt": "Ири́на сейча́с ___ рок-конце́рте.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Irina is at a rock concert now."
+    },
+    {
+     "prompt": "Он рабо́тает ___ музе́е.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "He works in a museum."
+    },
+    {
+     "prompt": "Ната́ша сейча́с ___ о́тпуске.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "Natasha is on holiday now."
+    },
+    {
+     "prompt": "И́горь сейча́с ___ командиро́вке.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "в"
+     ],
+     "en": "Igor is on a business trip now."
+    },
+    {
+     "prompt": "Анто́н сейча́с ___ встре́че.",
+     "options": [
+      "в",
+      "на"
+     ],
+     "answers": [
+      "на"
+     ],
+     "en": "Anton is at a meeting now."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 91,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets (with the right preposition).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Студе́нты сейча́с ___ (музе́й) ___ (экску́рсия).",
+     "answers": [
+      "в музе́е / на экску́рсии"
+     ],
+     "en": "The students are in the museum on an excursion now."
+    },
+    {
+     "prompt": "Где де́ти? – Они́ ___ (шко́ла) ___ (уро́к).",
+     "answers": [
+      "в шко́ле / на уро́ке"
+     ],
+     "en": "Where are the children? – They are at school at a lesson."
+    },
+    {
+     "prompt": "Ири́на сейча́с ___ (институ́т) ___ (ле́кция).",
+     "answers": [
+      "в институ́те / на ле́кции"
+     ],
+     "en": "Irina is at the institute at a lecture now."
+    },
+    {
+     "prompt": "Где сейча́с тури́сты? – Они́ ___ (Эрмита́ж) ___ (вы́ставка).",
+     "answers": [
+      "в Эрмита́же / на вы́ставке"
+     ],
+     "en": "Where are the tourists now? – They are in the Hermitage at an exhibition."
+    },
+    {
+     "prompt": "Дире́ктор ___ (ме́сто)? – Да.",
+     "answers": [
+      "на ме́сте"
+     ],
+     "en": "Is the director in? – Yes."
+    },
+    {
+     "prompt": "Ли́за сейча́с ___ (фи́тнес-клуб) ___ (трениро́вка).",
+     "answers": [
+      "в фи́тнес-клу́бе / на трениро́вке"
+     ],
+     "en": "Liza is at the fitness club at training now."
+    },
+    {
+     "prompt": "Где Све́та? – Она́ сейча́с ___ (теа́тр) ___ (балет).",
+     "answers": [
+      "в теа́тре / на балете́"
+     ],
+     "en": "Where is Sveta? – She is at the theatre at the ballet now."
+    },
+    {
+     "prompt": "Анто́н сейча́с ___ (филармо́ния) ___ (конце́рт).",
+     "answers": [
+      "в филармо́нии / на конце́рте"
+     ],
+     "en": "Anton is at the philharmonic hall at a concert now."
+    },
+    {
+     "prompt": "Где студе́нты? – Они́ сейча́с ___ (экза́мен).",
+     "answers": [
+      "на экза́мене"
+     ],
+     "en": "Where are the students? – They are at an exam now."
+    },
+    {
+     "prompt": "Где дире́ктор? – Он сейча́с ___ (встре́ча).",
+     "answers": [
+      "на встре́че"
+     ],
+     "en": "Where is the director? – He is at a meeting now."
+    },
+    {
+     "prompt": "Де́ти гуля́ют ___ (у́лица).",
+     "answers": [
+      "на у́лице"
+     ],
+     "en": "The children are walking outside."
+    },
+    {
+     "prompt": "Где И́горь? – Он сейча́с ___ (Швейца́рия) ___ (Цю́рих) ___ (командиро́вка).",
+     "answers": [
+      "в Швейца́рии / в Цю́рихе / в командиро́вке"
+     ],
+     "en": "Where is Igor? – He is in Switzerland in Zurich on a business trip now."
+    },
+    {
+     "prompt": "Ната́ша сейча́с ___ (о́тпуск). Она́ отдыха́ет ___ (Испа́ния) ___ (мо́ре).",
+     "answers": [
+      "в о́тпуске / в Испа́нии / на мо́ре"
+     ],
+     "en": "Natasha is on holiday now. She is relaxing in Spain at the seaside."
+    },
+    {
+     "prompt": "Ива́н ___ (дом)? – Нет, он ___ (банк) ___ (рабо́та).",
+     "answers": [
+      "до́ма / в ба́нке / на рабо́те"
+     ],
+     "en": "Is Ivan at home? – No, he is at the bank at work."
+    },
+    {
+     "prompt": "Алло́! Приве́т! Где ты сейча́с? – Я сейча́с ___ (клуб) ___ (дискоте́ка).",
+     "answers": [
+      "в клу́бе / на дискоте́ке"
+     ],
+     "en": "Hello! Hi! Where are you now? – I am at a club at a disco now."
+    },
+    {
+     "prompt": "Ива́н и О́льга отдыха́ют ___ (да́ча).",
+     "answers": [
+      "на да́че"
+     ],
+     "en": "Ivan and Olga are relaxing at the dacha."
+    },
+    {
+     "prompt": "Андре́й живёт ___ (Герма́ния) ___ (Берли́н) и рабо́тает ___ (университе́т).",
+     "answers": [
+      "в Герма́нии / в Берли́не / в институ́те",
+      "в Герма́нии / в Берли́не / в университе́те"
+     ],
+     "en": "Andrey lives in Germany in Berlin and works at a university."
+    },
+    {
+     "prompt": "Ната́ша рабо́тает ___ (мэ́рия). Сейча́с она́ ___ (рабо́та).",
+     "answers": [
+      "в мэ́рии / на рабо́те"
+     ],
+     "en": "Natasha works in the city hall. Now she is at work."
+    },
+    {
+     "prompt": "Дми́трий и Окса́на сейча́с ___ (теа́тр) ___ (премье́ра).",
+     "answers": [
+      "в теа́тре / на премье́ре"
+     ],
+     "en": "Dmitry and Oksana are at the theatre at a premiere now."
+    },
+    {
+     "prompt": "Где И́горь Ива́нович? – Он ___ (командиро́вка) ___ (А́встрия).",
+     "answers": [
+      "в командиро́вке / в А́встрии"
+     ],
+     "en": "Where is Igor Ivanovich? – He is on a business trip in Austria."
+    },
+    {
+     "prompt": "Что де́лает Ви́ка? – Она́ рабо́тает ___ (компью́тер) ___ (интерне́т).",
+     "answers": [
+      "на компью́тере / в интерне́те"
+     ],
+     "en": "What is Vika doing? – She is working on the computer on the internet."
+    },
+    {
+     "prompt": "Дире́ктор ___ (ме́сто)? – Нет. Он сейча́с ___ (конфере́нц-за́л) ___ (презента́ция).",
+     "answers": [
+      "на ме́сте / в конфере́нц-за́ле / на презента́ции"
+     ],
+     "en": "Is the director in? – No. He is in the conference hall at a presentation now."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "page": 95,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets (constructions with «у … есть» / «у нас в …»).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ната́ша, ты не зна́ешь, почему́ ___ (я) ___ (ко́мната) не рабо́тает кондиционе́р?",
+     "answers": [
+      "у меня́ / в ко́мнате"
+     ],
+     "en": "Natasha, do you know why the air-conditioner doesn't work in my room?"
+    },
+    {
+     "prompt": "Анто́н, ___ (ты) ___ (кварти́ра) интерне́т рабо́тает? – Да, рабо́тает. – А ___ (ты)? – А ___ (я) не рабо́тает.",
+     "answers": [
+      "у тебя́ / в кварти́ре / у тебя́ / у меня́"
+     ],
+     "en": "Anton, does the internet work in your flat? – Yes, it does. – And at yours? – Mine doesn't work."
+    },
+    {
+     "prompt": "Де́ти обы́чно за́втракают ___ (шко́ла). ___ (Они́) ___ (шко́ла) есть кафе́.",
+     "answers": [
+      "в шко́ле / у них / в шко́ле"
+     ],
+     "en": "The children usually have breakfast at school. There is a café in their school."
+    },
+    {
+     "prompt": "___ (Мы) ___ (го́род) есть метро́. А ___ (вы)?",
+     "answers": [
+      "У нас / в го́роде / у вас"
+     ],
+     "en": "We have a metro in our city. And you?"
+    },
+    {
+     "prompt": "Почему́ де́ти смо́трят телеви́зор ___ (мы) ___ (ко́мната)? – Потому́ что ___ (они́) ___ (ко́мната) телеви́зор не рабо́тает.",
+     "answers": [
+      "у нас / в ко́мнате / у них / в ко́мнате"
+     ],
+     "en": "Why do the children watch TV in our room? – Because the TV in their room doesn't work."
+    },
+    {
+     "prompt": "Извини́те, но ___ (мы) ___ (бар) не ку́рят!",
+     "answers": [
+      "у нас / в ба́ре"
+     ],
+     "en": "Sorry, but smoking is not allowed in our bar!"
+    },
+    {
+     "prompt": "Ты игра́ешь в шахма́ты? – Нет, не игра́ю. ___ (Мы) ___ (семья́) в шахма́ты игра́ет то́лько па́па. А я, ма́ма и сестра́ обы́чно игра́ем в ка́рты.",
+     "answers": [
+      "У нас / в семье́"
+     ],
+     "en": "Do you play chess? – No. In our family only dad plays chess. Mum, my sister and I usually play cards."
+    },
+    {
+     "prompt": "Я живу́ ___ (дере́вня). ___ (Мы) ___ (дере́вня) есть клуб и кинотеа́тр.",
+     "answers": [
+      "в дере́вне / У нас / в дере́вне"
+     ],
+     "en": "I live in a village. In our village there is a club and a cinema."
+    },
+    {
+     "prompt": "___ (Я) ___ (су́мка) есть аспири́н.",
+     "answers": [
+      "У меня́ / в су́мке"
+     ],
+     "en": "I have aspirin in my bag."
+    },
+    {
+     "prompt": "Ма́ма, ___ (мы) ___ (дом) есть чай? – Да, есть.",
+     "answers": [
+      "у нас / до́ма"
+     ],
+     "en": "Mum, do we have tea at home? – Yes, we do."
+    },
+    {
+     "prompt": "Ната́ша говори́т, что ___ (они́) ___ (райо́н) строят кинотеа́тр.",
+     "answers": [
+      "у них / в райо́не"
+     ],
+     "en": "Natasha says they are building a cinema in their district."
+    },
+    {
+     "prompt": "То́мас, ___ (вы) ___ (университе́т) есть интерне́т-обуче́ние? – Да, есть.",
+     "answers": [
+      "у вас / в университе́те"
+     ],
+     "en": "Thomas, is there online training at your university? – Yes, there is."
+    },
+    {
+     "prompt": "___ (Мы) ___ (гости́ница) есть конфере́нц-за́л и фи́тнес-це́нтр.",
+     "answers": [
+      "У нас / в гости́нице"
+     ],
+     "en": "In our hotel there is a conference hall and a fitness centre."
+    },
+    {
+     "prompt": "Серге́й рабо́тает ___ (фи́тнес-це́нтр «Фиоле́т»). Он тре́нер. Серге́й говори́т, что ___ (они́) ___ (фи́тнес-це́нтр) есть бассе́йн.",
+     "answers": [
+      "в фи́тнес-це́нтре «Фиоле́т» / у них / в фи́тнес-це́нтре"
+     ],
+     "en": "Sergey works at the fitness centre «Violet». He is a trainer. Sergey says that there is a swimming pool in their fitness centre."
+    },
+    {
+     "prompt": "Ива́н, ___ (ты) ___ (маши́на) есть видео-регистра́тор? – Да, есть. – Это хорошо́.",
+     "answers": [
+      "у тебя́ / в маши́не"
+     ],
+     "en": "Ivan, do you have an auto-recorder in your car? – Yes. – That's good."
+    },
+    {
+     "prompt": "Ма́ма, а что там? – Там лес. – А там ___ (лес) есть медве́ди? – Да, есть.",
+     "answers": [
+      "в лесу́"
+     ],
+     "en": "Mum, what is there? – A forest. – Are there bears in the forest? – Yes, there are."
+    },
+    {
+     "prompt": "Ты не зна́ешь, ___ (клуб «Сноб») есть бильярд?",
+     "answers": [
+      "В клу́бе «Сно́б»",
+      "В клу́бе «Сноб»"
+     ],
+     "en": "Do you know whether there is billiards in the club «Snob»?"
+    },
+    {
+     "prompt": "Та́ня говори́т, что ___ (она́) ___ (да́ча) есть сад и огоро́д.",
+     "answers": [
+      "у неё / на да́че",
+      "у них / на да́че"
+     ],
+     "en": "Tanya says that she has a garden and a vegetable garden at her dacha."
+    },
+    {
+     "prompt": "Никола́й Петро́вич говори́т, что ___ (он) ___ (кабине́т) пло́хо рабо́тает кондиционе́р.",
+     "answers": [
+      "у него́ / в кабине́те"
+     ],
+     "en": "Nikolay Petrovich says that the air-conditioner works badly in his office."
+    },
+    {
+     "prompt": "___ (Мы) ___ (дом) живёт попуга́й.",
+     "answers": [
+      "У нас / до́ма"
+     ],
+     "en": "A parrot lives in our home."
+    },
+    {
+     "prompt": "Как ты ду́маешь, ___ (Марс) есть жизнь?",
+     "answers": [
+      "На Ма́рсе"
+     ],
+     "en": "What do you think, is there life on Mars?"
+    },
+    {
+     "prompt": "Почему́ ___ (мы) ___ (ко́мната) так хо́лодно?",
+     "answers": [
+      "у нас / в ко́мнате"
+     ],
+     "en": "Why is it so cold in our room?"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "page": 97,
+   "instruction": "Fill in the blanks with the pronouns ОН, ОНА, ОНО, ОНИ.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Где ключи́? – ___ у тебя́ на столе́.",
+     "answers": [
+      "Они́"
+     ],
+     "en": "Where are the keys? – They are on your table."
+    },
+    {
+     "prompt": "А где су́мка? – ___ в ко́мнате.",
+     "answers": [
+      "Она́"
+     ],
+     "en": "And where is the bag? – It is in the room."
+    },
+    {
+     "prompt": "Где телефо́н? – ___ в ко́мнате у меня́ на столе́.",
+     "answers": [
+      "Он"
+     ],
+     "en": "Where is the phone? – It is in my room on my table."
+    },
+    {
+     "prompt": "Где слова́рь? – Я не зна́ю, где ___ .",
+     "answers": [
+      "он"
+     ],
+     "en": "Where is the dictionary? – I don't know where it is."
+    },
+    {
+     "prompt": "Где ко́шка? – ___ в ко́мнате на окне́.",
+     "answers": [
+      "Она́"
+     ],
+     "en": "Where is the cat? – It is in the room on the window sill."
+    },
+    {
+     "prompt": "Где биле́ты? – ___ в ко́мнате.",
+     "answers": [
+      "Они́"
+     ],
+     "en": "Where are the tickets? – They are in the room."
+    },
+    {
+     "prompt": "Где газе́та? – ___ в ко́мнате на дива́не.",
+     "answers": [
+      "Она́"
+     ],
+     "en": "Where is the newspaper? – It is in the room on the sofa."
+    },
+    {
+     "prompt": "Где вино́? – ___ в ку́хне на столе́.",
+     "answers": [
+      "Оно́"
+     ],
+     "en": "Where is the wine? – It is in the kitchen on the table."
+    },
+    {
+     "prompt": "Где очки́? – Я не зна́ю, где ___ .",
+     "answers": [
+      "они́"
+     ],
+     "en": "Where are the glasses? – I don't know where they are."
+    },
+    {
+     "prompt": "Где ры́ба? – ___ в холоди́льнике.",
+     "answers": [
+      "Она́"
+     ],
+     "en": "Where is the fish? – It is in the fridge."
+    },
+    {
+     "prompt": "Где соба́ка? – ___ на у́лице.",
+     "answers": [
+      "Она́"
+     ],
+     "en": "Where is the dog? – It is outside."
+    },
+    {
+     "prompt": "Где де́ньги? – ___ у меня́ в су́мке.",
+     "answers": [
+      "Они́"
+     ],
+     "en": "Where is the money? – It is in my bag."
+    },
+    {
+     "prompt": "Где молоко́? – ___ в холоди́льнике.",
+     "answers": [
+      "Оно́"
+     ],
+     "en": "Where is the milk? – It is in the fridge."
+    },
+    {
+     "prompt": "У меня́ в ко́мнате есть кондиционе́р, но ___ не рабо́тает.",
+     "answers": [
+      "он"
+     ],
+     "en": "I have an air-conditioner in my room, but it doesn't work."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,778 @@
+{
+ "id": "tolstoy-21",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 110,
+ "titleRu": "Мужи́к и огурцы́",
+ "titleEn": "The Peasant and the Cucumbers",
+ "level": 3,
+ "summaryEn": "A peasant crawls into a market gardener's plot to steal cucumbers. He daydreams about getting rich from them, forgets where he is, shouts out loud and gets beaten by the watchmen.",
+ "moral": "Don't count your chickens before they hatch. Daydreaming about future riches can make you forget the situation you are in, and so ruin everything.",
+ "culture": [
+  {
+   "title": "Fable (басня) and Tolstoy's primers",
+   "text": "Tolstoy wrote short stories and fables for village children in his «Азбука» (ABC Book, 1872) and «Русские книги для чтения». The language is simple and the plots are short, and each one ends in a lesson. The fable is an old genre in Russia, and Ivan Krylov's fables are still learned by heart at school."
+  },
+  {
+   "title": "A Russian proverb about the same idea",
+   "text": "Russians say «Цыплят по осени считают», which means 'chickens are counted in autumn'. The point is the same as in English: don't count them before they hatch. Here the peasant counts chickens, piglets and foals before he has even stolen the cucumbers."
+  },
+  {
+   "title": "Vegetable gardens and cucumbers",
+   "text": "Cucumbers are a classic Russian vegetable, eaten fresh and salted (солёные огурцы). In Tolstoy's time almost every village household had its own огород (kitchen garden), and market gardeners (огородники) grew vegetables for sale in town. Even today many Russians grow vegetables at their dacha."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Пошёл раз мужи́к к огоро́днику огурцы́ ворова́ть.",
+   "en": "One day a peasant went to a market gardener's to steal cucumbers.",
+   "literal": "Went once peasant to market-gardener cucumbers to-steal.",
+   "note": "«Раз» here means 'once, one day', the usual way to start a tale. The verb comes first, which is common in storytelling. The infinitive «воровать» shows purpose: 'went to steal'.",
+   "tokens": [
+    {
+     "t": "Пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "once, one day",
+     "gram": "adverbial use of noun"
+    },
+    {
+     "t": "мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "огоро́днику",
+     "lemma": "огоро́дник",
+     "gloss": "market gardener, vegetable grower",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    },
+    {
+     "t": "огурцы́",
+     "lemma": "огуре́ц",
+     "gloss": "cucumbers",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "ворова́ть",
+     "lemma": "ворова́ть",
+     "gloss": "to steal",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Подпо́лз он к огурца́м и ду́мает: «Вот дай унесу́ мешо́к огурцо́в, прода́м: на э́ти де́ньги ку́рочку куплю́.",
+   "en": "He crawled up to the cucumbers and thought: \"Now, let me carry off a sack of cucumbers and sell them; with that money I'll buy a little hen.",
+   "literal": "Crawled-up he to cucumbers and thinks: 'Here give I-will-carry-off sack of-cucumbers, I-will-sell: on these money little-hen I-will-buy.",
+   "note": "«Вот дай унесу́» is colloquial and means 'let me carry off'. «Унесу́», «прода́м» and «куплю́» are perfective verbs with future meaning: 'I will carry off, sell, buy' (completed actions). «Огурцо́в» is genitive plural after «мешо́к» ('a sack of cucumbers'). «Де́ньги» is always plural in Russian.",
+   "tokens": [
+    {
+     "t": "Подпо́лз",
+     "lemma": "подползти́",
+     "gloss": "crawled up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "огурца́м",
+     "lemma": "огуре́ц",
+     "gloss": "cucumbers",
+     "gram": "noun, masc., dative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ду́мает",
+     "lemma": "ду́мать",
+     "gloss": "thinks",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Вот",
+     "lemma": "вот",
+     "gloss": "here, now then",
+     "gram": "particle"
+    },
+    {
+     "t": "дай",
+     "lemma": "дать",
+     "gloss": "let (me)",
+     "gram": "verb, imperative, colloquial"
+    },
+    {
+     "t": "унесу́",
+     "lemma": "унести́",
+     "gloss": "I will carry off",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "мешо́к",
+     "lemma": "мешо́к",
+     "gloss": "sack",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "огурцо́в",
+     "lemma": "огуре́ц",
+     "gloss": "of cucumbers",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "прода́м",
+     "lemma": "прода́ть",
+     "gloss": "I will sell",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "with, for (the price of)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "э́ти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, accusative pl"
+    },
+    {
+     "t": "де́ньги",
+     "lemma": "де́ньги",
+     "gloss": "money",
+     "gram": "noun, plural only, accusative"
+    },
+    {
+     "t": "ку́рочку",
+     "lemma": "ку́рочка",
+     "gloss": "little hen",
+     "gram": "noun, fem., accusative sg, diminutive"
+    },
+    {
+     "t": "куплю́",
+     "lemma": "купи́ть",
+     "gloss": "I will buy",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Нанесёт мне ку́рица яи́ц, ся́дет наседочкой, вы́ведет мно́го цыпля́т.",
+   "en": "The hen will lay me lots of eggs, sit on them as a broody hen and hatch many chicks.",
+   "literal": "Will-lay for-me hen of-eggs, will-sit as-broody-hen, will-hatch many of-chicks.",
+   "note": "«Мне» is dative ('for me'). The subject «ку́рица» comes after the verb, which is normal here. «Яи́ц» and «цыпля́т» are genitive plural, as often after verbs of quantity and after «мно́го».",
+   "tokens": [
+    {
+     "t": "Нанесёт",
+     "lemma": "нанести́",
+     "gloss": "will lay (a lot of)",
+     "gram": "verb, future, 3rd sg, perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ку́рица",
+     "lemma": "ку́рица",
+     "gloss": "hen",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "яи́ц",
+     "lemma": "яйцо́",
+     "gloss": "eggs",
+     "gram": "noun, neut., genitive pl"
+    },
+    {
+     "t": "ся́дет",
+     "lemma": "сесть",
+     "gloss": "will sit down",
+     "gram": "verb, future, 3rd sg, perfective"
+    },
+    {
+     "t": "наседочкой",
+     "lemma": "наседочка",
+     "gloss": "as a broody hen",
+     "gram": "noun, fem., instrumental sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "вы́ведет",
+     "lemma": "вы́вести",
+     "gloss": "will hatch",
+     "gram": "verb, future, 3rd sg, perfective"
+    },
+    {
+     "t": "мно́го",
+     "lemma": "мно́го",
+     "gloss": "many, a lot of",
+     "gram": "adverb of quantity"
+    },
+    {
+     "t": "цыпля́т",
+     "lemma": "цыплёнок",
+     "gloss": "chicks",
+     "gram": "noun, masc., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Вы́кормлю я цыпля́т, прода́м, куплю́ поросёночка — сви́нку; напороси́т мне сви́нка порося́т.",
+   "en": "I'll raise the chicks and sell them, then buy a little piglet, a sow. The sow will farrow piglets for me.",
+   "literal": "I-will-raise I chicks, I-will-sell, I-will-buy little-piglet — little-pig; will-farrow for-me little-pig piglets.",
+   "note": "Russian often drops the object when it is obvious: «прода́м» means 'I'll sell (them)'. The dash introduces an explanation: the piglet is a female, «сви́нка». «Напоро́сит» is a folk verb meaning 'will give birth to piglets'.",
+   "tokens": [
+    {
+     "t": "Вы́кормлю",
+     "lemma": "вы́кормить",
+     "gloss": "I will raise, feed up",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "цыпля́т",
+     "lemma": "цыплёнок",
+     "gloss": "chicks",
+     "gram": "noun, masc., accusative pl (animate)"
+    },
+    {
+     "t": "прода́м",
+     "lemma": "прода́ть",
+     "gloss": "I will sell",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "куплю́",
+     "lemma": "купи́ть",
+     "gloss": "I will buy",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "поросёночка",
+     "lemma": "поросёночек",
+     "gloss": "little piglet",
+     "gram": "noun, masc., accusative sg (animate), diminutive"
+    },
+    {
+     "t": "сви́нку",
+     "lemma": "сви́нка",
+     "gloss": "little pig, sow",
+     "gram": "noun, fem., accusative sg, diminutive"
+    },
+    {
+     "t": "напороси́т",
+     "lemma": "напоро́сить",
+     "gloss": "will farrow, produce piglets",
+     "gram": "verb, future, 3rd sg, perfective, folk"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "сви́нка",
+     "lemma": "сви́нка",
+     "gloss": "the sow",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "порося́т",
+     "lemma": "поросёнок",
+     "gloss": "piglets",
+     "gram": "noun, masc., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Прода́м порося́т, куплю́ кобы́лку; ожере́бит мне кобы́лка жеребя́т.",
+   "en": "I'll sell the piglets and buy a mare; the mare will foal for me.",
+   "literal": "I-will-sell piglets, I-will-buy little-mare; will-foal for-me little-mare foals.",
+   "note": "Same pattern as before: a folk verb of giving birth («ожере́бит»), the dative «мне» ('for me') and the subject at the end. Animate masculine and plural nouns use the genitive form as the accusative («порося́т»).",
+   "tokens": [
+    {
+     "t": "Прода́м",
+     "lemma": "прода́ть",
+     "gloss": "I will sell",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "порося́т",
+     "lemma": "поросёнок",
+     "gloss": "piglets",
+     "gram": "noun, masc., accusative pl (animate)"
+    },
+    {
+     "t": "куплю́",
+     "lemma": "купи́ть",
+     "gloss": "I will buy",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "кобы́лку",
+     "lemma": "кобы́лка",
+     "gloss": "young mare",
+     "gram": "noun, fem., accusative sg, diminutive"
+    },
+    {
+     "t": "ожере́бит",
+     "lemma": "ожере́бить",
+     "gloss": "will foal, give birth to foals",
+     "gram": "verb, future, 3rd sg, perfective, folk"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "кобы́лка",
+     "lemma": "кобы́лка",
+     "gloss": "the mare",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "жеребя́т",
+     "lemma": "жеребёнок",
+     "gloss": "foals",
+     "gram": "noun, masc., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Вы́кормлю жеребя́т, прода́м; куплю́ дом и заведу́ огоро́д.",
+   "en": "I'll raise the foals and sell them; I'll buy a house and start a vegetable garden.",
+   "literal": "I-will-raise foals, I-will-sell; I-will-buy house and I-will-start garden.",
+   "note": "«Завести́ огоро́д» means to set up or start a garden (the verb «завести́» has many meanings). «Вы́кормлю» and «прода́м» are perfective: each step is finished before the next one.",
+   "tokens": [
+    {
+     "t": "Вы́кормлю",
+     "lemma": "вы́кормить",
+     "gloss": "I will raise",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "жеребя́т",
+     "lemma": "жеребёнок",
+     "gloss": "foals",
+     "gram": "noun, masc., accusative pl (animate)"
+    },
+    {
+     "t": "прода́м",
+     "lemma": "прода́ть",
+     "gloss": "I will sell",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "куплю́",
+     "lemma": "купи́ть",
+     "gloss": "I will buy",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "заведу́",
+     "lemma": "завести́",
+     "gloss": "I will start, set up",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "огоро́д",
+     "lemma": "огоро́д",
+     "gloss": "vegetable garden",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Заведу́ огоро́д, насажу́ огурцо́в, ворова́ть не дам, карау́л бу́ду кре́пкий держа́ть.",
+   "en": "I'll start a garden, plant cucumbers, not let anyone steal, and keep a strong guard.",
+   "literal": "I-will-start garden, I-will-plant of-cucumbers, to-steal not I-will-give, guard I-will strong keep.",
+   "note": "«Ворова́ть не дам» literally 'I won't give (anyone) to steal', meaning 'I won't allow stealing'. «Карау́л держа́ть» means 'to keep watch'. «Бу́ду + infinitive» is the imperfective future ('I will be keeping'). The adjective «кре́пкий» comes before the noun's verb here for emphasis.",
+   "tokens": [
+    {
+     "t": "Заведу́",
+     "lemma": "завести́",
+     "gloss": "I will start, set up",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "огоро́д",
+     "lemma": "огоро́д",
+     "gloss": "vegetable garden",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "насажу́",
+     "lemma": "насади́ть",
+     "gloss": "I will plant (lots of)",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "огурцо́в",
+     "lemma": "огуре́ц",
+     "gloss": "cucumbers",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "ворова́ть",
+     "lemma": "ворова́ть",
+     "gloss": "to steal",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negative particle"
+    },
+    {
+     "t": "дам",
+     "lemma": "дать",
+     "gloss": "I will let, I will give",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "карау́л",
+     "lemma": "карау́л",
+     "gloss": "guard, watch",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "бу́ду",
+     "lemma": "быть",
+     "gloss": "I will (be)",
+     "gram": "verb, future auxiliary, 1st sg"
+    },
+    {
+     "t": "кре́пкий",
+     "lemma": "кре́пкий",
+     "gloss": "strong, firm",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "держа́ть",
+     "lemma": "держа́ть",
+     "gloss": "to keep, to hold",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Найму́ карау́льщиков, посажу́ на огурцы́, а сам так-то пойду́ сторо́нкой да кри́кну: „Эй вы, карау́льте кре́пче!“»",
+   "en": "I'll hire watchmen and set them over the cucumbers, and I myself will stroll off to one side like this and shout: 'Hey you, keep a sharper watch!'\"",
+   "literal": "I-will-hire watchmen, I-will-seat on cucumbers, and myself so-then I-will-go by-side-way and I-will-shout: 'Hey you, guard more-strongly!'",
+   "note": "«Посажу́ на огурцы́» means 'I'll post them over the cucumbers' (literally 'seat on'). «Сторо́нкой» is the instrumental of the way, 'by the side, out of the way'. «Да» here means 'and', «так-то» is a folksy filler ('just like that'), and «а сам» means 'and as for me (myself)'. «Карау́льте» is an imperative.",
+   "tokens": [
+    {
+     "t": "Найму́",
+     "lemma": "наня́ть",
+     "gloss": "I will hire",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "карау́льщиков",
+     "lemma": "карау́льщик",
+     "gloss": "watchmen, guards",
+     "gram": "noun, masc., accusative pl (animate)",
+     "old": true
+    },
+    {
+     "t": "посажу́",
+     "lemma": "посади́ть",
+     "gloss": "I will set, I will post",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "over, on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "огурцы́",
+     "lemma": "огуре́ц",
+     "gloss": "cucumbers",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction (contrast)"
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "myself",
+     "gram": "emphatic pronoun, masc., nominative"
+    },
+    {
+     "t": "так-то",
+     "lemma": "так-то",
+     "gloss": "just so, like that",
+     "gram": "colloquial filler"
+    },
+    {
+     "t": "пойду́",
+     "lemma": "пойти́",
+     "gloss": "I will go, I will stroll",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "сторо́нкой",
+     "lemma": "сторо́нка",
+     "gloss": "off to the side, out of the way",
+     "gram": "noun, fem., instrumental sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction, colloquial"
+    },
+    {
+     "t": "кри́кну",
+     "lemma": "кри́кнуть",
+     "gloss": "I will shout",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "Эй",
+     "lemma": "эй",
+     "gloss": "hey",
+     "gram": "interjection"
+    },
+    {
+     "t": "вы",
+     "lemma": "вы",
+     "gloss": "you (plural)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "карау́льте",
+     "lemma": "карау́лить",
+     "gloss": "keep watch, guard",
+     "gram": "verb, imperative, plural"
+    },
+    {
+     "t": "кре́пче",
+     "lemma": "кре́пко",
+     "gloss": "more firmly, more strictly",
+     "gram": "adverb, comparative"
+    }
+   ]
+  },
+  {
+   "ru": "Мужи́к так заду́мался, что и забы́л совсе́м, что он на чужо́м огоро́де, и закрича́л во всю гло́тку.",
+   "en": "The peasant got so lost in thought that he forgot completely that he was in someone else's garden, and he shouted at the top of his voice.",
+   "literal": "Peasant so became-thoughtful that and forgot completely that he on someone-else's garden, and shouted in all throat.",
+   "note": "«Он на чужо́м огоро́де» has no verb 'to be' in the present, and «на + prepositional» means 'in/on'. «Во всю гло́тку» is an idiom: 'at the top of one's voice' (literally 'in the whole throat'). «Заду́мался» is reflexive: 'got lost in thought'.",
+   "tokens": [
+    {
+     "t": "Мужи́к",
+     "lemma": "мужи́к",
+     "gloss": "peasant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "заду́мался",
+     "lemma": "заду́маться",
+     "gloss": "became lost in thought",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even, also",
+     "gram": "particle (emphasis)"
+    },
+    {
+     "t": "забы́л",
+     "lemma": "забы́ть",
+     "gloss": "forgot",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "совсе́м",
+     "lemma": "совсе́м",
+     "gloss": "completely",
+     "gram": "adverb"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "чужо́м",
+     "lemma": "чужо́й",
+     "gloss": "someone else's, foreign",
+     "gram": "adjective, masc., prepositional sg"
+    },
+    {
+     "t": "огоро́де",
+     "lemma": "огоро́д",
+     "gloss": "vegetable garden",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "started shouting, shouted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "во",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + accusative (form of в)"
+    },
+    {
+     "t": "всю",
+     "lemma": "весь",
+     "gloss": "whole, all",
+     "gram": "adjective/pronoun, fem., accusative sg"
+    },
+    {
+     "t": "гло́тку",
+     "lemma": "гло́тка",
+     "gloss": "throat",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Карау́льщики услыха́ли, вы́скочили, изби́ли мужика́.",
+   "en": "The watchmen heard him, jumped out and beat the peasant.",
+   "literal": "Watchmen heard, jumped-out, beat peasant.",
+   "note": "Three perfective past-tense verbs in a row show quick, completed actions. The plural past tense ends in «-ли» for all genders. «Мужика́» is accusative; for animate masculine nouns it looks like the genitive.",
+   "tokens": [
+    {
+     "t": "Карау́льщики",
+     "lemma": "карау́льщик",
+     "gloss": "watchmen, guards",
+     "gram": "noun, masc., nominative pl",
+     "old": true
+    },
+    {
+     "t": "услыха́ли",
+     "lemma": "услыха́ть",
+     "gloss": "heard",
+     "gram": "verb, past, plural, perfective",
+     "old": true
+    },
+    {
+     "t": "вы́скочили",
+     "lemma": "вы́скочить",
+     "gloss": "jumped out",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "изби́ли",
+     "lemma": "изби́ть",
+     "gloss": "beat up",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "мужика́",
+     "lemma": "мужи́к",
+     "gloss": "the peasant",
+     "gram": "noun, masc., accusative sg (animate)",
+     "old": true
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (masculine and feminine forms, e.g. пошёл, подполз, закричал)",
+  "Future tense, mainly perfective future (прода́м, куплю́, найму́)",
+  "Accusative of nouns (огурцы́, ку́рочку, сви́нку, кобы́лку)",
+  "Genitive plural after quantity words (мешо́к огурцо́в, мно́го цыпля́т)"
+ ]
+}

@@ -1,0 +1,515 @@
+{
+ "id": "tolstoy-29",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Описание",
+ "words": 71,
+ "titleRu": "Мо́ре",
+ "titleEn": "The Sea",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "future tense (perfective)",
+  "past tense",
+  "genitive after negation and нет",
+  "short adjectives and impersonal predicates"
+ ],
+ "summaryEn": "A short description of the sea: its vastness, its calm and its storms, with waves chasing each other and tossing ships about. It ends with a proverb about prayer at sea.",
+ "moral": "The sea is so vast and powerful that it humbles people. Only someone who has faced its dangers knows what it means to pray in earnest.",
+ "culture": [
+  {
+   "title": "Tolstoy writes for village children",
+   "text": "Tolstoy wrote texts like this for his Азбука and Русская книга для чтения. They were meant for peasant children, many of whom would never see the sea in their lives, since Russia is huge and most villages were far inland. So he describes the sea in very simple, concrete images: where the sun rises, how the waves move, and what the foam looks like."
+  },
+  {
+   "title": "A proverb about sea and prayer",
+   "text": "The last sentence is a well-known Russian saying: Кто на море не бывал, тот богу не маливался. It says that you only learn to pray properly in a storm. English has a similar idea in «There are no atheists in foxholes». In Tolstoy's day, faith was part of everyday village life, so this comparison would feel natural to his young readers."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Мо́ре широко́ и глубоко́; конца́ мо́рю не ви́дно.",
+   "en": "The sea is wide and deep; no end of the sea can be seen.",
+   "literal": "Sea wide and deep; of-end to-the-sea not visible.",
+   "note": "There is no verb 'to be' in the present tense. «Не видно» is an impersonal expression meaning 'can't be seen'. The thing you can't see goes into the genitive (конца́) because of the negation.",
+   "tokens": [
+    {
+     "t": "Мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "широко́",
+     "lemma": "широ́кий",
+     "gloss": "wide",
+     "gram": "short adjective, neut. sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "глубоко́",
+     "lemma": "глубо́кий",
+     "gloss": "deep",
+     "gram": "short adjective, neut. sg"
+    },
+    {
+     "t": "конца́",
+     "lemma": "коне́ц",
+     "gloss": "end",
+     "gram": "noun, masc., genitive sg (after negation)"
+    },
+    {
+     "t": "мо́рю",
+     "lemma": "мо́ре",
+     "gloss": "to the sea, of the sea",
+     "gram": "noun, neut., dative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ви́дно",
+     "lemma": "ви́дно",
+     "gloss": "visible, can be seen",
+     "gram": "impersonal predicate"
+    }
+   ]
+  },
+  {
+   "ru": "В мо́ре со́лнце встаёт и в мо́ре сади́тся.",
+   "en": "The sun rises in the sea and sets in the sea.",
+   "literal": "In sea sun gets-up and in sea sits-down.",
+   "note": "Russian says the sun 'gets up' (встаёт) and 'sits down' (садится) where English says 'rises' and 'sets'. Notice the repeated в мо́ре, which is prepositional after в for location.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., prepositional sg"
+    },
+    {
+     "t": "со́лнце",
+     "lemma": "со́лнце",
+     "gloss": "sun",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "встаёт",
+     "lemma": "встава́ть",
+     "gloss": "rises, gets up",
+     "gram": "verb, present, 3rd sg, imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., prepositional sg"
+    },
+    {
+     "t": "сади́тся",
+     "lemma": "сади́ться",
+     "gloss": "sets, sits down",
+     "gram": "verb, present, 3rd sg, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Дна́ мо́ря никто́ не доста́л и не зна́ет.",
+   "en": "Nobody has reached the bottom of the sea, and nobody knows it.",
+   "literal": "Of-bottom of-sea nobody not reached and not knows.",
+   "note": "The object is put first for emphasis. Russian uses a double negative: никто́ ... не. «Достать дна» means 'to reach the bottom', and the genitive appears because of the negation. The same negated object is understood with не зна́ет.",
+   "tokens": [
+    {
+     "t": "Дна́",
+     "lemma": "дно́",
+     "gloss": "bottom",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "мо́ря",
+     "lemma": "мо́ре",
+     "gloss": "of the sea",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "никто́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "доста́л",
+     "lemma": "доста́ть",
+     "gloss": "reached",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "зна́ет",
+     "lemma": "знать",
+     "gloss": "knows",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ ве́тра нет, мо́ре си́не и гла́дко; когда́ поду́ет ве́тер, мо́ре всколыха́ется и ста́нет неро́вно.",
+   "en": "When there is no wind, the sea is blue and smooth; when the wind blows, the sea stirs and becomes rough.",
+   "literal": "When of-wind not-is, sea blue and smooth; when will-blow wind, sea will-heave and will-become uneven.",
+   "note": "«Ветра нет» means 'there is no wind'. The genitive follows нет. The future perfective (подует, станет) describes what happens each time the wind rises. «Станет неровно» uses an adverb-like form, with no noun, to mean 'it will be uneven'.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "ве́тра",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., genitive sg (after нет)"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is no",
+     "gram": "negative of 'there is'"
+    },
+    {
+     "t": "мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "си́не",
+     "lemma": "си́ний",
+     "gloss": "blue",
+     "gram": "short adjective, neut. sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "гла́дко",
+     "lemma": "гла́дкий",
+     "gloss": "smooth",
+     "gram": "short adjective, neut. sg"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "поду́ет",
+     "lemma": "поду́ть",
+     "gloss": "blows, starts to blow",
+     "gram": "verb, future, 3rd sg, perfective"
+    },
+    {
+     "t": "ве́тер",
+     "lemma": "ве́тер",
+     "gloss": "wind",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "всколыха́ется",
+     "lemma": "всколыха́ться",
+     "gloss": "heaves, is stirred up",
+     "gram": "verb, future, 3rd sg, reflexive (old form of всколыхнётся)",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ста́нет",
+     "lemma": "стать",
+     "gloss": "becomes",
+     "gram": "verb, future, 3rd sg, perfective"
+    },
+    {
+     "t": "неро́вно",
+     "lemma": "неро́вный",
+     "gloss": "uneven, rough",
+     "gram": "adverb / short neut. form"
+    }
+   ]
+  },
+  {
+   "ru": "Поды́мутся по мо́рю во́лны; одна́ волна́ догоня́ет другу́ю; они́ схо́дятся, ста́лкиваются, и с них бры́зжет бе́лая пе́на.",
+   "en": "Waves will rise over the sea; one wave catches up with another; they meet, collide, and white foam sprays from them.",
+   "literal": "Will-rise over sea waves; one wave catches-up other; they converge, collide, and from them sprays white foam.",
+   "note": "The verb comes before the subject (поды́мутся ... во́лны), which is common in descriptions. «По мо́рю» means 'over / across the sea', with по + dative. «Одна́ ... другу́ю» means 'one ... another'.",
+   "tokens": [
+    {
+     "t": "Поды́мутся",
+     "lemma": "поды́маться",
+     "gloss": "will rise, will get up",
+     "gram": "verb, future, 3rd pl, reflexive (old form of подни́мутся)",
+     "old": true
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "over, across",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "мо́рю",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., dative sg"
+    },
+    {
+     "t": "во́лны",
+     "lemma": "волна́",
+     "gloss": "waves",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "одна́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem. nominative"
+    },
+    {
+     "t": "волна́",
+     "lemma": "волна́",
+     "gloss": "wave",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "догоня́ет",
+     "lemma": "догоня́ть",
+     "gloss": "catches up with",
+     "gram": "verb, present, 3rd sg, imperfective"
+    },
+    {
+     "t": "другу́ю",
+     "lemma": "друго́й",
+     "gloss": "the other, another",
+     "gram": "adjective/pronoun, fem., accusative sg"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "схо́дятся",
+     "lemma": "сходи́ться",
+     "gloss": "come together, meet",
+     "gram": "verb, present, 3rd pl, reflexive"
+    },
+    {
+     "t": "ста́лкиваются",
+     "lemma": "сталкива́ться",
+     "gloss": "collide",
+     "gram": "verb, present, 3rd pl, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive pl (after preposition)"
+    },
+    {
+     "t": "бры́зжет",
+     "lemma": "бры́зжать",
+     "gloss": "sprays, splashes",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "бе́лая",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, fem., nominative sg"
+    },
+    {
+     "t": "пе́на",
+     "lemma": "пе́на",
+     "gloss": "foam",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ корабли́ волна́ми кида́ет как ще́пки.",
+   "en": "Then the waves toss the ships about like wood chips.",
+   "literal": "Then ships by-waves tosses like chips.",
+   "note": "There is no stated subject. The verb ки́дает is singular, and the waves appear in the instrumental (волна́ми) as the tool or agent, which gives the sense 'it tosses the ships with waves'. The instrumental is not yet in your course, so just read it as 'by the waves'.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "корабли́",
+     "lemma": "кора́бль",
+     "gloss": "ships",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "волна́ми",
+     "lemma": "волна́",
+     "gloss": "by waves, with waves",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "кида́ет",
+     "lemma": "ки́дать",
+     "gloss": "throws, tosses",
+     "gram": "verb, present, 3rd sg, imperfective"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "like, as",
+     "gram": null
+    },
+    {
+     "t": "ще́пки",
+     "lemma": "ще́пка",
+     "gloss": "wood chips, splinters",
+     "gram": "noun, fem., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Кто на мо́ре не быва́л, тот бо́гу не ма́ливался.",
+   "en": "Whoever has never been at sea has never prayed to God.",
+   "literal": "Who on sea not been, that-one to-God not prayed.",
+   "note": "This is a proverb with the pattern кто ... , тот ... ('whoever ... , that person ...'). The past form бы́вал is habitual: 'has ever been'. Мали́вался is an old, folk form of молился. The verb молиться takes the dative (богу).",
+   "tokens": [
+    {
+     "t": "Кто",
+     "lemma": "кто",
+     "gloss": "who, whoever",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, at",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., prepositional sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "быва́л",
+     "lemma": "быва́ть",
+     "gloss": "has been, has visited",
+     "gram": "verb, past, masc., imperfective (habitual)"
+    },
+    {
+     "t": "тот",
+     "lemma": "тот",
+     "gloss": "that one, that person",
+     "gram": "demonstrative pronoun, masc., nominative"
+    },
+    {
+     "t": "бо́гу",
+     "lemma": "бог",
+     "gloss": "to God",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ма́ливался",
+     "lemma": "мали́ваться",
+     "gloss": "prayed",
+     "gram": "verb, past, masc., reflexive (old folk form of молился)",
+     "old": true
+    }
+   ]
+  }
+ ]
+}

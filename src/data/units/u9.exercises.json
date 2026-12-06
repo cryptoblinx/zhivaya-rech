@@ -1,0 +1,2181 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 185,
+   "instruction": "Fill in with the correct adjective ending.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "ста́р___ вино́",
+     "answers": [
+      "ое"
+     ],
+     "en": "old wine"
+    },
+    {
+     "prompt": "ста́р___ лю́ди",
+     "answers": [
+      "ые"
+     ],
+     "en": "old people"
+    },
+    {
+     "prompt": "ста́р___ друг",
+     "answers": [
+      "ый"
+     ],
+     "en": "an old friend"
+    },
+    {
+     "prompt": "ста́р___ университе́т",
+     "answers": [
+      "ый"
+     ],
+     "en": "an old university"
+    },
+    {
+     "prompt": "ста́р___ кни́га",
+     "answers": [
+      "ая"
+     ],
+     "en": "an old book"
+    },
+    {
+     "prompt": "ста́р___ дом",
+     "answers": [
+      "ый"
+     ],
+     "en": "an old house"
+    },
+    {
+     "prompt": "ста́р___ фильм",
+     "answers": [
+      "ый"
+     ],
+     "en": "an old film"
+    },
+    {
+     "prompt": "ста́р___ оде́жда",
+     "answers": [
+      "ая"
+     ],
+     "en": "old clothes"
+    },
+    {
+     "prompt": "ста́р___ газе́ты",
+     "answers": [
+      "ые"
+     ],
+     "en": "old newspapers"
+    },
+    {
+     "prompt": "но́в___ слова́рь",
+     "answers": [
+      "ый"
+     ],
+     "en": "a new dictionary"
+    },
+    {
+     "prompt": "но́в___ дом",
+     "answers": [
+      "ый"
+     ],
+     "en": "a new house"
+    },
+    {
+     "prompt": "но́в___ маши́на",
+     "answers": [
+      "ая"
+     ],
+     "en": "a new car"
+    },
+    {
+     "prompt": "но́в___ письмо́",
+     "answers": [
+      "ое"
+     ],
+     "en": "a new letter"
+    },
+    {
+     "prompt": "но́в___ друзья́",
+     "answers": [
+      "ые"
+     ],
+     "en": "new friends"
+    },
+    {
+     "prompt": "но́в___ год",
+     "answers": [
+      "ый"
+     ],
+     "en": "New Year"
+    },
+    {
+     "prompt": "но́в___ де́ло",
+     "answers": [
+      "ое"
+     ],
+     "en": "a new matter"
+    },
+    {
+     "prompt": "но́в___ кварти́ра",
+     "answers": [
+      "ая"
+     ],
+     "en": "a new apartment"
+    },
+    {
+     "prompt": "но́в___ зада́ние",
+     "answers": [
+      "ое"
+     ],
+     "en": "a new task"
+    },
+    {
+     "prompt": "свобо́дн___ вре́мя",
+     "answers": [
+      "ое"
+     ],
+     "en": "free time"
+    },
+    {
+     "prompt": "свобо́дн___ аудито́рия",
+     "answers": [
+      "ая"
+     ],
+     "en": "a free classroom"
+    },
+    {
+     "prompt": "свобо́дн___ челове́к",
+     "answers": [
+      "ый"
+     ],
+     "en": "a free person"
+    },
+    {
+     "prompt": "свобо́дн___ лю́ди",
+     "answers": [
+      "ые"
+     ],
+     "en": "free people"
+    },
+    {
+     "prompt": "свобо́дн___ страна́",
+     "answers": [
+      "ая"
+     ],
+     "en": "a free country"
+    },
+    {
+     "prompt": "свобо́дн___ ме́сто",
+     "answers": [
+      "ое"
+     ],
+     "en": "a free place"
+    },
+    {
+     "prompt": "свобо́дн___ ве́чер",
+     "answers": [
+      "ый"
+     ],
+     "en": "a free evening"
+    },
+    {
+     "prompt": "выходн___ день",
+     "answers": [
+      "о́й"
+     ],
+     "en": "a day off"
+    },
+    {
+     "prompt": "выходн___ дни",
+     "answers": [
+      "ы́е"
+     ],
+     "en": "days off"
+    },
+    {
+     "prompt": "делов___ же́нщина",
+     "answers": [
+      "а́я"
+     ],
+     "en": "a business woman"
+    },
+    {
+     "prompt": "делов___ у́жин",
+     "answers": [
+      "о́й"
+     ],
+     "en": "a business dinner"
+    },
+    {
+     "prompt": "делов___ встре́ча",
+     "answers": [
+      "а́я"
+     ],
+     "en": "a business meeting"
+    },
+    {
+     "prompt": "делов___ лю́ди",
+     "answers": [
+      "ы́е"
+     ],
+     "en": "business people"
+    },
+    {
+     "prompt": "делов___ письмо́",
+     "answers": [
+      "о́е"
+     ],
+     "en": "a business letter"
+    },
+    {
+     "prompt": "ка́жд___ день",
+     "answers": [
+      "ый"
+     ],
+     "en": "every day"
+    },
+    {
+     "prompt": "ка́жд___ у́тро",
+     "answers": [
+      "ое"
+     ],
+     "en": "every morning"
+    },
+    {
+     "prompt": "ка́жд___ ве́чер",
+     "answers": [
+      "ый"
+     ],
+     "en": "every evening"
+    },
+    {
+     "prompt": "ка́жд___ год",
+     "answers": [
+      "ый"
+     ],
+     "en": "every year"
+    },
+    {
+     "prompt": "ка́жд___ сло́во",
+     "answers": [
+      "ое"
+     ],
+     "en": "every word"
+    },
+    {
+     "prompt": "ка́жд___ студе́нт",
+     "answers": [
+      "ый"
+     ],
+     "en": "every student"
+    },
+    {
+     "prompt": "ка́жд___ семья́",
+     "answers": [
+      "ая"
+     ],
+     "en": "every family"
+    },
+    {
+     "prompt": "ка́жд___ выходны́е дни",
+     "answers": [
+      "ые"
+     ],
+     "en": "every weekend (days off)"
+    },
+    {
+     "prompt": "ка́жд___ воскресе́нье",
+     "answers": [
+      "ое"
+     ],
+     "en": "every Sunday"
+    },
+    {
+     "prompt": "после́дн___ день",
+     "answers": [
+      "ий"
+     ],
+     "en": "the last day"
+    },
+    {
+     "prompt": "после́дн___ неде́ля",
+     "answers": [
+      "яя"
+     ],
+     "en": "the last week"
+    },
+    {
+     "prompt": "после́дн___ вопро́с",
+     "answers": [
+      "ий"
+     ],
+     "en": "the last question"
+    },
+    {
+     "prompt": "после́дн___ сло́во",
+     "answers": [
+      "ее"
+     ],
+     "en": "the last word"
+    },
+    {
+     "prompt": "после́дн___ страни́ца",
+     "answers": [
+      "яя"
+     ],
+     "en": "the last page"
+    },
+    {
+     "prompt": "после́дн___ но́вости",
+     "answers": [
+      "ие"
+     ],
+     "en": "the latest news"
+    },
+    {
+     "prompt": "после́дн___ раз",
+     "answers": [
+      "ий"
+     ],
+     "en": "the last time"
+    },
+    {
+     "prompt": "дома́шн___ зада́ние",
+     "answers": [
+      "ее"
+     ],
+     "en": "homework"
+    },
+    {
+     "prompt": "дома́шн___ рабо́та",
+     "answers": [
+      "яя"
+     ],
+     "en": "homework (work at home)"
+    },
+    {
+     "prompt": "дома́шн___ кинотеа́тр",
+     "answers": [
+      "ий"
+     ],
+     "en": "a home cinema"
+    },
+    {
+     "prompt": "дома́шн___ оде́жда",
+     "answers": [
+      "яя"
+     ],
+     "en": "home clothes"
+    },
+    {
+     "prompt": "дома́шн___ а́дрес",
+     "answers": [
+      "ий"
+     ],
+     "en": "a home address"
+    },
+    {
+     "prompt": "дома́шн___ вино́",
+     "answers": [
+      "ее"
+     ],
+     "en": "home-made wine"
+    },
+    {
+     "prompt": "весе́нн___ день",
+     "answers": [
+      "ий"
+     ],
+     "en": "a spring day"
+    },
+    {
+     "prompt": "весе́нн___ пого́да",
+     "answers": [
+      "яя"
+     ],
+     "en": "spring weather"
+    },
+    {
+     "prompt": "весе́нн___ настрое́ние",
+     "answers": [
+      "ее"
+     ],
+     "en": "a spring mood"
+    },
+    {
+     "prompt": "весе́нн___ оде́жда",
+     "answers": [
+      "яя"
+     ],
+     "en": "spring clothes"
+    },
+    {
+     "prompt": "весе́нн___ пальто́",
+     "answers": [
+      "ее"
+     ],
+     "en": "a spring coat"
+    },
+    {
+     "prompt": "весе́нн___ сапоги́",
+     "answers": [
+      "ие"
+     ],
+     "en": "spring boots"
+    },
+    {
+     "prompt": "весе́нн___ со́лнце",
+     "answers": [
+      "ее"
+     ],
+     "en": "the spring sun"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 187,
+   "instruction": "Fill in with the correct adjective ending (adjectives with К, Г, Х).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "дорог___ магази́н",
+     "answers": [
+      "о́й"
+     ],
+     "en": "an expensive shop"
+    },
+    {
+     "prompt": "дорог___ маши́на",
+     "answers": [
+      "а́я"
+     ],
+     "en": "an expensive car"
+    },
+    {
+     "prompt": "дорог___ очки́",
+     "answers": [
+      "и́е"
+     ],
+     "en": "expensive glasses"
+    },
+    {
+     "prompt": "дорог___ метро́",
+     "answers": [
+      "о́е"
+     ],
+     "en": "an expensive metro"
+    },
+    {
+     "prompt": "дорог___ ве́щи",
+     "answers": [
+      "и́е"
+     ],
+     "en": "expensive things"
+    },
+    {
+     "prompt": "дорог___ рестора́н",
+     "answers": [
+      "о́й"
+     ],
+     "en": "an expensive restaurant"
+    },
+    {
+     "prompt": "дорог___ оде́жда",
+     "answers": [
+      "а́я"
+     ],
+     "en": "expensive clothes"
+    },
+    {
+     "prompt": "дорог___ интерне́т",
+     "answers": [
+      "о́й"
+     ],
+     "en": "expensive internet"
+    },
+    {
+     "prompt": "дорог___ часы́",
+     "answers": [
+      "и́е"
+     ],
+     "en": "an expensive watch"
+    },
+    {
+     "prompt": "ти́х___ го́лос",
+     "answers": [
+      "ий"
+     ],
+     "en": "a quiet voice"
+    },
+    {
+     "prompt": "ти́х___ му́зыка",
+     "answers": [
+      "ая"
+     ],
+     "en": "quiet music"
+    },
+    {
+     "prompt": "ти́х___ у́лицы",
+     "answers": [
+      "ие"
+     ],
+     "en": "quiet streets"
+    },
+    {
+     "prompt": "ти́х___ ме́сто",
+     "answers": [
+      "ое"
+     ],
+     "en": "a quiet place"
+    },
+    {
+     "prompt": "плох___ но́вости",
+     "answers": [
+      "и́е"
+     ],
+     "en": "bad news"
+    },
+    {
+     "prompt": "плох___ пого́да",
+     "answers": [
+      "а́я"
+     ],
+     "en": "bad weather"
+    },
+    {
+     "prompt": "плох___ настрое́ние",
+     "answers": [
+      "о́е"
+     ],
+     "en": "a bad mood"
+    },
+    {
+     "prompt": "плох___ вариа́нт",
+     "answers": [
+      "о́й"
+     ],
+     "en": "a bad option"
+    },
+    {
+     "prompt": "друг___ семья́",
+     "answers": [
+      "а́я"
+     ],
+     "en": "another family"
+    },
+    {
+     "prompt": "друг___ вре́мя",
+     "answers": [
+      "о́е"
+     ],
+     "en": "another time"
+    },
+    {
+     "prompt": "друг___ лю́ди",
+     "answers": [
+      "и́е"
+     ],
+     "en": "other people"
+    },
+    {
+     "prompt": "друг___ компью́тер",
+     "answers": [
+      "о́й"
+     ],
+     "en": "another computer"
+    },
+    {
+     "prompt": "друг___ а́дрес",
+     "answers": [
+      "о́й"
+     ],
+     "en": "another address"
+    },
+    {
+     "prompt": "друг___ пробле́ма",
+     "answers": [
+      "а́я"
+     ],
+     "en": "another problem"
+    },
+    {
+     "prompt": "друг___ но́вости",
+     "answers": [
+      "и́е"
+     ],
+     "en": "other news"
+    },
+    {
+     "prompt": "друг___ де́ло",
+     "answers": [
+      "о́е"
+     ],
+     "en": "another matter"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 188,
+   "instruction": "Fill in with the correct adjective ending (adjectives with Ж, Ш, Ч, Щ and большо́й).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "хоро́ш___ пого́да",
+     "answers": [
+      "ая"
+     ],
+     "en": "good weather"
+    },
+    {
+     "prompt": "хоро́ш___ но́вости",
+     "answers": [
+      "ие"
+     ],
+     "en": "good news"
+    },
+    {
+     "prompt": "хоро́ш___ день",
+     "answers": [
+      "ий"
+     ],
+     "en": "a good day"
+    },
+    {
+     "prompt": "хоро́ш___ настрое́ние",
+     "answers": [
+      "ее"
+     ],
+     "en": "a good mood"
+    },
+    {
+     "prompt": "хоро́ш___ рестора́н",
+     "answers": [
+      "ий"
+     ],
+     "en": "a good restaurant"
+    },
+    {
+     "prompt": "хоро́ш___ рабо́та",
+     "answers": [
+      "ая"
+     ],
+     "en": "a good job"
+    },
+    {
+     "prompt": "хоро́ш___ ме́сто",
+     "answers": [
+      "ее"
+     ],
+     "en": "a good place"
+    },
+    {
+     "prompt": "сле́дующ___ экза́мен",
+     "answers": [
+      "ий"
+     ],
+     "en": "the next exam"
+    },
+    {
+     "prompt": "сле́дующ___ год",
+     "answers": [
+      "ий"
+     ],
+     "en": "next year"
+    },
+    {
+     "prompt": "сле́дующ___ неде́ля",
+     "answers": [
+      "ая"
+     ],
+     "en": "next week"
+    },
+    {
+     "prompt": "сле́дующ___ выходны́е дни",
+     "answers": [
+      "ие"
+     ],
+     "en": "next weekend"
+    },
+    {
+     "prompt": "сле́дующ___ страни́ца",
+     "answers": [
+      "ая"
+     ],
+     "en": "the next page"
+    },
+    {
+     "prompt": "сле́дующ___ зада́ние",
+     "answers": [
+      "ее"
+     ],
+     "en": "the next task"
+    },
+    {
+     "prompt": "сле́дующ___ ме́сяц",
+     "answers": [
+      "ий"
+     ],
+     "en": "next month"
+    },
+    {
+     "prompt": "рабо́ч___ оде́жда",
+     "answers": [
+      "ая"
+     ],
+     "en": "work clothes"
+    },
+    {
+     "prompt": "рабо́ч___ день",
+     "answers": [
+      "ий"
+     ],
+     "en": "a working day"
+    },
+    {
+     "prompt": "рабо́ч___ вопро́сы",
+     "answers": [
+      "ие"
+     ],
+     "en": "work questions"
+    },
+    {
+     "prompt": "рабо́ч___ вре́мя",
+     "answers": [
+      "ее"
+     ],
+     "en": "working time"
+    },
+    {
+     "prompt": "рабо́ч___ ме́сто",
+     "answers": [
+      "ее"
+     ],
+     "en": "a workplace"
+    },
+    {
+     "prompt": "рабо́ч___ телефо́н",
+     "answers": [
+      "ий"
+     ],
+     "en": "a work phone"
+    },
+    {
+     "prompt": "рабо́ч___ маши́на",
+     "answers": [
+      "ая"
+     ],
+     "en": "a work car"
+    },
+    {
+     "prompt": "больш___ семья́",
+     "answers": [
+      "а́я"
+     ],
+     "en": "a big family"
+    },
+    {
+     "prompt": "больш___ го́род",
+     "answers": [
+      "о́й"
+     ],
+     "en": "a big city"
+    },
+    {
+     "prompt": "больш___ собы́тие",
+     "answers": [
+      "о́е"
+     ],
+     "en": "a big event"
+    },
+    {
+     "prompt": "больш___ де́ньги",
+     "answers": [
+      "и́е"
+     ],
+     "en": "big money"
+    },
+    {
+     "prompt": "больш___ нача́льник",
+     "answers": [
+      "о́й"
+     ],
+     "en": "a big boss"
+    },
+    {
+     "prompt": "больш___ оши́бка",
+     "answers": [
+      "а́я"
+     ],
+     "en": "a big mistake"
+    },
+    {
+     "prompt": "ста́рш___ брат и мла́дш___ сестра́",
+     "answers": [
+      "ий / ая"
+     ],
+     "en": "an older brother and a younger sister"
+    },
+    {
+     "prompt": "ста́рш___ бра́тья",
+     "answers": [
+      "ие"
+     ],
+     "en": "older brothers"
+    },
+    {
+     "prompt": "мла́дш___ сёстры",
+     "answers": [
+      "ие"
+     ],
+     "en": "younger sisters"
+    },
+    {
+     "prompt": "мла́дш___ брат и ста́рш___ сестра́",
+     "answers": [
+      "ий / ая"
+     ],
+     "en": "a younger brother and an older sister"
+    },
+    {
+     "prompt": "горя́ч___ чай",
+     "answers": [
+      "ий"
+     ],
+     "en": "hot tea"
+    },
+    {
+     "prompt": "горя́ч___ молоко́",
+     "answers": [
+      "ее"
+     ],
+     "en": "hot milk"
+    },
+    {
+     "prompt": "горя́ч___ шокола́д",
+     "answers": [
+      "ий"
+     ],
+     "en": "hot chocolate"
+    },
+    {
+     "prompt": "горя́ч___ вода́",
+     "answers": [
+      "ая"
+     ],
+     "en": "hot water"
+    },
+    {
+     "prompt": "горя́ч___ ли́ния",
+     "answers": [
+      "ая"
+     ],
+     "en": "a hotline"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 189,
+   "instruction": "Choose the correct adjective ending.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Э́то о́чень дорог___ маши́на.",
+     "options": [
+      "-ая",
+      "-яя"
+     ],
+     "answers": [
+      "-ая"
+     ],
+     "en": "This is a very expensive car."
+    },
+    {
+     "prompt": "Э́то ва́жн___ реше́ние.",
+     "options": [
+      "-ое",
+      "-ее"
+     ],
+     "answers": [
+      "-ое"
+     ],
+     "en": "This is an important decision."
+    },
+    {
+     "prompt": "В сле́дующ___ понеде́льник мы идём на ко́нцерт.",
+     "options": [
+      "-ый",
+      "-ий"
+     ],
+     "answers": [
+      "-ий"
+     ],
+     "en": "Next Monday we are going to a concert."
+    },
+    {
+     "prompt": "Э́то твои́ ве́щи? – Нет, чуж___. Я не зна́ю, чьи э́то ве́щи.",
+     "options": [
+      "-ые",
+      "-ие"
+     ],
+     "answers": [
+      "-ие"
+     ],
+     "en": "Are these your things? – No, they are someone else's. I don't know whose things they are."
+    },
+    {
+     "prompt": "Пари́ж – о́чень краси́в___ го́род.",
+     "options": [
+      "-ый",
+      "-ий"
+     ],
+     "answers": [
+      "-ый"
+     ],
+     "en": "Paris is a very beautiful city."
+    },
+    {
+     "prompt": "Росси́я – о́чень больш___ страна́.",
+     "options": [
+      "-ая",
+      "-яя"
+     ],
+     "answers": [
+      "-ая"
+     ],
+     "en": "Russia is a very big country."
+    },
+    {
+     "prompt": "Э́то хоро́ш___ но́вости!",
+     "options": [
+      "-ые",
+      "-ие"
+     ],
+     "answers": [
+      "-ие"
+     ],
+     "en": "This is good news!"
+    },
+    {
+     "prompt": "Э́то мой ста́рш___ брат.",
+     "options": [
+      "-ый",
+      "-ий"
+     ],
+     "answers": [
+      "-ий"
+     ],
+     "en": "This is my older brother."
+    },
+    {
+     "prompt": "А э́то моя́ мла́дш___ сестра́.",
+     "options": [
+      "-ая",
+      "-яя"
+     ],
+     "answers": [
+      "-ая"
+     ],
+     "en": "And this is my younger sister."
+    },
+    {
+     "prompt": "Я не пью́ кре́пк___ ко́фе.",
+     "options": [
+      "-ый",
+      "-ий"
+     ],
+     "answers": [
+      "-ий"
+     ],
+     "en": "I don't drink strong coffee."
+    },
+    {
+     "prompt": "Э́то мой после́дн___ день в Петербу́рге.",
+     "options": [
+      "-ый",
+      "-ий"
+     ],
+     "answers": [
+      "-ий"
+     ],
+     "en": "This is my last day in Petersburg."
+    },
+    {
+     "prompt": "В свобо́дн___ вре́мя я хожу́ в фи́тнес-клу́б.",
+     "options": [
+      "-ое",
+      "-ее"
+     ],
+     "answers": [
+      "-ое"
+     ],
+     "en": "In my free time I go to the fitness club."
+    },
+    {
+     "prompt": "Я не люблю́ горя́ч___ молоко́.",
+     "options": [
+      "-ое",
+      "-ее"
+     ],
+     "answers": [
+      "-ее"
+     ],
+     "en": "I don't like hot milk."
+    },
+    {
+     "prompt": "Сего́дня жа́рк___ день.",
+     "options": [
+      "-ый",
+      "-ий"
+     ],
+     "answers": [
+      "-ий"
+     ],
+     "en": "Today is a hot day."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 191,
+   "instruction": "Fill in the gaps using questions to adjectives (the question word and the adjective ending).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ мо́ре? – Кра́сн___.",
+     "answers": [
+      "Како́е / ое"
+     ],
+     "en": "What sea? – The Red one."
+    },
+    {
+     "prompt": "___ вода́? – Горя́ч___.",
+     "answers": [
+      "Кака́я / ая"
+     ],
+     "en": "What is the water like? – Hot."
+    },
+    {
+     "prompt": "___ фильм? – Ску́чн___.",
+     "answers": [
+      "Како́й / ый"
+     ],
+     "en": "What is the film like? – Boring."
+    },
+    {
+     "prompt": "___ програ́мма? – Интере́сн___.",
+     "answers": [
+      "Кака́я / ая"
+     ],
+     "en": "What is the programme like? – Interesting."
+    },
+    {
+     "prompt": "___ го́род? – Больш___ и шу́мн___.",
+     "answers": [
+      "Како́й / о́й / ый"
+     ],
+     "en": "What is the city like? – Big and noisy."
+    },
+    {
+     "prompt": "___ кни́ги? – Ста́р___.",
+     "answers": [
+      "Каки́е / ые"
+     ],
+     "en": "What are the books like? – Old."
+    },
+    {
+     "prompt": "___ пи́во? – Све́тл___.",
+     "answers": [
+      "Како́е / ое"
+     ],
+     "en": "What beer? – Light."
+    },
+    {
+     "prompt": "___ уро́к? – После́дн___.",
+     "answers": [
+      "Како́й / ий"
+     ],
+     "en": "What lesson? – The last one."
+    },
+    {
+     "prompt": "___ де́ти? – Ма́леньк___.",
+     "answers": [
+      "Каки́е / ие"
+     ],
+     "en": "What are the children like? – Small."
+    },
+    {
+     "prompt": "___ вода́? – Горя́ч___.",
+     "answers": [
+      "Кака́я / ая"
+     ],
+     "en": "What is the water like? – Hot."
+    },
+    {
+     "prompt": "___ собы́тия? – Ва́жн___.",
+     "answers": [
+      "Каки́е / ые"
+     ],
+     "en": "What events? – Important ones."
+    },
+    {
+     "prompt": "___ реше́ние? – Тру́дн___.",
+     "answers": [
+      "Како́е / ое"
+     ],
+     "en": "What is the decision like? – Difficult."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 193,
+   "instruction": "Fill in the gaps using questions to adjectives.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ты смотре́л футбо́л? ___ кома́нды игра́ли в фина́ле? – В фина́ле игра́ли «Зени́т» и «Спарта́к».",
+     "answers": [
+      "Каки́е"
+     ],
+     "en": "Did you watch the football? Which teams played in the final? – Zenit and Spartak played in the final."
+    },
+    {
+     "prompt": "(В метро́) Извини́те, ___ ста́нция сейча́с бу́дет? – Сейча́с бу́дет ста́нция «Ле́нинский проспе́кт».",
+     "answers": [
+      "Кака́я"
+     ],
+     "en": "(In the metro) Excuse me, what station is next? – The next station is Leninsky Prospekt."
+    },
+    {
+     "prompt": "___ пи́во ты обы́чно пьёшь? – Я обы́чно пью «Кли́нское».",
+     "answers": [
+      "Како́е"
+     ],
+     "en": "What beer do you usually drink? – I usually drink Klinskoye."
+    },
+    {
+     "prompt": "___ телефо́н ты хо́чешь? – Я хочу́ «Samsung».",
+     "answers": [
+      "Како́й"
+     ],
+     "en": "What phone do you want? – I want a Samsung."
+    },
+    {
+     "prompt": "Ты не зна́ешь, где моя́ кни́га? – ___? – «А́нна Каре́нина». – Она́ в ко́мнате на столе́.",
+     "answers": [
+      "Кака́я"
+     ],
+     "en": "Do you know where my book is? – Which one? – Anna Karenina. – It is in the room on the table."
+    },
+    {
+     "prompt": "___ цветы́ ты лю́бишь? – Я люблю́ ро́зы. А ты? – Тюльпа́ны.",
+     "answers": [
+      "Каки́е"
+     ],
+     "en": "What flowers do you like? – I like roses. And you? – Tulips."
+    },
+    {
+     "prompt": "___ ко́фе Вы бу́дете? – Капучи́но, пожа́луйста.",
+     "answers": [
+      "Како́й"
+     ],
+     "en": "What coffee will you have? – A cappuccino, please."
+    },
+    {
+     "prompt": "___ фи́тнес-клу́б ты хо́дишь? – Я хожу́ в «Фи́тнес Хаус».",
+     "answers": [
+      "В како́й"
+     ],
+     "en": "Which fitness club do you go to? – I go to Fitness House."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 195,
+   "instruction": "Fill in the gaps choosing an adverb or the correct form of the adjective given for each number.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "(хо́лодно / холо́дный) Сего́дня на у́лице ___. / Сего́дня на у́лице о́чень ___ пого́да.",
+     "answers": [
+      "хо́лодно / холо́дная"
+     ],
+     "en": "It is cold outside today. / The weather outside is very cold today."
+    },
+    {
+     "prompt": "(до́рого / дорого́й) Э́то о́чень ___ магази́н. / Я не бу́ду покупа́ть э́тот телефо́н. Э́то сли́шком ___ для меня́.",
+     "answers": [
+      "дорого́й / до́рого"
+     ],
+     "en": "This is a very expensive shop. / I won't buy this phone. It is too expensive for me."
+    },
+    {
+     "prompt": "(тру́дно / тру́дный) Э́то был ___ день. / На уро́ке мы писа́ли тест. Бы́ло ___.",
+     "answers": [
+      "тру́дный / тру́дно"
+     ],
+     "en": "It was a hard day. / We wrote a test in class. It was hard."
+    },
+    {
+     "prompt": "(хорошо́ / хоро́ший) Ты о́чень ___ говори́шь по-ру́сски! / Э́то о́чень ___ зада́ние!",
+     "answers": [
+      "хорошо́ / хоро́шее"
+     ],
+     "en": "You speak Russian very well! / This is a very good task!"
+    },
+    {
+     "prompt": "(вку́сно / вку́сный) Моя́ ма́ма о́чень ___ гото́вит. / Что ты ешь? – Я ем суп. Кста́ти, суп о́чень ___!",
+     "answers": [
+      "вку́сно / вку́сный"
+     ],
+     "en": "My mum cooks very tastily. / What are you eating? – I am eating soup. By the way, the soup is very tasty!"
+    },
+    {
+     "prompt": "(темно́ / тёмный) Я люблю́ ___ пи́во. / Почему́ ты не чита́ешь? – Здесь ___.",
+     "answers": [
+      "тёмное / темно́"
+     ],
+     "en": "I like dark beer. / Why aren't you reading? – It is dark here."
+    },
+    {
+     "prompt": "(ве́село / весёлый) Твой друг о́чень ___ челове́к. / Вчера́ я ходи́ла в клуб. Там бы́ло о́чень ___!",
+     "answers": [
+      "весёлый / ве́село"
+     ],
+     "en": "Your friend is a very cheerful person. / Yesterday I went to a club. It was a lot of fun there!"
+    },
+    {
+     "prompt": "(дёшево / дешёвый) Э́то о́чень ___ маши́на. / Почему́ э́та маши́на сто́ит так ___?",
+     "answers": [
+      "дешёвая / дёшево"
+     ],
+     "en": "This is a very cheap car. / Why does this car cost so little?"
+    },
+    {
+     "prompt": "(бы́стро / бы́стрый) В Петербу́рге о́чень ___ метро́. / Ты сли́шком ___ говори́шь! Я не понима́ю тебя́.",
+     "answers": [
+      "бы́строе / бы́стро"
+     ],
+     "en": "The metro in Petersburg is very fast. / You speak too fast! I don't understand you."
+    },
+    {
+     "prompt": "(ску́чно / ску́чный) Вчера́ мы ходи́ли в теа́тр, смотре́ли авангарди́рованный спекта́кль. Бы́ло ___. / Э́то о́чень ___ кни́га.",
+     "answers": [
+      "ску́чно / ску́чная"
+     ],
+     "en": "Yesterday we went to the theatre and watched an avant-garde play. It was boring. / This is a very boring book."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 198,
+   "instruction": "Choose the correct form: уме́ть or мочь.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ты ___ игра́ть в волейбо́л? – Да.",
+     "options": [
+      "уме́ешь",
+      "мо́жешь"
+     ],
+     "answers": [
+      "уме́ешь"
+     ],
+     "en": "Can you play volleyball? – Yes."
+    },
+    {
+     "prompt": "Ра́ньше мой сын не ___ игра́ть в ша́хматы, а сейча́с игра́ет о́чень хорошо́.",
+     "options": [
+      "уме́л",
+      "мог"
+     ],
+     "answers": [
+      "уме́л"
+     ],
+     "en": "My son used not to know how to play chess, but now he plays very well."
+    },
+    {
+     "prompt": "Вчера́ Ната́ша не ___ рабо́тать на компью́тере, потому́ что интерне́т не рабо́тал.",
+     "options": [
+      "уме́ла",
+      "могла́"
+     ],
+     "answers": [
+      "могла́"
+     ],
+     "en": "Yesterday Natasha could not work on the computer because the internet wasn't working."
+    },
+    {
+     "prompt": "Мой муж не ___ гото́вить.",
+     "options": [
+      "уме́ет",
+      "мо́жет"
+     ],
+     "answers": [
+      "уме́ет"
+     ],
+     "en": "My husband can't cook."
+    },
+    {
+     "prompt": "Почему́ ты не спишь? – Я не ___ спать. Здесь о́чень жа́рко.",
+     "options": [
+      "уме́ю",
+      "могу́"
+     ],
+     "answers": [
+      "могу́"
+     ],
+     "en": "Why aren't you sleeping? – I can't sleep. It is very hot here."
+    },
+    {
+     "prompt": "Извини́, я не ___ сейча́с говори́ть, я на встре́че.",
+     "options": [
+      "уме́ю",
+      "могу́"
+     ],
+     "answers": [
+      "могу́"
+     ],
+     "en": "Sorry, I can't talk now, I am at a meeting."
+    },
+    {
+     "prompt": "Мой сын ещё не ___ чита́ть.",
+     "options": [
+      "уме́ет",
+      "мо́жет"
+     ],
+     "answers": [
+      "уме́ет"
+     ],
+     "en": "My son can't read yet."
+    },
+    {
+     "prompt": "– Ива́н, ты ходи́л вчера́ в Эрмита́ж? – Нет. Я не ___. Вчера́ я рабо́тал.",
+     "options": [
+      "уме́л",
+      "мог"
+     ],
+     "answers": [
+      "мог"
+     ],
+     "en": "Ivan, did you go to the Hermitage yesterday? – No. I couldn't. I worked yesterday."
+    },
+    {
+     "prompt": "Ра́ньше Мари́на не ___ гото́вить, а сейча́с гото́вит хорошо́!",
+     "options": [
+      "уме́ла",
+      "могла́"
+     ],
+     "answers": [
+      "уме́ла"
+     ],
+     "en": "Marina used not to know how to cook, but now she cooks well!"
+    },
+    {
+     "prompt": "– Окса́на, ты идёшь в кино́ за́втра ве́чером? – Извини́, за́втра я не ___.",
+     "options": [
+      "уме́ю",
+      "могу́"
+     ],
+     "answers": [
+      "могу́"
+     ],
+     "en": "Oksana, are you going to the cinema tomorrow evening? – Sorry, tomorrow I can't."
+    },
+    {
+     "prompt": "Ты ___ води́ть маши́ну? – Нет.",
+     "options": [
+      "уме́ешь",
+      "мо́жешь"
+     ],
+     "answers": [
+      "уме́ешь"
+     ],
+     "en": "Can you drive a car? – No."
+    },
+    {
+     "prompt": "Ты за́втра идёшь на трениро́вку? – Нет, за́втра я не ___.",
+     "options": [
+      "уме́ю",
+      "могу́"
+     ],
+     "answers": [
+      "могу́"
+     ],
+     "en": "Are you going to training tomorrow? – No, tomorrow I can't."
+    },
+    {
+     "prompt": "Почему́ вы не ходи́ли на экску́рсию? – Мы не ___, потому́ что рабо́тали.",
+     "options": [
+      "уме́ли",
+      "могли́"
+     ],
+     "answers": [
+      "могли́"
+     ],
+     "en": "Why didn't you go on the excursion? – We couldn't, because we were working."
+    },
+    {
+     "prompt": "Све́та, ты ___ игра́ть в ка́рты? – Да, но ре́дко игра́ю, потому́ что не люблю́ ка́рточные игры́.",
+     "options": [
+      "уме́ешь",
+      "могу́"
+     ],
+     "answers": [
+      "уме́ешь"
+     ],
+     "en": "Sveta, can you play cards? – Yes, but I rarely play, because I don't like card games."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 199,
+   "instruction": "Fill in the gaps with the verb МОЧЬ in the correct form.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Я не ___ (мочь) смотре́ть, как ты э́то ешь!",
+     "answers": [
+      "могу́"
+     ],
+     "en": "I can't watch you eat this!"
+    },
+    {
+     "prompt": "Моя́ жена́ бо́льше не ___ (мочь) слу́шать, как мы говори́м о рабо́те.",
+     "answers": [
+      "мо́жет"
+     ],
+     "en": "My wife can't listen any more to us talking about work."
+    },
+    {
+     "prompt": "Я хочу́ в япо́нский рестора́н. – Мы то́лько вчера́ там бы́ли! Извини́, я не ___ (мочь) ка́ждый день есть су́ши.",
+     "answers": [
+      "могу́"
+     ],
+     "en": "I want to go to a Japanese restaurant. – We were there only yesterday! Sorry, I can't eat sushi every day."
+    },
+    {
+     "prompt": "Ра́ньше Никола́й о́чень люби́л су́ши и ___ (мочь) их есть ка́ждый день.",
+     "answers": [
+      "мог"
+     ],
+     "en": "Nikolai used to love sushi very much and could eat it every day."
+    },
+    {
+     "prompt": "Ра́ньше Мари́на ___ (мочь) ходи́ть в теа́тры ка́ждые выходны́е.",
+     "answers": [
+      "могла́"
+     ],
+     "en": "Marina used to be able to go to the theatre every weekend."
+    },
+    {
+     "prompt": "Я бо́льше не ___ (мочь) и не хочу́ говори́ть о поли́тике.",
+     "answers": [
+      "могу́"
+     ],
+     "en": "I can't and don't want to talk about politics any more."
+    },
+    {
+     "prompt": "Никола́й говори́т, что сего́дня днём в магази́не он ви́дел Све́ту. – Он не ___ (мочь) ви́деть Све́ту, потому́ что Све́та сейча́с в командиро́вке в Аме́рике.",
+     "answers": [
+      "мог"
+     ],
+     "en": "Nikolai says that today he saw Sveta in a shop. – He couldn't have seen Sveta, because Sveta is on a business trip in America now."
+    },
+    {
+     "prompt": "Де́ти не ___ (мочь) спать, потому́ что у вас в ко́мнате сли́шком гро́мко игра́ет му́зыка.",
+     "answers": [
+      "мо́гут"
+     ],
+     "en": "The children can't sleep because the music in your room is too loud."
+    },
+    {
+     "prompt": "Почему́ вы не хо́дите в фи́тнес-клу́б? – Мы не ___ (мочь) туда́ ходи́ть, потому́ что там сейча́с идёт ремо́нт.",
+     "answers": [
+      "мо́жем"
+     ],
+     "en": "Why don't you go to the fitness club? – We can't go there because repairs are going on there now."
+    },
+    {
+     "prompt": "Когда́ у нас бу́дет сле́дующий уро́к? – Вы ___ (мочь) в сре́ду? – Я ___ (мочь), но Ри́чард не ___ (мочь). – А в четве́рг? – Да, в четве́рг мы ___ (мочь).",
+     "answers": [
+      "мо́жете / могу́ / мо́жет / мо́жем"
+     ],
+     "en": "When will we have the next lesson? – Can you on Wednesday? – I can, but Richard can't. – And on Thursday? – Yes, on Thursday we can."
+    },
+    {
+     "prompt": "Ви́ктор и Пьер иду́т сего́дня на экску́рсию? – Нет. Они́ не ___ (мочь).",
+     "answers": [
+      "мо́гут"
+     ],
+     "en": "Are Viktor and Pierre going on the excursion today? – No. They can't."
+    },
+    {
+     "prompt": "Я о́чень люблю́ фаст-фу́д и ___ (мочь) ходи́ть Макдо́нальдс ка́ждый день.",
+     "answers": [
+      "могу́"
+     ],
+     "en": "I love fast food very much and can go to McDonald's every day."
+    },
+    {
+     "prompt": "Ра́ньше Та́ня ___ (мочь) пить ко́фе у́тром и ве́чером, сейча́с пьёт то́лько у́тром.",
+     "answers": [
+      "могла́"
+     ],
+     "en": "Tanya used to be able to drink coffee in the morning and in the evening, now she drinks it only in the morning."
+    },
+    {
+     "prompt": "Мы лю́бим теа́тр, но не ___ (мочь) ча́сто туда́ ходи́ть, потому́ что биле́ты в теа́тр сто́ят о́чень до́рого.",
+     "answers": [
+      "мо́жем"
+     ],
+     "en": "We love the theatre but can't go there often because theatre tickets are very expensive."
+    },
+    {
+     "prompt": "Не понима́ю, как ты ___ (мочь) спать, когда́ в ко́мнате рабо́тает телеви́зор.",
+     "answers": [
+      "мо́жешь"
+     ],
+     "en": "I don't understand how you can sleep when the TV is on in the room."
+    },
+    {
+     "prompt": "Я бо́льше не ___ (мочь) рабо́тать! Я хочу́ в о́тпуск!",
+     "answers": [
+      "могу́"
+     ],
+     "en": "I can't work any more! I want to go on holiday!"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 202,
+   "instruction": "Choose the correct form: е́здить or ходи́ть.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Где вы бы́ли? – Мы ___ в Москву́.",
+     "options": [
+      "е́здили",
+      "ходи́ли"
+     ],
+     "answers": [
+      "е́здили"
+     ],
+     "en": "Where were you? – We went to Moscow."
+    },
+    {
+     "prompt": "Где вы бы́ли? – Мы ___ в теа́тр.",
+     "options": [
+      "е́здили",
+      "ходи́ли"
+     ],
+     "answers": [
+      "ходи́ли"
+     ],
+     "en": "Where were you? – We went to the theatre."
+    },
+    {
+     "prompt": "Ната́ша вчера́ ___ в клуб на дискоте́ку.",
+     "options": [
+      "е́здила",
+      "ходи́ла"
+     ],
+     "answers": [
+      "ходи́ла"
+     ],
+     "en": "Yesterday Natasha went to a club to a disco."
+    },
+    {
+     "prompt": "В а́вгусте Све́та ___ на мо́ре в Ту́нис.",
+     "options": [
+      "е́здила",
+      "ходи́ла"
+     ],
+     "answers": [
+      "е́здила"
+     ],
+     "en": "In August Sveta went to the sea in Tunisia."
+    },
+    {
+     "prompt": "В ноябре́ мы ___ в о́тпуск в А́встрию.",
+     "options": [
+      "е́здили",
+      "ходи́ли"
+     ],
+     "answers": [
+      "е́здили"
+     ],
+     "en": "In November we went on holiday to Austria."
+    },
+    {
+     "prompt": "В выходны́е на́ша семья́ ___ на да́чу.",
+     "options": [
+      "е́здила",
+      "ходи́ла"
+     ],
+     "answers": [
+      "е́здила"
+     ],
+     "en": "At the weekend our family went to the summer cottage."
+    },
+    {
+     "prompt": "Вчера́ Серге́й не ___ на рабо́ту в о́фис.",
+     "options": [
+      "е́здил",
+      "ходи́л"
+     ],
+     "answers": [
+      "ходи́л"
+     ],
+     "en": "Yesterday Sergey didn't go to work at the office."
+    },
+    {
+     "prompt": "В ию́ле Ива́н ___ в командиро́вку в Пари́ж.",
+     "options": [
+      "е́здил",
+      "ходи́л"
+     ],
+     "answers": [
+      "е́здил"
+     ],
+     "en": "In July Ivan went on a business trip to Paris."
+    },
+    {
+     "prompt": "В пя́тницу мои́ друзья́ ___ на рок-ко́нцерт.",
+     "options": [
+      "е́здили",
+      "ходи́ли"
+     ],
+     "answers": [
+      "ходи́ли"
+     ],
+     "en": "On Friday my friends went to a rock concert."
+    },
+    {
+     "prompt": "Во вто́рник де́ти ___ в цирк.",
+     "options": [
+      "е́здили",
+      "ходи́ли"
+     ],
+     "answers": [
+      "ходи́ли"
+     ],
+     "en": "On Tuesday the children went to the circus."
+    },
+    {
+     "prompt": "Андре́й ___ в Герма́нию в ма́е.",
+     "options": [
+      "е́здил",
+      "ходи́л"
+     ],
+     "answers": [
+      "е́здил"
+     ],
+     "en": "Andrey went to Germany in May."
+    },
+    {
+     "prompt": "Моя́ сестра́ ___ отдыха́ть в Кита́й.",
+     "options": [
+      "е́здила",
+      "ходи́ла"
+     ],
+     "answers": [
+      "е́здила"
+     ],
+     "en": "My sister went to China for a holiday."
+    },
+    {
+     "prompt": "В четве́рг мой брат ___ на стадио́н смотре́ть матч «Зени́т-Спарта́к».",
+     "options": [
+      "е́здил",
+      "ходи́л"
+     ],
+     "answers": [
+      "ходи́л"
+     ],
+     "en": "On Thursday my brother went to the stadium to watch the Zenit–Spartak match."
+    },
+    {
+     "prompt": "В январе́ мои́ роди́тели ___ отдыха́ть в Швейца́рию.",
+     "options": [
+      "е́здили",
+      "ходи́ли"
+     ],
+     "answers": [
+      "е́здили"
+     ],
+     "en": "In January my parents went on holiday to Switzerland."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "page": 203,
+   "instruction": "Choose the correct form of е́здить/е́хать or ходи́ть/идти́.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Анто́н ча́сто ___ в командиро́вки в Москву́.",
+     "options": [
+      "е́здит",
+      "хо́дит"
+     ],
+     "answers": [
+      "е́здит"
+     ],
+     "en": "Anton often goes on business trips to Moscow."
+    },
+    {
+     "prompt": "Сейча́с мы ре́дко ___ в теа́тр.",
+     "options": [
+      "е́здим",
+      "хо́дим"
+     ],
+     "answers": [
+      "хо́дим"
+     ],
+     "en": "Now we rarely go to the theatre."
+    },
+    {
+     "prompt": "Обы́чно в выходны́е я ___ на да́чу.",
+     "options": [
+      "е́зжу",
+      "хожу́"
+     ],
+     "answers": [
+      "е́зжу"
+     ],
+     "en": "Usually at the weekend I go to the summer cottage."
+    },
+    {
+     "prompt": "Обы́чно мы ___ отдыха́ть в Еги́пет.",
+     "options": [
+      "е́здим",
+      "хо́дим"
+     ],
+     "answers": [
+      "е́здим"
+     ],
+     "en": "Usually we go to Egypt for a holiday."
+    },
+    {
+     "prompt": "Он всегда́ ___ в э́тот спорт-бар смотре́ть футбо́л.",
+     "options": [
+      "е́здит",
+      "хо́дит"
+     ],
+     "answers": [
+      "хо́дит"
+     ],
+     "en": "He always goes to this sports bar to watch football."
+    },
+    {
+     "prompt": "Вы ча́сто ___ в э́тот клуб?",
+     "options": [
+      "е́здите",
+      "хо́дите"
+     ],
+     "answers": [
+      "хо́дите"
+     ],
+     "en": "Do you often go to this club?"
+    },
+    {
+     "prompt": "Мои́ друзья́ ча́сто ___ во Фра́нцию.",
+     "options": [
+      "е́здят",
+      "хо́дят"
+     ],
+     "answers": [
+      "е́здят"
+     ],
+     "en": "My friends often go to France."
+    },
+    {
+     "prompt": "За́втра Никола́й ___ в командиро́вку.",
+     "options": [
+      "е́дет",
+      "идёт"
+     ],
+     "answers": [
+      "е́дет"
+     ],
+     "en": "Tomorrow Nikolai is going on a business trip."
+    },
+    {
+     "prompt": "Что ты бу́дешь де́лать в выходны́е? – В суббо́ту я ___ на да́чу.",
+     "options": [
+      "е́ду",
+      "иду́"
+     ],
+     "answers": [
+      "е́ду"
+     ],
+     "en": "What will you do at the weekend? – On Saturday I am going to the summer cottage."
+    },
+    {
+     "prompt": "За́втра Ната́ша ___ в теа́тр.",
+     "options": [
+      "е́дет",
+      "идёт"
+     ],
+     "answers": [
+      "идёт"
+     ],
+     "en": "Tomorrow Natasha is going to the theatre."
+    },
+    {
+     "prompt": "Ско́ро мои́ друзья́ ___ рабо́тать в Швейца́рию.",
+     "options": [
+      "е́дут",
+      "иду́т"
+     ],
+     "answers": [
+      "е́дут"
+     ],
+     "en": "Soon my friends are going to work in Switzerland."
+    },
+    {
+     "prompt": "В сре́ду Серге́й ___ в Москву́.",
+     "options": [
+      "е́дет",
+      "идёт"
+     ],
+     "answers": [
+      "е́дет"
+     ],
+     "en": "On Wednesday Sergey is going to Moscow."
+    },
+    {
+     "prompt": "Когда́ ты ___ в командиро́вку? – За́втра.",
+     "options": [
+      "е́дешь",
+      "идёшь"
+     ],
+     "answers": [
+      "е́дешь"
+     ],
+     "en": "When are you going on a business trip? – Tomorrow."
+    },
+    {
+     "prompt": "В суббо́ту мы ___ в Эрмита́ж.",
+     "options": [
+      "е́дем",
+      "идём"
+     ],
+     "answers": [
+      "идём"
+     ],
+     "en": "On Saturday we are going to the Hermitage."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "page": 203,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Когда́ Анто́н был в командиро́вке? – Он ___ в командиро́вку в Бе́льгию в декабре́.",
+     "options": [
+      "е́здил",
+      "е́здит",
+      "е́дет"
+     ],
+     "answers": [
+      "е́здил"
+     ],
+     "en": "When was Anton on a business trip? – He went on a business trip to Belgium in December."
+    },
+    {
+     "prompt": "Когда́ у тебя́ бу́дет командиро́вка? – Я ___ в командиро́вку в ма́е.",
+     "options": [
+      "е́здил",
+      "е́зжу",
+      "е́ду"
+     ],
+     "answers": [
+      "е́ду"
+     ],
+     "en": "When will you have a business trip? – I am going on a business trip in May."
+    },
+    {
+     "prompt": "Сейча́с я ча́сто ___ в командиро́вки в Москву́ и в Ло́ндон.",
+     "options": [
+      "е́здил",
+      "е́зжу",
+      "е́ду"
+     ],
+     "answers": [
+      "е́зжу"
+     ],
+     "en": "Now I often go on business trips to Moscow and London."
+    },
+    {
+     "prompt": "Когда́ вы отдыха́ли в Ту́рции? – Мы ___ туда́ в сентябре́.",
+     "options": [
+      "е́здили",
+      "е́здим",
+      "е́дем"
+     ],
+     "answers": [
+      "е́здили"
+     ],
+     "en": "When did you holiday in Turkey? – We went there in September."
+    },
+    {
+     "prompt": "Ната́ша, ты была́ в Москве́? – Да. Я ___ туда́.",
+     "options": [
+      "е́здила",
+      "е́зжу",
+      "е́ду"
+     ],
+     "answers": [
+      "е́здила"
+     ],
+     "en": "Natasha, have you been to Moscow? – Yes. I went there."
+    },
+    {
+     "prompt": "Где вы бы́ли? – Мы ___ на да́чу.",
+     "options": [
+      "е́здили",
+      "е́здим",
+      "е́дем"
+     ],
+     "answers": [
+      "е́здили"
+     ],
+     "en": "Where were you? – We went to the summer cottage."
+    },
+    {
+     "prompt": "Мои́ друзья́ обы́чно ___ отдыха́ть в Испа́нию.",
+     "options": [
+      "е́здили",
+      "е́здят",
+      "е́дут"
+     ],
+     "answers": [
+      "е́здят"
+     ],
+     "en": "My friends usually go to Spain for a holiday."
+    },
+    {
+     "prompt": "У меня́ ско́ро бу́дет о́тпуск. Я ___ в Гре́цию на Кипр.",
+     "options": [
+      "е́здил",
+      "е́зжу",
+      "е́ду"
+     ],
+     "answers": [
+      "е́ду"
+     ],
+     "en": "I will have a holiday soon. I am going to Cyprus in Greece."
+    },
+    {
+     "prompt": "За́втра на́ши студе́нты ___ на экску́рсию в Но́вгород.",
+     "options": [
+      "е́здили",
+      "е́здят",
+      "е́дут"
+     ],
+     "answers": [
+      "е́дут"
+     ],
+     "en": "Tomorrow our students are going on an excursion to Novgorod."
+    },
+    {
+     "prompt": "Где Све́та отдыха́ла? – Она́ ___ в Еги́пет.",
+     "options": [
+      "е́здила",
+      "е́здит",
+      "е́дет"
+     ],
+     "answers": [
+      "е́здила"
+     ],
+     "en": "Where did Sveta holiday? – She went to Egypt."
+    },
+    {
+     "prompt": "Анто́н, что бу́дешь де́лать в выходны́е? – В пя́тницу ве́чером я ___ на да́чу.",
+     "options": [
+      "е́здил",
+      "е́зжу",
+      "е́ду"
+     ],
+     "answers": [
+      "е́ду"
+     ],
+     "en": "Anton, what will you do at the weekend? – On Friday evening I am going to the summer cottage."
+    },
+    {
+     "prompt": "Мари́на, где ты была́ в выходны́е? – Я ___ на экску́рсию в Но́вгород.",
+     "options": [
+      "е́здила",
+      "е́зжу",
+      "е́ду"
+     ],
+     "answers": [
+      "е́здила"
+     ],
+     "en": "Marina, where were you at the weekend? – I went on an excursion to Novgorod."
+    },
+    {
+     "prompt": "В выходны́е мы обы́чно ___ на да́чу.",
+     "options": [
+      "е́здили",
+      "е́здим",
+      "е́дем"
+     ],
+     "answers": [
+      "е́здим"
+     ],
+     "en": "At weekends we usually go to the summer cottage."
+    },
+    {
+     "prompt": "Где отдыха́ли твои́ друзья́? – Они́ ___ во Фра́нцию.",
+     "options": [
+      "е́здили",
+      "е́здят",
+      "е́дут"
+     ],
+     "answers": [
+      "е́здили"
+     ],
+     "en": "Where did your friends holiday? – They went to France."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "page": 205,
+   "instruction": "Fill in the gaps with the verbs ЕЗДИТЬ or ЕХАТЬ in the correct form.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Где вы отдыха́ли? – Мы ___ в Испа́нию.",
+     "answers": [
+      "е́здили"
+     ],
+     "en": "Where did you holiday? – We went to Spain."
+    },
+    {
+     "prompt": "Обы́чно мои́ роди́тели ___ отдыха́ть в Ту́рцию.",
+     "answers": [
+      "е́здят"
+     ],
+     "en": "Usually my parents go to Turkey for a holiday."
+    },
+    {
+     "prompt": "Когда́ у тебя́ бу́дет командиро́вка? – Я ___ в командиро́вку в ма́рте.",
+     "answers": [
+      "е́ду"
+     ],
+     "en": "When will you have a business trip? – I am going on a business trip in March."
+    },
+    {
+     "prompt": "Ско́ро наш теа́тр ___ на гастро́ли в Евро́пу.",
+     "answers": [
+      "е́дет"
+     ],
+     "en": "Soon our theatre is going on tour to Europe."
+    },
+    {
+     "prompt": "Ты ча́сто ___ в командиро́вки? – Да, я ча́сто ___ в командиро́вки.",
+     "answers": [
+      "е́здишь / е́зжу"
+     ],
+     "en": "Do you often go on business trips? – Yes, I often go on business trips."
+    },
+    {
+     "prompt": "Ра́ньше мы ча́сто ___ отдыха́ть на мо́ре, а сейча́с ___ ре́дко, потому́ что биле́ты сто́ят о́чень до́рого.",
+     "answers": [
+      "е́здили / е́здим"
+     ],
+     "en": "We used to often go to the sea for a holiday, but now we go rarely because tickets are very expensive."
+    },
+    {
+     "prompt": "Студе́нты бы́ли на экску́рсии в Но́вгороде? – Да, они́ уже́ ___ туда́. А за́втра на́ши студе́нты ___ на экску́рсию в Москву́.",
+     "answers": [
+      "е́здили / е́дут"
+     ],
+     "en": "Were the students on an excursion in Novgorod? – Yes, they already went there. And tomorrow our students are going on an excursion to Moscow."
+    },
+    {
+     "prompt": "Сейча́с Анто́н ре́дко ___ в командиро́вки в Кита́й, а ра́ньше ___ ча́сто.",
+     "answers": [
+      "е́здит / е́здил"
+     ],
+     "en": "Now Anton rarely goes on business trips to China, but before he went often."
+    },
+    {
+     "prompt": "У меня́ ско́ро бу́дет о́тпуск. Я ___ отдыха́ть на мо́ре в Ита́лию.",
+     "answers": [
+      "е́ду"
+     ],
+     "en": "I will have a holiday soon. I am going to the sea in Italy for a holiday."
+    },
+    {
+     "prompt": "Где вы бы́ли в выходны́е? – Мы ___ на да́чу.",
+     "answers": [
+      "е́здили"
+     ],
+     "en": "Where were you at the weekend? – We went to the summer cottage."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "page": 205,
+   "instruction": "Fill in the blanks with the correct form of the words and verbs in the brackets (include the needed prepositions).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ (Мы) ско́ро бу́дет о́тпуск. – И куда́ вы ___ (ездить/ехать)? – Ещё не зна́ю. Я ___ (хотеть) ___ (Италия), а моя́ жена́ ___ (хотеть) ___ (Мальдивы).",
+     "answers": [
+      "У нас / е́дете / хочу́ / в Ита́лию / хо́чет / на Мальди́вы"
+     ],
+     "en": "We will have a holiday soon. – And where are you going? – I don't know yet. I want to go to Italy, and my wife wants to go to the Maldives."
+    },
+    {
+     "prompt": "___ (Что) вы говори́те? – Мы говори́м ___ (фильм «Голо́дные игры́»). Ты уже́ смотре́л э́тот фильм? – Ещё нет. Я ___ (ходить/идти) ___ («Голо́дные игры́») за́втра.",
+     "answers": [
+      "О чём / о фи́льме «Голо́дные игры́» / иду́ / на «Голо́дные игры́»"
+     ],
+     "en": "What are you talking about? – We are talking about the film The Hunger Games. Have you seen this film yet? – Not yet. I am going to see The Hunger Games tomorrow."
+    },
+    {
+     "prompt": "Что ты бу́дешь де́лать ___ (выходные)? – ___ (Пятница) я ___ (ездить/ехать) ___ (карнавал) ___ (Мексика). – А когда́ обра́тно? – Обра́тно ___ (утро) ___ (понедельник).",
+     "answers": [
+      "в выходны́е / В пя́тницу / е́ду / на карнава́л / в Ме́ксику / у́тром / в понеде́льник"
+     ],
+     "en": "What will you do at the weekend? – On Friday I am going to a carnival in Mexico. – And when are you coming back? – Back on Monday morning."
+    },
+    {
+     "prompt": "Ра́ньше мы ча́сто ___ (ходить/идти) ___ (театр), а сейча́с ___ (ходить/идти) ре́дко, потому́ что биле́ты ___ (стоить) о́чень до́рого.",
+     "answers": [
+      "ходи́ли / в теа́тр / хо́дим / сто́ят"
+     ],
+     "en": "We used to go to the theatre often, but now we go rarely because tickets cost a lot."
+    },
+    {
+     "prompt": "Ива́н, когда́ ___ (ты) был о́тпуск? – ___ (Июль). Я ___ (ездить/ехать) ___ (Швейцария).",
+     "answers": [
+      "у тебя́ / В ию́ле / е́здил / в Швейца́рию"
+     ],
+     "en": "Ivan, when was your holiday? – In July. I went to Switzerland."
+    }
+   ]
+  }
+ ]
+}

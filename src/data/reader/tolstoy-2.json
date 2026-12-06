@@ -1,0 +1,497 @@
+{
+ "id": "tolstoy-2",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 65,
+ "titleRu": "Слепо́й и глухо́й",
+ "titleEn": "The Blind Man and the Deaf Man",
+ "level": 3,
+ "summaryEn": "A blind man and a deaf man go to steal peas from someone else's field. Each misunderstands the other, so the blind man trips and falls and the deaf man runs off, thinking he was told to run.",
+ "moral": "Two people who cannot communicate cannot help each other, and a plan built on one person's hearing and the other's sight falls apart as soon as they misunderstand each other. It is also a joke about thieves who get into trouble through their own foolishness.",
+ "culture": [
+  {
+   "title": "What is a быль?",
+   "text": "Tolstoy labels this story «быль», meaning 'something that really happened' or 'a true story'. It is a traditional Russian category, different from a сказка (fairy tale). Whether or not the events were literally true, the label presents the story as a real incident, much like the English 'a true tale'."
+  },
+  {
+   "title": "Межа́: the strip between fields",
+   "text": "In the 19th-century Russian countryside, peasant land was divided into long narrow strips. A межа́ was the unploughed strip of grass or earth between two fields, serving as a boundary. It was easy to trip over, especially for a blind man. The word is now rare outside the countryside and literary language."
+  },
+  {
+   "title": "Wordplay you can hear",
+   "text": "The humour depends on sound. «Стручи́ст» (full of pods) sounds like «стучи́т» (knocks), and «межа́» (boundary strip) sounds like «бежа́ть» (to run). Tolstoy wrote for peasant children, and such jokes about mishearing were popular with them. English has similar jokes, but this one needs you to hear the Russian words."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Слепо́й и глухо́й пошли́ в чужо́е по́ле за горо́хом.",
+   "en": "A blind man and a deaf man went into someone else's field to get peas.",
+   "literal": "Blind and deaf went into foreign field after peas.",
+   "note": "Adjectives like слепо́й and глухо́й can be used as nouns ('the blind one', 'the deaf one'). За + instrumental (за горо́хом) here means 'to fetch/get something'. Пошли́ is the past plural of пойти́ ('set off'). Past tense has not been covered yet.",
+   "tokens": [
+    {
+     "t": "Слепо́й",
+     "lemma": "слепо́й",
+     "gloss": "blind man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "глухо́й",
+     "lemma": "глухо́й",
+     "gloss": "deaf man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "пошли́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "чужо́е",
+     "lemma": "чужо́й",
+     "gloss": "someone else's, foreign",
+     "gram": "adjective, neuter, accusative sg"
+    },
+    {
+     "t": "по́ле",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for, to get",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "горо́хом",
+     "lemma": "горо́х",
+     "gloss": "peas",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Глухо́й сказа́л слепо́му: «Ты слу́шай и мне ска́зывай; а я бу́ду смотре́ть — тебе́ скажу́».",
+   "en": "The deaf man said to the blind man, \"You listen and tell me; and I'll watch, and I'll tell you.\"",
+   "literal": "Deaf said to-blind: \"You listen and to-me tell; and I will look — to-you will-tell.\"",
+   "note": "Слепо́му, мне and тебе́ are dative forms ('to the blind man', 'to me', 'to you'). Слу́шай and ска́зывай are commands (imperative). Скажу́ is perfective future ('I will tell [once]'), while бу́ду смотре́ть is imperfective future ('I will be watching'). The deaf man's plan makes no sense, since he cannot hear what the blind man tells him.",
+   "tokens": [
+    {
+     "t": "Глухо́й",
+     "lemma": "глухо́й",
+     "gloss": "deaf man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "слепо́му",
+     "lemma": "слепо́й",
+     "gloss": "to the blind man",
+     "gram": "adjective used as noun, masc., dative sg"
+    },
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "слу́шай",
+     "lemma": "слу́шать",
+     "gloss": "listen",
+     "gram": "verb, imperative, ty-form"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ска́зывай",
+     "lemma": "ска́зывать",
+     "gloss": "tell",
+     "gram": "verb, imperative, imperfective",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "бу́ду",
+     "lemma": "быть",
+     "gloss": "will",
+     "gram": "verb, future, 1st sg"
+    },
+    {
+     "t": "смотре́ть",
+     "lemma": "смотре́ть",
+     "gloss": "look, watch",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "скажу́",
+     "lemma": "сказа́ть",
+     "gloss": "I will tell",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Вот они́ зашли́ в горо́х и се́ли.",
+   "en": "So they went into the peas and sat down.",
+   "literal": "Here they walked-in into peas and sat.",
+   "note": "Вот here is a storytelling word meaning 'so' or 'well then'. В горо́х (accusative) means 'into the peas', showing movement. Compare в горо́хе (prepositional), 'in the peas', showing location.",
+   "tokens": [
+    {
+     "t": "Вот",
+     "lemma": "вот",
+     "gloss": "so, well",
+     "gram": "particle"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative plural"
+    },
+    {
+     "t": "зашли́",
+     "lemma": "зайти́",
+     "gloss": "went in, walked in",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "горо́х",
+     "lemma": "горо́х",
+     "gloss": "peas (pea plants)",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "се́ли",
+     "lemma": "сесть",
+     "gloss": "sat down",
+     "gram": "verb, past, plural, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Слепо́й ощу́пал горо́х и говори́т: «Стручи́ст».",
+   "en": "The blind man felt the peas and says, \"Pod-full.\"",
+   "literal": "Blind felt-over peas and says: \"Podded.\"",
+   "note": "Tolstoy switches from past tense (ощу́пал) to present (говори́т) to make the story more lively; Russian does this often. Стручи́ст is a dialect or made-up adjective meaning 'full of pods'. It sounds like стучи́т ('knocks'), which sets up the joke.",
+   "tokens": [
+    {
+     "t": "Слепо́й",
+     "lemma": "слепо́й",
+     "gloss": "blind man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "ощу́пал",
+     "lemma": "ощу́пать",
+     "gloss": "felt over, touched",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "горо́х",
+     "lemma": "горо́х",
+     "gloss": "peas",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Стручи́ст",
+     "lemma": "стручи́стый",
+     "gloss": "full of pods, podded",
+     "gram": "adjective, short form, masc.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А глухо́й говори́т: «Где стучи́т?»",
+   "en": "And the deaf man says, \"Where is it knocking?\"",
+   "literal": "And deaf says: \"Where knocks?\"",
+   "note": "The deaf man mishears стручи́ст as стучи́т ('it is knocking'). Russian has no 'it' here: стучи́т alone means 'something is knocking'.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "глухо́й",
+     "lemma": "глухо́й",
+     "gloss": "deaf man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Где",
+     "lemma": "где",
+     "gloss": "where",
+     "gram": null
+    },
+    {
+     "t": "стучи́т",
+     "lemma": "стуча́ть",
+     "gloss": "knocks",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Слепо́й спотыкну́лся на межу́ и упа́л.",
+   "en": "The blind man stumbled on a boundary strip and fell.",
+   "literal": "Blind stumbled onto boundary and fell.",
+   "note": "Спотыкну́ться is Tolstoy's older form; the modern word is споткну́ться. На межу́ (accusative) shows the direction of the stumble, 'onto the boundary'. Межу́ is the accusative of межа́.",
+   "tokens": [
+    {
+     "t": "Слепо́й",
+     "lemma": "слепо́й",
+     "gloss": "blind man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "спотыкну́лся",
+     "lemma": "спотыкну́ться",
+     "gloss": "stumbled, tripped",
+     "gram": "verb, past, masc., reflexive, perfective",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, on",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "межу́",
+     "lemma": "межа́",
+     "gloss": "boundary strip between fields",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "упа́л",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Глухо́й спроси́л: «Что ты?»",
+   "en": "The deaf man asked, \"What's the matter with you?\"",
+   "literal": "Deaf asked: \"What you?\"",
+   "note": "Что ты? is a short colloquial question meaning 'What's wrong with you?' or 'What are you doing?'. There is no verb; the meaning comes from the situation. The deaf man sees the blind man fall and asks what happened.",
+   "tokens": [
+    {
+     "t": "Глухо́й",
+     "lemma": "глухо́й",
+     "gloss": "deaf man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "спроси́л",
+     "lemma": "спроси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": null
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    }
+   ]
+  },
+  {
+   "ru": "Слепо́й говори́т: «Межа́!»",
+   "en": "The blind man says, \"A boundary strip!\"",
+   "literal": "Blind says: \"Boundary!\"",
+   "note": "The blind man simply names what he tripped on. This word is the second half of the joke, because межа́ sounds like бежа́ть.",
+   "tokens": [
+    {
+     "t": "Слепо́й",
+     "lemma": "слепо́й",
+     "gloss": "blind man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Межа́",
+     "lemma": "межа́",
+     "gloss": "boundary strip between fields",
+     "gram": "noun, fem., nominative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Глухо́й говори́т: «Бежа́ть?» — и побежа́л.",
+   "en": "The deaf man says, \"Run?\" — and ran.",
+   "literal": "Deaf says: \"To-run?\" — and ran-off.",
+   "note": "The deaf man mishears межа́ as бежа́ть ('to run') and turns it into a question: 'Should we run?'. Побежа́л is the perfective past of бежа́ть and means 'set off running'. The prefix по- marks the start of the action.",
+   "tokens": [
+    {
+     "t": "Глухо́й",
+     "lemma": "глухо́й",
+     "gloss": "deaf man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Бежа́ть",
+     "lemma": "бежа́ть",
+     "gloss": "to run",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "побежа́л",
+     "lemma": "побежа́ть",
+     "gloss": "ran off, started running",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А слепо́й за ним.",
+   "en": "And the blind man ran after him.",
+   "literal": "And blind after him.",
+   "note": "There is no verb. Russian often leaves out a verb of motion when it is clear from the previous sentence, so we understand 'ran'. Ним (not него) is used because the pronoun follows a preposition: за + него becomes за ним (instrumental).",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "слепо́й",
+     "lemma": "слепо́й",
+     "gloss": "blind man",
+     "gram": "adjective used as noun, masc., nominative sg"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "after, behind",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ним",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, instrumental, after preposition"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "past tense of perfective verbs (пошли, сказал, упал, побежал)",
+  "accusative after в/на for direction (в чужое поле, на межу)",
+  "future tense (буду смотреть, скажу)",
+  "imperatives (слушай, говори)"
+ ]
+}

@@ -1,0 +1,2188 @@
+{
+ "id": "tolstoy-27",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Рассказ",
+ "words": 330,
+ "titleRu": "Как мальчи́к расска́зывал о том, как он де́душке нашёл пчели́ных ма́ток",
+ "titleEn": "How a Boy Told How He Found Queen Bees for His Grandfather",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "past tense",
+  "verbs of motion with prefixes",
+  "accusative and prepositional",
+  "reported speech"
+ ],
+ "summaryEn": "A boy visits his grandfather's apiary, hears young queen bees piping in a hive, and next day watches Grandfather hive a swarm and point out the queen. Grandfather rewards him with honey, and the boy proudly explains why to his mother.",
+ "moral": "Curiosity and a willingness to help are rewarded. Grandfather teaches by showing, and the boy learns calm and respect for the bees.",
+ "culture": [
+  {
+   "title": "Bees and honey in the Russian village",
+   "text": "Beekeeping was an old and respected trade in Russia, and honey was the main sweetener long before sugar became cheap. A пчельник (apiary) was often a small hut with hives, where the beekeeper lived all summer, as the grandfather does here. Visiting him and getting a piece of honeycomb was a real treat for a village child."
+  },
+  {
+   "title": "The queen as «царь в народе»",
+   "text": "Grandfather compares the queen bee to a tsar among the people. In Tolstoy's time the tsar was seen as the natural head of the whole community, so this was an everyday comparison for peasants. Notice that the word матка is feminine, but the comparison uses the masculine царь. English speakers would more naturally say queen."
+  },
+  {
+   "title": "Grandfather and grandson",
+   "text": "In Russian peasant families grandparents often raised and taught the children while the parents worked. The mother calls the grandfather баловник, someone who spoils the child, but she says it kindly. The phrase бог даст (God willing) shows how everyday speech then was full of references to God, much as God willing or touch wood is in English."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Мой де́душка ле́том жил на пче́льнике.",
+   "en": "My grandfather lived in the apiary in summer.",
+   "literal": "My grandfather in-summer lived on apiary.",
+   "note": "Russian uses на (on/at) with places like пчельник, as with на даче or на ферме. «Летом» (in summer) is the instrumental case, used for seasons.",
+   "tokens": [
+    {
+     "t": "Мой",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive pronoun, masc. nominative"
+    },
+    {
+     "t": "де́душка",
+     "lemma": "де́душка",
+     "gloss": "grandfather",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ле́том",
+     "lemma": "ле́то",
+     "gloss": "in summer",
+     "gram": "noun, neut., instrumental sg (adverbial use)"
+    },
+    {
+     "t": "жил",
+     "lemma": "жить",
+     "gloss": "lived",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, at",
+     "gram": "preposition"
+    },
+    {
+     "t": "пче́льнике",
+     "lemma": "пче́льник",
+     "gloss": "apiary, bee yard",
+     "gram": "noun, masc., prepositional sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ я приха́живал к нему́, он дава́л мне мёду.",
+   "en": "When I used to visit him, he would give me honey.",
+   "literal": "When I used-to-come to him, he gave to-me honey.",
+   "note": "Both verbs are imperfective, so they describe repeated actions (used to…). «Мёду» is a partitive genitive (some honey).",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "приха́живал",
+     "lemma": "приха́живать",
+     "gloss": "used to come, used to visit",
+     "gram": "verb, imperfective, past, masc. (repeated action)",
+     "old": true
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "нему́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, dative (after preposition)"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "дава́л",
+     "lemma": "дава́ть",
+     "gloss": "gave, used to give",
+     "gram": "verb, imperfective, past, masc."
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "мёду",
+     "lemma": "мёд",
+     "gloss": "some honey",
+     "gram": "noun, masc., partitive genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н раз я пришёл на пче́льник и стал ходи́ть промеж у́льев.",
+   "en": "Once I came to the apiary and began to walk between the hives.",
+   "literal": "One time I came on apiary and started to-walk between hives.",
+   "note": "«Стал» plus an infinitive means began to. «Промеж» is an old form of между (between) and takes the genitive.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc."
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came, arrived",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "to, onto",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "пче́льник",
+     "lemma": "пче́льник",
+     "gloss": "apiary",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "ходи́ть",
+     "lemma": "ходи́ть",
+     "gloss": "to walk",
+     "gram": "verb, infinitive (verb of motion)"
+    },
+    {
+     "t": "промеж",
+     "lemma": "промеж",
+     "gloss": "between, among",
+     "gram": "preposition + genitive",
+     "old": true
+    },
+    {
+     "t": "у́льев",
+     "lemma": "у́лей",
+     "gloss": "hives",
+     "gram": "noun, masc., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Я не боя́лся пчёл, потому́ что дед научи́л меня́ ти́хо ходи́ть по осеку́.",
+   "en": "I was not afraid of the bees, because Grandfather had taught me to walk quietly in the apiary.",
+   "literal": "I not feared bees, because that grandfather taught me quietly to-walk on apiary-place.",
+   "note": "Tolstoy's own footnote explains осек: a place where bees are kept. «Бояться» takes the genitive (боя́лся пчёл). English would say afraid of the bees.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "боя́лся",
+     "lemma": "боя́ться",
+     "gloss": "was afraid of",
+     "gram": "verb, imperfective, past, masc., takes genitive"
+    },
+    {
+     "t": "пчёл",
+     "lemma": "пчела́",
+     "gloss": "bees",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "потому́ что",
+     "lemma": "потому́ что",
+     "gloss": "because",
+     "gram": "conjunction"
+    },
+    {
+     "t": "дед",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "научи́л",
+     "lemma": "нау́чить",
+     "gloss": "taught",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "ти́хо",
+     "lemma": "ти́хо",
+     "gloss": "quietly",
+     "gram": "adverb"
+    },
+    {
+     "t": "ходи́ть",
+     "lemma": "ходи́ть",
+     "gloss": "to walk",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "around, over",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "осеку́",
+     "lemma": "осе́к",
+     "gloss": "apiary (place where bees are kept)",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "И пчёлы привы́кли ко мне́ и не куса́ли.",
+   "en": "And the bees got used to me and did not sting.",
+   "literal": "And bees got-used to me and not bit.",
+   "note": "«Привыкнуть к» takes the dative (get used to someone). The imperfective «не кусали» means they did not sting, in general, not once.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "пчёлы",
+     "lemma": "пчела́",
+     "gloss": "bees",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "привы́кли",
+     "lemma": "привы́кнуть",
+     "gloss": "got used",
+     "gram": "verb, perfective, past, pl."
+    },
+    {
+     "t": "ко",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "куса́ли",
+     "lemma": "куса́ть",
+     "gloss": "bit, stung",
+     "gram": "verb, imperfective, past, pl."
+    }
+   ]
+  },
+  {
+   "ru": "В одно́м у́лье я услыха́л, что́-то кво́хчет.",
+   "en": "In one hive I heard something clucking.",
+   "literal": "In one hive I heard, something clucks.",
+   "note": "Tolstoy leaves out «что» before «что-то», so the clause is abrupt, as in a child's speech. «Квохтать» is how a hen clucks, here used for the sound of the young queens.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "одно́м",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., prepositional"
+    },
+    {
+     "t": "у́лье",
+     "lemma": "у́лей",
+     "gloss": "hive",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услы́хать",
+     "gloss": "heard",
+     "gram": "verb, perfective, past, masc.",
+     "old": true
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "indefinite pronoun"
+    },
+    {
+     "t": "кво́хчет",
+     "lemma": "квохта́ть",
+     "gloss": "clucks",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я пришёл к де́ду в избу́шку и рассказа́л ему́.",
+   "en": "I went to Grandfather in his little hut and told him.",
+   "literal": "I came to grandfather into hut and told to-him.",
+   "note": "«В избушку» uses the accusative because it shows direction (into the hut).",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "де́ду",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "избу́шку",
+     "lemma": "избу́шка",
+     "gloss": "little hut",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "рассказа́л",
+     "lemma": "рассказа́ть",
+     "gloss": "told",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "him, to him",
+     "gram": "pronoun, dative"
+    }
+   ]
+  },
+  {
+   "ru": "Он пошёл со мно́ю, сам послу́шал и сказа́л: «Из э́того у́лья уже́ вы́летел оди́н рой, перва́к, с ста́рой ма́ткой; а тепе́рь молоды́е ма́тки вы́велись.",
+   "en": "He went with me, listened himself and said: «One swarm has already flown out of this hive, the first one, with the old queen; and now young queens have hatched.",
+   "literal": "He went with me, himself listened and said: From this hive already flew-out one swarm, first-swarm, with old queen; and now young queens hatched.",
+   "note": "«Со мною» is an older, longer form of «со мной» (instrumental). «Первак» is the first swarm of the season. «Вылетел один рой» puts the verb before the subject, which is common when introducing something new.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "со",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "мно́ю",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, instrumental (long form of «мной»)"
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "himself",
+     "gram": "emphatic pronoun, masc."
+    },
+    {
+     "t": "послу́шал",
+     "lemma": "послу́шать",
+     "gloss": "listened",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "Из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "э́того",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, masc., genitive"
+    },
+    {
+     "t": "у́лья",
+     "lemma": "у́лей",
+     "gloss": "hive",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "уже́",
+     "lemma": "уже́",
+     "gloss": "already",
+     "gram": "adverb"
+    },
+    {
+     "t": "вы́летел",
+     "lemma": "вы́лететь",
+     "gloss": "flew out",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc."
+    },
+    {
+     "t": "рой",
+     "lemma": "рой",
+     "gloss": "swarm",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "перва́к",
+     "lemma": "перва́к",
+     "gloss": "first swarm of the season",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ста́рой",
+     "lemma": "ста́рый",
+     "gloss": "old",
+     "gram": "adjective, fem., instrumental"
+    },
+    {
+     "t": "ма́ткой",
+     "lemma": "ма́тка",
+     "gloss": "queen bee",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "молоды́е",
+     "lemma": "молодо́й",
+     "gloss": "young",
+     "gram": "adjective, nominative pl"
+    },
+    {
+     "t": "ма́тки",
+     "lemma": "ма́тка",
+     "gloss": "queen bees",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "вы́велись",
+     "lemma": "вы́вестись",
+     "gloss": "hatched",
+     "gram": "verb, perfective, past, pl., reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Э́то они́ крича́т.",
+   "en": "It is they who are crying out.",
+   "literal": "This they cry.",
+   "note": "«Это» plus a pronoun and a verb stresses who is doing it: it's them making that sound. There is no verb to be in the present tense.",
+   "tokens": [
+    {
+     "t": "Э́то",
+     "lemma": "э́то",
+     "gloss": "it is, this is",
+     "gram": "demonstrative / particle"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "крича́т",
+     "lemma": "крича́ть",
+     "gloss": "cry out, shout",
+     "gram": "verb, present, 3rd pl (2nd conjugation)"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ за́втра с други́м ро́ем вылета́ть бу́дут».",
+   "en": "Tomorrow they will fly out with another swarm.»",
+   "literal": "They tomorrow with another swarm to-fly-out will.",
+   "note": "The compound future (будут + imperfective infinitive) is placed after the infinitive here for emphasis. The word order is Tolstoy's, and Russians often put the verb last.",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "за́втра",
+     "lemma": "за́втра",
+     "gloss": "tomorrow",
+     "gram": "adverb"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "други́м",
+     "lemma": "друго́й",
+     "gloss": "another, other",
+     "gram": "adjective, masc., instrumental"
+    },
+    {
+     "t": "ро́ем",
+     "lemma": "рой",
+     "gloss": "swarm",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "вылета́ть",
+     "lemma": "вылета́ть",
+     "gloss": "to fly out",
+     "gram": "verb, imperfective, infinitive"
+    },
+    {
+     "t": "бу́дут",
+     "lemma": "быть",
+     "gloss": "will (be)",
+     "gram": "verb, future auxiliary, 3rd pl"
+    }
+   ]
+  },
+  {
+   "ru": "Я спроси́л у де́душки, каки́е таки́е быва́ют ма́тки?",
+   "en": "I asked Grandfather what these queens were like.",
+   "literal": "I asked of grandfather, which such happen queens?",
+   "note": "«Какие такие» is colloquial and means what kind of… exactly. «Бывают» (happen to be, exist) suggests asking what queens are generally like. «Спросить у кого-то» (ask someone) uses у plus the genitive.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "спроси́л",
+     "lemma": "спроси́ть",
+     "gloss": "asked",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "of (ask someone)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "де́душки",
+     "lemma": "де́душка",
+     "gloss": "grandfather",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "каки́е",
+     "lemma": "како́й",
+     "gloss": "what kind of",
+     "gram": "question word, nominative pl"
+    },
+    {
+     "t": "таки́е",
+     "lemma": "тако́й",
+     "gloss": "such (colloquial filler)",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "быва́ют",
+     "lemma": "быва́ть",
+     "gloss": "there are, exist (happen to be)",
+     "gram": "verb, imperfective, present, 3rd pl"
+    },
+    {
+     "t": "ма́тки",
+     "lemma": "ма́тка",
+     "gloss": "queen bees",
+     "gram": "noun, fem., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Он сказа́л: «А ма́тка всё равно́, что царь в наро́де; без неё нельзя́ быть пчёлам».",
+   "en": "He said: «A queen is the same as a tsar among the people; bees cannot be without her.»",
+   "literal": "He said: And queen all equal, as tsar in people; without her impossible to-be to-bees.",
+   "note": "«Всё равно, что» means just the same as. «Нельзя быть пчёлам» is an impersonal construction: the bees are in the dative and «нельзя» means it is impossible.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, as for",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ма́тка",
+     "lemma": "ма́тка",
+     "gloss": "queen bee",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all",
+     "gram": "pronoun"
+    },
+    {
+     "t": "равно́",
+     "lemma": "равно́",
+     "gloss": "equal, the same",
+     "gram": "short adjective / adverb"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "as, that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "царь",
+     "lemma": "царь",
+     "gloss": "tsar",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in, among",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "наро́де",
+     "lemma": "наро́д",
+     "gloss": "people",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "без",
+     "lemma": "без",
+     "gloss": "without",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "неё",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "нельзя́",
+     "lemma": "нельзя́",
+     "gloss": "it is impossible, one cannot",
+     "gram": "predicative adverb"
+    },
+    {
+     "t": "быть",
+     "lemma": "быть",
+     "gloss": "to be",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "пчёлам",
+     "lemma": "пчела́",
+     "gloss": "for the bees",
+     "gram": "noun, fem., dative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Я спра́шивал: «А из себя́ они́ каки́е?»",
+   "en": "I asked: «And what do they look like?»",
+   "literal": "I asked: And from self they which?",
+   "note": "«Из себя какой» is an idiom for what someone looks like, or how someone appears. There is no verb to be in the present tense.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "спра́шивал",
+     "lemma": "спра́шивать",
+     "gloss": "asked",
+     "gram": "verb, imperfective, past, masc."
+    },
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "себя́",
+     "lemma": "себя́",
+     "gloss": "oneself (idiom: in appearance)",
+     "gram": "reflexive pronoun, genitive"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "каки́е",
+     "lemma": "како́й",
+     "gloss": "what kind of",
+     "gram": "question word, nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Он сказа́л: «Приходи́ за́втра; бог даст, отрои́тся, — я тебе́ покажу́ и мёду дам».",
+   "en": "He said: «Come tomorrow; God willing, the swarm will leave, and I will show you and give you honey.»",
+   "literal": "He said: Come tomorrow; god will-give, will-swarm, I to-you will-show and honey will-give.",
+   "note": "«Бог даст» means God willing. «Отроится» is a dialect word meaning that the swarm will leave the hive. The perfective future «покажу» and «дам» expresses a promise.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "Приходи́",
+     "lemma": "приходи́ть",
+     "gloss": "come",
+     "gram": "verb, imperative, 2nd sg"
+    },
+    {
+     "t": "за́втра",
+     "lemma": "за́втра",
+     "gloss": "tomorrow",
+     "gram": "adverb"
+    },
+    {
+     "t": "бог",
+     "lemma": "бог",
+     "gloss": "God",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "даст",
+     "lemma": "дать",
+     "gloss": "will give, will grant",
+     "gram": "verb, perfective, future, 3rd sg"
+    },
+    {
+     "t": "отрои́тся",
+     "lemma": "отро́иться",
+     "gloss": "will swarm off, will throw a swarm",
+     "gram": "verb, perfective, future, 3rd sg",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "покажу́",
+     "lemma": "показа́ть",
+     "gloss": "will show",
+     "gram": "verb, perfective, future, 1st sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мёду",
+     "lemma": "мёд",
+     "gloss": "some honey",
+     "gram": "noun, masc., partitive genitive sg"
+    },
+    {
+     "t": "дам",
+     "lemma": "дать",
+     "gloss": "will give",
+     "gram": "verb, perfective, future, 1st sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ я на друго́й день пришёл к де́душке, у него́ в сеня́х виси́ли две закры́тые роёвни с пчёлами.",
+   "en": "When I came to Grandfather the next day, two closed swarm baskets with bees were hanging in his entryway.",
+   "literal": "When I on other day came to grandfather, at him in entryway hung two closed swarm-baskets with bees.",
+   "note": "«У него в сенях висели» means in his entryway there hung… Russian often uses у plus a person to say where something belongs. «Сени» (always plural) are the unheated entry room of a village house. A роевня is a basket or box used to catch a swarm.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + accusative (time)"
+    },
+    {
+     "t": "друго́й",
+     "lemma": "друго́й",
+     "gloss": "next, other",
+     "gram": "adjective, masc., accusative"
+    },
+    {
+     "t": "день",
+     "lemma": "день",
+     "gloss": "day",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "де́душке",
+     "lemma": "де́душка",
+     "gloss": "grandfather",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "сеня́х",
+     "lemma": "се́ни",
+     "gloss": "entryway, porch (of a village house)",
+     "gram": "noun, pl., prepositional",
+     "old": true
+    },
+    {
+     "t": "виси́ли",
+     "lemma": "висе́ть",
+     "gloss": "were hanging",
+     "gram": "verb, imperfective, past, pl."
+    },
+    {
+     "t": "две",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral, fem."
+    },
+    {
+     "t": "закры́тые",
+     "lemma": "закры́тый",
+     "gloss": "closed",
+     "gram": "adjective, nominative pl"
+    },
+    {
+     "t": "роёвни",
+     "lemma": "роевня́",
+     "gloss": "swarm basket or box",
+     "gram": "noun, fem., nominative pl",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "пчёлами",
+     "lemma": "пчела́",
+     "gloss": "bees",
+     "gram": "noun, fem., instrumental pl"
+    }
+   ]
+  },
+  {
+   "ru": "Дед веле́л мне наде́ть се́тку и обвяза́л мне её платко́м по ше́е; пото́м взял одну́ закры́тую роёвню с пчёлами и понёс её на пче́льник.",
+   "en": "Grandfather told me to put on a net and tied it around my neck with a kerchief; then he took one closed swarm basket with bees and carried it to the apiary.",
+   "literal": "Grandfather ordered to-me to-put-on net and tied to-me it with-kerchief along neck; then took one closed swarm-basket with bees and carried it onto apiary.",
+   "note": "«Велеть кому + inf.» means to tell someone to do something. «Мне» in «обвязал мне её» is dative of the person affected (on me, for me). «Понёс» is a perfective verb of motion (set off carrying).",
+   "tokens": [
+    {
+     "t": "Дед",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "веле́л",
+     "lemma": "вели́ть",
+     "gloss": "told, ordered",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me, to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "наде́ть",
+     "lemma": "наде́ть",
+     "gloss": "to put on",
+     "gram": "verb, perfective, infinitive"
+    },
+    {
+     "t": "се́тку",
+     "lemma": "се́тка",
+     "gloss": "net (bee veil)",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "обвяза́л",
+     "lemma": "обвяза́ть",
+     "gloss": "tied around",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "on me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it, her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "платко́м",
+     "lemma": "плато́к",
+     "gloss": "with a kerchief",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "around, along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ше́е",
+     "lemma": "ше́я",
+     "gloss": "neck",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, afterwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "одну́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., accusative"
+    },
+    {
+     "t": "закры́тую",
+     "lemma": "закры́тый",
+     "gloss": "closed",
+     "gram": "adjective, fem., accusative"
+    },
+    {
+     "t": "роёвню",
+     "lemma": "роевня́",
+     "gloss": "swarm basket",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "пчёлами",
+     "lemma": "пчела́",
+     "gloss": "bees",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "понёс",
+     "lemma": "понести́",
+     "gloss": "set off carrying, carried",
+     "gram": "verb, perfective, past, masc. (motion, carrying)"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "to",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "пче́льник",
+     "lemma": "пче́льник",
+     "gloss": "apiary",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Пчёлы гуде́ли в ней.",
+   "en": "The bees were buzzing in it.",
+   "literal": "Bees buzzed in it.",
+   "note": "«Ней» is the form of «она» after a preposition (here the prepositional case, because «в» marks location). The imperfective shows an ongoing sound.",
+   "tokens": [
+    {
+     "t": "Пчёлы",
+     "lemma": "пчела́",
+     "gloss": "bees",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "гуде́ли",
+     "lemma": "гуде́ть",
+     "gloss": "were buzzing, droning",
+     "gram": "verb, imperfective, past, pl."
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ней",
+     "lemma": "она́",
+     "gloss": "it, her",
+     "gram": "pronoun, prepositional"
+    }
+   ]
+  },
+  {
+   "ru": "Я боя́лся их и запря́тал ру́ки в портки́; но мне хоте́лось посмотре́ть ма́тку, и я пошёл за де́дом.",
+   "en": "I was afraid of them and tucked my hands into my trousers, but I wanted to see the queen, and I followed Grandfather.",
+   "literal": "I feared them and hid hands into trousers; but to-me it-wanted-itself to-look-at queen, and I went after grandfather.",
+   "note": "«Мне хотелось» is an impersonal construction: to me it felt like wanting, so I wanted. «Портки» is an old rural word for trousers. «Пойти за кем-то» means to follow someone, and «за» takes the instrumental here.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "боя́лся",
+     "lemma": "боя́ться",
+     "gloss": "was afraid of",
+     "gram": "verb, imperfective, past, masc., takes genitive"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "запря́тал",
+     "lemma": "запря́тать",
+     "gloss": "hid, tucked away",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "ру́ки",
+     "lemma": "рука́",
+     "gloss": "hands",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "портки́",
+     "lemma": "портки́",
+     "gloss": "trousers",
+     "gram": "noun, pl., accusative",
+     "old": true
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "хоте́лось",
+     "lemma": "хоте́ться",
+     "gloss": "felt like, wanted",
+     "gram": "verb, past, neut., impersonal"
+    },
+    {
+     "t": "посмотре́ть",
+     "lemma": "посмотре́ть",
+     "gloss": "to look at",
+     "gram": "verb, perfective, infinitive"
+    },
+    {
+     "t": "ма́тку",
+     "lemma": "ма́тка",
+     "gloss": "queen bee",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "after, behind",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "де́дом",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "На осе́ке дед подошёл к пусто́й коло́де, прила́дил коры́тце, откры́л роёвню и вы́тряхнул из неё пчёл на коры́то.",
+   "en": "At the apiary Grandfather went up to an empty hive log, fitted a little trough, opened the swarm basket and shook the bees out of it onto the trough.",
+   "literal": "On apiary grandfather walked-up to empty log-hive, fitted little-trough, opened swarm-basket and shook-out from it bees onto trough.",
+   "note": "A колода is a hive made from a hollow log. The prefix под- in «подошёл» means he approached, and «к» takes the dative. «На осеке» is the prepositional case (where), but «на корыто» is the accusative (onto).",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "at, on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "осе́ке",
+     "lemma": "осе́к",
+     "gloss": "apiary",
+     "gram": "noun, masc., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "дед",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "подошёл",
+     "lemma": "подойти́",
+     "gloss": "walked up to",
+     "gram": "verb, perfective, past, masc. (motion)"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "пусто́й",
+     "lemma": "пусто́й",
+     "gloss": "empty",
+     "gram": "adjective, fem., dative"
+    },
+    {
+     "t": "коло́де",
+     "lemma": "коло́да",
+     "gloss": "log hive",
+     "gram": "noun, fem., dative sg",
+     "old": true
+    },
+    {
+     "t": "прила́дил",
+     "lemma": "прила́дить",
+     "gloss": "fitted, set up",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "коры́тце",
+     "lemma": "коры́тце",
+     "gloss": "little trough",
+     "gram": "noun, neut., accusative sg (diminutive)"
+    },
+    {
+     "t": "откры́л",
+     "lemma": "откры́ть",
+     "gloss": "opened",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "роёвню",
+     "lemma": "роевня́",
+     "gloss": "swarm basket",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "вы́тряхнул",
+     "lemma": "вы́тряхнуть",
+     "gloss": "shook out",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "неё",
+     "lemma": "она́",
+     "gloss": "it",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "пчёл",
+     "lemma": "пчела́",
+     "gloss": "bees",
+     "gram": "noun, fem., accusative pl (for animates = genitive form)"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "коры́то",
+     "lemma": "коры́то",
+     "gloss": "trough",
+     "gram": "noun, neut., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Пчёлы поползли́ по коры́ту в коло́ду и всё грубе́ли, а дед ве́ничком пошеве́ливал их.",
+   "en": "The bees crawled along the trough into the hive log and kept on clustering thickly, while Grandfather nudged them with a little broom.",
+   "literal": "Bees crawled along trough into log-hive and all thickened, and grandfather with-little-broom stirred them.",
+   "note": "«Всё грубели» is dialect: the bees were crowding together in a thickening mass. «Всё» here means still, continually. «Веничком» is the instrumental case, used for the tool he works with. «Пошеве́ливал» is a repeated action (kept nudging).",
+   "tokens": [
+    {
+     "t": "Пчёлы",
+     "lemma": "пчела́",
+     "gloss": "bees",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "поползли́",
+     "lemma": "поползти́",
+     "gloss": "started to crawl, crawled",
+     "gram": "verb, perfective, past, pl."
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "коры́ту",
+     "lemma": "коры́то",
+     "gloss": "trough",
+     "gram": "noun, neut., dative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "коло́ду",
+     "lemma": "коло́да",
+     "gloss": "log hive",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "continually, still",
+     "gram": "adverb"
+    },
+    {
+     "t": "грубе́ли",
+     "lemma": "грубе́ть",
+     "gloss": "thickened, clustered",
+     "gram": "verb, imperfective, past, pl. (dialect)",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "while, and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "дед",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ве́ничком",
+     "lemma": "ве́ничек",
+     "gloss": "with a little broom",
+     "gram": "noun, masc., instrumental sg (diminutive)"
+    },
+    {
+     "t": "пошеве́ливал",
+     "lemma": "пошеве́ливать",
+     "gloss": "kept stirring gently",
+     "gram": "verb, imperfective, past, masc."
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "«А вот и ма́тка!»",
+   "en": "«And there is the queen!»",
+   "literal": "And here and queen!",
+   "note": "«А вот и…» is a lively way of pointing something out: and here is… No verb is needed.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "вот",
+     "lemma": "вот",
+     "gloss": "here is, look",
+     "gram": "particle"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "also, indeed",
+     "gram": "particle"
+    },
+    {
+     "t": "ма́тка",
+     "lemma": "ма́тка",
+     "gloss": "queen bee",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Дед указа́л мне ве́ничком, и я увида́л дли́нную пчелу́ с коро́ткими кры́лышками.",
+   "en": "Grandfather pointed with the little broom, and I saw a long bee with short little wings.",
+   "literal": "Grandfather pointed to-me with-little-broom, and I saw long bee with short little-wings.",
+   "note": "«Увидал» is an older, colloquial form of «увидел». «Крылышками» is a diminutive (little wings), the instrumental case after «с».",
+   "tokens": [
+    {
+     "t": "Дед",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "указа́л",
+     "lemma": "указа́ть",
+     "gloss": "pointed out",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ве́ничком",
+     "lemma": "ве́ничек",
+     "gloss": "with the little broom",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "увида́л",
+     "lemma": "увида́ть",
+     "gloss": "saw",
+     "gram": "verb, perfective, past, masc. (colloquial)"
+    },
+    {
+     "t": "дли́нную",
+     "lemma": "дли́нный",
+     "gloss": "long",
+     "gram": "adjective, fem., accusative"
+    },
+    {
+     "t": "пчелу́",
+     "lemma": "пчела́",
+     "gloss": "bee",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "коро́ткими",
+     "lemma": "коро́ткий",
+     "gloss": "short",
+     "gram": "adjective, instrumental pl"
+    },
+    {
+     "t": "кры́лышками",
+     "lemma": "кры́лышко",
+     "gloss": "little wings",
+     "gram": "noun, neut., instrumental pl (diminutive)"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ проползла́ с други́ми и скры́лась.",
+   "en": "She crawled past with the others and disappeared.",
+   "literal": "She crawled-through with others and hid-herself.",
+   "note": "«Скрылась» is reflexive: she hid herself, meaning she disappeared from view. «С другими» means together with the other bees.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "проползла́",
+     "lemma": "проползти́",
+     "gloss": "crawled along, crawled through",
+     "gram": "verb, perfective, past, fem."
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "други́ми",
+     "lemma": "други́е",
+     "gloss": "the others",
+     "gram": "adjective used as noun, instrumental pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "скры́лась",
+     "lemma": "скры́ться",
+     "gloss": "disappeared, hid",
+     "gram": "verb, perfective, past, fem., reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м дед снял с меня́ се́тку и пошёл в избу́шку.",
+   "en": "Then Grandfather took the net off me and went to his hut.",
+   "literal": "Then grandfather took-off from me net and went into hut.",
+   "note": "«Снять с кого-то» means to take something off someone, and «с» takes the genitive (с меня).",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "дед",
+     "lemma": "дед",
+     "gloss": "grandfather",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "снял",
+     "lemma": "снять",
+     "gloss": "took off",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "off, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "се́тку",
+     "lemma": "се́тка",
+     "gloss": "net (bee veil)",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "избу́шку",
+     "lemma": "избу́шка",
+     "gloss": "little hut",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Там он дал мне большо́й кусо́к мёду, я съел его́ и обма́зал себе́ щёки и ру́ки.",
+   "en": "There he gave me a big piece of honey; I ate it and smeared honey all over my cheeks and hands.",
+   "literal": "There he gave to-me big piece of-honey, I ate it and smeared to-myself cheeks and hands.",
+   "note": "«Кусок мёду» uses the genitive after a quantity word. «Себе» in «обмазал себе щёки» is dative: I smeared my own cheeks, a common Russian way to show that the action affects oneself. Russian does not say «my cheeks» here.",
+   "tokens": [
+    {
+     "t": "Там",
+     "lemma": "там",
+     "gloss": "there",
+     "gram": "adverb"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "дал",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "большо́й",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., accusative"
+    },
+    {
+     "t": "кусо́к",
+     "lemma": "кусо́к",
+     "gloss": "piece",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "мёду",
+     "lemma": "мёд",
+     "gloss": "of honey",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "съел",
+     "lemma": "съесть",
+     "gloss": "ate up",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "обма́зал",
+     "lemma": "обма́зать",
+     "gloss": "smeared all over",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "myself, my own",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "щёки",
+     "lemma": "щека́",
+     "gloss": "cheeks",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ру́ки",
+     "lemma": "рука́",
+     "gloss": "hands",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ я пришёл домо́й, мать сказа́ла: «Опя́ть тебя́ баловни́к-дед мёдом корми́л».",
+   "en": "When I came home, Mother said: «Again that spoiling grandfather of yours has been feeding you honey.»",
+   "literal": "When I came home, mother said: Again you spoiler-grandfather with-honey fed.",
+   "note": "«Баловник-дед» means a grandfather who spoils the child, a fond name rather than an insult. Word order is flexible: «тебя» comes first for emphasis (it is you he feeds). «Кормить кого чем» takes the instrumental (мёдом).",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, perfective, past, fem."
+    },
+    {
+     "t": "Опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "баловни́к-дед",
+     "lemma": "баловни́к-дед",
+     "gloss": "spoiling grandfather",
+     "gram": "noun, masc., nominative sg (compound)",
+     "old": true
+    },
+    {
+     "t": "мёдом",
+     "lemma": "мёд",
+     "gloss": "with honey",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "корми́л",
+     "lemma": "корми́ть",
+     "gloss": "fed",
+     "gram": "verb, imperfective, past, masc."
+    }
+   ]
+  },
+  {
+   "ru": "А я сказа́л: «Он за то́ мне дал мёду, что я ему́ вчера́ нашёл у́лей с молоды́ми ма́тками, а ны́нче мы с ним рой сажа́ли».",
+   "en": "And I said: «He gave me honey because yesterday I found him a hive with young queens, and today we hived a swarm together.»",
+   "literal": "And I said: He for that to-me gave honey, that I to-him yesterday found hive with young queens, and today we with him swarm planted.",
+   "note": "«За то, что» means because (literally for that, that). «Нашёл ему» (found for him) uses the dative to show for whom. «Рой сажать» is the beekeeper's phrase for settling a swarm in a hive. «Нынче» is an old word for today.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "то́",
+     "lemma": "то",
+     "gloss": "that",
+     "gram": "pronoun, accusative (in «за то, что»)"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "дал",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "мёду",
+     "lemma": "мёд",
+     "gloss": "some honey",
+     "gram": "noun, masc., partitive genitive sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that (because)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "for him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "вчера́",
+     "lemma": "вчера́",
+     "gloss": "yesterday",
+     "gram": "adverb"
+    },
+    {
+     "t": "нашёл",
+     "lemma": "найти́",
+     "gloss": "found",
+     "gram": "verb, perfective, past, masc."
+    },
+    {
+     "t": "у́лей",
+     "lemma": "у́лей",
+     "gloss": "hive",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "молоды́ми",
+     "lemma": "молодо́й",
+     "gloss": "young",
+     "gram": "adjective, instrumental pl"
+    },
+    {
+     "t": "ма́тками",
+     "lemma": "ма́тка",
+     "gloss": "queen bees",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ны́нче",
+     "lemma": "ны́нче",
+     "gloss": "today, nowadays",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "personal pronoun"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ним",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, instrumental (after preposition)"
+    },
+    {
+     "t": "рой",
+     "lemma": "рой",
+     "gloss": "swarm",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "сажа́ли",
+     "lemma": "сажа́ть",
+     "gloss": "settled, hived (a swarm)",
+     "gram": "verb, imperfective, past, pl. (beekeeping term)",
+     "old": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1806 @@
+{
+ "vocab": [
+  {
+   "ru": "оди́н",
+   "en": "one",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "два",
+   "en": "two",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "три",
+   "en": "three",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "четы́ре",
+   "en": "four",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "пять",
+   "en": "five",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "шесть",
+   "en": "six",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "семь",
+   "en": "seven",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "во́семь",
+   "en": "eight",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "де́вять",
+   "en": "nine",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "де́сять",
+   "en": "ten",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "оди́ннадцать",
+   "en": "eleven",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "двена́дцать",
+   "en": "twelve",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "трина́дцать",
+   "en": "thirteen",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "четы́рнадцать",
+   "en": "fourteen",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "пятна́дцать",
+   "en": "fifteen",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "шестна́дцать",
+   "en": "sixteen",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "семна́дцать",
+   "en": "seventeen",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "восемна́дцать",
+   "en": "eighteen",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "девятна́дцать",
+   "en": "nineteen",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "два́дцать",
+   "en": "twenty",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "три́дцать",
+   "en": "thirty",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "со́рок",
+   "en": "forty",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "пятьдеся́т",
+   "en": "fifty",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "шестьдеся́т",
+   "en": "sixty",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "се́мьдесят",
+   "en": "seventy",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "во́семьдесят",
+   "en": "eighty",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "девяно́сто",
+   "en": "ninety",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "сто",
+   "en": "one hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "две́сти",
+   "en": "two hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "три́ста",
+   "en": "three hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "четы́реста",
+   "en": "four hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "пятьсо́т",
+   "en": "five hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "шестьсо́т",
+   "en": "six hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "семьсо́т",
+   "en": "seven hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "восемьсо́т",
+   "en": "eight hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "девятьсо́т",
+   "en": "nine hundred",
+   "pos": "number",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "ты́сяча",
+   "en": "thousand",
+   "pos": "number",
+   "gram": "f.",
+   "page": 141
+  },
+  {
+   "ru": "миллио́н",
+   "en": "million",
+   "pos": "number",
+   "gram": "m.",
+   "page": 141
+  },
+  {
+   "ru": "ско́лько",
+   "en": "how much, how many",
+   "pos": "other",
+   "gram": null,
+   "page": 141
+  },
+  {
+   "ru": "сто́ить",
+   "en": "to cost",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (он сто́ит, они́ сто́ят)",
+   "page": 141
+  },
+  {
+   "ru": "ра́ньше",
+   "en": "earlier, in the past",
+   "pos": "adverb",
+   "gram": null,
+   "page": 142
+  },
+  {
+   "ru": "сейча́с",
+   "en": "now",
+   "pos": "adverb",
+   "gram": null,
+   "page": 142
+  },
+  {
+   "ru": "сего́дня",
+   "en": "today",
+   "pos": "adverb",
+   "gram": null,
+   "page": 142
+  },
+  {
+   "ru": "за́втра",
+   "en": "tomorrow",
+   "pos": "adverb",
+   "gram": null,
+   "page": 142
+  },
+  {
+   "ru": "до́рого",
+   "en": "expensive, expensively",
+   "pos": "adverb",
+   "gram": null,
+   "page": 142
+  },
+  {
+   "ru": "дёшево",
+   "en": "cheap, cheaply",
+   "pos": "adverb",
+   "gram": null,
+   "page": 142
+  },
+  {
+   "ru": "ски́дка",
+   "en": "discount",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 142
+  },
+  {
+   "ru": "инфля́ция",
+   "en": "inflation",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 142
+  },
+  {
+   "ru": "прое́зд",
+   "en": "fare, ticket (for travel)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 142
+  },
+  {
+   "ru": "метро́",
+   "en": "metro, subway",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 142
+  },
+  {
+   "ru": "авто́бус",
+   "en": "bus",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 142
+  },
+  {
+   "ru": "до́ллар",
+   "en": "dollar",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 142
+  },
+  {
+   "ru": "е́вро",
+   "en": "euro",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 142
+  },
+  {
+   "ru": "банан",
+   "en": "banana",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 142
+  },
+  {
+   "ru": "молоко́",
+   "en": "milk",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 142
+  },
+  {
+   "ru": "вино́",
+   "en": "wine",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 142
+  },
+  {
+   "ru": "икра́",
+   "en": "caviar",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 142
+  },
+  {
+   "ru": "хлеб",
+   "en": "bread",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 142
+  },
+  {
+   "ru": "джи́нсы",
+   "en": "jeans",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 142
+  },
+  {
+   "ru": "бензи́н",
+   "en": "gasoline, petrol",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 142
+  },
+  {
+   "ru": "кварти́ра",
+   "en": "apartment, flat",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 143
+  },
+  {
+   "ru": "килогра́мм",
+   "en": "kilogram",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 143
+  },
+  {
+   "ru": "я́блоко",
+   "en": "apple",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 143
+  },
+  {
+   "ru": "бизнес-ланч",
+   "en": "business lunch",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 143
+  },
+  {
+   "ru": "смета́на",
+   "en": "sour cream",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 144
+  },
+  {
+   "ru": "яйцо́",
+   "en": "egg",
+   "pos": "noun",
+   "gram": "n. (pl. я́йца)",
+   "page": 144
+  },
+  {
+   "ru": "слова́рь",
+   "en": "dictionary",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 145
+  },
+  {
+   "ru": "оде́жда",
+   "en": "clothes",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 142
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop, store",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 142
+  },
+  {
+   "ru": "вре́мя",
+   "en": "time",
+   "pos": "noun",
+   "gram": "n. (вре́мени)",
+   "page": 143
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 143
+  },
+  {
+   "ru": "дире́ктор",
+   "en": "director, manager",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 143
+  },
+  {
+   "ru": "экза́мен",
+   "en": "exam",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 144
+  },
+  {
+   "ru": "о́тпуск",
+   "en": "vacation, leave",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 144
+  },
+  {
+   "ru": "го́сти",
+   "en": "guests",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 144
+  },
+  {
+   "ru": "командиро́вка",
+   "en": "business trip",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 144
+  },
+  {
+   "ru": "пить",
+   "en": "to drink",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я пью, ты пьёшь)",
+   "page": 145
+  },
+  {
+   "ru": "есть",
+   "en": "to eat",
+   "pos": "verb",
+   "gram": "irregular (я ем, ты ешь, он ест, мы еди́м, вы еди́те, они́ едя́т)",
+   "page": 146
+  },
+  {
+   "ru": "гото́вить",
+   "en": "to cook, to prepare",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я гото́влю, ты гото́вишь)",
+   "page": 148
+  },
+  {
+   "ru": "спать",
+   "en": "to sleep",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я сплю, ты спишь)",
+   "page": 148
+  },
+  {
+   "ru": "ко́фе",
+   "en": "coffee",
+   "pos": "noun",
+   "gram": "m., indeclinable",
+   "page": 145
+  },
+  {
+   "ru": "чай",
+   "en": "tea",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 146
+  },
+  {
+   "ru": "пи́во",
+   "en": "beer",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 145
+  },
+  {
+   "ru": "вода́",
+   "en": "water",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 146
+  },
+  {
+   "ru": "сок",
+   "en": "juice",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 146
+  },
+  {
+   "ru": "во́дка",
+   "en": "vodka",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 146
+  },
+  {
+   "ru": "кокте́йль",
+   "en": "cocktail",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 146
+  },
+  {
+   "ru": "коньяк",
+   "en": "cognac, brandy",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 147
+  },
+  {
+   "ru": "мя́со",
+   "en": "meat",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 146
+  },
+  {
+   "ru": "ры́ба",
+   "en": "fish",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 147
+  },
+  {
+   "ru": "ку́рица",
+   "en": "chicken",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 147
+  },
+  {
+   "ru": "ка́ша",
+   "en": "porridge",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 146
+  },
+  {
+   "ru": "суп",
+   "en": "soup",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 146
+  },
+  {
+   "ru": "блины́",
+   "en": "pancakes (blini)",
+   "pos": "noun",
+   "gram": "pl. (sg. блин)",
+   "page": 147
+  },
+  {
+   "ru": "лук",
+   "en": "onion",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 147
+  },
+  {
+   "ru": "борщ",
+   "en": "borscht",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 149
+  },
+  {
+   "ru": "пи́цца",
+   "en": "pizza",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 148
+  },
+  {
+   "ru": "лаза́нья",
+   "en": "lasagna",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 149
+  },
+  {
+   "ru": "сала́т",
+   "en": "salad",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 148
+  },
+  {
+   "ru": "за́втрак",
+   "en": "breakfast",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 146
+  },
+  {
+   "ru": "обе́д",
+   "en": "lunch, dinner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 146
+  },
+  {
+   "ru": "у́жин",
+   "en": "supper, dinner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 146
+  },
+  {
+   "ru": "у́жинать",
+   "en": "to have supper",
+   "pos": "verb",
+   "gram": "verb, 1st conj.",
+   "page": 144
+  },
+  {
+   "ru": "вегетариа́нка",
+   "en": "vegetarian (woman)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 146
+  },
+  {
+   "ru": "вегетариа́нец",
+   "en": "vegetarian (man)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 148
+  },
+  {
+   "ru": "ча́сто",
+   "en": "often",
+   "pos": "adverb",
+   "gram": null,
+   "page": 147
+  },
+  {
+   "ru": "ре́дко",
+   "en": "seldom, rarely",
+   "pos": "adverb",
+   "gram": null,
+   "page": 142
+  },
+  {
+   "ru": "никогда́",
+   "en": "never",
+   "pos": "adverb",
+   "gram": null,
+   "page": 146
+  },
+  {
+   "ru": "сли́шком",
+   "en": "too (much)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 147
+  },
+  {
+   "ru": "телеви́зор",
+   "en": "television, TV set",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 149
+  },
+  {
+   "ru": "спра́шивать",
+   "en": "to ask (a person about something)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (+ кого? + о ком? / о чём?)",
+   "page": 153
+  },
+  {
+   "ru": "чита́ть",
+   "en": "to read",
+   "pos": "verb",
+   "gram": "verb, 1st conj.",
+   "page": 154
+  },
+  {
+   "ru": "смотре́ть",
+   "en": "to watch, to look",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я смотрю́, ты смо́тришь)",
+   "page": 154
+  },
+  {
+   "ru": "знать",
+   "en": "to know",
+   "pos": "verb",
+   "gram": "verb, 1st conj.",
+   "page": 154
+  },
+  {
+   "ru": "говори́ть",
+   "en": "to speak, to talk",
+   "pos": "verb",
+   "gram": "verb, 2nd conj.",
+   "page": 155
+  },
+  {
+   "ru": "ду́мать",
+   "en": "to think",
+   "pos": "verb",
+   "gram": "verb, 1st conj.",
+   "page": 155
+  },
+  {
+   "ru": "мечта́ть",
+   "en": "to dream (of)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (+ о ком? / о чём?)",
+   "page": 155
+  },
+  {
+   "ru": "писа́ть",
+   "en": "to write",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я пишу́, ты пи́шешь)",
+   "page": 156
+  },
+  {
+   "ru": "слу́шать",
+   "en": "to listen to",
+   "pos": "verb",
+   "gram": "verb, 1st conj.",
+   "page": 153
+  },
+  {
+   "ru": "чей",
+   "en": "whose (m.)",
+   "pos": "pronoun",
+   "gram": "чья f., чьё n., чьи pl.",
+   "page": 150
+  },
+  {
+   "ru": "мой",
+   "en": "my, mine",
+   "pos": "pronoun",
+   "gram": "моя́ f., моё n., мои́ pl.",
+   "page": 150
+  },
+  {
+   "ru": "твой",
+   "en": "your, yours (informal)",
+   "pos": "pronoun",
+   "gram": "твоя́ f., твоё n., твои́ pl.",
+   "page": 150
+  },
+  {
+   "ru": "наш",
+   "en": "our, ours",
+   "pos": "pronoun",
+   "gram": "на́ша f., на́ше n., на́ши pl.",
+   "page": 150
+  },
+  {
+   "ru": "ваш",
+   "en": "your, yours (formal/plural)",
+   "pos": "pronoun",
+   "gram": "ва́ша f., ва́ше n., ва́ши pl.",
+   "page": 150
+  },
+  {
+   "ru": "его́",
+   "en": "his",
+   "pos": "pronoun",
+   "gram": "does not change",
+   "page": 150
+  },
+  {
+   "ru": "её",
+   "en": "her, hers",
+   "pos": "pronoun",
+   "gram": "does not change",
+   "page": 150
+  },
+  {
+   "ru": "их",
+   "en": "their, theirs",
+   "pos": "pronoun",
+   "gram": "does not change",
+   "page": 150
+  },
+  {
+   "ru": "соба́ка",
+   "en": "dog",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 151
+  },
+  {
+   "ru": "друг",
+   "en": "friend",
+   "pos": "noun",
+   "gram": "m. (pl. друзья́)",
+   "page": 151
+  },
+  {
+   "ru": "жена́",
+   "en": "wife",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 151
+  },
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 150
+  },
+  {
+   "ru": "де́ти",
+   "en": "children",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 151
+  },
+  {
+   "ru": "де́ло",
+   "en": "business, matter, affair",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 151
+  },
+  {
+   "ru": "ру́чка",
+   "en": "pen",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 151
+  },
+  {
+   "ru": "маши́на",
+   "en": "car",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 150
+  },
+  {
+   "ru": "часы́",
+   "en": "watch, clock",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 151
+  },
+  {
+   "ru": "очки́",
+   "en": "glasses",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 150
+  },
+  {
+   "ru": "де́ньги",
+   "en": "money",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 151
+  },
+  {
+   "ru": "фильм",
+   "en": "film, movie",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 153
+  },
+  {
+   "ru": "статья́",
+   "en": "article",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 153
+  },
+  {
+   "ru": "разгово́р",
+   "en": "conversation, talk",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 153
+  },
+  {
+   "ru": "роль",
+   "en": "role",
+   "pos": "noun",
+   "gram": "f. (о ро́ли)",
+   "page": 153
+  },
+  {
+   "ru": "исто́рия",
+   "en": "history",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 153
+  },
+  {
+   "ru": "архитекту́ра",
+   "en": "architecture",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 153
+  },
+  {
+   "ru": "поли́тика",
+   "en": "politics",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 154
+  },
+  {
+   "ru": "война́",
+   "en": "war",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 154
+  },
+  {
+   "ru": "пого́да",
+   "en": "weather",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 155
+  },
+  {
+   "ru": "жизнь",
+   "en": "life",
+   "pos": "noun",
+   "gram": "f. (о жи́зни)",
+   "page": 154
+  },
+  {
+   "ru": "любо́вь",
+   "en": "love",
+   "pos": "noun",
+   "gram": "f. (о любви́)",
+   "page": 154
+  },
+  {
+   "ru": "смерть",
+   "en": "death",
+   "pos": "noun",
+   "gram": "f. (о сме́рти)",
+   "page": 154
+  },
+  {
+   "ru": "царь",
+   "en": "tsar, czar",
+   "pos": "noun",
+   "gram": "m. (о царе́)",
+   "page": 154
+  },
+  {
+   "ru": "тво́рчество",
+   "en": "creative work, creativity",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 154
+  },
+  {
+   "ru": "спорт",
+   "en": "sport",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 154
+  },
+  {
+   "ru": "карье́ра",
+   "en": "career",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 155
+  },
+  {
+   "ru": "мо́ре",
+   "en": "sea",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 155
+  },
+  {
+   "ru": "со́лнце",
+   "en": "sun",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 155
+  },
+  {
+   "ru": "эколо́гия",
+   "en": "ecology",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 156
+  },
+  {
+   "ru": "катастро́фа",
+   "en": "catastrophe, crisis",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 156
+  },
+  {
+   "ru": "писа́тель",
+   "en": "writer",
+   "pos": "noun",
+   "gram": "m. (о писа́теле)",
+   "page": 156
+  },
+  {
+   "ru": "календа́рь",
+   "en": "calendar",
+   "pos": "noun",
+   "gram": "m. (в календаре́)",
+   "page": 156
+  },
+  {
+   "ru": "янва́рь",
+   "en": "January",
+   "pos": "noun",
+   "gram": "m. (в январе́)",
+   "page": 156
+  },
+  {
+   "ru": "пло́щадь",
+   "en": "square (in a city)",
+   "pos": "noun",
+   "gram": "f. (на пло́щади)",
+   "page": 156
+  },
+  {
+   "ru": "ситуа́ция",
+   "en": "situation",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 155
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Ско́лько э́то сто́ит?",
+   "en": "How much is it?",
+   "page": 141
+  },
+  {
+   "ru": "Ско́лько сто́ят бана́ны? — Они́ сто́ят 33.50 (три́дцать три пятьдеся́т).",
+   "en": "How much are the bananas? — The bananas are 33.50 Rub.",
+   "page": 142
+  },
+  {
+   "ru": "Ско́лько сто́ит молоко́? — Оно́ сто́ит 55.20 (пятьдеся́т пять два́дцать).",
+   "en": "How much is the milk? — It costs 55.20.",
+   "page": 142
+  },
+  {
+   "ru": "Ско́лько ра́ньше сто́ил до́ллар? — Ра́ньше он сто́ил 27.30.",
+   "en": "How much was the US dollar in the past? — It was 27.30.",
+   "page": 142
+  },
+  {
+   "ru": "А сейча́с? — Сейча́с до́ллар сто́ит 55.60.",
+   "en": "And now? — Now the US dollar is 55.60.",
+   "page": 142
+  },
+  {
+   "ru": "Сего́дня э́то сто́ит 300 € (е́вро). И я не зна́ю, ско́лько э́то бу́дет сто́ить за́втра. Инфля́ция!",
+   "en": "Today it costs 300 €. And I don't know how much it will cost tomorrow. Inflation!",
+   "page": 142
+  },
+  {
+   "ru": "А ско́лько э́то сто́ило ра́ньше? — Не по́мню.",
+   "en": "How much was it in the past? — I don't remember.",
+   "page": 142
+  },
+  {
+   "ru": "Я ре́дко покупа́ю оде́жду в магази́не «Пасса́ж», потому́ что там оде́жда сто́ит о́чень до́рого.",
+   "en": "I seldom buy clothes in the shop “Passage” because it is very expensive there.",
+   "page": 142
+  },
+  {
+   "ru": "Почему́ сего́дня бана́ны сто́ят так дёшево? — Потому́ что сего́дня ски́дки.",
+   "en": "Why are bananas so cheap today? — Because there are discounts today.",
+   "page": 142
+  },
+  {
+   "ru": "Ско́лько у вас в Петербу́рге сто́ит прое́зд в авто́бусе? — 28.00",
+   "en": "How much is a bus ticket in St. Petersburg? — 28 rub.",
+   "page": 142
+  },
+  {
+   "ru": "А в метро́? — 31.00.",
+   "en": "And a metro ticket? — 31 rub.",
+   "page": 142
+  },
+  {
+   "ru": "Ско́лько сейча́с вре́мени?",
+   "en": "What time is it?",
+   "page": 143
+  },
+  {
+   "ru": "Во ско́лько?",
+   "en": "At what time?",
+   "page": 143
+  },
+  {
+   "ru": "Ско́лько сейча́с вре́мени? — Сейча́с 10.00.",
+   "en": "What time is it now? — It's 10.00.",
+   "page": 143
+  },
+  {
+   "ru": "У нас за́втра бу́дет уро́к? — Да, бу́дет. — А во ско́лько? — В 10.00.",
+   "en": "Will we have a lesson tomorrow? — Yes, we will. — At what time? — At 10.00.",
+   "page": 143
+  },
+  {
+   "ru": "Ско́лько сейча́с вре́мени? — Сейча́с 11.00.",
+   "en": "What is the time now? — It's 11 o'clock.",
+   "page": 143
+  },
+  {
+   "ru": "Когда́ у тебя́ бу́дет встре́ча? — В понеде́льник.",
+   "en": "When do you have the meeting? — On Monday.",
+   "page": 143
+  },
+  {
+   "ru": "А во ско́лько? — В 15.30 (в пятна́дцать три́дцать).",
+   "en": "At what time? — At 15.30.",
+   "page": 143
+  },
+  {
+   "ru": "Дире́ктор на ме́сте? — Нет.",
+   "en": "Is the director in? — No, he isn't.",
+   "page": 143
+  },
+  {
+   "ru": "А когда́ он бу́дет? — То́лько за́втра.",
+   "en": "And when will he come? — Tomorrow only.",
+   "page": 143
+  },
+  {
+   "ru": "А во ско́лько за́втра? — В 11.00.",
+   "en": "What time tomorrow? — At 11.00.",
+   "page": 143
+  },
+  {
+   "ru": "Во ско́лько ты бу́дешь до́ма сего́дня ве́чером? — В 20.30.",
+   "en": "When will you be at home tonight? — At 20.30.",
+   "page": 144
+  },
+  {
+   "ru": "Мы сего́дня бу́дем у́жинать? — Да, бу́дем. — А во ско́лько? — В 19.00.",
+   "en": "Are we going to have supper today? — Yes, we are. — At what time? — At 19.00.",
+   "page": 144
+  },
+  {
+   "ru": "А сейча́с ско́лько? — Сейча́с 18.30.",
+   "en": "And what time is it now? — It's 18.30.",
+   "page": 144
+  },
+  {
+   "ru": "Что ты пьёшь? — Я пью ко́фе. А ты бу́дешь (пить) ко́фе? — Нет, спаси́бо. Не хочу́. Я сего́дня уже́ пил ко́фе.",
+   "en": "What are you drinking? — I'm drinking coffee. Will you have coffee? — No, thanks. I don't want any. I've already had coffee today.",
+   "page": 145
+  },
+  {
+   "ru": "Мари́на, ты сего́дня уже́ пила́ ко́фе? — Нет, ещё не пила́.",
+   "en": "Marina, have you already drunk coffee today? — No, not yet.",
+   "page": 145
+  },
+  {
+   "ru": "Ра́ньше Ива́н пил пи́во, а сейча́с не пьёт.",
+   "en": "Ivan used to drink beer but now he doesn't.",
+   "page": 145
+  },
+  {
+   "ru": "Све́та, ты пьёшь молоко́? — Да, пью, но о́чень ре́дко. А ты? — А я не люблю́ и никогда́ не пью́ молоко́.",
+   "en": "Sveta, do you drink milk? — Yes, I do, but very rarely. And you? — I don't like it and never drink milk.",
+   "page": 146
+  },
+  {
+   "ru": "Что э́то? — Кокте́йль: во́дка и сок. — Не понима́ю, как ты э́то пьёшь!",
+   "en": "What is this? — It's a cocktail: vodka and juice. — I don't understand how you drink this!",
+   "page": 146
+  },
+  {
+   "ru": "Никола́й, что ты бу́дешь (пить)? Чай и́ли ко́фе? — Чай, пожа́луйста.",
+   "en": "Nicholas, what would you like (to drink)? Tea or coffee? — Tea, please.",
+   "page": 146
+  },
+  {
+   "ru": "Ната́ша, бу́дешь (пить) во́ду? — Да, бу́ду!",
+   "en": "Natasha, would you like some water? — Yes, please.",
+   "page": 146
+  },
+  {
+   "ru": "Что ты ешь? — Я ем суп. Ты бу́дешь (есть) суп? — Нет, спаси́бо. Я сего́дня уже́ ел суп.",
+   "en": "What are you eating? — I'm eating soup. Will you have soup? — No, thanks. I've already had soup today.",
+   "page": 146
+  },
+  {
+   "ru": "Ната́ша вегетариа́нка и не ест мя́со.",
+   "en": "Natasha is a vegetarian and doesn't eat meat.",
+   "page": 146
+  },
+  {
+   "ru": "Де́ти, что вы е́ли на за́втрак сего́дня в шко́ле? — Мы е́ли ка́шу!",
+   "en": "Children, what have you eaten for breakfast today at school? — We have eaten porridge!",
+   "page": 146
+  },
+  {
+   "ru": "Что э́то? — Икра́. — Не понима́ю, как ты э́то ешь!",
+   "en": "What is this? — It is caviar. — I don't understand how you eat this!",
+   "page": 147
+  },
+  {
+   "ru": "Я не люблю́ икру́ и никогда́ не ем её.",
+   "en": "I don't like caviar and never eat it.",
+   "page": 147
+  },
+  {
+   "ru": "Ты бу́дешь ры́бу? — Нет, спаси́бо. Я не хочу́ есть.",
+   "en": "Will you eat fish? — No, thanks. I don't want to eat.",
+   "page": 147
+  },
+  {
+   "ru": "Ты сли́шком ма́ло ешь!",
+   "en": "You eat too little!",
+   "page": 147
+  },
+  {
+   "ru": "Я не о́чень люблю́ и ре́дко гото́влю ры́бу.",
+   "en": "I don't like it very much and I seldom cook fish.",
+   "page": 148
+  },
+  {
+   "ru": "А где де́ти? — Они́ уже́ спят!",
+   "en": "And where are the children? — They are already sleeping!",
+   "page": 148
+  },
+  {
+   "ru": "Что ты де́лаешь? — Я гото́влю за́втрак.",
+   "en": "What are you doing? — I am cooking breakfast.",
+   "page": 149
+  },
+  {
+   "ru": "А что ты гото́вишь на за́втрак? — Я гото́влю ка́шу.",
+   "en": "And what are you cooking for breakfast? — I am cooking porridge.",
+   "page": 149
+  },
+  {
+   "ru": "И́горь, ты уже́ спишь? — Нет, я ещё не сплю. Я смотрю́ телеви́зор.",
+   "en": "Igor, are you sleeping? — No, not yet. I am watching TV.",
+   "page": 149
+  },
+  {
+   "ru": "Я спал сего́дня хорошо́, но ма́ло.",
+   "en": "I slept well today, but not enough.",
+   "page": 149
+  },
+  {
+   "ru": "Чей э́то слова́рь? — Э́то мой слова́рь.",
+   "en": "Whose dictionary is this? — It's my dictionary.",
+   "page": 150
+  },
+  {
+   "ru": "Чья э́то маши́на? — Э́то на́ша маши́на.",
+   "en": "Whose car is this? — It's our car.",
+   "page": 150
+  },
+  {
+   "ru": "Э́то её де́ло, а не ва́ше.",
+   "en": "That's her own business, not yours.",
+   "page": 151
+  },
+  {
+   "ru": "Вот ва́ша ру́чка, а где моя́?",
+   "en": "Here is your pen, but where is mine?",
+   "page": 151
+  },
+  {
+   "ru": "Ната́ша, э́то твои́ де́ти? — Да, э́то мои́ де́ти.",
+   "en": "Natasha, are these your children? — Yes, these are my children.",
+   "page": 151
+  },
+  {
+   "ru": "Э́то Све́та и Никола́й. А э́то их соба́ка. Их соба́ку зову́т Ша́рик.",
+   "en": "This is Sveta and Nikolay. And this is their dog. Their dog's name is Sharik.",
+   "page": 151
+  },
+  {
+   "ru": "Кто э́то? — Э́то мои́ друзья́.",
+   "en": "Who is this? — These are my friends.",
+   "page": 151
+  },
+  {
+   "ru": "Э́то Анто́н. У него́ есть жена́. Его́ жену́ зову́т Све́та.",
+   "en": "This is Anton. He has a wife. His wife's name is Sveta.",
+   "page": 151
+  },
+  {
+   "ru": "Ви́ктор чита́ет кни́гу о Петербу́рге, о его́ исто́рии и архитекту́ре.",
+   "en": "Victor is reading a book about Petersburg, about its history and its architecture.",
+   "page": 153
+  },
+  {
+   "ru": "Мы смотре́ли фильм о принце́ссе Диа́не.",
+   "en": "We watched a film about Princess Diana.",
+   "page": 153
+  },
+  {
+   "ru": "Я не хочу́ бо́льше слу́шать ва́ши разгово́ры о би́знесе!",
+   "en": "I don't want to listen to you talk about business anymore.",
+   "page": 153
+  },
+  {
+   "ru": "Э́то статья́ об акте́ре Дэниеле Крэ́йге и о его́ ро́ли в фи́льме «Казино́ Роя́ль».",
+   "en": "This article is about Daniel Craig and his role in «Casino Royale».",
+   "page": 153
+  },
+  {
+   "ru": "Ма́ма ча́сто спра́шивает до́чку о её рабо́те.",
+   "en": "The mother often asks her daughter about her work.",
+   "page": 153
+  },
+  {
+   "ru": "О чём тебя́ спра́шивал дире́ктор? — О прое́кте.",
+   "en": "What did the director ask you about? — About the project.",
+   "page": 153
+  },
+  {
+   "ru": "О ком они́ спра́шивают?",
+   "en": "About whom do they ask?",
+   "page": 153
+  },
+  {
+   "ru": "Я чита́ю статью́ о спо́рте.",
+   "en": "I am reading an article about sport.",
+   "page": 154
+  },
+  {
+   "ru": "Что ты де́лаешь? — Чита́ю статью́. — О чём статья́? — О поли́тике.",
+   "en": "What are you doing? — I am reading an article. — What is it about? — About politics.",
+   "page": 154
+  },
+  {
+   "ru": "Мы смо́трим фильм о войне́.",
+   "en": "We are watching a film about the war.",
+   "page": 154
+  },
+  {
+   "ru": "Вчера́ мы смотре́ли фильм о царе́ Никола́е, о его́ жи́зни, любви́ и сме́рти.",
+   "en": "Yesterday we watched a film about czar Nicholas, his life, love and death.",
+   "page": 154
+  },
+  {
+   "ru": "Мой де́душка хорошо́ зна́ет Москву́, потому́ что до́лго там жил.",
+   "en": "My grandfather knows Moscow well because he lived there for a long time.",
+   "page": 154
+  },
+  {
+   "ru": "Мой де́душка мно́го зна́ет о Москве́, потому́ что мно́го чита́ет.",
+   "en": "My grandfather knows much about Moscow because he reads a lot.",
+   "page": 154
+  },
+  {
+   "ru": "Я хорошо́ зна́ю Ната́шу, потому́ что мы вме́сте рабо́таем.",
+   "en": "I know Natasha well because we work together.",
+   "page": 154
+  },
+  {
+   "ru": "Я мно́го зна́ю о Бетхо́вене, о его́ жи́зни и тво́рчестве.",
+   "en": "I know much about Beethoven, his life and creativity.",
+   "page": 154
+  },
+  {
+   "ru": "Я не люблю́ говори́ть о поли́тике.",
+   "en": "I don't like to talk about politics.",
+   "page": 155
+  },
+  {
+   "ru": "О ком вы говори́ли? — Мы говори́ли о ма́ме и па́пе.",
+   "en": "Who did you talk about? — We talked about the mother and the father.",
+   "page": 155
+  },
+  {
+   "ru": "О чём вы говори́те? — О пого́де.",
+   "en": "What are you talking about? — About the weather.",
+   "page": 155
+  },
+  {
+   "ru": "Ма́ма всегда́ ду́мает о сы́не.",
+   "en": "A mother always thinks about her son.",
+   "page": 155
+  },
+  {
+   "ru": "О чём ты ду́маешь? — О рабо́те.",
+   "en": "What are you thinking about? — About work.",
+   "page": 155
+  },
+  {
+   "ru": "Что ты ду́маешь о ситуа́ции в Гре́ции?",
+   "en": "What do you think about the situation in Greece?",
+   "page": 155
+  },
+  {
+   "ru": "О чём ты мечта́ешь? — Я мечта́ю об о́тпуске, о со́лнце, о мо́ре.",
+   "en": "What are you dreaming of? — I am dreaming of a holiday, a sun, a sea.",
+   "page": 155
+  },
+  {
+   "ru": "Моя́ сестра́ мечта́ет о при́нце.",
+   "en": "My sister dreams of a prince.",
+   "page": 155
+  },
+  {
+   "ru": "Она́ мечта́ет о карье́ре в Голливу́де.",
+   "en": "She dreams of a career in Hollywood.",
+   "page": 155
+  },
+  {
+   "ru": "О ком вы сейча́с пи́шете статью́? — Я пишу́ статью́ о президе́нте.",
+   "en": "Who are you writing an article about? — I am writing an article about the president.",
+   "page": 156
+  },
+  {
+   "ru": "О чём Вы пи́шете кни́гу? — Я пишу́ кни́гу о Петербу́рге, о его́ архитекту́ре и исто́рии.",
+   "en": "What are you writing a book about? — I am writing a book about St. Petersburg, its architecture and history.",
+   "page": 156
+  },
+  {
+   "ru": "Ра́ньше на́ши газе́ты мно́го писа́ли о ситуа́ции в Ира́ке. — А о чём сейча́с пи́шут? — Сейча́с пи́шут о ситуа́ции в Росси́и.",
+   "en": "In the past our newspapers wrote a lot about the situation in Iraq. — And what do they write about now? — Now they write about the situation in Russia.",
+   "page": 156
+  },
+  {
+   "ru": "Е́сли мы не бу́дем ду́мать об эколо́гии, плане́ту ждёт катастро́фа!",
+   "en": "If we don't think about ecology, the planet is expecting a crisis!",
+   "page": 156
+  }
+ ],
+ "topics": [
+  {
+   "code": "7.1",
+   "summary": [
+    "Numbers 11–19 are formed from the units 1–9 plus -надцать (pronounced [-нацать']): оди́ннадцать, двена́дцать, трина́дцать. The final -а/-ь/-е of the unit is dropped.",
+    "The tens 50–80 are formed with -десят (пятьдеся́т, шестьдеся́т), and the hundreds 500–900 with -сот (пятьсо́т, шестьсо́т). Other tens: два́дцать, три́дцать, со́рок, девяно́сто; 100 is сто.",
+    "Special hundreds: две́сти (200), три́ста (300), четы́реста (400). Also ты́сяча (1000) and миллио́н (1,000,000).",
+    "Price question: Ско́лько э́то сто́ит? The verb СТОИТЬ (II) agrees with the thing: сто́ит (one thing), сто́ят (several things); past сто́ил/сто́ила/сто́ило/сто́или; future бу́дет/бу́дут сто́ить.",
+    "Time: Ско́лько сейча́с вре́мени? = What time is it? Во ско́лько? = At what time? (answer: В + time, e.g. В 10.00).",
+    "Verbs: ПИТЬ (I) has stem пь- (я пью, ты пьёшь); ЕСТЬ is irregular (я ем, ты ешь, он ест, мы еди́м, вы еди́те, они́ едя́т); ГОТОВИТЬ and СПАТЬ (II) add Л in the я-form (я гото́влю, я сплю)."
+   ],
+   "table": {
+    "headers": [
+     "Number",
+     "Russian",
+     "Number",
+     "Russian"
+    ],
+    "rows": [
+     [
+      "1–5",
+      "оди́н, два, три, четы́ре, пять",
+      "11–15",
+      "оди́ннадцать, двена́дцать, трина́дцать, четы́рнадцать, пятна́дцать"
+     ],
+     [
+      "6–10",
+      "шесть, семь, во́семь, де́вять, де́сять",
+      "16–19",
+      "шестна́дцать, семна́дцать, восемна́дцать, девятна́дцать"
+     ],
+     [
+      "20–40",
+      "два́дцать, три́дцать, со́рок",
+      "50–90",
+      "пятьдеся́т, шестьдеся́т, се́мьдесят, во́семьдесят, девяно́сто"
+     ],
+     [
+      "100–400",
+      "сто, две́сти, три́ста, четы́реста",
+      "500–900",
+      "пятьсо́т, шестьсо́т, семьсо́т, восемьсо́т, девятьсо́т"
+     ],
+     [
+      "1000",
+      "ты́сяча",
+      "1 000 000",
+      "миллио́н"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Ско́лько сто́ят бана́ны? — Они́ сто́ят 33.50 (три́дцать три пятьдеся́т).",
+     "en": "How much are the bananas? — The bananas are 33.50 Rub."
+    },
+    {
+     "ru": "Ско́лько ра́ньше сто́ил до́ллар? — Ра́ньше он сто́ил 27.30.",
+     "en": "How much was the US dollar in the past? — It was 27.30."
+    },
+    {
+     "ru": "Сего́дня э́то сто́ит 300 € (е́вро). И я не зна́ю, ско́лько э́то бу́дет сто́ить за́втра.",
+     "en": "Today it costs 300 €. And I don't know how much it will cost tomorrow."
+    },
+    {
+     "ru": "Ско́лько сейча́с вре́мени? — Сейча́с 11.00.",
+     "en": "What is the time now? — It's 11 o'clock."
+    },
+    {
+     "ru": "А во ско́лько? — В 15.30 (в пятна́дцать три́дцать).",
+     "en": "At what time? — At 15.30."
+    },
+    {
+     "ru": "Что ты пьёшь? — Я пью ко́фе.",
+     "en": "What are you drinking? — I'm drinking coffee."
+    }
+   ]
+  },
+  {
+   "code": "7.2",
+   "summary": [
+    "The possessive pronouns answer the question Чей? (m.), Чья? (f.), Чьё? (n.), Чьи? (pl.) — whose?",
+    "Мой, твой, наш, ваш agree with the noun in gender, number and case: мой дом, моя́ ру́чка, моё вино́, мои́ очки́.",
+    "Его́, её, их (his, her, their) never change for gender or case: его́ дом, его́ ру́чка, его́ вино́, его́ очки́.",
+    "The forms его́, её, их are the same as the object forms of the personal pronouns он, она́, они́."
+   ],
+   "table": {
+    "headers": [
+     "Personal (Кого? / Кто?)",
+     "Чей? (m.)",
+     "Чья? (f.)",
+     "Чьё? (n.)",
+     "Чьи? (pl.)",
+     "English"
+    ],
+    "rows": [
+     [
+      "меня́ / я",
+      "мой",
+      "моя́",
+      "моё",
+      "мои́",
+      "my / mine"
+     ],
+     [
+      "тебя́ / ты",
+      "твой",
+      "твоя́",
+      "твоё",
+      "твои́",
+      "your / yours"
+     ],
+     [
+      "нас / мы",
+      "наш",
+      "на́ша",
+      "на́ше",
+      "на́ши",
+      "our / ours"
+     ],
+     [
+      "вас / вы",
+      "ваш",
+      "ва́ша",
+      "ва́ше",
+      "ва́ши",
+      "your / yours"
+     ],
+     [
+      "его́ / он",
+      "его́",
+      "его́",
+      "его́",
+      "его́",
+      "his"
+     ],
+     [
+      "её / она́",
+      "её",
+      "её",
+      "её",
+      "её",
+      "her / hers"
+     ],
+     [
+      "их / они́",
+      "их",
+      "их",
+      "их",
+      "их",
+      "their / theirs"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Чей э́то слова́рь? — Э́то мой слова́рь.",
+     "en": "Whose dictionary is this? — It's my dictionary."
+    },
+    {
+     "ru": "Чья э́то маши́на? — Э́то на́ша маши́на.",
+     "en": "Whose car is this? — It's our car."
+    },
+    {
+     "ru": "Вот ва́ша ру́чка, а где моя́?",
+     "en": "Here is your pen, but where is mine?"
+    },
+    {
+     "ru": "Ната́ша, э́то твои́ де́ти? — Да, э́то мои́ де́ти.",
+     "en": "Natasha, are these your children? — Yes, these are my children."
+    },
+    {
+     "ru": "Э́то Све́та и Никола́й. А э́то их соба́ка.",
+     "en": "This is Sveta and Nikolay. And this is their dog."
+    },
+    {
+     "ru": "Э́то Анто́н. У него́ есть жена́. Его́ жену́ зову́т Све́та.",
+     "en": "This is Anton. He has a wife. His wife's name is Sveta."
+    }
+   ]
+  },
+  {
+   "code": "7.3",
+   "summary": [
+    "To say what or whom something is about, use the questions О ком? (about whom) and О чём? (about what).",
+    "The answer is о + noun in the prepositional case: о Петербу́рге, о принце́ссе, о рабо́те.",
+    "Before a noun that begins with a vowel the preposition becomes об: об акте́ре, об о́тпуске, об эколо́гии.",
+    "Verbs used with о ком? / о чём?: спра́шивать, чита́ть, смотре́ть, говори́ть, ду́мать, мечта́ть, писа́ть. Also: хорошо́ знать + что? / кого? ↔ мно́го знать о ком? / о чём?",
+    "Masculine nouns in -ь take -е in the prepositional (о царе́, о писа́теле); feminine nouns in -ь take -и (о жи́зни, о любви́, о сме́рти, о ро́ли).",
+    "The verb ПИСАТЬ (I) has the stem пиш-: я пишу́, ты пи́шешь, они́ пи́шут."
+   ],
+   "table": {
+    "headers": [
+     "Masculine in -ь",
+     "Prepositional",
+     "Feminine in -ь",
+     "Prepositional"
+    ],
+    "rows": [
+     [
+      "слова́рь",
+      "в словаре́",
+      "пло́щадь",
+      "на пло́щади"
+     ],
+     [
+      "янва́рь",
+      "в январе́",
+      "жизнь",
+      "о жи́зни"
+     ],
+     [
+      "царь",
+      "о царе́",
+      "смерть",
+      "о сме́рти"
+     ],
+     [
+      "календа́рь",
+      "в календаре́",
+      "любо́вь",
+      "о любви́"
+     ],
+     [
+      "писа́тель",
+      "о писа́теле",
+      "роль",
+      "о ро́ли"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Мы смотре́ли фильм о принце́ссе Диа́не.",
+     "en": "We watched a film about Princess Diana."
+    },
+    {
+     "ru": "О чём тебя́ спра́шивал дире́ктор? — О прое́кте.",
+     "en": "What did the director ask you about? — About the project."
+    },
+    {
+     "ru": "О чём ты мечта́ешь? — Я мечта́ю об о́тпуске, о со́лнце, о мо́ре.",
+     "en": "What are you dreaming of? — I am dreaming of a holiday, a sun, a sea."
+    },
+    {
+     "ru": "О чём ты ду́маешь? — О рабо́те.",
+     "en": "What are you thinking about? — About work."
+    },
+    {
+     "ru": "Я пишу́ кни́гу о Петербу́рге, о его́ архитекту́ре и исто́рии.",
+     "en": "I am writing a book about St. Petersburg, its architecture and history."
+    },
+    {
+     "ru": "Вчера́ мы смотре́ли фильм о царе́ Никола́е, о его́ жи́зни, любви́ и сме́рти.",
+     "en": "Yesterday we watched a film about czar Nicholas, his life, love and death."
+    }
+   ]
+  }
+ ]
+}

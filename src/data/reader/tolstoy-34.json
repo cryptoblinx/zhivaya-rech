@@ -1,0 +1,243 @@
+{
+ "id": "tolstoy-34",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 30,
+ "titleRu": "Обезья́на и горо́х",
+ "titleEn": "The Monkey and the Peas",
+ "level": 2,
+ "summaryEn": "A monkey is carrying two full handfuls of peas when one pea falls out. She tries to pick it up, spills more and more, and finally loses her temper and scatters all the peas and runs off.",
+ "moral": "Greed and bad temper make you lose everything. If you try to hold on to too much, or get angry over a small loss, you end up with nothing.",
+ "culture": [
+  {
+   "title": "Tolstoy's stories for children",
+   "text": "In the 1870s Tolstoy set up a school for peasant children on his estate, Yásnaya Polyána. He wrote short stories and fables for them, collected in his «Азбука» (ABC Book) and «Русские книги для чтения» (Russian Readers). He wrote them in very plain language, which is why they work well for learners today."
+  },
+  {
+   "title": "Peas in Russian life and sayings",
+   "text": "Peas (горо́х) were a cheap, filling staple of the Russian peasant diet. They also appear in two well-known sayings. «При царе́ Горо́хе» means 'in the time of King Pea', that is, a very long time ago. «Как об сте́нку горо́х» means 'like peas against a wall', that is, talking to someone who won't listen."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Обезья́на несла́ две по́лные го́рсти горо́ху.",
+   "en": "A monkey was carrying two full handfuls of peas.",
+   "literal": "Monkey carried two full handfuls of-peas.",
+   "note": "Russian has no articles, so «обезьяна» can mean 'a monkey' or 'the monkey'. «Горсть» (handful) is followed by the genitive, 'of peas'. The ending -у in «гороху» is an old partitive genitive; today people usually say «гороха». «Несла» is the feminine past of «нести» because the monkey is feminine.",
+   "tokens": [
+    {
+     "t": "Обезья́на",
+     "lemma": "обезья́на",
+     "gloss": "monkey",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "несла́",
+     "lemma": "нести́",
+     "gloss": "carried",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "две",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral, fem. form"
+    },
+    {
+     "t": "по́лные",
+     "lemma": "по́лный",
+     "gloss": "full",
+     "gram": "adjective, plural"
+    },
+    {
+     "t": "го́рсти",
+     "lemma": "горсть",
+     "gloss": "handfuls",
+     "gram": "noun, fem., genitive sg (after «две»)"
+    },
+    {
+     "t": "горо́ху",
+     "lemma": "горо́х",
+     "gloss": "of peas",
+     "gram": "noun, masc., genitive (partitive, -у)",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Вы́скочила одна́ горо́шинка; обезья́на хоте́ла подня́ть и просы́пала два́дцать горо́шинок.",
+   "en": "One pea jumped out; the monkey wanted to pick it up and spilled twenty peas.",
+   "literal": "Jumped-out one little-pea; monkey wanted to-pick-up and spilled twenty little-peas.",
+   "note": "The verb comes before the subject («Выскочила одна горошинка»), which is common when something new happens. «Горошинка» is a single pea, while «горох» is peas as a mass. After «двадцать» the noun goes into the genitive plural («горошинок»). «Подня́ть» and «просыпала» are perfective verbs, which present the action as completed.",
+   "tokens": [
+    {
+     "t": "Вы́скочила",
+     "lemma": "вы́скочить",
+     "gloss": "jumped out",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "одна́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., nominative"
+    },
+    {
+     "t": "горо́шинка",
+     "lemma": "горо́шинка",
+     "gloss": "a single pea",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "обезья́на",
+     "lemma": "обезья́на",
+     "gloss": "the monkey",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "хоте́ла",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "подня́ть",
+     "lemma": "подня́ть",
+     "gloss": "to pick up",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "просы́пала",
+     "lemma": "просы́пать",
+     "gloss": "spilled",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "два́дцать",
+     "lemma": "два́дцать",
+     "gloss": "twenty",
+     "gram": "numeral"
+    },
+    {
+     "t": "горо́шинок",
+     "lemma": "горо́шинка",
+     "gloss": "peas (individual)",
+     "gram": "noun, fem., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ бро́силась поднима́ть и просы́пала все.",
+   "en": "She rushed to pick them up and spilled them all.",
+   "literal": "She threw-herself to-pick-up and spilled all.",
+   "note": "«Бросилась» comes from «броситься» (to throw oneself, to rush). The reflexive ending -ся is typical of this kind of verb. «Поднимать» is imperfective here: she is busy picking up, and the action is not finished. «Все» here means 'all of them' (all the peas).",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "бро́силась",
+     "lemma": "бро́ситься",
+     "gloss": "rushed, threw herself",
+     "gram": "verb, past, fem., reflexive, perfective"
+    },
+    {
+     "t": "поднима́ть",
+     "lemma": "поднима́ть",
+     "gloss": "to pick up",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "просы́пала",
+     "lemma": "просы́пать",
+     "gloss": "spilled",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "all (of them)",
+     "gram": "pronoun, plural, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ она́ рассерди́лась, размета́ла весь горо́х и убежа́ла.",
+   "en": "Then she got angry, scattered all the peas and ran away.",
+   "literal": "Then she got-angry, scattered all pea(s) and ran-away.",
+   "note": "«Горох» is singular in Russian but means 'peas' in English. Many past-tense verbs here have the prefixes раз- and у-, which add the idea of scattering and going away. «Рассердиться» (to get angry) is reflexive.",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "рассерди́лась",
+     "lemma": "рассерди́ться",
+     "gloss": "got angry",
+     "gram": "verb, past, fem., reflexive, perfective"
+    },
+    {
+     "t": "размета́ла",
+     "lemma": "разме́тать",
+     "gloss": "scattered",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "весь",
+     "lemma": "весь",
+     "gloss": "all, the whole",
+     "gram": "pronoun, masc., accusative"
+    },
+    {
+     "t": "горо́х",
+     "lemma": "горо́х",
+     "gloss": "peas",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "убежа́ла",
+     "lemma": "убежа́ть",
+     "gloss": "ran away",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "past tense of verbs (feminine and masculine forms)",
+  "perfective and imperfective verbs in the past",
+  "infinitive after хотела and бросилась",
+  "genitive after quantity words (горсть, двадцать горошинок)"
+ ]
+}

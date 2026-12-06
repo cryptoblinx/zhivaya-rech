@@ -1,0 +1,1216 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 142,
+   "instruction": "Fill in the blanks with the correct form of the verb СТОИТЬ.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ско́лько ___ вино́? – 550.90.",
+     "answers": [
+      "сто́ит"
+     ],
+     "en": "How much does the wine cost? – 550.90."
+    },
+    {
+     "prompt": "Ско́лько ___ икра́? – 450.40.",
+     "answers": [
+      "сто́ит"
+     ],
+     "en": "How much does the caviar cost? – 450.40."
+    },
+    {
+     "prompt": "Ско́лько ___ хлеб? – 36.90.",
+     "answers": [
+      "сто́ит"
+     ],
+     "en": "How much does the bread cost? – 36.90."
+    },
+    {
+     "prompt": "Ско́лько ___ джи́нсы? – 55 €.",
+     "answers": [
+      "сто́ят"
+     ],
+     "en": "How much do the jeans cost? – 55 €."
+    },
+    {
+     "prompt": "Я не по́мню, ско́лько ра́ньше э́то ___ .",
+     "answers": [
+      "сто́ило"
+     ],
+     "en": "I don't remember how much this cost before."
+    },
+    {
+     "prompt": "Я не зна́ю, ско́лько за́втра ___ бензи́н.",
+     "answers": [
+      "бу́дет сто́ить"
+     ],
+     "en": "I don't know how much gasoline will cost tomorrow."
+    },
+    {
+     "prompt": "Говоря́т, что ско́ро кварти́ры в Петербу́рге ___ о́чень до́рого.",
+     "answers": [
+      "бу́дут сто́ить"
+     ],
+     "en": "They say that soon apartments in St. Petersburg will cost a lot."
+    },
+    {
+     "prompt": "Ско́лько ___ прое́зд в авто́бусе у вас в го́роде? – 2 €.",
+     "answers": [
+      "сто́ит"
+     ],
+     "en": "How much is a bus ticket in your city? – 2 €."
+    },
+    {
+     "prompt": "Сейча́с в Росси́и инфля́ция. Ра́ньше хлеб ___ 25.30, а молоко́ ___ 22.60. А сейча́с хлеб ___ 35.70, а молоко́ ___ 53.85.",
+     "answers": [
+      "сто́ил / сто́ило / сто́ит / сто́ит"
+     ],
+     "en": "There is inflation in Russia now. Before, bread cost 25.30 and milk cost 22.60. Now bread costs 35.70 and milk costs 53.85."
+    },
+    {
+     "prompt": "Ско́лько ___ бана́ны? – 30.00. – А почему́ так дёшево? – Сего́дня ски́дки!",
+     "answers": [
+      "сто́ят"
+     ],
+     "en": "How much are the bananas? – 30.00. – Why so cheap? – There are discounts today!"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "page": 143,
+   "instruction": "Fill in the blanks with the correct form of the verb СТОИТЬ (continued).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Говоря́т, что ско́ро бензи́н ___ 35.90. – А сейча́с он ско́лько ___ ? – 34.10.",
+     "answers": [
+      "бу́дет сто́ить / сто́ит"
+     ],
+     "en": "They say that soon gasoline will cost 35.90. – And how much does it cost now? – 34.10."
+    },
+    {
+     "prompt": "Ты не зна́ешь, ско́лько в Петербу́рге ___ прое́зд в метро́? – Сейча́с 31, а ра́ньше прое́зд ___ 20.50.",
+     "answers": [
+      "сто́ит / сто́ил"
+     ],
+     "en": "Do you know how much a metro ticket costs in St. Petersburg? – Now it's 31, and before it cost 20.50."
+    },
+    {
+     "prompt": "У вас есть я́блоки? – Да. Оди́н килогра́мм ___ 64.40.",
+     "answers": [
+      "сто́ит"
+     ],
+     "en": "Do you have apples? – Yes. One kilogram costs 64.40."
+    },
+    {
+     "prompt": "Ско́лько у вас в рестора́не ___ би́знес-ланч? – 490.",
+     "answers": [
+      "сто́ит"
+     ],
+     "en": "How much is the business lunch in your restaurant? – 490."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 144,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "___ сейча́с вре́мени? – Сейча́с 9.25.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Ско́лько"
+     ],
+     "en": "What time is it now? – It's 9.25."
+    },
+    {
+     "prompt": "В понеде́льник у меня́ бу́дет экза́мен. – ___ ? – В 10.00.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Во ско́лько"
+     ],
+     "en": "On Monday I will have an exam. – At what time? – At 10.00."
+    },
+    {
+     "prompt": "___ Све́та и Анто́н бы́ли в теа́тре? – В суббо́ту.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Когда́"
+     ],
+     "en": "When were Sveta and Anton at the theatre? – On Saturday."
+    },
+    {
+     "prompt": "___ Андре́й был в командиро́вке? – В а́вгусте.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Когда́"
+     ],
+     "en": "When was Andrey on a business trip? – In August."
+    },
+    {
+     "prompt": "___ сто́ит смета́на? – 45.60.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Ско́лько"
+     ],
+     "en": "How much does sour cream cost? – 45.60."
+    },
+    {
+     "prompt": "В воскресе́нье у нас бу́дут го́сти. – ___? – 15.00",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Во ско́лько"
+     ],
+     "en": "On Sunday we will have guests. – At what time? – 15.00."
+    },
+    {
+     "prompt": "___ сейча́с? – Сейча́с 13.10.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Ско́лько"
+     ],
+     "en": "What time is it now? – It's 13.10."
+    },
+    {
+     "prompt": "___ у тебя́ бу́дет о́тпуск? – В ию́ле.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Когда́"
+     ],
+     "en": "When will you have your vacation? – In July."
+    },
+    {
+     "prompt": "___ сто́ят я́йца? – 36.90",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Ско́лько"
+     ],
+     "en": "How much do eggs cost? – 36.90."
+    },
+    {
+     "prompt": "Дире́ктор сего́дня бу́дет в о́фисе? – Да. – ___ ? – В 13.30.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Во ско́лько"
+     ],
+     "en": "Will the director be in the office today? – Yes. – At what time? – At 13.30."
+    },
+    {
+     "prompt": "___ И́горь был в Москве́? – В феврале́.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Когда́"
+     ],
+     "en": "When was Igor in Moscow? – In February."
+    },
+    {
+     "prompt": "Во вто́рник у меня́ бу́дет встре́ча, но я не по́мню, ___ .",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Во ско́лько"
+     ],
+     "en": "On Tuesday I will have a meeting, but I don't remember at what time."
+    },
+    {
+     "prompt": "___ сто́ит слова́рь? – 250.35",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Ско́лько"
+     ],
+     "en": "How much does the dictionary cost? – 250.35."
+    },
+    {
+     "prompt": "___ Мари́на была́ в Ту́рции? – В ма́е.",
+     "options": [
+      "Когда́",
+      "Ско́лько",
+      "Во ско́лько"
+     ],
+     "answers": [
+      "Когда́"
+     ],
+     "en": "When was Marina in Turkey? – In May."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 147,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ра́ньше Ири́на не ___ молоко́.",
+     "options": [
+      "пил",
+      "пи́ла"
+     ],
+     "answers": [
+      "пи́ла"
+     ],
+     "en": "Before, Irina didn't drink milk."
+    },
+    {
+     "prompt": "Что ты ___? – Во́ду.",
+     "options": [
+      "пьёт",
+      "пьёшь"
+     ],
+     "answers": [
+      "пьёшь"
+     ],
+     "en": "What are you drinking? – Water."
+    },
+    {
+     "prompt": "Анто́н, ты ___ мя́со?",
+     "options": [
+      "ест",
+      "ешь"
+     ],
+     "answers": [
+      "ешь"
+     ],
+     "en": "Anton, do you eat meat?"
+    },
+    {
+     "prompt": "Что вы ___? – Ку́рицу.",
+     "options": [
+      "еди́те",
+      "едя́т"
+     ],
+     "answers": [
+      "еди́те"
+     ],
+     "en": "What are you eating? – Chicken."
+    },
+    {
+     "prompt": "Я не ___ ры́бу.",
+     "options": [
+      "ем",
+      "ест"
+     ],
+     "answers": [
+      "ем"
+     ],
+     "en": "I don't eat fish."
+    },
+    {
+     "prompt": "Мы ___ сок.",
+     "options": [
+      "пьём",
+      "пьёте"
+     ],
+     "answers": [
+      "пьём"
+     ],
+     "en": "We are drinking juice."
+    },
+    {
+     "prompt": "Ра́ньше Никола́й не ___ лук.",
+     "options": [
+      "ел",
+      "ела́"
+     ],
+     "answers": [
+      "ел"
+     ],
+     "en": "Before, Nikolay didn't eat onions."
+    },
+    {
+     "prompt": "Алло́! Что ты сейча́с де́лаешь? – Я ___ чай.",
+     "options": [
+      "пью",
+      "пьём"
+     ],
+     "answers": [
+      "пью"
+     ],
+     "en": "Hello! What are you doing now? – I'm drinking tea."
+    },
+    {
+     "prompt": "Вчера́ в рестора́не мы ___ вино́.",
+     "options": [
+      "пи́ла",
+      "пи́ли"
+     ],
+     "answers": [
+      "пи́ли"
+     ],
+     "en": "Yesterday in the restaurant we drank wine."
+    },
+    {
+     "prompt": "Де́ти не ___ молоко́.",
+     "options": [
+      "пьём",
+      "пьют"
+     ],
+     "answers": [
+      "пьют"
+     ],
+     "en": "The children don't drink milk."
+    },
+    {
+     "prompt": "Де́ти ча́сто ___ блины́ на за́втрак.",
+     "options": [
+      "ест",
+      "едя́т"
+     ],
+     "answers": [
+      "едя́т"
+     ],
+     "en": "The children often eat pancakes for breakfast."
+    },
+    {
+     "prompt": "Вы ___ конья́к?",
+     "options": [
+      "пьём",
+      "пьёте"
+     ],
+     "answers": [
+      "пьёте"
+     ],
+     "en": "Do you drink cognac?"
+    },
+    {
+     "prompt": "Све́та не лю́бит и никогда́ не ___ икру́.",
+     "options": [
+      "ест",
+      "ем"
+     ],
+     "answers": [
+      "ест"
+     ],
+     "en": "Sveta doesn't like caviar and never eats it."
+    },
+    {
+     "prompt": "Па́па ре́дко ___ пи́во.",
+     "options": [
+      "пьёшь",
+      "пьёт"
+     ],
+     "answers": [
+      "пьёт"
+     ],
+     "en": "Dad rarely drinks beer."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 148,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Я ре́дко ___ (пить) ___ (ко́фе).",
+     "answers": [
+      "пью / ко́фе"
+     ],
+     "en": "I rarely drink coffee."
+    },
+    {
+     "prompt": "Де́ти, что вы ___ (пить)? – Мы ___ (пить) ___ (чай).",
+     "answers": [
+      "пьёте / пьём / чай"
+     ],
+     "en": "Children, what are you drinking? – We are drinking tea."
+    },
+    {
+     "prompt": "Де́ти не лю́бят и ре́дко ___ (есть) ___ (ка́ша).",
+     "answers": [
+      "едя́т / ка́шу"
+     ],
+     "en": "Children don't like porridge and rarely eat it."
+    },
+    {
+     "prompt": "Что Вы обы́чно ___ (есть) на за́втрак?",
+     "answers": [
+      "еди́те"
+     ],
+     "en": "What do you usually eat for breakfast?"
+    },
+    {
+     "prompt": "Ива́н вегетариа́нец. Он не ___ (есть) ___ (мя́со), ___ (я́йца), ___ (ры́ба) и не ___ (пить) ___ (молоко́).",
+     "answers": [
+      "ест / мя́со / я́йца / ры́бу / пьёт / молоко́"
+     ],
+     "en": "Ivan is a vegetarian. He doesn't eat meat, eggs, fish and doesn't drink milk."
+    },
+    {
+     "prompt": "Что вы ___ (есть)? – Мы ___ (есть) ___ (ку́рица) и ___ (чи́псы).",
+     "answers": [
+      "еди́те / еди́м / ку́рицу / чи́псы"
+     ],
+     "en": "What are you eating? – We are eating chicken and chips."
+    },
+    {
+     "prompt": "Вчера́ на у́жин они́ ___ (есть) ___ (сала́т) и ___ (пи́цца).",
+     "answers": [
+      "е́ли / сала́т / пи́ццу"
+     ],
+     "en": "Yesterday for dinner they ate salad and pizza."
+    },
+    {
+     "prompt": "Ива́н, ты сего́дня уже́ ___ (пить) ко́фе? – Нет, ещё не ___ (пить). – Бу́дешь (пить)? – Да, спаси́бо, ___ (быть).",
+     "answers": [
+      "пил / пил / бу́ду"
+     ],
+     "en": "Ivan, have you already drunk coffee today? – No, not yet. – Will you have some? – Yes, thanks, I will."
+    },
+    {
+     "prompt": "Вчера́ мы бы́ли в рестора́не, ___ (есть) ___ (ры́ба), ___ (блины́) и ___ (пить) ___ (вино́).",
+     "answers": [
+      "е́ли / ры́бу / блины́ / пи́ли / вино́"
+     ],
+     "en": "Yesterday we were in a restaurant, we ate fish, pancakes and drank wine."
+    },
+    {
+     "prompt": "Я не люблю́ и никогда́ не ___ (есть) ___ (лук) и ___ (смета́на).",
+     "answers": [
+      "ем / лук / смета́ну"
+     ],
+     "en": "I don't like and never eat onions and sour cream."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 149,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Сейча́с Све́та и Никола́й ___ (гото́вить) ___ (борщ).",
+     "answers": [
+      "гото́вят / борщ"
+     ],
+     "en": "Now Sveta and Nikolay are cooking borscht."
+    },
+    {
+     "prompt": "Что ты ___ (гото́вить)? – Я ___ (гото́вить) ___ (пи́цца).",
+     "answers": [
+      "гото́вишь / гото́влю / пи́ццу"
+     ],
+     "en": "What are you cooking? – I am cooking pizza."
+    },
+    {
+     "prompt": "Ра́ньше ма́ма ча́сто ___ (гото́вить) блины́.",
+     "answers": [
+      "гото́вила"
+     ],
+     "en": "Before, Mum often cooked pancakes."
+    },
+    {
+     "prompt": "Мари́на, ты хорошо́ ___ (гото́вить)? – Нет. Я не о́чень ___ (люби́ть) гото́вить и ___ (гото́вить) ре́дко. У нас в семье́ обы́чно ___ (гото́вить) муж.",
+     "answers": [
+      "гото́вишь / люблю́ / гото́влю / гото́вит"
+     ],
+     "en": "Marina, do you cook well? – No. I don't really like cooking and cook rarely. In our family the husband usually cooks."
+    },
+    {
+     "prompt": "Ната́ша, почему́ ты так ре́дко ___ (гото́вить) ___ (лаза́нья)? Э́то так вку́сно! – Потому́ что э́то сли́шком до́лго!",
+     "answers": [
+      "гото́вишь / лаза́нью"
+     ],
+     "en": "Natasha, why do you cook lasagna so rarely? It's so tasty! – Because it takes too long!"
+    },
+    {
+     "prompt": "Где де́ти? – Они́ уже́ ___ (спать).",
+     "answers": [
+      "спят"
+     ],
+     "en": "Where are the children? – They are already sleeping."
+    },
+    {
+     "prompt": "Я ду́мал, что ты уже́ ___ (спать). – Нет, я ещё не ___ (спать). Я чита́ю ___ (кни́га).",
+     "answers": [
+      "спишь / сплю / кни́гу"
+     ],
+     "en": "I thought you were already sleeping. – No, I'm not asleep yet. I'm reading a book."
+    },
+    {
+     "prompt": "Обы́чно в Петербу́рге Катари́на ___ (спать) о́чень хорошо́. Но сего́дня ___ (ночь) она́ ___ (спать) пло́хо, потому́ что у неё в ко́мнате бы́ло о́чень хо́лодно.",
+     "answers": [
+      "спит / но́чью / спала́"
+     ],
+     "en": "Usually in St. Petersburg Katarina sleeps very well. But tonight she slept badly because it was very cold in her room."
+    },
+    {
+     "prompt": "Де́ти, почему́ вы ещё не ___ (спать)? Уже́ по́здно! – Мы не ___ (хоте́ть) спать!",
+     "answers": [
+      "спи́те / хоти́м"
+     ],
+     "en": "Children, why aren't you sleeping yet? It's already late! – We don't want to sleep!"
+    },
+    {
+     "prompt": "Ива́н сего́дня ме́дленно рабо́тает, потому́ что вчера́ но́чью ма́ло ___ (спать).",
+     "answers": [
+      "спал"
+     ],
+     "en": "Ivan works slowly today because he slept little last night."
+    },
+    {
+     "prompt": "Я никогда́ не ___ (спать) ___ (день)!",
+     "answers": [
+      "сплю / днём"
+     ],
+     "en": "I never sleep during the day!"
+    },
+    {
+     "prompt": "А где ба́бушка? – Она́ уже́ ___ (спать).",
+     "answers": [
+      "спит"
+     ],
+     "en": "And where is Grandma? – She is already sleeping."
+    },
+    {
+     "prompt": "Сего́дня ___ (уро́к) студе́нты ___ (спать), потому́ что вчера́ ___ (ночь) они́ бы́ли ___ (дискоте́ка).",
+     "answers": [
+      "на уро́ке / спа́ли / но́чью / на дискоте́ке"
+     ],
+     "en": "Today the students slept during the lesson because last night they were at a disco."
+    },
+    {
+     "prompt": "Вы сли́шком гро́мко говори́те! Де́ти уже́ ___ (спать).",
+     "answers": [
+      "спят"
+     ],
+     "en": "You are talking too loudly! The children are already sleeping."
+    },
+    {
+     "prompt": "Макси́м ___ (люби́ть) гото́вить. Он ___ (гото́вить) вку́сно и бы́стро.",
+     "answers": [
+      "лю́бит / гото́вит"
+     ],
+     "en": "Maxim likes to cook. He cooks tastily and quickly."
+    },
+    {
+     "prompt": "Я рабо́таю в музе́е. Сейча́с мы ___ (гото́вить) ___ (экспози́ция «Анто́н Че́хов: жизнь и тво́рчество»).",
+     "answers": [
+      "гото́вим / экспози́цию"
+     ],
+     "en": "I work in a museum. Now we are preparing the exhibition \"Anton Chekhov: Life and Work\"."
+    },
+    {
+     "prompt": "Я ___ (люби́ть) гуля́ть но́чью, когда́ го́род уже́ ___ (спать).",
+     "answers": [
+      "люблю́ / спит"
+     ],
+     "en": "I like to walk at night when the city is already asleep."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 151,
+   "instruction": "Complete the task according to the model: put the question word Чей/Чья/Чьё/Чьи and the correct form of the possessive pronoun.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ э́то телефо́н? – Э́то ___ телефо́н.",
+     "answers": [
+      "Чей / мой"
+     ],
+     "en": "Whose phone is this? – This is my phone."
+    },
+    {
+     "prompt": "___ э́то кни́га? – Э́то ___ кни́га.",
+     "answers": [
+      "Чья / моя́"
+     ],
+     "en": "Whose book is this? – This is my book."
+    },
+    {
+     "prompt": "___ э́то де́ньги? – Э́то ___ де́ньги.",
+     "answers": [
+      "Чьи / мои́"
+     ],
+     "en": "Whose money is this? – This is my money."
+    },
+    {
+     "prompt": "___ э́то ме́сто? – Э́то ___ ме́сто.",
+     "answers": [
+      "Чьё / моё"
+     ],
+     "en": "Whose seat is this? – This is my seat."
+    },
+    {
+     "prompt": "___ э́то слова́рь? – Э́то ___ слова́рь.",
+     "answers": [
+      "Чей / твой"
+     ],
+     "en": "Whose dictionary is this? – This is your dictionary."
+    },
+    {
+     "prompt": "___ э́то часы́? – Э́то ___ часы́.",
+     "answers": [
+      "Чьи / мои́"
+     ],
+     "en": "Whose watch is this? – This is my watch."
+    },
+    {
+     "prompt": "___ э́то пи́во? – Э́то ___ пи́во.",
+     "answers": [
+      "Чьё / твоё"
+     ],
+     "en": "Whose beer is this? – This is your beer."
+    },
+    {
+     "prompt": "___ э́то ве́щи? – Э́то ___ ве́щи.",
+     "answers": [
+      "Чьи / на́ши"
+     ],
+     "en": "Whose things are these? – These are our things."
+    },
+    {
+     "prompt": "___ э́то маши́на? – Э́то ___ маши́на.",
+     "answers": [
+      "Чья / на́ша"
+     ],
+     "en": "Whose car is this? – This is our car."
+    },
+    {
+     "prompt": "___ э́то окно́? – Э́то ___ окно́.",
+     "answers": [
+      "Чьё / на́ше"
+     ],
+     "en": "Whose window is this? – This is our window."
+    },
+    {
+     "prompt": "___ э́то очки́? – Э́то ___ очки́.",
+     "answers": [
+      "Чьи / ва́ши"
+     ],
+     "en": "Whose glasses are these? – These are your glasses."
+    },
+    {
+     "prompt": "___ э́то ко́мната? – Э́то ___ ко́мната.",
+     "answers": [
+      "Чья / ва́ша"
+     ],
+     "en": "Whose room is this? – This is your room."
+    },
+    {
+     "prompt": "___ э́то ме́сто? – Э́то ___ ме́сто.",
+     "answers": [
+      "Чьё / ва́ше"
+     ],
+     "en": "Whose seat is this? – This is your seat."
+    },
+    {
+     "prompt": "___ э́то ру́чка? – Э́то ___ ру́чка.",
+     "answers": [
+      "Чья / моя́"
+     ],
+     "en": "Whose pen is this? – This is my pen."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 151,
+   "instruction": "Fill in the gaps with the possessive pronouns in the correct form.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "(мой – моя́ – моё – мои́) Э́то ___ дом, ___ кварти́ра, ___ вопро́с, ___ жена́, ___ сестра́, ___ па́па и ма́ма, ___ компью́тер, ___ очки́, ___ кабине́т, ___ стол.",
+     "answers": [
+      "мой / моя́ / мой / моя́ / моя́ / мои́ / мой / мои́ / мой / мой"
+     ],
+     "en": "This is my house, my apartment, my question, my wife, my sister, my dad and mum, my computer, my glasses, my office, my table."
+    },
+    {
+     "prompt": "(твой – твоя́ – твоё – твои́) Э́то ___ пробле́ма, ___ де́ньги, ___ ключи́, ___ су́мка, ___ ру́чка, ___ чай, ___ а́дрес, ___ ко́шка, ___ вино́, ___ брат, ___ ба́бушка, ___ де́душка.",
+     "answers": [
+      "твоя́ / твои́ / твои́ / твоя́ / твоя́ / твой / твой / твоя́ / твоё / твой / твоя́ / твой"
+     ],
+     "en": "This is your problem, your money, your keys, your bag, your pen, your tea, your address, your cat, your wine, your brother, your grandmother, your grandfather."
+    },
+    {
+     "prompt": "(наш – на́ша – на́ше – на́ши) Э́то ___ фи́рма, ___ о́фис, ___ секрета́рь, ___ телефо́н, ___ а́дрес, ___ партнёры, ___ реше́ние, ___ клие́нты, ___ банк, ___ страна́, ___ президе́нт, ___ рекла́ма.",
+     "answers": [
+      "на́ша / наш / наш / наш / наш / на́ши / на́ше / на́ши / наш / на́ша / наш / на́ша"
+     ],
+     "en": "This is our firm, our office, our secretary, our telephone, our address, our partners, our decision, our clients, our bank, our country, our president, our advertisement."
+    },
+    {
+     "prompt": "(ваш – ва́ша – ва́ше – ва́ши) Э́то ___ клие́нт, ___ дом, ___ партнёры, ___ пи́во, ___ банк, ___ газе́та, ___ де́ньги, ___ кни́га, ___ авто́бус, ___ остано́вка, ___ за́втрак, ___ зака́з.",
+     "answers": [
+      "ваш / ваш / ва́ши / ва́ше / ваш / ва́ша / ва́ши / ва́ша / ваш / ва́ша / ваш / ваш"
+     ],
+     "en": "This is your client, your house, your partners, your beer, your bank, your newspaper, your money, your book, your bus, your stop, your breakfast, your order."
+    },
+    {
+     "prompt": "(его́ – её – их) Э́то мой брат. Его́ зову́т Ива́н. А э́то ___ дом, ___ жена́, ___ маши́на, ___ очки́.",
+     "answers": [
+      "его́ / его́ / его́ / его́"
+     ],
+     "en": "This is my brother. His name is Ivan. And this is his house, his wife, his car, his glasses."
+    },
+    {
+     "prompt": "(его́ – её – их) Э́то моя́ сестра́. Её зову́т Ли́за. А э́то ___ кварти́ра, ___ муж, ___ ве́щи, ___ друзья́.",
+     "answers": [
+      "её / её / её / её"
+     ],
+     "en": "This is my sister. Her name is Liza. And this is her apartment, her husband, her things, her friends."
+    },
+    {
+     "prompt": "(его́ – её – их) Э́то мои́ друзья́. Их зову́т Никола́й и Ма́ша. А э́то ___ да́ча, ___ де́ти, ___ соба́ка.",
+     "answers": [
+      "их / их / их"
+     ],
+     "en": "These are my friends. Their names are Nikolay and Masha. And this is their dacha, their children, their dog."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 152,
+   "instruction": "Fill in each gap with the possessive pronoun that fits the meaning best.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Меня́ зову́т Све́та. У меня́ есть муж. ___ муж рабо́тает в компа́нии «Газпро́м». Он юри́ст. Его́ зову́т Никола́й. У него́ есть сестра́. ___ сестра́ то́же рабо́тает в компа́нии «Газпро́м». ___ сестру́ зову́т Али́са. Али́са ме́неджер. У неё есть друг. ___ друг музыка́нт.",
+     "answers": [
+      "Мой / Его́ / Его́ / Её"
+     ],
+     "en": "My name is Sveta. I have a husband. My husband works at Gazprom. He is a lawyer. His name is Nikolay. He has a sister. His sister also works at Gazprom. His sister's name is Alisa. Alisa is a manager. She has a friend. Her friend is a musician."
+    },
+    {
+     "prompt": "У меня́ есть друзья́ в Петербу́рге. Их зову́т Семён и О́льга. ___ друзья́ живу́т в це́нтре. У них есть соба́ка. ___ соба́ку зову́т Рекс.",
+     "answers": [
+      "Мои́ / Их"
+     ],
+     "en": "I have friends in St. Petersburg. Their names are Semyon and Olga. My friends live in the centre. They have a dog. Their dog's name is Rex."
+    },
+    {
+     "prompt": "Я рабо́таю в компа́нии «Трансне́фть». Э́то наш секрета́рь. Её зову́т Ла́риса. ___ муж рабо́тает в ба́нке. Я хорошо́ зна́ю его́. Его́ зову́т Макси́м.",
+     "answers": [
+      "Её"
+     ],
+     "en": "I work at Transneft. This is our secretary. Her name is Larisa. Her husband works in a bank. I know him well. His name is Maxim."
+    },
+    {
+     "prompt": "Э́то наш дире́ктор. Его́ зову́т Михаи́л Ива́нович. Здесь ___ кабине́т. У него́ есть жена́. Я хорошо́ зна́ю ___ жену́, потому́ что она́ то́же рабо́тает здесь. ___ жену́ зову́т Ната́лья Ви́кторовна. Она́ бухга́лтер. У них есть до́чка. ___ до́чка студе́нтка. ___ до́чку зову́т Ма́ша.",
+     "answers": [
+      "его́ / его́ / Его́ / Их / Их"
+     ],
+     "en": "This is our director. His name is Mikhail Ivanovich. His office is here. He has a wife. I know his wife well because she also works here. His wife's name is Natalya Viktorovna. She is an accountant. They have a daughter. Their daughter is a student. Their daughter's name is Masha."
+    },
+    {
+     "prompt": "Э́то Ве́ра. Она́ студе́нтка. У неё есть сестра́. ___ сестра́ то́же студе́нтка, она́ изуча́ет биоло́гию.",
+     "answers": [
+      "Её"
+     ],
+     "en": "This is Vera. She is a student. She has a sister. Her sister is also a student, she studies biology."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 157,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets (use О/ОБ + prepositional case where needed).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Андре́й был на войне́ в Афганиста́не. Сейча́с он ___ (писа́ть) ___ (кни́га) ___ (война́) в Афганиста́не.",
+     "answers": [
+      "пи́шет / кни́гу / о войне́",
+      "пи́шет / кни́гу / войне́"
+     ],
+     "en": "Andrey was at war in Afghanistan. Now he is writing a book about the war in Afghanistan."
+    },
+    {
+     "prompt": "Наш де́душка мно́го зна́ет ___ (Кита́й) и ___ (его́ культу́ра), потому́ что он до́лго там жил и рабо́тал.",
+     "answers": [
+      "о Кита́е / его́ культу́ре",
+      "о Кита́е / о его́ культу́ре"
+     ],
+     "en": "Our grandfather knows a lot about China and its culture because he lived and worked there for a long time."
+    },
+    {
+     "prompt": "Вчера́ мы смотре́ли фильм ___ (цари́ца Екатери́на), ___ (её любо́вь (f.)), ___ (жизнь (f.)) и ___ (смерть (f.)).",
+     "answers": [
+      "о цари́це Екатери́не / о её любви́ / жи́зни / сме́рти",
+      "о цари́це Екатери́не / о её любви́ / о жи́зни / о сме́рти"
+     ],
+     "en": "Yesterday we watched a film about Empress Catherine, her love, life and death."
+    },
+    {
+     "prompt": "Что ты зна́ешь ___ (револю́ция) в Росси́и? – Немно́го.",
+     "answers": [
+      "о револю́ции"
+     ],
+     "en": "What do you know about the revolution in Russia? – A little."
+    },
+    {
+     "prompt": "Ма́ма ча́сто спра́шивает ___ (до́чка) ___ (её семья́) и ___ (рабо́та).",
+     "answers": [
+      "до́чку / о её семье́ / рабо́те",
+      "до́чку / о её семье́ / о рабо́те"
+     ],
+     "en": "Mum often asks her daughter about her family and work."
+    },
+    {
+     "prompt": "Мои́ друзья́ ___ (Аме́рика) ча́сто спра́шивают ___ (я) ___ (жизнь (f.)) ___ (Росси́я).",
+     "answers": [
+      "в Аме́рике / меня́ / о жи́зни / в Росси́и"
+     ],
+     "en": "My friends in America often ask me about life in Russia."
+    },
+    {
+     "prompt": "Студе́нты ___ (уро́к) мечта́ют ___ (переры́в).",
+     "answers": [
+      "на уро́ке / о переры́ве"
+     ],
+     "en": "Students in the lesson dream about a break."
+    },
+    {
+     "prompt": "Ната́ша не лю́бит, когда́ её муж и его́ друзья́ говоря́т ___ (рабо́та).",
+     "answers": [
+      "о рабо́те"
+     ],
+     "en": "Natasha doesn't like it when her husband and his friends talk about work."
+    },
+    {
+     "prompt": "Серге́й лю́бит и ча́сто смо́трит фи́льмы ___ (Дже́ймс Бонд).",
+     "answers": [
+      "о Дже́ймсе Бо́нде"
+     ],
+     "en": "Sergey likes and often watches films about James Bond."
+    },
+    {
+     "prompt": "Моя́ жена́ мечта́ет ___ («Мерседе́с»).",
+     "answers": [
+      "о «Мерседе́се»"
+     ],
+     "en": "My wife dreams about a Mercedes."
+    },
+    {
+     "prompt": "Что Вы сейча́с ___ (писа́ть)? – Я ___ (писа́ть) ___ (рома́н). – ___ (Кто) и ___ (что) ва́ша кни́га? – Моя́ кни́га ___ (поэ́т Серге́й Есе́нин), ___ (его́ жизнь (f.)) и ___ (тво́рчество).",
+     "answers": [
+      "пи́шете / пишу́ / рома́н / О ком / о чём / о поэ́те Серге́е Есе́нине / о его́ жи́зни / тво́рчестве",
+      "пи́шете / пишу́ / рома́н / О ком / о чём / о поэ́те Серге́е Есе́нине / о его́ жи́зни / о тво́рчестве"
+     ],
+     "en": "What are you writing now? – I'm writing a novel. – Who and what is your book about? – My book is about the poet Sergey Yesenin, his life and work."
+    },
+    {
+     "prompt": "Я не хочу́ бо́льше говори́ть ___ (поли́тика) и ___ (война́). – Хорошо́! ___ (Что) бу́дем говори́ть? – ___ (Пого́да)!",
+     "answers": [
+      "о поли́тике / войне́ / О чём / О пого́де",
+      "о поли́тике / о войне́ / О чём / О пого́де"
+     ],
+     "en": "I don't want to talk about politics and war any more. – Fine! What will we talk about? – The weather!"
+    },
+    {
+     "prompt": "Я не хочу́ бо́льше рабо́тать. Я мечта́ю ___ (о́тпуск), ___ (мо́ре) и ___ (пляж).",
+     "answers": [
+      "об о́тпуске / мо́ре / пля́же",
+      "об о́тпуске / о мо́ре / о пля́же"
+     ],
+     "en": "I don't want to work any more. I dream about a vacation, the sea and the beach."
+    },
+    {
+     "prompt": "___ (Кто) вы говори́те? – Мы говори́м ___ (Све́та и её муж).",
+     "answers": [
+      "О ком / о Све́те и её му́же"
+     ],
+     "en": "Who are you talking about? – We are talking about Sveta and her husband."
+    },
+    {
+     "prompt": "Что ты чита́ешь? – Я чита́ю ___ (статья́). – ___ (Что) статья́? – Статья́ ___ (спорт).",
+     "answers": [
+      "статью́ / О чём / о спо́рте"
+     ],
+     "en": "What are you reading? – I'm reading an article. – What is the article about? – The article is about sport."
+    },
+    {
+     "prompt": "___ (Что) ты ду́маешь? – Я ду́маю ___ (рабо́та).",
+     "answers": [
+      "О чём / о рабо́те"
+     ],
+     "en": "What are you thinking about? – I'm thinking about work."
+    },
+    {
+     "prompt": "Моя́ сестра́ не лю́бит ___ (поли́тика) и ре́дко говори́т ___ (поли́тика).",
+     "answers": [
+      "поли́тику / о поли́тике"
+     ],
+     "en": "My sister doesn't like politics and rarely talks about politics."
+    },
+    {
+     "prompt": "Я люблю́ расска́зы ___ (Шерло́к Холмс и до́ктор Ва́тсон).",
+     "answers": [
+      "о Шерло́ке Хо́лмсе и до́кторе Ва́тсоне"
+     ],
+     "en": "I like stories about Sherlock Holmes and Doctor Watson."
+    },
+    {
+     "prompt": "Ла́риса, твой брат сли́шком мно́го ку́рит и не ду́мает ___ (здоро́вье)!",
+     "answers": [
+      "о здоро́вье"
+     ],
+     "en": "Larisa, your brother smokes too much and doesn't think about his health!"
+    },
+    {
+     "prompt": "Ната́ша лю́бит шокола́д, но ре́дко его́ ест, потому́ что ду́мает ___ (фигу́ра).",
+     "answers": [
+      "о фигу́ре"
+     ],
+     "en": "Natasha likes chocolate but rarely eats it because she thinks about her figure."
+    },
+    {
+     "prompt": "Если мы не бу́дем ду́мать ___ (эколо́гия), ___ (плане́та) ждёт катастро́фа.",
+     "answers": [
+      "об эколо́гии / плане́ту"
+     ],
+     "en": "If we don't think about ecology, a catastrophe awaits the planet."
+    },
+    {
+     "prompt": "___ (Кто) вы говори́те? – Мы говори́м ___ (Бред Питт) и ___ (его́ роль (f.)) ___ (фильм «Тро́я»).",
+     "answers": [
+      "О ком / о Бре́де Пи́тте / о его́ ро́ли / в фи́льме «Тро́я»"
+     ],
+     "en": "Who are you talking about? – We are talking about Brad Pitt and his role in the film \"Troy\"."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 158,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Я хорошо́ зна́ю ___ .",
+     "options": [
+      "Ло́ндон",
+      "в Ло́ндоне",
+      "о Ло́ндоне"
+     ],
+     "answers": [
+      "Ло́ндон"
+     ],
+     "en": "I know London well."
+    },
+    {
+     "prompt": "Мы смо́трим фильм ___ .",
+     "options": [
+      "Ло́ндон",
+      "в Ло́ндоне",
+      "о Ло́ндоне"
+     ],
+     "answers": [
+      "о Ло́ндоне"
+     ],
+     "en": "We are watching a film about London."
+    },
+    {
+     "prompt": "Мои́ друзья́ живу́т ___ .",
+     "options": [
+      "Ло́ндон",
+      "в Ло́ндоне",
+      "о Ло́ндоне"
+     ],
+     "answers": [
+      "в Ло́ндоне"
+     ],
+     "en": "My friends live in London."
+    },
+    {
+     "prompt": "Э́то на́ша ___ .",
+     "options": [
+      "семья́",
+      "о семье́",
+      "в семье́"
+     ],
+     "answers": [
+      "семья́"
+     ],
+     "en": "This is our family."
+    },
+    {
+     "prompt": "У нас ___ обы́чно гото́вит ба́бушка, ма́ма гото́вит о́чень ре́дко, а па́па никогда́ не гото́вит.",
+     "options": [
+      "семья́",
+      "о семье́",
+      "в семье́"
+     ],
+     "answers": [
+      "в семье́"
+     ],
+     "en": "In our family Grandma usually cooks, Mum cooks very rarely, and Dad never cooks."
+    },
+    {
+     "prompt": "Ма́ма ча́сто спра́шивает меня́ ___ .",
+     "options": [
+      "семья́",
+      "о семье́",
+      "в семье́"
+     ],
+     "answers": [
+      "о семье́"
+     ],
+     "en": "Mum often asks me about the family."
+    },
+    {
+     "prompt": "Ско́ро бу́дет ___ .",
+     "options": [
+      "зима́",
+      "зи́му",
+      "зимо́й",
+      "о зиме́"
+     ],
+     "answers": [
+      "зима́"
+     ],
+     "en": "Winter will come soon."
+    },
+    {
+     "prompt": "Не хочу́ ду́мать ___ !",
+     "options": [
+      "зима́",
+      "зи́му",
+      "зимо́й",
+      "о зиме́"
+     ],
+     "answers": [
+      "о зиме́"
+     ],
+     "en": "I don't want to think about winter!"
+    },
+    {
+     "prompt": "Когда́ у тебя́ бу́дет о́тпуск? – ___ .",
+     "options": [
+      "зима́",
+      "зи́му",
+      "зимо́й",
+      "о зиме́"
+     ],
+     "answers": [
+      "зимо́й"
+     ],
+     "en": "When will you have your vacation? – In winter."
+    },
+    {
+     "prompt": "А я о́чень люблю́ ___ !",
+     "options": [
+      "зима́",
+      "зи́му",
+      "зимо́й",
+      "о зиме́"
+     ],
+     "answers": [
+      "зи́му"
+     ],
+     "en": "And I really love winter!"
+    },
+    {
+     "prompt": "___ зову́т Ла́риса.",
+     "options": [
+      "Сестра́",
+      "Его́ сестру́",
+      "О его́ сестре́"
+     ],
+     "answers": [
+      "Его́ сестру́"
+     ],
+     "en": "His sister's name is Larisa."
+    },
+    {
+     "prompt": "У него́ есть ___ .",
+     "options": [
+      "сестра́",
+      "его́ сестру́",
+      "о его́ сестре́"
+     ],
+     "answers": [
+      "сестра́"
+     ],
+     "en": "He has a sister."
+    },
+    {
+     "prompt": "Что ты зна́ешь ___ ?",
+     "options": [
+      "сестра́",
+      "его́ сестру́",
+      "о его́ сестре́"
+     ],
+     "answers": [
+      "о его́ сестре́"
+     ],
+     "en": "What do you know about his sister?"
+    },
+    {
+     "prompt": "Я мечта́ю ___ .",
+     "options": [
+      "о́тпуск",
+      "в о́тпуске",
+      "об о́тпуске"
+     ],
+     "answers": [
+      "об о́тпуске"
+     ],
+     "en": "I dream about a vacation."
+    }
+   ]
+  }
+ ]
+}

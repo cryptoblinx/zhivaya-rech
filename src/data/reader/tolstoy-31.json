@@ -1,0 +1,2320 @@
+{
+ "id": "tolstoy-31",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 345,
+ "titleRu": "Пожа́р",
+ "titleEn": "The Fire",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "past tense (many prefixed perfective verbs)",
+  "accusative and prepositional",
+  "verbs of motion with prefixes",
+  "subordinate clauses (когда, потому что, пока)"
+ ],
+ "summaryEn": "While the adults are away at the harvest, a little girl plays with hot coals and sets the hallway of a village hut on fire. Her eight-year-old brother Vanya saves his sister and baby brother through the window.",
+ "moral": "Small children left alone can cause great danger, such as playing with fire. The story also shows the courage and presence of mind of eight-year-old Vanya.",
+ "culture": [
+  {
+   "title": "Быль: a true story",
+   "text": "Tolstoy calls this text a «быль», meaning a story that really happened, as opposed to a «сказка» (fairy tale). He wrote such short pieces for his village school at Yasnaya Polyana and for his «Русские книги для чтения». The language is deliberately simple and spoken, with short actions told one after another."
+  },
+  {
+   "title": "The izba, the stove and the сени",
+   "text": "A traditional peasant house, the изба, was made of wood and heated by a large brick stove (печь), which was also used for cooking and sleeping. The сени were an unheated entrance hall between the street and the living room, where tools and sheaves of grain were often stored. A fire there cut off the only way out of the house."
+  },
+  {
+   "title": "Harvest time and village fires",
+   "text": "In summer harvest time (жнитво) all able-bodied villagers worked in the fields from dawn to dusk. Only the very old and the very young stayed in the village. Wooden villages with thatched roofs often burned down completely, and fire was one of the great fears of peasant life, so the details here would have felt very real to Tolstoy's readers."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "В жнитво́ мужики́ и ба́бы ушли́ на рабо́ту.",
+   "en": "At harvest time the peasant men and women went off to work.",
+   "literal": "In harvest-time peasants and women left to work.",
+   "note": "жнитво́ is an old rural word for the grain harvest. The verb ушли́ is perfective past plural of уйти́ (to leave, go away).",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in, at",
+     "gram": "preposition (+ accusative here)"
+    },
+    {
+     "t": "жнитво́",
+     "lemma": "жнитво́",
+     "gloss": "harvest time",
+     "gram": "noun, neut., accusative sg",
+     "old": true
+    },
+    {
+     "t": "мужики́",
+     "lemma": "мужи́к",
+     "gloss": "peasant men",
+     "gram": "noun, masc., nominative pl",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ба́бы",
+     "lemma": "ба́ба",
+     "gloss": "peasant women",
+     "gram": "noun, fem., nominative pl",
+     "old": true
+    },
+    {
+     "t": "ушли́",
+     "lemma": "уйти́",
+     "gloss": "left, went away",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "to, for",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "рабо́ту",
+     "lemma": "рабо́та",
+     "gloss": "work",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "В дере́вне оста́лись то́лько ста́рые да ма́лые.",
+   "en": "Only the old and the little ones were left in the village.",
+   "literal": "In village stayed only old and small.",
+   "note": "Adjectives are used as nouns here: ста́рые means old people and малы́е means small ones, i.e. children. The word да here means «and», in an old-fashioned way.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "дере́вне",
+     "lemma": "дере́вня",
+     "gloss": "village",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "оста́лись",
+     "lemma": "оста́ться",
+     "gloss": "stayed, were left",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": null
+    },
+    {
+     "t": "ста́рые",
+     "lemma": "ста́рый",
+     "gloss": "the old (people)",
+     "gram": "adjective used as noun, nominative pl"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction (old-style)",
+     "old": true
+    },
+    {
+     "t": "ма́лые",
+     "lemma": "ма́лый",
+     "gloss": "the little ones",
+     "gram": "adjective used as noun, nominative pl",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "В одно́й избе́ остава́лись ба́бушка и тро́е внучат.",
+   "en": "In one hut there stayed a grandmother and three grandchildren.",
+   "literal": "In one hut stayed grandmother and three grandchildren.",
+   "note": "The verb comes before the subject, which is common when introducing who is where. The word тро́е is a collective numeral used with children, and внучат is the genitive plural of внучата.",
+   "tokens": [
+    {
+     "t": "В",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "одно́й",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., prepositional sg"
+    },
+    {
+     "t": "избе́",
+     "lemma": "изба́",
+     "gloss": "peasant hut",
+     "gram": "noun, fem., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "остава́лись",
+     "lemma": "остава́ться",
+     "gloss": "stayed, remained",
+     "gram": "verb, past, pl., imperfective"
+    },
+    {
+     "t": "ба́бушка",
+     "lemma": "ба́бушка",
+     "gloss": "grandmother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "тро́е",
+     "lemma": "тро́е",
+     "gloss": "three (of children)",
+     "gram": "collective numeral"
+    },
+    {
+     "t": "внучат",
+     "lemma": "внучата",
+     "gloss": "grandchildren",
+     "gram": "noun, pl., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Ба́бушка истопи́ла пе́чку и легла́ отдохну́ть.",
+   "en": "The grandmother lit the stove and lay down to rest.",
+   "literal": "Grandmother heated stove and lay down to-rest.",
+   "note": "истопи́ть пе́чку means to heat the stove by burning wood in it. The verb легла́ is the past tense of лечь (to lie down).",
+   "tokens": [
+    {
+     "t": "Ба́бушка",
+     "lemma": "ба́бушка",
+     "gloss": "grandmother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "истопи́ла",
+     "lemma": "истопи́ть",
+     "gloss": "heated, fired up",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "пе́чку",
+     "lemma": "пе́чка",
+     "gloss": "stove",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "легла́",
+     "lemma": "лечь",
+     "gloss": "lay down",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "отдохну́ть",
+     "lemma": "отдохну́ть",
+     "gloss": "to rest",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "На неё сади́лись му́хи и куса́ли её.",
+   "en": "Flies kept landing on her and biting her.",
+   "literal": "On her sat-down flies and bit her.",
+   "note": "The imperfective past (сади́лись, куса́ли) shows repeated action: the flies kept landing and biting. The word order puts the object first.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "неё",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative (after preposition)"
+    },
+    {
+     "t": "сади́лись",
+     "lemma": "сади́ться",
+     "gloss": "kept landing, settling",
+     "gram": "verb, past, pl., imperfective"
+    },
+    {
+     "t": "му́хи",
+     "lemma": "му́ха",
+     "gloss": "flies",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "куса́ли",
+     "lemma": "куса́ть",
+     "gloss": "bit",
+     "gram": "verb, past, pl., imperfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ закры́ла го́лову полоте́нцем и засну́ла.",
+   "en": "She covered her head with a towel and fell asleep.",
+   "literal": "She covered head towel and fell-asleep.",
+   "note": "The instrumental case (полоте́нцем, with a towel) is not yet in your course; just read it as «with a towel». Russian does not use «her» here, because it is obvious whose head it is.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "закры́ла",
+     "lemma": "закры́ть",
+     "gloss": "covered",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "го́лову",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "полоте́нцем",
+     "lemma": "полоте́нце",
+     "gloss": "with a towel",
+     "gram": "noun, neut., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "засну́ла",
+     "lemma": "засну́ть",
+     "gloss": "fell asleep",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Одна́ из вну́чек, Ма́ша (ей бы́ло три го́да), откры́ла пе́чку, нагребла́ у́гольев в черепо́к и пошла́ в се́ни.",
+   "en": "One of the granddaughters, Masha (she was three years old), opened the stove, raked some coals into a shard of pottery and went into the hallway.",
+   "literal": "One of granddaughters, Masha (to-her was three years), opened stove, raked coals into potsherd and went into hallway.",
+   "note": "Age is given with the dative: ей бы́ло три го́да means «to her it was three years». Уго́льев is an old or dialect genitive plural of уго́ль (coal). Черепо́к is a broken piece of a clay pot, used here as a scoop.",
+   "tokens": [
+    {
+     "t": "Одна́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., nominative"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "of, from",
+     "gram": "preposition (+ genitive)"
+    },
+    {
+     "t": "вну́чек",
+     "lemma": "вну́чка",
+     "gloss": "granddaughters",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "to her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neut."
+    },
+    {
+     "t": "три",
+     "lemma": "три",
+     "gloss": "three",
+     "gram": "numeral"
+    },
+    {
+     "t": "го́да",
+     "lemma": "год",
+     "gloss": "years",
+     "gram": "noun, masc., genitive sg (after 2–4)"
+    },
+    {
+     "t": "откры́ла",
+     "lemma": "откры́ть",
+     "gloss": "opened",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "пе́чку",
+     "lemma": "пе́чка",
+     "gloss": "stove (door)",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "нагребла́",
+     "lemma": "нагрести́",
+     "gloss": "raked together",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "у́гольев",
+     "lemma": "уго́ль",
+     "gloss": "coals",
+     "gram": "noun, masc., genitive pl",
+     "old": true
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "черепо́к",
+     "lemma": "черепо́к",
+     "gloss": "potsherd",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пошла́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "се́ни",
+     "lemma": "се́ни",
+     "gloss": "entrance hallway",
+     "gram": "noun, pl. only, accusative",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А в сеня́х лежа́ли снопы́.",
+   "en": "And in the hallway there were sheaves of grain lying.",
+   "literal": "And in hallway lay sheaves.",
+   "note": "Russian often uses a verb of position (лежа́ть, to lie) to say that something is somewhere, instead of using «there were».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, now",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "сеня́х",
+     "lemma": "се́ни",
+     "gloss": "hallway",
+     "gram": "noun, pl. only, prepositional",
+     "old": true
+    },
+    {
+     "t": "лежа́ли",
+     "lemma": "лежа́ть",
+     "gloss": "lay, were lying",
+     "gram": "verb, past, pl., imperfective"
+    },
+    {
+     "t": "снопы́",
+     "lemma": "сноп",
+     "gloss": "sheaves (bundles of cut grain)",
+     "gram": "noun, masc., nominative pl",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Ба́бы пригото́вили э́ти снопы́ на свя́сла.",
+   "en": "The women had prepared these sheaves for making свясла.",
+   "literal": "Women prepared these sheaves for bands.",
+   "note": "Tolstoy's own footnote explains: свя́сла are straw ropes for tying sheaves. The Russian past here can be translated as «had prepared», because it happened earlier.",
+   "tokens": [
+    {
+     "t": "Ба́бы",
+     "lemma": "ба́ба",
+     "gloss": "peasant women",
+     "gram": "noun, fem., nominative pl",
+     "old": true
+    },
+    {
+     "t": "пригото́вили",
+     "lemma": "пригото́вить",
+     "gloss": "prepared",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "э́ти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, accusative pl"
+    },
+    {
+     "t": "снопы́",
+     "lemma": "сноп",
+     "gloss": "sheaves",
+     "gram": "noun, masc., accusative pl",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "for (the purpose of)",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "свя́сла",
+     "lemma": "свя́сло",
+     "gloss": "straw bands for tying sheaves",
+     "gram": "noun, neut., accusative pl",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша принесла́ у́голья, положи́ла под снопы́ и ста́ла дуть.",
+   "en": "Masha brought the coals, put them under the sheaves and began to blow.",
+   "literal": "Masha brought coals, put under sheaves and began to-blow.",
+   "note": "Ста́ла plus an infinitive means «began to». The word under is followed by the accusative (под снопы́) because the coals were moved to that place.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "принесла́",
+     "lemma": "принести́",
+     "gloss": "brought",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "у́голья",
+     "lemma": "уго́лья",
+     "gloss": "coals, embers",
+     "gram": "noun, pl., accusative",
+     "old": true
+    },
+    {
+     "t": "положи́ла",
+     "lemma": "положи́ть",
+     "gloss": "put, laid",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition (+ accusative = direction)"
+    },
+    {
+     "t": "снопы́",
+     "lemma": "сноп",
+     "gloss": "sheaves",
+     "gram": "noun, masc., accusative pl",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "дуть",
+     "lemma": "дуть",
+     "gloss": "to blow",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ соло́ма ста́ла загора́ться, она́ обра́довалась, пошла́ в избу́ и привела́ за ру́ку бра́та, Кирю́шку (ему́ бы́ло полтора́ го́да, и он то́лько что вы́учился ходи́ть), и сказа́ла: «Гля́нь, Килю́ска, каку́ю я пе́чку вздула́».",
+   "en": "When the straw began to catch fire, she was delighted, went into the hut, led her brother Kiryushka by the hand (he was a year and a half old and had only just learned to walk) and said: «Look, Kilyuska, what a stove I have lit!»",
+   "literal": "When straw began to-catch-fire, she rejoiced, went into hut and led by hand brother, Kiryushka (to-him was one-and-a-half year, and he only just learned to-walk), and said: «Look, Kilyuska, which I stove blew-up».",
+   "note": "Kilyuska is the way the little girl mispronounces Кирю́шка (she cannot say р). Вздула́ пе́чку is dialect: she blew on the coals until they caught, and calls the fire a stove. The phrase то́лько что means «just now, only just». Polutorá is «one and a half» and is followed by the genitive singular го́да.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "соло́ма",
+     "lemma": "соло́ма",
+     "gloss": "straw",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "загора́ться",
+     "lemma": "загора́ться",
+     "gloss": "to catch fire",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "обра́довалась",
+     "lemma": "обра́доваться",
+     "gloss": "was delighted",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "пошла́",
+     "lemma": "пойти́",
+     "gloss": "went",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "избу́",
+     "lemma": "изба́",
+     "gloss": "hut",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "привела́",
+     "lemma": "привести́",
+     "gloss": "led (to a place)",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "ру́ку",
+     "lemma": "рука́",
+     "gloss": "hand",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "бра́та",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "Кирю́шку",
+     "lemma": "Кирю́шка",
+     "gloss": "Kiryushka (little Kirill)",
+     "gram": "name, masc., accusative"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neut."
+    },
+    {
+     "t": "полтора́",
+     "lemma": "полтора́",
+     "gloss": "one and a half",
+     "gram": "numeral"
+    },
+    {
+     "t": "го́да",
+     "lemma": "год",
+     "gloss": "years",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": null
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "just (то́лько что = only just)",
+     "gram": null
+    },
+    {
+     "t": "вы́учился",
+     "lemma": "вы́учиться",
+     "gloss": "learned",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "ходи́ть",
+     "lemma": "ходи́ть",
+     "gloss": "to walk",
+     "gram": "verb, infinitive, motion (habitual)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Гля́нь",
+     "lemma": "гляну́ть",
+     "gloss": "look!",
+     "gram": "verb, imperative, perfective (colloquial)",
+     "old": true
+    },
+    {
+     "t": "Килю́ска",
+     "lemma": "Килю́ска",
+     "gloss": "Kilyuska (child's version of Kiryushka)",
+     "gram": "name, masc., vocative-like",
+     "old": true
+    },
+    {
+     "t": "каку́ю",
+     "lemma": "како́й",
+     "gloss": "what (a)",
+     "gram": "pronoun, fem., accusative"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пе́чку",
+     "lemma": "пе́чка",
+     "gloss": "stove (the fire)",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "вздула́",
+     "lemma": "вздуть",
+     "gloss": "blew up (a fire), lit by blowing",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Снопы́ уже́ гори́ли и треща́ли.",
+   "en": "The sheaves were already burning and crackling.",
+   "literal": "Sheaves already burned and crackled.",
+   "note": "Imperfective past is used for actions in progress (were burning), and уже́ means «already».",
+   "tokens": [
+    {
+     "t": "Снопы́",
+     "lemma": "сноп",
+     "gloss": "sheaves",
+     "gram": "noun, masc., nominative pl",
+     "old": true
+    },
+    {
+     "t": "уже́",
+     "lemma": "уже́",
+     "gloss": "already",
+     "gram": null
+    },
+    {
+     "t": "гори́ли",
+     "lemma": "гора́ть",
+     "gloss": "were burning",
+     "gram": "verb, past, pl., imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "треща́ли",
+     "lemma": "трещать",
+     "gloss": "were crackling",
+     "gram": "verb, past, pl., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ застла́ло се́ни ды́мом, Ма́ша испуга́лась и побежа́ла наза́д в избу́.",
+   "en": "When smoke filled the hallway, Masha got frightened and ran back into the hut.",
+   "literal": "When covered hallway with-smoke, Masha got-frightened and ran back into hut.",
+   "note": "Застла́ло is an impersonal verb (neuter, no subject): literally «it covered the hallway with smoke». This is the same idea as «It is raining». The word ды́мом is instrumental (with smoke).",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "застла́ло",
+     "lemma": "застла́ть",
+     "gloss": "covered, filled",
+     "gram": "verb, past, neut., perfective (impersonal)",
+     "old": true
+    },
+    {
+     "t": "се́ни",
+     "lemma": "се́ни",
+     "gloss": "hallway",
+     "gram": "noun, pl. only, accusative",
+     "old": true
+    },
+    {
+     "t": "ды́мом",
+     "lemma": "дым",
+     "gloss": "with smoke",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "испуга́лась",
+     "lemma": "испуга́ться",
+     "gloss": "got frightened",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "побежа́ла",
+     "lemma": "побежа́ть",
+     "gloss": "ran, set off running",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "избу́",
+     "lemma": "изба́",
+     "gloss": "hut",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Кирю́шка упа́л на поро́ге, расшиб нос и запла́кал; Ма́ша втащи́ла его́ в избу́, и они́ о́ба спря́тались под ла́вку.",
+   "en": "Kiryushka fell on the threshold, bruised his nose and started to cry; Masha dragged him into the hut, and they both hid under the bench.",
+   "literal": "Kiryushka fell on threshold, smashed nose and began-to-cry; Masha dragged him into hut, and they both hid under bench.",
+   "note": "Prefixes change the verb: упа́л (fell), запла́кал (began to cry), втащи́ла (dragged in). The ла́вка is a long wooden bench fixed along the wall of a peasant hut.",
+   "tokens": [
+    {
+     "t": "Кирю́шка",
+     "lemma": "Кирю́шка",
+     "gloss": "Kiryushka",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "упа́л",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "поро́ге",
+     "lemma": "поро́г",
+     "gloss": "threshold",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "расшиб",
+     "lemma": "расшиби́ть",
+     "gloss": "bruised, hurt badly",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "нос",
+     "lemma": "нос",
+     "gloss": "nose",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "запла́кал",
+     "lemma": "запла́кать",
+     "gloss": "began to cry",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "втащи́ла",
+     "lemma": "втащи́ть",
+     "gloss": "dragged in",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "избу́",
+     "lemma": "изба́",
+     "gloss": "hut",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "о́ба",
+     "lemma": "о́ба",
+     "gloss": "both",
+     "gram": "numeral, nominative"
+    },
+    {
+     "t": "спря́тались",
+     "lemma": "спря́таться",
+     "gloss": "hid",
+     "gram": "verb, past, pl., perfective, reflexive"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition (+ accusative = direction)"
+    },
+    {
+     "t": "ла́вку",
+     "lemma": "ла́вка",
+     "gloss": "bench",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Ба́бушка ничего́ не слыха́ла и спала́.",
+   "en": "The grandmother heard nothing and slept on.",
+   "literal": "Grandmother nothing not heard and slept.",
+   "note": "Russian uses a double negative: ничего́ не слы́хала (literally «nothing did not hear»). This is required, not an error.",
+   "tokens": [
+    {
+     "t": "Ба́бушка",
+     "lemma": "ба́бушка",
+     "gloss": "grandmother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничто́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive (after negated verb)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "слыха́ла",
+     "lemma": "слы́хать",
+     "gloss": "heard",
+     "gram": "verb, past, fem., imperfective",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "спала́",
+     "lemma": "спать",
+     "gloss": "was sleeping",
+     "gram": "verb, past, fem., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ста́рший ма́льчик, Ва́ня (ему́ бы́ло во́семь лет), был на у́лице.",
+   "en": "The oldest boy, Vanya (he was eight years old), was outside.",
+   "literal": "Eldest boy, Vanya (to-him was eight years), was on street.",
+   "note": "На у́лице means «outdoors, outside», not necessarily on a street. After the numeral во́семь, the genitive plural лет is used instead of годы.",
+   "tokens": [
+    {
+     "t": "Ста́рший",
+     "lemma": "ста́рший",
+     "gloss": "oldest, elder",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neut."
+    },
+    {
+     "t": "во́семь",
+     "lemma": "во́семь",
+     "gloss": "eight",
+     "gram": "numeral"
+    },
+    {
+     "t": "лет",
+     "lemma": "год",
+     "gloss": "years",
+     "gram": "noun, genitive pl (used after 5+)"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on, at",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "у́лице",
+     "lemma": "у́лица",
+     "gloss": "street, outdoors",
+     "gram": "noun, fem., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ он увида́л, что из сене́й ва́лит дым, он вбежа́л в дверь, сквозь дым проскочи́л в избу́ и стал буди́ть ба́бушку; но ба́бушка спросо́нков ошале́ла и забы́ла про дете́й, вы́скочила и побежа́ла по дворам за наро́дом.",
+   "en": "When he saw smoke pouring out of the hallway, he ran in at the door, dashed through the smoke into the hut and began to wake the grandmother; but the grandmother, still half asleep, lost her wits and forgot about the children, rushed out and ran from yard to yard for people.",
+   "literal": "When he saw that out-of hallway pours smoke, he ran-in into door, through smoke dashed into hut and began to-wake grandmother; but grandmother from-sleep lost-her-head and forgot about children, jumped-out and ran along yards for people.",
+   "note": "Prefixes show direction: вбежа́л (ran in), проскочи́л (dashed through), вы́скочила (jumped out). The word ва́лит comes from валить, here used for smoke «pouring» out. The word спросо́нков means «from sleep, half-awake», and оша́лела means «went senseless». По дворам means «from yard to yard», and за наро́дом means «for the people, to fetch people».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "увида́л",
+     "lemma": "уви́дать",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective (colloquial for уви́деть)",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition (+ genitive)"
+    },
+    {
+     "t": "сене́й",
+     "lemma": "се́ни",
+     "gloss": "hallway",
+     "gram": "noun, pl. only, genitive",
+     "old": true
+    },
+    {
+     "t": "ва́лит",
+     "lemma": "вали́ть",
+     "gloss": "pours, billows",
+     "gram": "verb, present, 3rd sg., imperfective",
+     "old": true
+    },
+    {
+     "t": "дым",
+     "lemma": "дым",
+     "gloss": "smoke",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вбежа́л",
+     "lemma": "вбежа́ть",
+     "gloss": "ran in",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "дверь",
+     "lemma": "дверь",
+     "gloss": "door",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "сквозь",
+     "lemma": "сквозь",
+     "gloss": "through",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "дым",
+     "lemma": "дым",
+     "gloss": "smoke",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "проскочи́л",
+     "lemma": "проскочи́ть",
+     "gloss": "dashed through",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "избу́",
+     "lemma": "изба́",
+     "gloss": "hut",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "буди́ть",
+     "lemma": "буди́ть",
+     "gloss": "to wake",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "ба́бушку",
+     "lemma": "ба́бушка",
+     "gloss": "grandmother",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "ба́бушка",
+     "lemma": "ба́бушка",
+     "gloss": "grandmother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "спросо́нков",
+     "lemma": "спросо́нок",
+     "gloss": "half-asleep, from sleep",
+     "gram": "adverbial genitive",
+     "old": true
+    },
+    {
+     "t": "ошале́ла",
+     "lemma": "оша́леть",
+     "gloss": "lost her wits",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "забы́ла",
+     "lemma": "забы́ть",
+     "gloss": "forgot",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "про",
+     "lemma": "про",
+     "gloss": "about",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, pl., accusative (animate = genitive form)"
+    },
+    {
+     "t": "вы́скочила",
+     "lemma": "вы́скочить",
+     "gloss": "jumped out, rushed out",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "побежа́ла",
+     "lemma": "побежа́ть",
+     "gloss": "ran, set off running",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along, around",
+     "gram": "preposition (+ dative)"
+    },
+    {
+     "t": "дворам",
+     "lemma": "двор",
+     "gloss": "yards, farmsteads",
+     "gram": "noun, masc., dative pl",
+     "old": true
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for (to fetch)",
+     "gram": "preposition (+ instrumental)"
+    },
+    {
+     "t": "наро́дом",
+     "lemma": "наро́д",
+     "gloss": "people",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша тем вре́менем сиде́ла под ла́вкой и молча́ла; то́лько ма́ленький ма́льчик крича́л, потому́ что бо́льно разбил себе́ нос.",
+   "en": "Meanwhile Masha sat under the bench and said nothing; only the little boy cried out, because he had hurt his nose badly.",
+   "literal": "Masha that time sat under bench and was-silent; only little boy shouted, because painfully broke to-himself nose.",
+   "note": "Тем вре́менем means «meanwhile». The word under takes the instrumental when it describes a location (под ла́вкой), but takes the accusative with movement (под ла́вку). The phrase разбил себе́ нос means «hurt his own nose»; себе́ is a dative «to himself».",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "тем",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, instrumental"
+    },
+    {
+     "t": "вре́менем",
+     "lemma": "вре́мя",
+     "gloss": "time (тем вре́менем = meanwhile)",
+     "gram": "noun, neut., instrumental sg"
+    },
+    {
+     "t": "сиде́ла",
+     "lemma": "сиде́ть",
+     "gloss": "sat, was sitting",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition (+ instrumental = location)"
+    },
+    {
+     "t": "ла́вкой",
+     "lemma": "ла́вка",
+     "gloss": "bench",
+     "gram": "noun, fem., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "молча́ла",
+     "lemma": "молча́ть",
+     "gloss": "was silent",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": null
+    },
+    {
+     "t": "ма́ленький",
+     "lemma": "ма́ленький",
+     "gloss": "little",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "крича́л",
+     "lemma": "крича́ть",
+     "gloss": "shouted, cried out",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "потому́",
+     "lemma": "потому́",
+     "gloss": "for that reason",
+     "gram": null
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that (потому́ что = because)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "бо́льно",
+     "lemma": "бо́льно",
+     "gloss": "painfully, badly",
+     "gram": "adverb"
+    },
+    {
+     "t": "разбил",
+     "lemma": "разби́ть",
+     "gloss": "hurt, broke",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "to himself, his own",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "нос",
+     "lemma": "нос",
+     "gloss": "nose",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ва́ня услыха́л его́ крик, погляде́л под ла́вку и закрича́л Ма́ше: «Беги́, сгори́шь!»",
+   "en": "Vanya heard his cry, looked under the bench and shouted to Masha: «Run, you will burn!»",
+   "literal": "Vanya heard his cry, looked under bench and shouted to-Masha: «Run, you-will-burn!»",
+   "note": "Беги́ is the imperative of бежа́ть (to run). Сгори́шь is the perfective future (you will burn up). The dative Ма́ше (to Masha) is outside the course, but it is easy to guess.",
+   "tokens": [
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услыха́ть",
+     "gloss": "heard",
+     "gram": "verb, past, masc., perfective (dated for услы́шать)",
+     "old": true
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "his",
+     "gram": "possessive, unchanging"
+    },
+    {
+     "t": "крик",
+     "lemma": "крик",
+     "gloss": "cry, shout",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "погляде́л",
+     "lemma": "погляде́ть",
+     "gloss": "looked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition (+ accusative = direction)"
+    },
+    {
+     "t": "ла́вку",
+     "lemma": "ла́вка",
+     "gloss": "bench",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "shouted, called out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ма́ше",
+     "lemma": "Ма́ша",
+     "gloss": "to Masha",
+     "gram": "name, fem., dative"
+    },
+    {
+     "t": "Беги́",
+     "lemma": "бежа́ть",
+     "gloss": "run!",
+     "gram": "verb, imperative"
+    },
+    {
+     "t": "сгори́шь",
+     "lemma": "сгоре́ть",
+     "gloss": "you will burn up",
+     "gram": "verb, future, 2nd sg., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́ша побежа́ла в се́ни, но от ды́ма и от огня́ нельзя́ бы́ло пройти́.",
+   "en": "Masha ran into the hallway, but because of the smoke and the fire it was impossible to get through.",
+   "literal": "Masha ran into hallway, but from smoke and from fire impossible was to-pass.",
+   "note": "Нельзя́ бы́ло пройти́ is an impersonal construction: «it was not possible to pass». The words от ды́ма и от огня́ (genitive) give the reason: because of smoke and fire.",
+   "tokens": [
+    {
+     "t": "Ма́ша",
+     "lemma": "Ма́ша",
+     "gloss": "Masha",
+     "gram": "name, fem., nominative"
+    },
+    {
+     "t": "побежа́ла",
+     "lemma": "побежа́ть",
+     "gloss": "ran",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "се́ни",
+     "lemma": "се́ни",
+     "gloss": "hallway",
+     "gram": "noun, pl. only, accusative",
+     "old": true
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, because of",
+     "gram": "preposition (+ genitive)"
+    },
+    {
+     "t": "ды́ма",
+     "lemma": "дым",
+     "gloss": "smoke",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, because of",
+     "gram": "preposition (+ genitive)"
+    },
+    {
+     "t": "огня́",
+     "lemma": "ого́нь",
+     "gloss": "fire",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "нельзя́",
+     "lemma": "нельзя́",
+     "gloss": "impossible, not allowed",
+     "gram": "predicative adverb"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neut."
+    },
+    {
+     "t": "пройти́",
+     "lemma": "пройти́",
+     "gloss": "to pass through",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ верну́лась наза́д.",
+   "en": "She came back.",
+   "literal": "She returned back.",
+   "note": "Наза́д is redundant in English, but common in Russian: верну́ться already means «to return».",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "верну́лась",
+     "lemma": "верну́ться",
+     "gloss": "returned",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ Ва́ня подня́л окно́ и веле́л ей лезть.",
+   "en": "Then Vanya lifted the window and told her to climb out.",
+   "literal": "Then Vanya raised window and ordered to-her to-climb.",
+   "note": "Подня́ть окно́ means to lift up the sash, as old village windows were small. Веле́ть plus the dative plus an infinitive means «to order someone to do something».",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "raised, lifted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "окно́",
+     "lemma": "окно́",
+     "gloss": "window",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "веле́л",
+     "lemma": "веле́ть",
+     "gloss": "ordered, told",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "лезть",
+     "lemma": "лезть",
+     "gloss": "to climb",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ она́ проле́зла, Ва́ня схвати́л бра́та и потащи́л его́.",
+   "en": "When she had climbed through, Vanya seized his brother and began to drag him.",
+   "literal": "When she climbed-through, Vanya seized brother and dragged him.",
+   "note": "Perfective verbs here tell one action after another: пролезла́ (climbed through), схвати́л (seized) and потащи́л (started dragging).",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "проле́зла",
+     "lemma": "пролезть",
+     "gloss": "climbed through",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "схвати́л",
+     "lemma": "схвати́ть",
+     "gloss": "seized, grabbed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "бра́та",
+     "lemma": "брат",
+     "gloss": "brother",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "потащи́л",
+     "lemma": "потащи́ть",
+     "gloss": "dragged, started to drag",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Но ма́льчик был тяжёл и не дава́лся бра́ту.",
+   "en": "But the boy was heavy and would not let his brother handle him.",
+   "literal": "But boy was heavy and not gave-himself to-brother.",
+   "note": "Был тяжёл uses the short form of the adjective (heavy). Не дава́лся бра́ту is idiomatic: «he did not let himself be (taken) by his brother», meaning he resisted.",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "тяжёл",
+     "lemma": "тяжёлый",
+     "gloss": "heavy",
+     "gram": "adjective, short form, masc."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "дава́лся",
+     "lemma": "дава́ться",
+     "gloss": "let himself be handled, gave himself",
+     "gram": "verb, past, masc., imperfective, reflexive"
+    },
+    {
+     "t": "бра́ту",
+     "lemma": "брат",
+     "gloss": "to his brother",
+     "gram": "noun, masc., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он пла́кал и толка́л Ва́ню.",
+   "en": "He cried and pushed Vanya.",
+   "literal": "He cried and pushed Vanya.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пла́кал",
+     "lemma": "пла́кать",
+     "gloss": "cried",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "толка́л",
+     "lemma": "толка́ть",
+     "gloss": "pushed",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "Ва́ню",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Ва́ня два ра́за упа́л, пока́ дотащи́л его́ к окну́, дверь в избе́ уже́ загоре́лась.",
+   "en": "Vanya fell twice before he dragged him to the window, and the door in the hut had already caught fire.",
+   "literal": "Vanya two times fell, while dragged-up him to window, door in hut already caught-fire.",
+   "note": "This is a long sentence with a comma where English would use «and»: the last clause tells what happened by then. The word два ра́за means «twice». Окну́ is dative: к окну́ means «to the window».",
+   "tokens": [
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "два",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral"
+    },
+    {
+     "t": "ра́за",
+     "lemma": "раз",
+     "gloss": "times",
+     "gram": "noun, masc., genitive sg (after 2–4)"
+    },
+    {
+     "t": "упа́л",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "пока́",
+     "lemma": "пока́",
+     "gloss": "while, until",
+     "gram": "conjunction"
+    },
+    {
+     "t": "дотащи́л",
+     "lemma": "дотащи́ть",
+     "gloss": "dragged all the way",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition (+ dative)"
+    },
+    {
+     "t": "окну́",
+     "lemma": "окно́",
+     "gloss": "window",
+     "gram": "noun, neut., dative sg"
+    },
+    {
+     "t": "дверь",
+     "lemma": "дверь",
+     "gloss": "door",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition (+ prepositional)"
+    },
+    {
+     "t": "избе́",
+     "lemma": "изба́",
+     "gloss": "hut",
+     "gram": "noun, fem., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "уже́",
+     "lemma": "уже́",
+     "gloss": "already",
+     "gram": null
+    },
+    {
+     "t": "загоре́лась",
+     "lemma": "загоре́ться",
+     "gloss": "caught fire",
+     "gram": "verb, past, fem., perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Ва́ня просу́нул ма́льчикову го́лову в окно́ и хоте́л протолкну́ть его́; но ма́льчик (он о́чень испуга́лся) ухвати́лся ручо́нками и не пуска́л их.",
+   "en": "Vanya pushed the boy's head through the window and wanted to push him through; but the boy (he was very frightened) clutched on with his little hands and would not let go of them.",
+   "literal": "Vanya thrust boy's head into window and wanted to-push-through him; but boy (he very got-frightened) clutched with-little-hands and not let them.",
+   "note": "Ма́льчикову is an old possessive adjective meaning «the boy's»; modern Russian would say голова ма́льчика. Ручо́нками is a diminutive of рука́ in the instrumental. Не пуска́л их means «wouldn't let them go», and the object is the window frame or edges, though it is not named.",
+   "tokens": [
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "просу́нул",
+     "lemma": "просу́нуть",
+     "gloss": "pushed through, thrust",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ма́льчикову",
+     "lemma": "ма́льчиков",
+     "gloss": "the boy's",
+     "gram": "possessive adjective, fem., accusative",
+     "old": true
+    },
+    {
+     "t": "го́лову",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "окно́",
+     "lemma": "окно́",
+     "gloss": "window",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хоте́л",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "протолкну́ть",
+     "lemma": "протолкну́ть",
+     "gloss": "to push through",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "о́чень",
+     "lemma": "о́чень",
+     "gloss": "very",
+     "gram": "adverb"
+    },
+    {
+     "t": "испуга́лся",
+     "lemma": "испуга́ться",
+     "gloss": "was frightened",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "ухвати́лся",
+     "lemma": "ухвати́ться",
+     "gloss": "clutched, grabbed hold",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "ручо́нками",
+     "lemma": "ручо́нка",
+     "gloss": "with little hands",
+     "gram": "noun, fem., instrumental pl (diminutive)",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "пуска́л",
+     "lemma": "пуска́ть",
+     "gloss": "let go of",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ Ва́ня закрича́л Ма́ше: «Тащи́ его́ за го́лову!» — а сам толка́л сза́ди.",
+   "en": "Then Vanya shouted to Masha: «Pull him by the head!» — while he himself pushed from behind.",
+   "literal": "Then Vanya shouted to-Masha: «Pull him by head!» — and himself pushed from-behind.",
+   "note": "Тащи́ is the imperative of тащи́ть (pull, drag). Тащи́ть за го́лову means «pull by the head», with за plus the accusative. Сам means «himself».",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "Ва́ня",
+     "lemma": "Ва́ня",
+     "gloss": "Vanya",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "shouted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Ма́ше",
+     "lemma": "Ма́ша",
+     "gloss": "to Masha",
+     "gram": "name, fem., dative"
+    },
+    {
+     "t": "Тащи́",
+     "lemma": "тащи́ть",
+     "gloss": "pull!",
+     "gram": "verb, imperative"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "го́лову",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": null
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "himself",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "толка́л",
+     "lemma": "толка́ть",
+     "gloss": "pushed",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "сза́ди",
+     "lemma": "сза́ди",
+     "gloss": "from behind",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "И так они́ вы́тащили его́ в окно́ на у́лицу и са́ми вы́скочили.",
+   "en": "And so they pulled him out through the window into the street and jumped out themselves.",
+   "literal": "And so they pulled-out him through window onto street and themselves jumped-out.",
+   "note": "The prefix вы- means «out»: вы́тащили (pulled out) and вы́скочили (jumped out). The word са́ми is the plural of сам: «themselves».",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so, in this way",
+     "gram": "adverb"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вы́тащили",
+     "lemma": "вы́тащить",
+     "gloss": "pulled out",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into, through",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "окно́",
+     "lemma": "окно́",
+     "gloss": "window",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition (+ accusative)"
+    },
+    {
+     "t": "у́лицу",
+     "lemma": "у́лица",
+     "gloss": "street, outdoors",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "са́ми",
+     "lemma": "сам",
+     "gloss": "themselves",
+     "gram": "pronoun, pl., nominative"
+    },
+    {
+     "t": "вы́скочили",
+     "lemma": "вы́скочить",
+     "gloss": "jumped out",
+     "gram": "verb, past, pl., perfective"
+    }
+   ]
+  }
+ ]
+}

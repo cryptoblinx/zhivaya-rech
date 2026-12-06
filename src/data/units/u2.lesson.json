@@ -1,0 +1,1602 @@
+{
+ "vocab": [
+  {
+   "ru": "де́лать",
+   "en": "to do, to make",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я де́лаю, ты де́лаешь)",
+   "page": 38
+  },
+  {
+   "ru": "рабо́тать",
+   "en": "to work",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я рабо́таю, ты рабо́таешь)",
+   "page": 38
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to relax",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отдыха́ю, ты отдыха́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "гуля́ть",
+   "en": "to walk, to take a walk",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я гуля́ю, ты гуля́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "зна́ть",
+   "en": "to know",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я зна́ю, ты зна́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "понима́ть",
+   "en": "to understand",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я понима́ю, ты понима́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "повторя́ть",
+   "en": "to repeat",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я повторя́ю, ты повторя́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "ду́мать",
+   "en": "to think",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я ду́маю, ты ду́маешь)",
+   "page": 38
+  },
+  {
+   "ru": "слу́шать",
+   "en": "to listen (to)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я слу́шаю, ты слу́шаешь); object without preposition",
+   "page": 38
+  },
+  {
+   "ru": "изуча́ть",
+   "en": "to study, to learn",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я изуча́ю, ты изуча́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "спра́шивать",
+   "en": "to ask",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я спра́шиваю, ты спра́шиваешь)",
+   "page": 38
+  },
+  {
+   "ru": "отвеча́ть",
+   "en": "to answer, to respond",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отвеча́ю, ты отвеча́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "игра́ть",
+   "en": "to play",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я игра́ю, ты игра́ешь); в + game",
+   "page": 38
+  },
+  {
+   "ru": "чита́ть",
+   "en": "to read",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я чита́ю, ты чита́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "за́втракать",
+   "en": "to have breakfast",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я за́втракаю, ты за́втракаешь)",
+   "page": 38
+  },
+  {
+   "ru": "обе́дать",
+   "en": "to have lunch",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я обе́даю, ты обе́даешь)",
+   "page": 38
+  },
+  {
+   "ru": "у́жинать",
+   "en": "to have dinner",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я у́жинаю, ты у́жинаешь)",
+   "page": 38
+  },
+  {
+   "ru": "покупа́ть",
+   "en": "to buy",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я покупа́ю, ты покупа́ешь)",
+   "page": 38
+  },
+  {
+   "ru": "говори́ть",
+   "en": "to talk, to speak, to say",
+   "pos": "verb",
+   "gram": "verb, 2nd conj.",
+   "page": 38
+  },
+  {
+   "ru": "смотре́ть",
+   "en": "to watch",
+   "pos": "verb",
+   "gram": "verb, 2nd conj.",
+   "page": 38
+  },
+  {
+   "ru": "кури́ть",
+   "en": "to smoke",
+   "pos": "verb",
+   "gram": "verb, 2nd conj.",
+   "page": 38
+  },
+  {
+   "ru": "по́мнить",
+   "en": "to remember",
+   "pos": "verb",
+   "gram": "verb, 2nd conj.",
+   "page": 38
+  },
+  {
+   "ru": "стро́ить",
+   "en": "to build",
+   "pos": "verb",
+   "gram": "verb, 2nd conj.",
+   "page": 38
+  },
+  {
+   "ru": "звать",
+   "en": "to call (by name)",
+   "pos": "verb",
+   "gram": "verb, irregular (я зову́, ты зовёшь, они́ зову́т)",
+   "page": 56
+  },
+  {
+   "ru": "я",
+   "en": "I",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "ты",
+   "en": "you (singular, informal)",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "он",
+   "en": "he",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "она́",
+   "en": "she",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "оно́",
+   "en": "it",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "мы",
+   "en": "we",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "вы",
+   "en": "you (plural / formal)",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "они́",
+   "en": "they",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 39
+  },
+  {
+   "ru": "меня́",
+   "en": "me (object form of я)",
+   "pos": "pronoun",
+   "gram": "object form",
+   "page": 45
+  },
+  {
+   "ru": "тебя́",
+   "en": "you (object form of ты)",
+   "pos": "pronoun",
+   "gram": "object form",
+   "page": 45
+  },
+  {
+   "ru": "его́",
+   "en": "him (object form of он)",
+   "pos": "pronoun",
+   "gram": "object form, pronounced [йэво]",
+   "page": 45
+  },
+  {
+   "ru": "её",
+   "en": "her (object form of она́)",
+   "pos": "pronoun",
+   "gram": "object form, pronounced [йэйо]",
+   "page": 45
+  },
+  {
+   "ru": "нас",
+   "en": "us (object form of мы)",
+   "pos": "pronoun",
+   "gram": "object form",
+   "page": 45
+  },
+  {
+   "ru": "вас",
+   "en": "you (object form of вы)",
+   "pos": "pronoun",
+   "gram": "object form",
+   "page": 45
+  },
+  {
+   "ru": "их",
+   "en": "them (object form of они́)",
+   "pos": "pronoun",
+   "gram": "object form",
+   "page": 45
+  },
+  {
+   "ru": "моё",
+   "en": "my (neuter)",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 56
+  },
+  {
+   "ru": "кто",
+   "en": "who",
+   "pos": "pronoun",
+   "gram": "question word; verb in 3rd person singular",
+   "page": 49
+  },
+  {
+   "ru": "что",
+   "en": "what",
+   "pos": "pronoun",
+   "gram": "question word; verb in 3rd person singular",
+   "page": 49
+  },
+  {
+   "ru": "кого́",
+   "en": "whom, who (object)",
+   "pos": "pronoun",
+   "gram": "object form of кто, pronounced [каво]",
+   "page": 52
+  },
+  {
+   "ru": "где",
+   "en": "where",
+   "pos": "adverb",
+   "gram": "question word",
+   "page": 41
+  },
+  {
+   "ru": "как",
+   "en": "how",
+   "pos": "adverb",
+   "gram": "question word",
+   "page": 53
+  },
+  {
+   "ru": "почему́",
+   "en": "why",
+   "pos": "adverb",
+   "gram": "question word",
+   "page": 53
+  },
+  {
+   "ru": "потому́ что",
+   "en": "because",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 53
+  },
+  {
+   "ru": "здесь",
+   "en": "here",
+   "pos": "adverb",
+   "gram": null,
+   "page": 40
+  },
+  {
+   "ru": "там",
+   "en": "there",
+   "pos": "adverb",
+   "gram": null,
+   "page": 41
+  },
+  {
+   "ru": "сейча́с",
+   "en": "now, at the moment",
+   "pos": "adverb",
+   "gram": null,
+   "page": 40
+  },
+  {
+   "ru": "то́лько",
+   "en": "only",
+   "pos": "adverb",
+   "gram": null,
+   "page": 45
+  },
+  {
+   "ru": "то́же",
+   "en": "also, too, as well",
+   "pos": "adverb",
+   "gram": null,
+   "page": 47
+  },
+  {
+   "ru": "так",
+   "en": "so, like that",
+   "pos": "adverb",
+   "gram": null,
+   "page": 47
+  },
+  {
+   "ru": "не",
+   "en": "not",
+   "pos": "other",
+   "gram": "put before the verb to make it negative",
+   "page": 40
+  },
+  {
+   "ru": "да",
+   "en": "yes",
+   "pos": "other",
+   "gram": null,
+   "page": 44
+  },
+  {
+   "ru": "нет",
+   "en": "no",
+   "pos": "other",
+   "gram": null,
+   "page": 41
+  },
+  {
+   "ru": "а",
+   "en": "and, but (contrast)",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 47
+  },
+  {
+   "ru": "и",
+   "en": "and",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 41
+  },
+  {
+   "ru": "но",
+   "en": "but",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 46
+  },
+  {
+   "ru": "э́то",
+   "en": "this, that, it is",
+   "pos": "pronoun",
+   "gram": null,
+   "page": 40
+  },
+  {
+   "ru": "алло́",
+   "en": "hello (on the phone)",
+   "pos": "other",
+   "gram": null,
+   "page": 47
+  },
+  {
+   "ru": "приве́т",
+   "en": "hi",
+   "pos": "other",
+   "gram": null,
+   "page": 55
+  },
+  {
+   "ru": "здра́вствуйте",
+   "en": "hello (formal / plural)",
+   "pos": "phrase",
+   "gram": "singular informal: здра́вствуй",
+   "page": 57
+  },
+  {
+   "ru": "извини́те",
+   "en": "excuse me, sorry (formal / plural)",
+   "pos": "phrase",
+   "gram": "singular informal: извини́",
+   "page": 47
+  },
+  {
+   "ru": "журна́л",
+   "en": "magazine, journal",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 40
+  },
+  {
+   "ru": "компью́тер",
+   "en": "computer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 40
+  },
+  {
+   "ru": "де́ти",
+   "en": "children",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 40
+  },
+  {
+   "ru": "ра́дио",
+   "en": "radio",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 40
+  },
+  {
+   "ru": "джаз",
+   "en": "jazz",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 40
+  },
+  {
+   "ru": "рок",
+   "en": "rock (music)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 40
+  },
+  {
+   "ru": "конце́рт",
+   "en": "concert",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 40
+  },
+  {
+   "ru": "метро́",
+   "en": "metro, subway",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 40
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop, store",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 40
+  },
+  {
+   "ru": "студе́нт",
+   "en": "student (male)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 41
+  },
+  {
+   "ru": "студе́нтка",
+   "en": "student (female)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 42
+  },
+  {
+   "ru": "пра́во",
+   "en": "law (subject of study)",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 41
+  },
+  {
+   "ru": "ру́сский",
+   "en": "Russian (language)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 41
+  },
+  {
+   "ru": "му́зыка",
+   "en": "music",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 41
+  },
+  {
+   "ru": "дом",
+   "en": "house",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 41
+  },
+  {
+   "ru": "чай",
+   "en": "tea",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 41
+  },
+  {
+   "ru": "молоко́",
+   "en": "milk",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 41
+  },
+  {
+   "ru": "за́втрак",
+   "en": "breakfast",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 41
+  },
+  {
+   "ru": "ма́ма",
+   "en": "mum",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 41
+  },
+  {
+   "ru": "футбо́л",
+   "en": "soccer, football",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 41
+  },
+  {
+   "ru": "хокке́й",
+   "en": "hockey",
+   "pos": "noun",
+   "gram": "m.; играть в хоккей",
+   "page": 42
+  },
+  {
+   "ru": "ша́хматы",
+   "en": "chess",
+   "pos": "noun",
+   "gram": "pl. only; играть в шахматы",
+   "page": 42
+  },
+  {
+   "ru": "ка́рты",
+   "en": "cards",
+   "pos": "noun",
+   "gram": "pl.; играть в карты",
+   "page": 42
+  },
+  {
+   "ru": "билья́рд",
+   "en": "billiards",
+   "pos": "noun",
+   "gram": "m.; играть в бильярд",
+   "page": 42
+  },
+  {
+   "ru": "те́ннис",
+   "en": "tennis",
+   "pos": "noun",
+   "gram": "m.; играть в теннис",
+   "page": 42
+  },
+  {
+   "ru": "баскетбо́л",
+   "en": "basketball",
+   "pos": "noun",
+   "gram": "m.; играть в баскетбол",
+   "page": 42
+  },
+  {
+   "ru": "сала́т",
+   "en": "salad",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 42
+  },
+  {
+   "ru": "письмо́",
+   "en": "letter",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 43
+  },
+  {
+   "ru": "переры́в",
+   "en": "break (e.g. lunch break)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 43
+  },
+  {
+   "ru": "дире́ктор",
+   "en": "director, manager",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 43
+  },
+  {
+   "ru": "секрета́рь",
+   "en": "secretary",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 46
+  },
+  {
+   "ru": "клие́нт",
+   "en": "client",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 47
+  },
+  {
+   "ru": "телеви́зор",
+   "en": "television set",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 49
+  },
+  {
+   "ru": "ба́бушка",
+   "en": "grandmother",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 43
+  },
+  {
+   "ru": "де́душка",
+   "en": "grandfather",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 49
+  },
+  {
+   "ru": "преподава́тель",
+   "en": "teacher, lecturer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 43
+  },
+  {
+   "ru": "ма́ркетинг",
+   "en": "marketing",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 42
+  },
+  {
+   "ru": "вы́ход",
+   "en": "exit",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 53
+  },
+  {
+   "ru": "брат",
+   "en": "brother",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 57
+  },
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 57
+  },
+  {
+   "ru": "ма́льчик",
+   "en": "boy",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 57
+  },
+  {
+   "ru": "де́вочка",
+   "en": "girl",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 58
+  },
+  {
+   "ru": "музыка́нт",
+   "en": "musician",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 58
+  },
+  {
+   "ru": "бизнесме́н",
+   "en": "businessman",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 58
+  },
+  {
+   "ru": "муж",
+   "en": "husband",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 58
+  },
+  {
+   "ru": "жена́",
+   "en": "wife",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 58
+  },
+  {
+   "ru": "врач",
+   "en": "doctor",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 58
+  },
+  {
+   "ru": "шофёр",
+   "en": "driver, chauffeur",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 46
+  },
+  {
+   "ru": "охра́нник",
+   "en": "security guard",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 58
+  },
+  {
+   "ru": "ре́ктор",
+   "en": "rector (head of a university)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 48
+  },
+  {
+   "ru": "и́мя",
+   "en": "name, first name",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 56
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Сейча́с я чита́ю журна́л.",
+   "en": "I'm now reading a journal.",
+   "page": 40
+  },
+  {
+   "ru": "Де́ти игра́ют.",
+   "en": "The children are playing.",
+   "page": 40
+  },
+  {
+   "ru": "Компью́тер рабо́тает.",
+   "en": "The computer is working.",
+   "page": 40
+  },
+  {
+   "ru": "Сейча́с мы отдыха́ем.",
+   "en": "We are relaxing.",
+   "page": 40
+  },
+  {
+   "ru": "Он рабо́тает здесь.",
+   "en": "He works here.",
+   "page": 40
+  },
+  {
+   "ru": "Ты зна́ешь, что э́то.",
+   "en": "You know, what this/that is.",
+   "page": 40
+  },
+  {
+   "ru": "Мы слу́шаем ра́дио.",
+   "en": "We're listening to the radio.",
+   "page": 40
+  },
+  {
+   "ru": "Мы слу́шаем джаз.",
+   "en": "We listen to jazz.",
+   "page": 40
+  },
+  {
+   "ru": "Они́ слу́шают рок.",
+   "en": "They listen to rock.",
+   "page": 40
+  },
+  {
+   "ru": "Я слу́шаю конце́рт.",
+   "en": "I'm listening to a concert.",
+   "page": 40
+  },
+  {
+   "ru": "Анто́н рабо́тает. — Анто́н не рабо́тает.",
+   "en": "Anton works. — Anton doesn't work.",
+   "page": 40
+  },
+  {
+   "ru": "Метро́ не рабо́тает.",
+   "en": "The metro doesn't work.",
+   "page": 40
+  },
+  {
+   "ru": "Све́та не чита́ет.",
+   "en": "Sveta isn't reading.",
+   "page": 40
+  },
+  {
+   "ru": "– Ната́ша сейча́с рабо́тает? – Нет, она́ сейча́с отдыха́ет.",
+   "en": "Is Natasha working? — No, she isn't. She is relaxing.",
+   "page": 41
+  },
+  {
+   "ru": "Они́ изуча́ют ру́сский.",
+   "en": "They learn Russian.",
+   "page": 41
+  },
+  {
+   "ru": "Анто́н студе́нт. Он изуча́ет пра́во.",
+   "en": "Anton is a student. He is studying law.",
+   "page": 41
+  },
+  {
+   "ru": "– Где сейча́с Фёдор и Ма́ша? – Они́ гуля́ют.",
+   "en": "Where are Fyodor and Masha now? — They are taking a walk.",
+   "page": 41
+  },
+  {
+   "ru": "Там игра́ет му́зыка.",
+   "en": "The music is playing there.",
+   "page": 41
+  },
+  {
+   "ru": "Мы покупа́ем дом.",
+   "en": "We're buying a house.",
+   "page": 41
+  },
+  {
+   "ru": "Магази́н рабо́тает.",
+   "en": "The shop is open.",
+   "page": 41
+  },
+  {
+   "ru": "Компью́тер не рабо́тает.",
+   "en": "The computer doesn't work.",
+   "page": 41
+  },
+  {
+   "ru": "Магази́н сейча́с не рабо́тает.",
+   "en": "Now the shop is closed.",
+   "page": 41
+  },
+  {
+   "ru": "– Ты не зна́ешь, что э́то? – Я ду́маю, э́то чай.",
+   "en": "Do you know by chance, what this is? — I think this is tea.",
+   "page": 41
+  },
+  {
+   "ru": "– Ты не зна́ешь, где И́горь? – Он покупа́ет молоко́.",
+   "en": "Do you know by chance, where Igor is? — He is buying milk.",
+   "page": 41
+  },
+  {
+   "ru": "– Ты не зна́ешь, где ма́ма? – Она́ де́лает за́втрак.",
+   "en": "Do you know by chance, where Mum is? — She's making breakfast.",
+   "page": 41
+  },
+  {
+   "ru": "Я не зна́ю, что ду́мать.",
+   "en": "I don't know, what to think.",
+   "page": 41
+  },
+  {
+   "ru": "Я не зна́ю, что э́то.",
+   "en": "I don't know, what's this/that.",
+   "page": 41
+  },
+  {
+   "ru": "Он не зна́ет, кто э́то.",
+   "en": "He doesn't know, who he/she is.",
+   "page": 41
+  },
+  {
+   "ru": "Она́ не зна́ет, что де́лать.",
+   "en": "She doesn't know, what to do.",
+   "page": 41
+  },
+  {
+   "ru": "Я ду́маю, вы зна́ете, кто э́то.",
+   "en": "I think, you know, who he/she is.",
+   "page": 41
+  },
+  {
+   "ru": "Де́ти игра́ют в футбо́л.",
+   "en": "Children are playing soccer.",
+   "page": 41
+  },
+  {
+   "ru": "– Ты рабо́таешь? – Да, рабо́таю.",
+   "en": "Are you working? — Yes, I am.",
+   "page": 44
+  },
+  {
+   "ru": "– Ты рабо́таешь? – Нет, не рабо́таю.",
+   "en": "Are you working? — No, I am not.",
+   "page": 44
+  },
+  {
+   "ru": "– Вы отдыха́ете? – Нет, не отдыха́ем.",
+   "en": "Are you relaxing? — No, we are not.",
+   "page": 44
+  },
+  {
+   "ru": "– И́горь рабо́тает? – Да, рабо́тает.",
+   "en": "Is Igor working? — Yes, he is.",
+   "page": 44
+  },
+  {
+   "ru": "– Све́та отдыха́ет? – Нет, не отдыха́ет.",
+   "en": "Is Sveta relaxing? — No, she isn't.",
+   "page": 44
+  },
+  {
+   "ru": "– Ты не зна́ешь, магази́н сейча́с рабо́тает? – Нет, не рабо́тает. – А метро́? – Рабо́тает.",
+   "en": "Do you know whether the shop is open now? — No, it isn't. — And what about the metro? — It is.",
+   "page": 44
+  },
+  {
+   "ru": "Я зна́ю её.",
+   "en": "I know her.",
+   "page": 45
+  },
+  {
+   "ru": "Ты не понима́ешь меня́.",
+   "en": "You don't understand me.",
+   "page": 45
+  },
+  {
+   "ru": "Она́ спра́шивает его́.",
+   "en": "She's asking him.",
+   "page": 45
+  },
+  {
+   "ru": "Они́ не понима́ют нас.",
+   "en": "They don't understand us.",
+   "page": 45
+  },
+  {
+   "ru": "Он не слу́шает вас.",
+   "en": "He doesn't listen to you.",
+   "page": 45
+  },
+  {
+   "ru": "Здесь я зна́ю то́лько тебя́.",
+   "en": "Here I only know you.",
+   "page": 45
+  },
+  {
+   "ru": "Я понима́ю тебя́, но ты не понима́ешь меня́.",
+   "en": "I understand you, but you do not understand me.",
+   "page": 46
+  },
+  {
+   "ru": "Вы зна́ете его́, но он не зна́ет вас.",
+   "en": "You know him, but he does not know you.",
+   "page": 46
+  },
+  {
+   "ru": "Вы зна́ете его́.",
+   "en": "You know him.",
+   "page": 46
+  },
+  {
+   "ru": "Она́ его́ не зна́ет.",
+   "en": "She doesn't know him.",
+   "page": 47
+  },
+  {
+   "ru": "Алло́! Я Вас слу́шаю.",
+   "en": "Hello. I'm listening to you.",
+   "page": 47
+  },
+  {
+   "ru": "Ната́ша! Тебя́ спра́шивает дире́ктор!",
+   "en": "Natasha! The director is calling you!",
+   "page": 47
+  },
+  {
+   "ru": "Он её не слу́шает.",
+   "en": "He doesn't listen to her.",
+   "page": 47
+  },
+  {
+   "ru": "Извини́те! Я вас не понима́ю.",
+   "en": "Sorry! I don't understand you.",
+   "page": 47
+  },
+  {
+   "ru": "Я так не ду́маю.",
+   "en": "I don't think so.",
+   "page": 47
+  },
+  {
+   "ru": "Он то́же так ду́мает.",
+   "en": "He thinks so as well.",
+   "page": 47
+  },
+  {
+   "ru": "– Ты не зна́ешь, где Све́та? – Нет. А что? – Её спра́шивает клие́нт.",
+   "en": "Do you know where Sveta is? — No, I don't. What's the matter? — A client asks about her.",
+   "page": 47
+  },
+  {
+   "ru": "– Ты его́ зна́ешь? – Нет, не зна́ю. А ты? – Я то́же не зна́ю.",
+   "en": "Do you know him? — No, I don't. And you? — Neither do I.",
+   "page": 47
+  },
+  {
+   "ru": "– Я ду́маю, он нас не слу́шает. А ты что ду́маешь? – Я то́же так ду́маю.",
+   "en": "I think he isn't listening to us. And what do you think? — The same.",
+   "page": 47
+  },
+  {
+   "ru": "– Он меня́ не понима́ет! – Извини́! Я то́же тебя́ не понима́ю.",
+   "en": "He doesn't understand me! — Sorry! Neither do I.",
+   "page": 47
+  },
+  {
+   "ru": "– Кто чита́ет журна́л? – Анто́н.",
+   "en": "Who is reading a journal? — Anton.",
+   "page": 49
+  },
+  {
+   "ru": "– Что не рабо́тает? – Компью́тер.",
+   "en": "What doesn't work? — The computer.",
+   "page": 49
+  },
+  {
+   "ru": "– Кто гуля́ет? – Све́та и Никола́й.",
+   "en": "Who is taking a walk? — Sveta and Nikolay.",
+   "page": 49
+  },
+  {
+   "ru": "– Кто зна́ет Петербу́рг? – Я. / Я зна́ю.",
+   "en": "Who knows Petersburg? — I do.",
+   "page": 49
+  },
+  {
+   "ru": "– Кто изуча́ет ру́сский? – Мы. / Мы изуча́ем.",
+   "en": "Who is learning Russian? — We are.",
+   "page": 49
+  },
+  {
+   "ru": "– Кто де́лает сала́т? – Ба́бушка.",
+   "en": "Who is making a salad? — Grandmother.",
+   "page": 49
+  },
+  {
+   "ru": "– Что не рабо́тает? – Телеви́зор.",
+   "en": "What doesn't work? — The television.",
+   "page": 49
+  },
+  {
+   "ru": "– Кто то́же так ду́мает? – Мы то́же так ду́маем.",
+   "en": "Who thinks so, as well? — We think so too.",
+   "page": 50
+  },
+  {
+   "ru": "– Кто зна́ет, что э́то? – Я зна́ю, что э́то.",
+   "en": "Who knows, what's this/that? — I know what it is.",
+   "page": 50
+  },
+  {
+   "ru": "Что я де́лаю? Что ты де́лаешь? Что он де́лает? Что мы де́лаем? Что вы де́лаете? Что они́ де́лают?",
+   "en": "What am I doing? What are you doing? What is he doing? What are we doing? What are you doing? What are they doing?",
+   "page": 50
+  },
+  {
+   "ru": "Ната́ша! Что ты де́лаешь? – Чита́ю.",
+   "en": "Natasha! What are you doing? — Reading.",
+   "page": 50
+  },
+  {
+   "ru": "Све́та, Анто́н! Что вы де́лаете? – Игра́ем.",
+   "en": "Sveta, Anton! What are you doing? — Playing.",
+   "page": 50
+  },
+  {
+   "ru": "– Что де́лают де́ти? – Гуля́ют.",
+   "en": "What are the children doing? — They are taking a walk.",
+   "page": 50
+  },
+  {
+   "ru": "– Что де́лает И́горь? – Обе́дает.",
+   "en": "What is Igor doing? — Having lunch.",
+   "page": 50
+  },
+  {
+   "ru": "– Что она́ здесь де́лает? – Мы не зна́ем, что она́ здесь де́лает.",
+   "en": "What is she doing here? — We don't know, what she is doing here.",
+   "page": 51
+  },
+  {
+   "ru": "– Что они́ де́лают? – Я не понима́ю, что они́ де́лают.",
+   "en": "What are they doing? — I don't understand, what they're doing.",
+   "page": 51
+  },
+  {
+   "ru": "– Я не понима́ю, что ты де́лаешь? – Я то́же не понима́ю, что я де́лаю.",
+   "en": "I don't understand, what you're doing? — I also don't understand, what I'm doing.",
+   "page": 51
+  },
+  {
+   "ru": "– Что Анто́н чита́ет? – Журна́л.",
+   "en": "What is Anton reading? — A magazine.",
+   "page": 51
+  },
+  {
+   "ru": "– Что ты сейча́с слу́шаешь? – Джаз.",
+   "en": "What are you listening to now? — Jazz.",
+   "page": 51
+  },
+  {
+   "ru": "– Что ты ду́маешь? – Я не зна́ю, что ду́мать.",
+   "en": "What do you think? — I don't know what to think.",
+   "page": 51
+  },
+  {
+   "ru": "– Что она́ чита́ет? – Я не зна́ю, что она́ чита́ет.",
+   "en": "What is she reading? — I don't know what she's reading.",
+   "page": 51
+  },
+  {
+   "ru": "Кого́ ты зна́ешь здесь?",
+   "en": "Who do you know here?",
+   "page": 52
+  },
+  {
+   "ru": "Кого́ ты слу́шаешь?",
+   "en": "To whom are you listening?",
+   "page": 52
+  },
+  {
+   "ru": "– Кого́ он здесь зна́ет? – Меня́.",
+   "en": "Who does he know here? — Me.",
+   "page": 52
+  },
+  {
+   "ru": "– Кого́ дети слу́шают? – Его́.",
+   "en": "Who do the children listen to? — Him.",
+   "page": 52
+  },
+  {
+   "ru": "– Кого́ она́ спра́шивает? – Я не зна́ю, кого́ она́ спра́шивает.",
+   "en": "Who is she asking? — I don't know, who she's asking.",
+   "page": 52
+  },
+  {
+   "ru": "– Кого́ спра́шивает дире́ктор? – Тебя́!",
+   "en": "Who is the director calling? — You.",
+   "page": 53
+  },
+  {
+   "ru": "Как он э́то де́лает?",
+   "en": "How is he doing this?",
+   "page": 53
+  },
+  {
+   "ru": "Где здесь метро́?",
+   "en": "Where is the nearest metro station?",
+   "page": 53
+  },
+  {
+   "ru": "Почему́ она́ не отвеча́ет?",
+   "en": "Why doesn't she answer?",
+   "page": 53
+  },
+  {
+   "ru": "– Где она́ рабо́тает? – Я не зна́ю, где она́ рабо́тает.",
+   "en": "Where does she work? — I don't know where she works.",
+   "page": 53
+  },
+  {
+   "ru": "– Ты не зна́ешь, как рабо́тает метро́? – Извини́, не зна́ю.",
+   "en": "Do you know by chance, how the metro works? — Sorry. I don't.",
+   "page": 53
+  },
+  {
+   "ru": "– Извини́те, Вы не зна́ете, где здесь вы́ход? – Вы́ход там!",
+   "en": "Excuse me, do you know where the exit is? — The exit is there!",
+   "page": 53
+  },
+  {
+   "ru": "– Как ты ду́маешь, Ива́н меня́ понима́ет? – Ду́маю, он тебя́ не понима́ет.",
+   "en": "How do you think, does Ivan understand me? — I think he doesn't understand you.",
+   "page": 53
+  },
+  {
+   "ru": "– Почему́ компью́тер не рабо́тает? – Я не зна́ю, почему́ компью́тер не рабо́тает.",
+   "en": "Why does the computer not work? — I don't know why the computer doesn't work.",
+   "page": 53
+  },
+  {
+   "ru": "– Почему́ она́ не отвеча́ет? – Потому́ что она́ тебя́ не понима́ет.",
+   "en": "Why doesn't she answer? — Because she doesn't understand you.",
+   "page": 53
+  },
+  {
+   "ru": "– Почему́ не рабо́тает магази́н? – Потому́ что там сейча́с переры́в.",
+   "en": "Why isn't the shop open now? — Because it's closed for the break (lunch) now.",
+   "page": 53
+  },
+  {
+   "ru": "– Почему́ ты э́то де́лаешь? – Не зна́ю!",
+   "en": "Why are you doing this? — I don't know!",
+   "page": 54
+  },
+  {
+   "ru": "– Почему́ вы не рабо́таете? – Потому́ что сейча́с переры́в.",
+   "en": "Why are you not working? — Because it's a break now.",
+   "page": 54
+  },
+  {
+   "ru": "Меня́ зову́т Ива́н.",
+   "en": "My name is Ivan. (literally: They call me Ivan.)",
+   "page": 56
+  },
+  {
+   "ru": "Моё и́мя Ива́н.",
+   "en": "My name is Ivan. (literal translation; Russians don't say it this way)",
+   "page": 56
+  },
+  {
+   "ru": "Как тебя́ зову́т?",
+   "en": "What's your name? (literally: How do they call you?)",
+   "page": 56
+  },
+  {
+   "ru": "Как его́ зову́т? – Его́ зову́т Никола́й.",
+   "en": "What's his name? — His name is Nicholas.",
+   "page": 56
+  },
+  {
+   "ru": "– Кто э́то? – Э́то секрета́рь. – Как её зову́т? – Её зову́т Мари́на.",
+   "en": "Who is this? — She is a secretary. — What is her name? — Her name is Marina.",
+   "page": 56
+  },
+  {
+   "ru": "– Здра́вствуйте! Меня́ зову́т Бори́с. А как Вас зову́т? – Меня́ зову́т Тама́ра.",
+   "en": "Hello! My name is Boris. And what is your name? — My name is Tamara.",
+   "page": 57
+  },
+  {
+   "ru": "– Кто э́то? – Э́то дире́ктор. – Как его́ зову́т? – Его́ зову́т Никола́й Петро́вич.",
+   "en": "Who is this? — This is the director. — What is his name? — His name is Nikolay Petrovich.",
+   "page": 57
+  },
+  {
+   "ru": "– Вы кто? – Я студе́нт. – Как Вас зову́т? – Меня́ зову́т Михаи́л.",
+   "en": "Who are you? — I'm a student. — What is your name? — My name is Mikhail.",
+   "page": 57
+  },
+  {
+   "ru": "– Кто э́то? – Э́то брат и сестра́. – А как их зову́т? – Их зову́т Ле́на и Ива́н.",
+   "en": "Who is this? — This is a brother and sister. — And what are their names? — Their names are Lena and Ivan.",
+   "page": 57
+  },
+  {
+   "ru": "– Ма́льчик, как тебя́ зову́т? – Меня́ зову́т Макси́м.",
+   "en": "Boy, what is your name? — My name is Maxim.",
+   "page": 57
+  }
+ ],
+ "topics": [
+  {
+   "code": "2.1",
+   "summary": [
+    "Russian verbs in the infinitive usually end in -ть and answer the question «Что де́лать?» (What to do?).",
+    "There are two conjugations: the 1st usually ends in -ать or -ять; the 2nd ends in -ить and sometimes -еть.",
+    "There is only one present tense form in Russian; the ending changes with person and number.",
+    "To form the 1st conjugation present: remove -ть from the infinitive and add the personal ending: -ю, -ешь, -ет, -ем, -ете, -ют.",
+    "Он, она́ and оно́ share the same ending (-ет).",
+    "There are no auxiliary verbs: to make a negative sentence, just put не before the verb (Анто́н не рабо́тает).",
+    "After слу́шать the object follows with no preposition; after игра́ть use в with a game (игра́ть в футбо́л).",
+    "In short answers the pronoun is dropped, because the verb ending shows the subject (– Ты рабо́таешь? – Да, рабо́таю)."
+   ],
+   "table": {
+    "headers": [
+     "Person",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "я рабо́таю (-ю)",
+      "мы рабо́таем (-ем)"
+     ],
+     [
+      "2nd person",
+      "ты рабо́таешь (-ешь)",
+      "вы рабо́таете (-ете)"
+     ],
+     [
+      "3rd person",
+      "он / она́ / оно́ рабо́тает (-ет)",
+      "они́ рабо́тают (-ют)"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Сейча́с я чита́ю журна́л.",
+     "en": "I'm now reading a journal."
+    },
+    {
+     "ru": "Мы слу́шаем джаз.",
+     "en": "We listen to jazz."
+    },
+    {
+     "ru": "Метро́ не рабо́тает.",
+     "en": "The metro doesn't work."
+    },
+    {
+     "ru": "Де́ти игра́ют в футбо́л.",
+     "en": "Children are playing soccer."
+    },
+    {
+     "ru": "– Ты рабо́таешь? – Да, рабо́таю.",
+     "en": "Are you working? — Yes, I am."
+    }
+   ]
+  },
+  {
+   "code": "2.2",
+   "summary": [
+    "As in English, Russian personal pronouns have object forms (like «I know her»).",
+    "The object forms answer the question КОГО? [каво]: меня́, тебя́, его́, её, нас, вас, их.",
+    "Unlike English, ты and вы have their own object forms: тебя́ and вас.",
+    "Word order in Russian is flexible: the form of a word shows its function, not its place in the sentence.",
+    "Вы знаете его́ / Его́ вы зна́ете / Вы его́ зна́ете / Его́ зна́ете вы all mean «You know him».",
+    "The most important information usually comes at the end of the sentence."
+   ],
+   "table": {
+    "headers": [
+     "Subject (КТО?)",
+     "Object (КОГО?)",
+     "English"
+    ],
+    "rows": [
+     [
+      "я",
+      "меня́",
+      "I → me"
+     ],
+     [
+      "ты",
+      "тебя́",
+      "you → you"
+     ],
+     [
+      "он",
+      "его́ [йэво]",
+      "he → him"
+     ],
+     [
+      "она́",
+      "её [йэйо]",
+      "she → her"
+     ],
+     [
+      "мы",
+      "нас",
+      "we → us"
+     ],
+     [
+      "вы",
+      "вас",
+      "you → you"
+     ],
+     [
+      "они́",
+      "их",
+      "they → them"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Я зна́ю её.",
+     "en": "I know her."
+    },
+    {
+     "ru": "Ты не понима́ешь меня́.",
+     "en": "You don't understand me."
+    },
+    {
+     "ru": "Они́ не понима́ют нас.",
+     "en": "They don't understand us."
+    },
+    {
+     "ru": "Я понима́ю тебя́, но ты не понима́ешь меня́.",
+     "en": "I understand you, but you do not understand me."
+    },
+    {
+     "ru": "Она́ его́ не зна́ет.",
+     "en": "She doesn't know him."
+    }
+   ]
+  },
+  {
+   "code": "2.3",
+   "summary": [
+    "The subject answers Кто? (animate) or Что? (inanimate). To ask about the subject, replace it with кто or что.",
+    "After кто and что the verb is always 3rd person singular (ending -ет): Кто гуля́ет?",
+    "Question about the verb: Что + subject + де́лать in the right form (Что ты де́лаешь?). The subject can stand before or after the verb.",
+    "Question about an inanimate object: Что? (Что Анто́н чита́ет? – Журна́л.).",
+    "Question about an animate object: КОГО? [каво]. Кто? is only for the subject. Кого́ replaces English «Who do…», «Who does…».",
+    "Questions can also begin with где (where), почему́ (why), как (how). Answer «why» with потому́ что (because)."
+   ],
+   "table": {
+    "headers": [
+     "Question word",
+     "Asks about",
+     "Example"
+    ],
+    "rows": [
+     [
+      "Кто?",
+      "animate subject",
+      "Кто чита́ет журна́л? – Анто́н."
+     ],
+     [
+      "Что?",
+      "inanimate subject / object",
+      "Что не рабо́тает? – Компью́тер."
+     ],
+     [
+      "Что де́лает…?",
+      "the verb (action)",
+      "Что де́лает И́горь? – Обе́дает."
+     ],
+     [
+      "Кого́?",
+      "animate object",
+      "Кого́ он здесь зна́ет? – Меня́."
+     ],
+     [
+      "Где? Почему́? Как?",
+      "place, reason, manner",
+      "Почему́ она́ не отвеча́ет?"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "– Кто чита́ет журна́л? – Анто́н.",
+     "en": "Who is reading a journal? — Anton."
+    },
+    {
+     "ru": "– Что ты сейча́с слу́шаешь? – Джаз.",
+     "en": "What are you listening to now? — Jazz."
+    },
+    {
+     "ru": "– Кого́ он здесь зна́ет? – Меня́.",
+     "en": "Who does he know here? — Me."
+    },
+    {
+     "ru": "Наташа! Что ты де́лаешь? – Чита́ю.",
+     "en": "Natasha! What are you doing? — Reading."
+    },
+    {
+     "ru": "– Почему́ она́ не отвеча́ет? – Потому́ что она́ тебя́ не понима́ет.",
+     "en": "Why doesn't she answer? — Because she doesn't understand you."
+    }
+   ]
+  },
+  {
+   "code": "2.4",
+   "summary": [
+    "«My name is Ivan» is not translated literally. Literally it would be «Моё и́мя Ива́н», but Russians never say that.",
+    "Russians say «Меня́ зову́т Ива́н», literally «They call me Ivan».",
+    "The verb звать (to call) has irregular present forms: зову́, зовёшь, зовёт, зовём, зовёте, зову́т.",
+    "The subject «они́» is dropped; the ending -ут already shows it. The person is in the object form (меня́, тебя́, его́, её, нас, вас, их).",
+    "The question «Как тебя́ зову́т?» literally means «How do they call you?». Use Как Вас зову́т? when addressing someone as вы."
+   ],
+   "table": {
+    "headers": [
+     "Person",
+     "Singular",
+     "Plural"
+    ],
+    "rows": [
+     [
+      "1st person",
+      "я зову́",
+      "мы зовём"
+     ],
+     [
+      "2nd person",
+      "ты зовёшь",
+      "вы зовёте"
+     ],
+     [
+      "3rd person",
+      "он / она́ зовёт",
+      "они́ зову́т"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Меня́ зову́т Ива́н.",
+     "en": "My name is Ivan."
+    },
+    {
+     "ru": "Как тебя́ зову́т?",
+     "en": "What's your name?"
+    },
+    {
+     "ru": "Как его́ зову́т? – Его́ зову́т Никола́й.",
+     "en": "What's his name? — His name is Nicholas."
+    },
+    {
+     "ru": "– Как её зову́т? – Её зову́т Мари́на.",
+     "en": "What is her name? — Her name is Marina."
+    },
+    {
+     "ru": "– А как их зову́т? – Их зову́т Ле́на и Ива́н.",
+     "en": "And what are their names? — Their names are Lena and Ivan."
+    }
+   ]
+  }
+ ]
+}

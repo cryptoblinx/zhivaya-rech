@@ -1,0 +1,258 @@
+{
+ "id": "tolstoy-3",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 34,
+ "titleRu": "Черепа́ха и орёл",
+ "titleEn": "The Tortoise and the Eagle",
+ "level": 3,
+ "summaryEn": "A tortoise keeps begging an eagle to teach her to fly. The eagle warns her it is not for her, but in the end he gives in, lifts her up and lets go, and she is smashed on the rocks.",
+ "moral": "Do not demand what is not in your nature, and do not ignore good advice. Stubbornly wanting something unsuited to you can destroy you.",
+ "culture": [
+  {
+   "title": "Tolstoy's fables for children",
+   "text": "In the 1870s Tolstoy built a school for peasant children at Yasnaya Polyana. He wrote short stories and fables for them, and they were published in his «Азбука» (ABC Book) and «Русские книги для чтения» (Russian Readers). The language is deliberately simple, the sentences are short, and each story makes one clear point. That is why they are still used to teach Russian today."
+  },
+  {
+   "title": "Knowing your place",
+   "text": "Russian has proverbs about wanting more than suits you. «Не по Сеньке́ ша́пка» means 'the cap is not right for Senka', i.e. it is above his station. The old phrase «не пристало» in this fable belongs to the same idea: something is not fitting or proper for a person. English speakers often admire 'reaching for the sky', but Russian fables tend to warn about it."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Черепа́ха проси́ла орла́, что́бы научи́л её лета́ть.",
+   "en": "The tortoise asked the eagle to teach her to fly.",
+   "literal": "Tortoise asked eagle, so-that (he) would-teach her to-fly.",
+   "note": "«Чтобы» + past-tense verb expresses a wish or request ('that he would…'). The subject (the eagle) is not repeated. The past tense here is not a real past, only the form used after «чтобы». Note also that «проси́ть» takes the accusative of the person (орла́; for animate masculine nouns this looks like the genitive).",
+   "tokens": [
+    {
+     "t": "Черепа́ха",
+     "lemma": "черепа́ха",
+     "gloss": "tortoise",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "проси́ла",
+     "lemma": "проси́ть",
+     "gloss": "asked, kept asking",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "орла́",
+     "lemma": "орёл",
+     "gloss": "eagle",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that, to (introduces a wish)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "научи́л",
+     "lemma": "научи́ть",
+     "gloss": "(he) would teach",
+     "gram": "verb, past form after «чтобы», masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "лета́ть",
+     "lemma": "лета́ть",
+     "gloss": "to fly",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Орёл не сове́товал, потому́ что ей не приста́ло, а она́ всё проси́ла.",
+   "en": "The eagle advised against it, because it did not suit her, but she kept on asking.",
+   "literal": "Eagle not advised, because that to-her not befitted, but she all asked.",
+   "note": "«Не сове́товал» means 'advised against' (he did not recommend it). «Ей не приста́ло» is an impersonal expression: the dative «ей» ('to her') plus «не приста́ло» ('it is not fitting'). It is old-fashioned and bookish. «Всё проси́ла» means 'kept asking all the time'.",
+   "tokens": [
+    {
+     "t": "Орёл",
+     "lemma": "орёл",
+     "gloss": "eagle",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "сове́товал",
+     "lemma": "сове́товать",
+     "gloss": "advised (here: advised against)",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "потому́",
+     "lemma": "потому́",
+     "gloss": "because (with «что»)",
+     "gram": "adverb, part of «потому что»"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that (part of «потому что»)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ей",
+     "lemma": "она́",
+     "gloss": "to her, for her",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "приста́ло",
+     "lemma": "приста́ть",
+     "gloss": "it was fitting, it suited",
+     "gram": "verb, past, neuter (impersonal), perfective",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all the time, still",
+     "gram": "adverb in this use"
+    },
+    {
+     "t": "проси́ла",
+     "lemma": "проси́ть",
+     "gloss": "asked, kept asking",
+     "gram": "verb, past, fem., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Орёл взял её в ко́гти, подня́л вверх и пусти́л: она́ упа́ла на ка́мни и разби́лась.",
+   "en": "The eagle took her in his claws, lifted her up and let go. She fell onto the rocks and smashed to pieces.",
+   "literal": "Eagle took her into claws, lifted up and let-go: she fell onto stones and broke-herself.",
+   "note": "Both «в ко́гти» and «на ка́мни» use the accusative, not the prepositional, because they show movement toward a place (into, onto). Compare «в ко́гтях» (in the claws, no movement). The verbs «взял, подня́л, пусти́л, упа́ла, разби́лась» are perfective: each is one completed action in a quick sequence. «Разби́лась» ends in -ся and means she 'got broken' (smashed herself).",
+   "tokens": [
+    {
+     "t": "Орёл",
+     "lemma": "орёл",
+     "gloss": "eagle",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (motion)"
+    },
+    {
+     "t": "ко́гти",
+     "lemma": "ко́готь",
+     "gloss": "claws, talons",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "lifted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "вверх",
+     "lemma": "вверх",
+     "gloss": "up, upward",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "пусти́л",
+     "lemma": "пусти́ть",
+     "gloss": "let go, released",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "упа́ла",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative (motion)"
+    },
+    {
+     "t": "ка́мни",
+     "lemma": "ка́мень",
+     "gloss": "stones, rocks",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "разби́лась",
+     "lemma": "разби́ться",
+     "gloss": "smashed, was smashed to pieces",
+     "gram": "verb, past, fem., reflexive, perfective"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (masculine and feminine forms: просила, упала, разбилась)",
+  "Accusative of nouns (орла, в когти, на камни)",
+  "Object form of the pronoun её (accusative)"
+ ]
+}

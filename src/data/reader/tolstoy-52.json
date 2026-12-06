@@ -1,0 +1,1720 @@
+{
+ "id": "tolstoy-52",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 244,
+ "titleRu": "Два купца́",
+ "titleEn": "The Two Merchants",
+ "level": 2,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "prefixed verbs of motion (унести, уйти, прийти)",
+  "direct speech"
+ ],
+ "summaryEn": "A poor merchant leaves his iron with a rich merchant, who sells it and claims mice ate it. The poor merchant pretends to believe him, then says a hawk carried off the rich man's son, until the rich man admits the lie.",
+ "moral": "Do not lie, because a lie can be answered with an equally absurd lie. Someone who cheats others will be paid back in kind, and honesty is the way out.",
+ "culture": [
+  {
+   "title": "Купе́ц and the merchant class",
+   "text": "In Tolstoy's time the купцы́ were a distinct social estate in Russia, ranked between townspeople and nobles. They traded goods over long distances, so leaving goods with another merchant while travelling was normal. Trust and reputation mattered a great deal, which is why this story about betrayed trust made sense to readers."
+  },
+  {
+   "title": "Пуд: an old Russian weight",
+   "text": "A пуд was a traditional Russian unit of weight, equal to about 16.4 kilograms. So сто пудов is roughly 1,640 kg, a huge amount of iron. The poor merchant is exaggerating on purpose to show how absurd the rich man's story is. The unit was used in Russia until the 1920s and survives in sayings."
+  },
+  {
+   "title": "Fables and Tolstoy's «Азбука»",
+   "text": "Tolstoy wrote short stories and fables like this one for his village school and published them in his «Азбука» (ABC book) in the 1870s. The language is deliberately simple and close to spoken Russian, with plain speech and short sentences. Fables (басни) in Russia usually end with a clear lesson. Here the lesson is spoken by the characters, not added at the end."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Оди́н бе́дный купе́ц уезжа́л в доро́гу и отда́л весь свой желе́зный това́р под сохране́ние бога́тому купцу́.",
+   "en": "A poor merchant was going away on a journey and gave all his iron goods to a rich merchant for safekeeping.",
+   "literal": "One poor merchant was-leaving on road and gave all his iron goods under keeping to-rich merchant.",
+   "note": "«Под сохранение» means «for safekeeping». «Бога́тому купцу́» is dative (to whom), a case you haven't met yet. «Уезжа́л» is imperfective (the process of leaving), while «отда́л» is perfective (a completed act).",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "poor",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "уезжа́л",
+     "lemma": "уезжа́ть",
+     "gloss": "was going away",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "on, into",
+     "gram": null
+    },
+    {
+     "t": "доро́гу",
+     "lemma": "доро́га",
+     "gloss": "road, journey",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "отда́л",
+     "lemma": "отда́ть",
+     "gloss": "gave over",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "весь",
+     "lemma": "весь",
+     "gloss": "all, whole",
+     "gram": "pronoun, masc., accusative"
+    },
+    {
+     "t": "свой",
+     "lemma": "свой",
+     "gloss": "his own",
+     "gram": "possessive, masc., accusative"
+    },
+    {
+     "t": "желе́зный",
+     "lemma": "же́лезный",
+     "gloss": "iron (adj.)",
+     "gram": "adjective, masc., accusative"
+    },
+    {
+     "t": "това́р",
+     "lemma": "това́р",
+     "gloss": "goods, merchandise",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under, for",
+     "gram": "preposition"
+    },
+    {
+     "t": "сохране́ние",
+     "lemma": "сохране́ние",
+     "gloss": "keeping, safekeeping",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "бога́тому",
+     "lemma": "бога́тый",
+     "gloss": "to the rich",
+     "gram": "adjective, masc., dative"
+    },
+    {
+     "t": "купцу́",
+     "lemma": "купе́ц",
+     "gloss": "to the merchant",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ он верну́лся, он пришёл к бога́тому купцу́ и попроси́л наза́д своё желе́зо.",
+   "en": "When he came back, he went to the rich merchant and asked for his iron back.",
+   "literal": "When he returned, he came to rich merchant and asked back his iron.",
+   "note": "«К + dative» means «to (someone's place)». «Верну́лся» has the reflexive ending -ся: «returned (himself)».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "верну́лся",
+     "lemma": "верну́ться",
+     "gloss": "returned",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "бога́тому",
+     "lemma": "бога́тый",
+     "gloss": "rich",
+     "gram": "adjective, masc., dative"
+    },
+    {
+     "t": "купцу́",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "попроси́л",
+     "lemma": "попроси́ть",
+     "gloss": "asked for",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    },
+    {
+     "t": "своё",
+     "lemma": "свой",
+     "gloss": "his own",
+     "gram": "possessive, neut., accusative"
+    },
+    {
+     "t": "желе́зо",
+     "lemma": "желе́зо",
+     "gloss": "iron",
+     "gram": "noun, neut., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Бога́тый купе́ц прода́л весь желе́зный това́р и, что́бы отговори́ться чем-ни́будь, сказа́л:",
+   "en": "The rich merchant sold all the iron goods and, to make some excuse, said:",
+   "literal": "Rich merchant sold all iron goods and, in-order-to excuse-himself with-something, said:",
+   "note": "«Что́бы + infinitive» means «in order to». «Отговори́ться чем-ни́будь» means «to get out of it with some excuse». «Чем-ни́будь» is instrumental, a case not yet in your course.",
+   "tokens": [
+    {
+     "t": "Бога́тый",
+     "lemma": "бога́тый",
+     "gloss": "rich",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "прода́л",
+     "lemma": "прода́ть",
+     "gloss": "sold",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "весь",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, masc., accusative"
+    },
+    {
+     "t": "желе́зный",
+     "lemma": "же́лезный",
+     "gloss": "iron (adj.)",
+     "gram": "adjective, masc., accusative"
+    },
+    {
+     "t": "това́р",
+     "lemma": "това́р",
+     "gloss": "goods",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "отговори́ться",
+     "lemma": "отговори́ться",
+     "gloss": "to make an excuse",
+     "gram": "verb, infinitive, perfective, reflexive"
+    },
+    {
+     "t": "чем-ни́будь",
+     "lemma": "что́-нибудь",
+     "gloss": "with something or other",
+     "gram": "pronoun, instrumental"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "«С твои́м желе́зом несча́стье случи́лось».",
+   "en": "Something unfortunate happened to your iron.",
+   "literal": "With your iron misfortune happened.",
+   "note": "Literally «misfortune happened with your iron». Russian uses «с + instrumental» for «to/with» here, where English says «happened to».",
+   "tokens": [
+    {
+     "t": "С",
+     "lemma": "с",
+     "gloss": "with, to",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "твои́м",
+     "lemma": "твой",
+     "gloss": "your",
+     "gram": "possessive, neut., instrumental"
+    },
+    {
+     "t": "желе́зом",
+     "lemma": "желе́зо",
+     "gloss": "iron",
+     "gram": "noun, neut., instrumental sg"
+    },
+    {
+     "t": "несча́стье",
+     "lemma": "несча́стье",
+     "gloss": "misfortune, accident",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "случи́лось",
+     "lemma": "случи́ться",
+     "gloss": "happened",
+     "gram": "verb, past, neut., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "— А что?",
+   "en": "— What happened?",
+   "literal": "— And what?",
+   "note": "«А что?» is a short, natural way to ask «Why? What do you mean?» or «What happened?»",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, well",
+     "gram": null
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, nominative"
+    }
+   ]
+  },
+  {
+   "ru": "— Да я его́ сложи́л в хле́бный амба́р.",
+   "en": "— Well, I put it in the grain barn.",
+   "literal": "— Yes I it put in bread barn.",
+   "note": "«Да» here is not «yes». It is a filler that means «well» or «you see». «Хле́бный амба́р» is a barn for storing grain. «В + accusative» shows direction («into»).",
+   "tokens": [
+    {
+     "t": "Да",
+     "lemma": "да",
+     "gloss": "well, you see",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "сложи́л",
+     "lemma": "сложи́ть",
+     "gloss": "put, stored",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "хле́бный",
+     "lemma": "хле́бный",
+     "gloss": "grain, bread (adj.)",
+     "gram": "adjective, masc., accusative"
+    },
+    {
+     "t": "амба́р",
+     "lemma": "амба́р",
+     "gloss": "barn, granary",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "А там мыше́й про́пасть.",
+   "en": "And there are masses of mice there.",
+   "literal": "And there of-mice loads.",
+   "note": "There is no verb «to be». «Про́пасть» here is colloquial for «a huge number» and takes the genitive plural («мыше́й»).",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "там",
+     "lemma": "там",
+     "gloss": "there",
+     "gram": "adverb"
+    },
+    {
+     "t": "мыше́й",
+     "lemma": "мышь",
+     "gloss": "mice",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "про́пасть",
+     "lemma": "про́пасть",
+     "gloss": "loads, a huge number",
+     "gram": "noun, fem., colloquial",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Они́ всё желе́зо источи́ли.",
+   "en": "They gnawed away all the iron.",
+   "literal": "They all iron gnawed-away.",
+   "note": "Tolstoy wrote «все железо»; today it is spelled «всё железо». «Исто́чить» is an old rural verb meaning «to wear away by gnawing».",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "всё",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, neut., accusative"
+    },
+    {
+     "t": "желе́зо",
+     "lemma": "желе́зо",
+     "gloss": "iron",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "источи́ли",
+     "lemma": "источи́ть",
+     "gloss": "gnawed away",
+     "gram": "verb, past, pl., perfective",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Я сам ви́дел, как они́ гры́зли.",
+   "en": "I saw for myself how they gnawed.",
+   "literal": "I myself saw, how they gnawed.",
+   "note": "«Сам» means «myself» and adds emphasis. «Как» here means «how/the way that», not «like».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "myself",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "ви́дел",
+     "lemma": "ви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "гры́зли",
+     "lemma": "грызть",
+     "gloss": "gnawed",
+     "gram": "verb, past, pl., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Если не ве́ришь — поди́ посмотри́.",
+   "en": "If you don't believe me, go and see.",
+   "literal": "If not you-believe — go look.",
+   "note": "Two imperatives are put side by side: «поди́» (go) and «посмотри́» (look). This colloquial pattern means «go and look».",
+   "tokens": [
+    {
+     "t": "Е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "ве́ришь",
+     "lemma": "ве́рить",
+     "gloss": "you believe",
+     "gram": "verb, present, 2nd sg, 2nd conjugation"
+    },
+    {
+     "t": "поди́",
+     "lemma": "пойти́",
+     "gloss": "go (colloquial)",
+     "gram": "verb, imperative, sg.",
+     "old": true
+    },
+    {
+     "t": "посмотри́",
+     "lemma": "посмотре́ть",
+     "gloss": "look",
+     "gram": "verb, imperative, sg., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Бе́дный купе́ц не стал спо́рить.",
+   "en": "The poor merchant did not argue.",
+   "literal": "Poor merchant not began to-argue.",
+   "note": "«Не стал + infinitive» means «didn't start to / didn't bother to» do something. It is a common way to say that someone chose not to do it.",
+   "tokens": [
+    {
+     "t": "Бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "poor",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began, started",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "спо́рить",
+     "lemma": "спо́рить",
+     "gloss": "to argue",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Он сказа́л: «Чего́ смотре́ть.",
+   "en": "He said: «No need to look.",
+   "literal": "He said: «What-for to-look.",
+   "note": "«Чего́ + infinitive» is colloquial: «Why should I...? / No point in...». «Чего́» is the genitive of «что».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Чего́",
+     "lemma": "что",
+     "gloss": "what for, why",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "смотре́ть",
+     "lemma": "смотре́ть",
+     "gloss": "to look",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Я и та́к ве́рю.",
+   "en": "I believe you anyway.",
+   "literal": "I even so believe.",
+   "note": "«И так» means «even so, as it is». The sentence is ironic, because he doesn't really believe it.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even",
+     "gram": "particle"
+    },
+    {
+     "t": "та́к",
+     "lemma": "так",
+     "gloss": "so, as it is",
+     "gram": "adverb"
+    },
+    {
+     "t": "ве́рю",
+     "lemma": "ве́рить",
+     "gloss": "I believe",
+     "gram": "verb, present, 1st sg, 2nd conjugation"
+    }
+   ]
+  },
+  {
+   "ru": "Я зна́ю, мы́ши всегда́ желе́зо грызу́т.",
+   "en": "I know mice always gnaw iron.",
+   "literal": "I know, mice always iron gnaw.",
+   "note": "Russian has no word for «that» here. A comma joins the clauses: «I know, mice gnaw...». The word order puts the object «желе́зо» before the verb.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "зна́ю",
+     "lemma": "знать",
+     "gloss": "I know",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "мы́ши",
+     "lemma": "мышь",
+     "gloss": "mice",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "всегда́",
+     "lemma": "всегда́",
+     "gloss": "always",
+     "gram": "adverb of frequency"
+    },
+    {
+     "t": "желе́зо",
+     "lemma": "желе́зо",
+     "gloss": "iron",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "грызу́т",
+     "lemma": "грызть",
+     "gloss": "gnaw",
+     "gram": "verb, present, 3rd pl"
+    }
+   ]
+  },
+  {
+   "ru": "Проща́й».",
+   "en": "Goodbye.»",
+   "literal": "Farewell.»",
+   "note": "«Проща́й» is the informal singular form («ты») of «farewell», often used for a long parting.",
+   "tokens": [
+    {
+     "t": "Проща́й",
+     "lemma": "проща́ть",
+     "gloss": "farewell, goodbye",
+     "gram": "verb, imperative, sg."
+    }
+   ]
+  },
+  {
+   "ru": "И бе́дный купе́ц ушёл.",
+   "en": "And the poor merchant left.",
+   "literal": "And poor merchant went-away.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "poor",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "ушёл",
+     "lemma": "уйти́",
+     "gloss": "left, went away",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "На у́лице он увида́л, игра́ет ма́льчик — сын бога́того купца́.",
+   "en": "In the street he saw a boy playing, the son of the rich merchant.",
+   "literal": "On street he saw, plays boy — son of-rich merchant.",
+   "note": "Spoken Russian can skip «that»: «saw, a boy is playing». The present tense «игра́ет» gives a lively «saw (that) a boy was playing». «Уви́дал» is a colloquial form of «уви́дел». «Бога́того купца́» is genitive («of the rich merchant»).",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on, in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "у́лице",
+     "lemma": "у́лица",
+     "gloss": "street",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "увида́л",
+     "lemma": "уви́деть",
+     "gloss": "saw, caught sight of",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "игра́ет",
+     "lemma": "игра́ть",
+     "gloss": "is playing",
+     "gram": "verb, present, 3rd sg, 1st conjugation"
+    },
+    {
+     "t": "ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сын",
+     "lemma": "сын",
+     "gloss": "son",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "бога́того",
+     "lemma": "бога́тый",
+     "gloss": "of the rich",
+     "gram": "adjective, masc., genitive"
+    },
+    {
+     "t": "купца́",
+     "lemma": "купе́ц",
+     "gloss": "of the merchant",
+     "gram": "noun, masc., genitive sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Бе́дный купе́ц приласка́л ма́льчика, взял на ру́ки и унёс к себе́.",
+   "en": "The poor merchant petted the boy, picked him up in his arms and carried him off to his own place.",
+   "literal": "Poor merchant caressed boy, took on hands and carried-off to himself.",
+   "note": "«Взял на ру́ки» means «picked up into (his) arms» (accusative, because of motion). «К себе́» means «to one's own home». «Унёс» is «у- + нёс»: carried away.",
+   "tokens": [
+    {
+     "t": "Бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "poor",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "приласка́л",
+     "lemma": "приласка́ть",
+     "gloss": "petted, was kind to",
+     "gram": "verb, past, masc., perfective",
+     "old": true
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ру́ки",
+     "lemma": "рука́",
+     "gloss": "arms, hands",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "унёс",
+     "lemma": "унести́",
+     "gloss": "carried away",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "himself, his own place",
+     "gram": "reflexive pronoun, dative"
+    }
+   ]
+  },
+  {
+   "ru": "На друго́й день бога́тый купе́ц встреча́ет бе́дного и расска́зывает своё го́ре, что у него́ сын пропа́л, и спра́шивает: «Не вида́л ли, не слыха́л ли?»",
+   "en": "The next day the rich merchant meets the poor one, tells him his grief, that his son has disappeared, and asks: «Haven't you seen or heard anything?»",
+   "literal": "On next day rich merchant meets poor and tells his grief, that at him son disappeared, and asks: «Not saw whether, not heard whether?»",
+   "note": "«У него́ сын пропа́л» uses the «у + genitive» pattern: «at him the son disappeared», i.e. «his son has disappeared». Telling a story in the present («встреча́ет») makes it vivid. «Не ви́дал ли, не слы́хал ли?» is a colloquial question meaning «Haven't you seen or heard (anything)?»",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "друго́й",
+     "lemma": "друго́й",
+     "gloss": "other, next",
+     "gram": "adjective, masc., accusative"
+    },
+    {
+     "t": "день",
+     "lemma": "день",
+     "gloss": "day",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "бога́тый",
+     "lemma": "бога́тый",
+     "gloss": "rich",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "встреча́ет",
+     "lemma": "встреча́ть",
+     "gloss": "meets",
+     "gram": "verb, present, 3rd sg, 1st conjugation"
+    },
+    {
+     "t": "бе́дного",
+     "lemma": "бе́дный",
+     "gloss": "the poor one",
+     "gram": "adjective used as noun, masc., accusative (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "расска́зывает",
+     "lemma": "рассказыва́ть",
+     "gloss": "tells",
+     "gram": "verb, present, 3rd sg, 1st conjugation"
+    },
+    {
+     "t": "своё",
+     "lemma": "свой",
+     "gloss": "his own",
+     "gram": "possessive, neut., accusative"
+    },
+    {
+     "t": "го́ре",
+     "lemma": "го́ре",
+     "gloss": "grief, sorrow",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "сын",
+     "lemma": "сын",
+     "gloss": "son",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пропа́л",
+     "lemma": "пропа́сть",
+     "gloss": "disappeared, went missing",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "спра́шивает",
+     "lemma": "спра́шивать",
+     "gloss": "asks",
+     "gram": "verb, present, 3rd sg, 1st conjugation"
+    },
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "вида́л",
+     "lemma": "ви́деть",
+     "gloss": "have you seen",
+     "gram": "verb, past, masc. (colloquial)"
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "whether (question particle)",
+     "gram": "particle"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "слыха́л",
+     "lemma": "слы́хать",
+     "gloss": "have you heard",
+     "gram": "verb, past, masc. (colloquial)",
+     "old": true
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "whether (question particle)",
+     "gram": "particle"
+    }
+   ]
+  },
+  {
+   "ru": "Бе́дный купе́ц и говори́т:",
+   "en": "The poor merchant says:",
+   "literal": "Poor merchant and says:",
+   "note": "«И говори́т» here is a storytelling formula: «and (so) he says». Don't translate «и» as a separate «and».",
+   "tokens": [
+    {
+     "t": "Бе́дный",
+     "lemma": "бе́дный",
+     "gloss": "poor",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and so",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg, 2nd conjugation"
+    }
+   ]
+  },
+  {
+   "ru": "— Как же, ви́дел.",
+   "en": "— Why yes, I saw.",
+   "literal": "— How indeed, saw.",
+   "note": "«Как же» is a colloquial way to say «of course / indeed». The bare verb «ви́дел» (no «я») is enough, because the past tense shows masculine gender.",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "how, why",
+     "gram": null
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "indeed (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "ви́дел",
+     "lemma": "ви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, masc."
+    }
+   ]
+  },
+  {
+   "ru": "То́лько стал я вчера́ от тебя́ выходи́ть, ви́жу: я́стреб налете́л пря́мо на твоего́ ма́льчика, схвати́л и унёс.",
+   "en": "I had only just started to leave you yesterday when I saw a hawk swoop straight down on your boy, grab him and carry him off.",
+   "literal": "Only began I yesterday from you to-go-out, I-see: hawk flew-at straight onto your boy, grabbed and carried-off.",
+   "note": "«Стал + infinitive» here means «began to». The word order «стал я» puts the verb first for emphasis. «Ви́жу» (present tense) makes the story feel immediate. «От тебя́» is genitive («from you»), and «твоего́ ма́льчика» is an animate accusative.",
+   "tokens": [
+    {
+     "t": "То́лько",
+     "lemma": "то́лько",
+     "gloss": "only, as soon as",
+     "gram": "adverb"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вчера́",
+     "lemma": "вчера́",
+     "gloss": "yesterday",
+     "gram": "adverb"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "выходи́ть",
+     "lemma": "выходи́ть",
+     "gloss": "to go out, to leave",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "ви́жу",
+     "lemma": "ви́деть",
+     "gloss": "I see",
+     "gram": "verb, present, 1st sg, consonant alternation"
+    },
+    {
+     "t": "я́стреб",
+     "lemma": "я́стреб",
+     "gloss": "hawk",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "налете́л",
+     "lemma": "налете́ть",
+     "gloss": "swooped down, flew at",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "пря́мо",
+     "lemma": "пря́мо",
+     "gloss": "straight, directly",
+     "gram": "adverb"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "твоего́",
+     "lemma": "твой",
+     "gloss": "your",
+     "gram": "possessive, masc., accusative (animate)"
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "схвати́л",
+     "lemma": "схвати́ть",
+     "gloss": "grabbed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "унёс",
+     "lemma": "унести́",
+     "gloss": "carried off",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Бога́тый купе́ц рассерди́лся и говори́т:",
+   "en": "The rich merchant got angry and says:",
+   "literal": "Rich merchant got-angry and says:",
+   "note": "«Рассерди́лся» is reflexive («-ся»), meaning «became angry». It is a perfective past tense, while «говори́т» is present, which makes the story more vivid.",
+   "tokens": [
+    {
+     "t": "Бога́тый",
+     "lemma": "бога́тый",
+     "gloss": "rich",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "рассерди́лся",
+     "lemma": "рассерди́ться",
+     "gloss": "got angry",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg, 2nd conjugation"
+    }
+   ]
+  },
+  {
+   "ru": "— Сты́дно тебе́ надо мно́й смея́ться.",
+   "en": "— You should be ashamed to laugh at me.",
+   "literal": "— Shameful to-you over me to-laugh.",
+   "note": "«Сты́дно тебе́» is an impersonal construction: «it is shameful to you», meaning «you ought to be ashamed». «Тебе́» is dative. «Надо мно́й» means «over me» (instrumental) and is used for «laugh at me».",
+   "tokens": [
+    {
+     "t": "Сты́дно",
+     "lemma": "сты́дно",
+     "gloss": "shameful, ashamed",
+     "gram": "predicative adverb (impersonal)"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "надо",
+     "lemma": "над",
+     "gloss": "over, at",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "мно́й",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, instrumental"
+    },
+    {
+     "t": "смея́ться",
+     "lemma": "смея́ться",
+     "gloss": "to laugh",
+     "gram": "verb, infinitive, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Ра́зве стату́чное де́ло, что́б я́стреб мог ма́льчика унесть.",
+   "en": "Is it really possible for a hawk to carry off a boy?",
+   "literal": "Really likely matter, so-that hawk could boy to-carry-off.",
+   "note": "«Стату́чное де́ло» is an old, rural expression meaning «a likely/possible thing». «Унесть» is an archaic form of «унести́». «Что́б» is a short form of «что́бы». «Ра́зве» introduces a doubtful rhetorical question («surely not...?»).",
+   "tokens": [
+    {
+     "t": "Ра́зве",
+     "lemma": "ра́зве",
+     "gloss": "really, surely not",
+     "gram": "particle (question)"
+    },
+    {
+     "t": "стату́чное",
+     "lemma": "стату́чный",
+     "gloss": "likely, plausible",
+     "gram": "adjective, neut., nominative",
+     "old": true
+    },
+    {
+     "t": "де́ло",
+     "lemma": "де́ло",
+     "gloss": "matter, thing",
+     "gram": "noun, neut., nominative sg"
+    },
+    {
+     "t": "что́б",
+     "lemma": "что́бы",
+     "gloss": "that, so that",
+     "gram": "conjunction (short form)"
+    },
+    {
+     "t": "я́стреб",
+     "lemma": "я́стреб",
+     "gloss": "hawk",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "мог",
+     "lemma": "мочь",
+     "gloss": "could, was able",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "унесть",
+     "lemma": "унести́",
+     "gloss": "to carry off",
+     "gram": "verb, infinitive (archaic form)",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "— Нет, я не смею́сь.",
+   "en": "— No, I am not laughing.",
+   "literal": "— No, I not laugh.",
+   "note": "Russian has no continuous tense, so «я не смею́сь» is both «I don't laugh» and «I am not laughing».",
+   "tokens": [
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "смею́сь",
+     "lemma": "смея́ться",
+     "gloss": "I laugh",
+     "gram": "verb, present, 1st sg, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Что ж удиви́тельного, что я́стреб ма́льчика унёс, когда́ мы́ши сто пудо́в желе́за съе́ли.",
+   "en": "What is so surprising about a hawk carrying off a boy, when mice ate a hundred poods of iron?",
+   "literal": "What then surprising, that hawk boy carried-off, when mice hundred poods of-iron ate.",
+   "note": "«Что ж удиви́тельного» means «what is surprising (about it)?» and takes the genitive. «Сто пу́дов» is «hundred» + genitive plural. «Желе́за» is a genitive, as the quantity word requires. «Ж» is a short form of «же».",
+   "tokens": [
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ж",
+     "lemma": "же",
+     "gloss": "then, indeed",
+     "gram": "particle (short form)"
+    },
+    {
+     "t": "удиви́тельного",
+     "lemma": "удиви́тельное",
+     "gloss": "surprising (thing)",
+     "gram": "adjective used as noun, neut., genitive"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я́стреб",
+     "lemma": "я́стреб",
+     "gloss": "hawk",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ма́льчика",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "унёс",
+     "lemma": "унести́",
+     "gloss": "carried off",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when, given that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мы́ши",
+     "lemma": "мышь",
+     "gloss": "mice",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "сто",
+     "lemma": "сто",
+     "gloss": "hundred",
+     "gram": "numeral"
+    },
+    {
+     "t": "пудо́в",
+     "lemma": "пуд",
+     "gloss": "poods (1 pood ≈ 16 kg)",
+     "gram": "noun, masc., genitive pl",
+     "old": true
+    },
+    {
+     "t": "желе́за",
+     "lemma": "желе́зо",
+     "gloss": "of iron",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "съе́ли",
+     "lemma": "съесть",
+     "gloss": "ate",
+     "gram": "verb, past, pl., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Всё быва́ет.",
+   "en": "Anything can happen.",
+   "literal": "Everything happens.",
+   "note": "«Быва́ть» means «to happen from time to time». «Всё быва́ет» is a common saying meaning «anything is possible».",
+   "tokens": [
+    {
+     "t": "Всё",
+     "lemma": "всё",
+     "gloss": "everything",
+     "gram": "pronoun, neut., nominative"
+    },
+    {
+     "t": "быва́ет",
+     "lemma": "быва́ть",
+     "gloss": "happens, occurs",
+     "gram": "verb, present, 3rd sg, 1st conjugation"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ бога́тый купе́ц по́нял и говори́т:",
+   "en": "Then the rich merchant understood and says:",
+   "literal": "Then rich merchant understood and says:",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "бога́тый",
+     "lemma": "бога́тый",
+     "gloss": "rich",
+     "gram": "adjective, masc., nominative"
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "по́нял",
+     "lemma": "поня́ть",
+     "gloss": "understood",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg, 2nd conjugation"
+    }
+   ]
+  },
+  {
+   "ru": "«Мы́ши не съе́ли твоего́ желе́за, а я его́ прода́л и вдво́е тебе́ заплачу́».",
+   "en": "The mice did not eat your iron; I sold it, and I will pay you double.",
+   "literal": "«Mice not ate your iron, but I it sold and twofold to-you will-pay.»",
+   "note": "After a negative verb, the object goes into the genitive: «не съе́ли твоего́ желе́за». «Заплачу́» is future, perfective («I will pay»). «Вдво́е» means «twice as much».",
+   "tokens": [
+    {
+     "t": "Мы́ши",
+     "lemma": "мышь",
+     "gloss": "mice",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "съе́ли",
+     "lemma": "съесть",
+     "gloss": "ate",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "твоего́",
+     "lemma": "твой",
+     "gloss": "your",
+     "gram": "possessive, neut., genitive"
+    },
+    {
+     "t": "желе́за",
+     "lemma": "желе́зо",
+     "gloss": "iron",
+     "gram": "noun, neut., genitive sg (after negation)"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "прода́л",
+     "lemma": "прода́ть",
+     "gloss": "sold",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "вдво́е",
+     "lemma": "вдво́е",
+     "gloss": "twice as much, double",
+     "gram": "adverb"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "заплачу́",
+     "lemma": "заплати́ть",
+     "gloss": "I will pay",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "— А е́сли так, то и я́стреб сы́на твоего́ не уноси́л, и я его́ тебе́ отда́м.",
+   "en": "— Well, if that's so, then the hawk did not carry off your son either, and I will give him back to you.",
+   "literal": "— And if so, then also hawk son your not carried-off, and I him to-you will-give-back.",
+   "note": "The pattern «е́сли..., то...» means «if..., then...». «И» here means «also/either». «Не уноси́л» is imperfective negative («did not carry off»). «Отда́м» is future perfective, from «отда́ть».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, well",
+     "gram": null
+    },
+    {
+     "t": "е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so, that way",
+     "gram": "adverb"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "then",
+     "gram": "conjunction (in if–then)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "also, either",
+     "gram": "particle"
+    },
+    {
+     "t": "я́стреб",
+     "lemma": "я́стреб",
+     "gloss": "hawk",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сы́на",
+     "lemma": "сын",
+     "gloss": "son",
+     "gram": "noun, masc., genitive sg (after negation)"
+    },
+    {
+     "t": "твоего́",
+     "lemma": "твой",
+     "gloss": "your",
+     "gram": "possessive, masc., genitive"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "уноси́л",
+     "lemma": "уноси́ть",
+     "gloss": "carried off",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "отда́м",
+     "lemma": "отда́ть",
+     "gloss": "I will give back",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  }
+ ]
+}

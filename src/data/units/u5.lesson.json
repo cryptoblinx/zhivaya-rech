@@ -1,0 +1,1962 @@
+{
+ "vocab": [
+  {
+   "ru": "рабо́тать",
+   "en": "to work",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я рабо́таю, ты рабо́таешь); past: рабо́тал, рабо́тала, рабо́тало, рабо́тали",
+   "page": 98
+  },
+  {
+   "ru": "говори́ть",
+   "en": "to speak, to talk",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я говорю́, ты говори́шь); past: говори́л, говори́ла, говори́ло, говори́ли",
+   "page": 98
+  },
+  {
+   "ru": "чита́ть",
+   "en": "to read",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я чита́ю, ты чита́ешь)",
+   "page": 98
+  },
+  {
+   "ru": "обе́дать",
+   "en": "to have lunch",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я обе́даю, ты обе́даешь)",
+   "page": 98
+  },
+  {
+   "ru": "жить",
+   "en": "to live",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я живу́, ты живёшь); past: жил, жила́, жи́ли",
+   "page": 99
+  },
+  {
+   "ru": "де́лать",
+   "en": "to do, to make",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я де́лаю, ты де́лаешь)",
+   "page": 99
+  },
+  {
+   "ru": "гуля́ть",
+   "en": "to walk, to stroll",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я гуля́ю, ты гуля́ешь)",
+   "page": 99
+  },
+  {
+   "ru": "смотре́ть",
+   "en": "to watch, to look at",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я смотрю́, ты смо́тришь)",
+   "page": 99
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to relax, to spend a holiday",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я отдыха́ю, ты отдыха́ешь)",
+   "page": 99
+  },
+  {
+   "ru": "за́втракать",
+   "en": "to have breakfast",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я за́втракаю, ты за́втракаешь)",
+   "page": 99
+  },
+  {
+   "ru": "кури́ть",
+   "en": "to smoke",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я курю́, он ку́рит)",
+   "page": 99
+  },
+  {
+   "ru": "игра́ть",
+   "en": "to play",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я игра́ю, ты игра́ешь)",
+   "page": 99
+  },
+  {
+   "ru": "по́мнить",
+   "en": "to remember",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я по́мню, ты по́мнишь)",
+   "page": 100
+  },
+  {
+   "ru": "ду́мать",
+   "en": "to think",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я ду́маю, ты ду́маешь)",
+   "page": 100
+  },
+  {
+   "ru": "знать",
+   "en": "to know",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я зна́ю, ты зна́ешь)",
+   "page": 100
+  },
+  {
+   "ru": "изуча́ть",
+   "en": "to study (a subject)",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я изуча́ю, ты изуча́ешь)",
+   "page": 100
+  },
+  {
+   "ru": "у́жинать",
+   "en": "to have dinner",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я у́жинаю, ты у́жинаешь)",
+   "page": 101
+  },
+  {
+   "ru": "покупа́ть",
+   "en": "to buy",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я покупа́ю, ты покупа́ешь)",
+   "page": 101
+  },
+  {
+   "ru": "спра́шивать",
+   "en": "to ask",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я спра́шиваю, ты спра́шиваешь)",
+   "page": 101
+  },
+  {
+   "ru": "понима́ть",
+   "en": "to understand",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я понима́ю, ты понима́ешь)",
+   "page": 102
+  },
+  {
+   "ru": "слу́шать",
+   "en": "to listen to",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я слу́шаю, ты слу́шаешь)",
+   "page": 102
+  },
+  {
+   "ru": "быть",
+   "en": "to be",
+   "pos": "verb",
+   "gram": "no present form; past: был, была́, бы́ло, бы́ли",
+   "page": 103
+  },
+  {
+   "ru": "вчера́",
+   "en": "yesterday",
+   "pos": "adverb",
+   "gram": null,
+   "page": 98
+  },
+  {
+   "ru": "сего́дня",
+   "en": "today",
+   "pos": "adverb",
+   "gram": null,
+   "page": 99
+  },
+  {
+   "ru": "за́втра",
+   "en": "tomorrow",
+   "pos": "adverb",
+   "gram": null,
+   "page": 108
+  },
+  {
+   "ru": "сейча́с",
+   "en": "now",
+   "pos": "adverb",
+   "gram": null,
+   "page": 99
+  },
+  {
+   "ru": "ра́ньше",
+   "en": "before, formerly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 99
+  },
+  {
+   "ru": "снача́ла",
+   "en": "first, at first",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "пото́м",
+   "en": "then, later",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "уже́",
+   "en": "already",
+   "pos": "adverb",
+   "gram": null,
+   "page": 105
+  },
+  {
+   "ru": "ещё",
+   "en": "still, yet (ещё нет = not yet)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 105
+  },
+  {
+   "ru": "о́чень",
+   "en": "very",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "пло́хо",
+   "en": "badly, poorly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "хорошо́",
+   "en": "well, good",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "до́лго",
+   "en": "for a long time",
+   "pos": "adverb",
+   "gram": null,
+   "page": 103
+  },
+  {
+   "ru": "здесь",
+   "en": "here",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "там",
+   "en": "there",
+   "pos": "adverb",
+   "gram": null,
+   "page": 113
+  },
+  {
+   "ru": "до́ма",
+   "en": "at home",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "обы́чно",
+   "en": "usually",
+   "pos": "adverb",
+   "gram": null,
+   "page": 110
+  },
+  {
+   "ru": "мно́го",
+   "en": "a lot, much",
+   "pos": "adverb",
+   "gram": null,
+   "page": 115
+  },
+  {
+   "ru": "то́же",
+   "en": "also, too",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "когда́",
+   "en": "when",
+   "pos": "adverb",
+   "gram": null,
+   "page": 108
+  },
+  {
+   "ru": "где",
+   "en": "where",
+   "pos": "adverb",
+   "gram": null,
+   "page": 99
+  },
+  {
+   "ru": "почему́",
+   "en": "why",
+   "pos": "adverb",
+   "gram": null,
+   "page": 111
+  },
+  {
+   "ru": "потому́ что",
+   "en": "because",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 111
+  },
+  {
+   "ru": "по-ру́сски",
+   "en": "in Russian",
+   "pos": "adverb",
+   "gram": null,
+   "page": 100
+  },
+  {
+   "ru": "ру́сский",
+   "en": "Russian (language); Russian",
+   "pos": "adjective",
+   "gram": "m.",
+   "page": 100
+  },
+  {
+   "ru": "институ́т",
+   "en": "institute, university",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 99
+  },
+  {
+   "ru": "университе́т",
+   "en": "university",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 100
+  },
+  {
+   "ru": "банк",
+   "en": "bank",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 99
+  },
+  {
+   "ru": "парк",
+   "en": "park",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 99
+  },
+  {
+   "ru": "рома́н",
+   "en": "novel",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 99
+  },
+  {
+   "ru": "фильм",
+   "en": "film",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 99
+  },
+  {
+   "ru": "мо́ре",
+   "en": "sea, seaside",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 99
+  },
+  {
+   "ru": "да́ча",
+   "en": "summer cottage, dacha",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 99
+  },
+  {
+   "ru": "шко́ла",
+   "en": "school",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 100
+  },
+  {
+   "ru": "уро́к",
+   "en": "lesson",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 100
+  },
+  {
+   "ru": "текст",
+   "en": "text",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 100
+  },
+  {
+   "ru": "зада́ние",
+   "en": "task, exercise",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 100
+  },
+  {
+   "ru": "сюже́т",
+   "en": "plot",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 100
+  },
+  {
+   "ru": "метро́",
+   "en": "metro, subway",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 99
+  },
+  {
+   "ru": "му́зыка",
+   "en": "music",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 99
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop, store",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 103
+  },
+  {
+   "ru": "де́ти",
+   "en": "children",
+   "pos": "noun",
+   "gram": "pl. only (here)",
+   "page": 100
+  },
+  {
+   "ru": "стадио́н",
+   "en": "stadium",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 103
+  },
+  {
+   "ru": "футбо́л",
+   "en": "football, soccer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 103
+  },
+  {
+   "ru": "проду́кты",
+   "en": "food, groceries",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 101
+  },
+  {
+   "ru": "дире́ктор",
+   "en": "director, manager",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 103
+  },
+  {
+   "ru": "обе́д",
+   "en": "lunch",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 103
+  },
+  {
+   "ru": "у́лица",
+   "en": "street (на у́лице = outside)",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 104
+  },
+  {
+   "ru": "рабо́та",
+   "en": "work, job",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 103
+  },
+  {
+   "ru": "но́вости",
+   "en": "news",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 102
+  },
+  {
+   "ru": "телеви́зор",
+   "en": "TV set",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 102
+  },
+  {
+   "ru": "ра́дио",
+   "en": "radio",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 102
+  },
+  {
+   "ru": "компью́тер",
+   "en": "computer",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 102
+  },
+  {
+   "ru": "спекта́кль",
+   "en": "performance, play",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 102
+  },
+  {
+   "ru": "теа́тр",
+   "en": "theatre",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 102
+  },
+  {
+   "ru": "музе́й",
+   "en": "museum",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 109
+  },
+  {
+   "ru": "вы́ставка",
+   "en": "exhibition",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 104
+  },
+  {
+   "ru": "трениро́вка",
+   "en": "training session, workout",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 104
+  },
+  {
+   "ru": "клуб",
+   "en": "club",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 104
+  },
+  {
+   "ru": "дискоте́ка",
+   "en": "disco",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 103
+  },
+  {
+   "ru": "рестора́н",
+   "en": "restaurant",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 104
+  },
+  {
+   "ru": "командиро́вка",
+   "en": "business trip",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 104
+  },
+  {
+   "ru": "презента́ция",
+   "en": "presentation",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 104
+  },
+  {
+   "ru": "экску́рсия",
+   "en": "excursion, tour",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 109
+  },
+  {
+   "ru": "компа́ния",
+   "en": "company",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 109
+  },
+  {
+   "ru": "охра́нник",
+   "en": "security guard",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 110
+  },
+  {
+   "ru": "гость",
+   "en": "guest",
+   "pos": "noun",
+   "gram": "m.; pl. го́сти",
+   "page": 107
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 109
+  },
+  {
+   "ru": "экза́мен",
+   "en": "exam",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 109
+  },
+  {
+   "ru": "о́тпуск",
+   "en": "holiday, leave from work",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 110
+  },
+  {
+   "ru": "ви́за",
+   "en": "visa",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 105
+  },
+  {
+   "ru": "биле́т",
+   "en": "ticket",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 105
+  },
+  {
+   "ru": "дом",
+   "en": "house, home",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 106
+  },
+  {
+   "ru": "маши́на",
+   "en": "car",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 106
+  },
+  {
+   "ru": "вино́",
+   "en": "wine",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 106
+  },
+  {
+   "ru": "де́ньги",
+   "en": "money",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 106
+  },
+  {
+   "ru": "дере́вня",
+   "en": "village, countryside",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 106
+  },
+  {
+   "ru": "холоди́льник",
+   "en": "fridge",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 106
+  },
+  {
+   "ru": "ски́дки",
+   "en": "discounts",
+   "pos": "noun",
+   "gram": "pl. only (sg. ски́дка)",
+   "page": 106
+  },
+  {
+   "ru": "вопро́с",
+   "en": "question",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 107
+  },
+  {
+   "ru": "пробле́ма",
+   "en": "problem",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 107
+  },
+  {
+   "ru": "вре́мя",
+   "en": "time",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 107
+  },
+  {
+   "ru": "пи́во",
+   "en": "beer",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 107
+  },
+  {
+   "ru": "друг",
+   "en": "friend",
+   "pos": "noun",
+   "gram": "m.; pl. друзья́",
+   "page": 107
+  },
+  {
+   "ru": "молоко́",
+   "en": "milk",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 108
+  },
+  {
+   "ru": "соба́ка",
+   "en": "dog",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 108
+  },
+  {
+   "ru": "часы́",
+   "en": "watch, clock",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 108
+  },
+  {
+   "ru": "ка́рты",
+   "en": "cards",
+   "pos": "noun",
+   "gram": "pl. only (игра́ть в ка́рты)",
+   "page": 115
+  },
+  {
+   "ru": "у́тро",
+   "en": "morning",
+   "pos": "noun",
+   "gram": "n.; у́тром = in the morning",
+   "page": 108
+  },
+  {
+   "ru": "день",
+   "en": "day, afternoon",
+   "pos": "noun",
+   "gram": "m.; днём = in the afternoon",
+   "page": 108
+  },
+  {
+   "ru": "ве́чер",
+   "en": "evening",
+   "pos": "noun",
+   "gram": "m.; ве́чером = in the evening",
+   "page": 108
+  },
+  {
+   "ru": "ночь",
+   "en": "night",
+   "pos": "noun",
+   "gram": "f.; но́чью = at night",
+   "page": 108
+  },
+  {
+   "ru": "у́тром",
+   "en": "in the morning",
+   "pos": "adverb",
+   "gram": null,
+   "page": 108
+  },
+  {
+   "ru": "днём",
+   "en": "in the afternoon, during the day",
+   "pos": "adverb",
+   "gram": null,
+   "page": 108
+  },
+  {
+   "ru": "ве́чером",
+   "en": "in the evening",
+   "pos": "adverb",
+   "gram": null,
+   "page": 108
+  },
+  {
+   "ru": "но́чью",
+   "en": "at night",
+   "pos": "adverb",
+   "gram": null,
+   "page": 108
+  },
+  {
+   "ru": "зима́",
+   "en": "winter",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 110
+  },
+  {
+   "ru": "весна́",
+   "en": "spring",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 110
+  },
+  {
+   "ru": "ле́то",
+   "en": "summer",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 110
+  },
+  {
+   "ru": "о́сень",
+   "en": "autumn",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 110
+  },
+  {
+   "ru": "зимо́й",
+   "en": "in winter",
+   "pos": "adverb",
+   "gram": null,
+   "page": 110
+  },
+  {
+   "ru": "весно́й",
+   "en": "in spring",
+   "pos": "adverb",
+   "gram": null,
+   "page": 110
+  },
+  {
+   "ru": "ле́том",
+   "en": "in summer",
+   "pos": "adverb",
+   "gram": null,
+   "page": 110
+  },
+  {
+   "ru": "о́сенью",
+   "en": "in autumn",
+   "pos": "adverb",
+   "gram": null,
+   "page": 110
+  },
+  {
+   "ru": "янва́рь",
+   "en": "January",
+   "pos": "noun",
+   "gram": "m.; в январе́",
+   "page": 110
+  },
+  {
+   "ru": "февра́ль",
+   "en": "February",
+   "pos": "noun",
+   "gram": "m.; в феврале́",
+   "page": 110
+  },
+  {
+   "ru": "март",
+   "en": "March",
+   "pos": "noun",
+   "gram": "m.; в ма́рте",
+   "page": 110
+  },
+  {
+   "ru": "апре́ль",
+   "en": "April",
+   "pos": "noun",
+   "gram": "m.; в апре́ле",
+   "page": 110
+  },
+  {
+   "ru": "май",
+   "en": "May",
+   "pos": "noun",
+   "gram": "m.; в ма́е",
+   "page": 110
+  },
+  {
+   "ru": "ию́нь",
+   "en": "June",
+   "pos": "noun",
+   "gram": "m.; в ию́не",
+   "page": 110
+  },
+  {
+   "ru": "ию́ль",
+   "en": "July",
+   "pos": "noun",
+   "gram": "m.; в ию́ле",
+   "page": 110
+  },
+  {
+   "ru": "а́вгуст",
+   "en": "August",
+   "pos": "noun",
+   "gram": "m.; в а́вгусте",
+   "page": 110
+  },
+  {
+   "ru": "сентя́брь",
+   "en": "September",
+   "pos": "noun",
+   "gram": "m.; в сентябре́",
+   "page": 110
+  },
+  {
+   "ru": "октя́брь",
+   "en": "October",
+   "pos": "noun",
+   "gram": "m.; в октябре́",
+   "page": 110
+  },
+  {
+   "ru": "ноя́брь",
+   "en": "November",
+   "pos": "noun",
+   "gram": "m.; в ноябре́",
+   "page": 110
+  },
+  {
+   "ru": "дека́брь",
+   "en": "December",
+   "pos": "noun",
+   "gram": "m.; в декабре́",
+   "page": 110
+  },
+  {
+   "ru": "дождь",
+   "en": "rain",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 112
+  },
+  {
+   "ru": "снег",
+   "en": "snow",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 112
+  },
+  {
+   "ru": "со́лнце",
+   "en": "sun",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 112
+  },
+  {
+   "ru": "ава́рия",
+   "en": "accident, breakdown",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 113
+  },
+  {
+   "ru": "о́чередь",
+   "en": "queue",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 113
+  },
+  {
+   "ru": "среда́",
+   "en": "Wednesday",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 113
+  },
+  {
+   "ru": "четве́рг",
+   "en": "Thursday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 113
+  },
+  {
+   "ru": "вто́рник",
+   "en": "Tuesday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 113
+  },
+  {
+   "ru": "понеде́льник",
+   "en": "Monday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 114
+  },
+  {
+   "ru": "це́рковь",
+   "en": "church",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 113
+  },
+  {
+   "ru": "о́зеро",
+   "en": "lake",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 114
+  },
+  {
+   "ru": "жизнь",
+   "en": "life",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 114
+  },
+  {
+   "ru": "кондиционе́р",
+   "en": "air conditioner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 115
+  },
+  {
+   "ru": "о́фис",
+   "en": "office",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 115
+  },
+  {
+   "ru": "ко́мната",
+   "en": "room",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 115
+  },
+  {
+   "ru": "тру́дно",
+   "en": "difficult, hard",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "легко́",
+   "en": "easy",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "тепло́",
+   "en": "warm",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "хо́лодно",
+   "en": "cold",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "жа́рко",
+   "en": "hot",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "ску́чно",
+   "en": "boring",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "ва́жно",
+   "en": "important",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "интере́сно",
+   "en": "interesting",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "ве́село",
+   "en": "fun, merry",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "ужа́сно",
+   "en": "terrible",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 115
+  },
+  {
+   "ru": "до́рого",
+   "en": "expensive",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 116
+  },
+  {
+   "ru": "опа́сно",
+   "en": "dangerous",
+   "pos": "adverb",
+   "gram": "impersonal predicate",
+   "page": 116
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Мы вчера́ чита́ли.",
+   "en": "We read yesterday.",
+   "page": 98
+  },
+  {
+   "ru": "Они́ вчера́ чита́ли.",
+   "en": "They read yesterday.",
+   "page": 98
+  },
+  {
+   "ru": "Анто́н, ты вчера́ рабо́тал? — Да, я вчера́ рабо́тал.",
+   "en": "Anton, did you work yesterday? — Yes, I worked yesterday.",
+   "page": 98
+  },
+  {
+   "ru": "Ната́ша, ты обе́дала? — Да, обе́дала.",
+   "en": "Natasha, did you have lunch? — Yes, I did.",
+   "page": 98
+  },
+  {
+   "ru": "Сейча́с Анто́н рабо́тает в институ́те, а ра́ньше он рабо́тал в ба́нке.",
+   "en": "Now Anthony works in the university but before he worked in a bank.",
+   "page": 99
+  },
+  {
+   "ru": "Ра́ньше мы жи́ли в А́нглии, а сейча́с мы живём в Аме́рике.",
+   "en": "We used to live in England but now we live in America.",
+   "page": 99
+  },
+  {
+   "ru": "Что вы де́лали вчера́? — Вчера́ мы гуля́ли в па́рке.",
+   "en": "What did you do yesterday? — Yesterday we walked in the park.",
+   "page": 99
+  },
+  {
+   "ru": "Мари́на, ты чита́ла рома́н «Идио́т»? — Да, чита́ла.",
+   "en": "Marina, have you read the novel “Idiot”? — Yes, I have.",
+   "page": 99
+  },
+  {
+   "ru": "Его́р, ты смотре́л фильм «Му́мия»? — Нет, не смотре́л.",
+   "en": "Egor, have you seen the film “Mummy”? — No, I haven't.",
+   "page": 99
+  },
+  {
+   "ru": "Где вы отдыха́ли? — Мы отдыха́ли на мо́ре в Ита́лии.",
+   "en": "Where have you spent your holidays? — We have been at the seaside in Italy.",
+   "page": 99
+  },
+  {
+   "ru": "Све́та, что ты вчера́ де́лала? — Я вчера́ отдыха́ла на да́че.",
+   "en": "Sveta, what did you do yesterday? — Yesterday I was relaxing in my summer cottage.",
+   "page": 99
+  },
+  {
+   "ru": "И́горь, ты за́втракал сего́дня? — Нет, не за́втракал.",
+   "en": "Igor, have you had breakfast today? — No, I haven't.",
+   "page": 99
+  },
+  {
+   "ru": "Ра́ньше Ива́н кури́л, а сейча́с не ку́рит.",
+   "en": "Ivan used to smoke but now he doesn't.",
+   "page": 99
+  },
+  {
+   "ru": "Вчера́ метро́ не рабо́тало, а сего́дня рабо́тает.",
+   "en": "Yesterday the metro didn't work but it works today.",
+   "page": 99
+  },
+  {
+   "ru": "Вчера́ мы гуля́ли в па́рке. В па́рке игра́ла му́зыка.",
+   "en": "Yesterday we were walking in the park. Music was playing in the park.",
+   "page": 99
+  },
+  {
+   "ru": "Я пло́хо по́мню, что я де́лал вчера́.",
+   "en": "I don't quite remember what I did yesterday.",
+   "page": 100
+  },
+  {
+   "ru": "Я смотре́л фильм «Му́мия», но пло́хо по́мню сюже́т.",
+   "en": "I watched the film “Mummy” but don't remember the plot well.",
+   "page": 100
+  },
+  {
+   "ru": "Я ду́мала, ты смо́тришь фильм. — Нет, я чита́ю.",
+   "en": "I thought you were watching a film. — No, I am reading.",
+   "page": 100
+  },
+  {
+   "ru": "Я не зна́ла, что ты здесь!",
+   "en": "I didn't know that you were here!",
+   "page": 100
+  },
+  {
+   "ru": "Я не знал, что ты сего́дня до́ма!",
+   "en": "I didn't know that you were at home today!",
+   "page": 100
+  },
+  {
+   "ru": "Что вы де́лали на уро́ке? — Снача́ла чита́ли текст, пото́м де́лали зада́ние.",
+   "en": "What did you do at the lesson? — First, we read a text, then, we did the task.",
+   "page": 100
+  },
+  {
+   "ru": "Джон, ты о́чень хорошо́ говори́шь по-ру́сски! Где ты изуча́л ру́сский? — Снача́ла я изуча́л ру́сский в шко́ле, пото́м в университе́те.",
+   "en": "John, you speak Russian very well! Where did you study it? — First, I studied Russian at school, then, in the university.",
+   "page": 100
+  },
+  {
+   "ru": "Я то́же изуча́л ру́сский в шко́ле, но не говорю́ так хорошо́.",
+   "en": "I also studied Russian at school but I don't speak it so well.",
+   "page": 100
+  },
+  {
+   "ru": "Вчера́ Анто́н рабо́тал, а сего́дня отдыха́ет.",
+   "en": "Yesterday Anton worked, today he is resting.",
+   "page": 100
+  },
+  {
+   "ru": "Анто́н сейча́с на рабо́те. — Анто́н был на рабо́те.",
+   "en": "Anton is at work now. — Anton was at work.",
+   "page": 103
+  },
+  {
+   "ru": "Ната́ша, где ты была́? — Я была́ в магази́не.",
+   "en": "Natasha, where were you? — I was in the shop.",
+   "page": 103
+  },
+  {
+   "ru": "Где бы́ли де́ти? — Они́ бы́ли в шко́ле.",
+   "en": "Where were the children? — They were at school.",
+   "page": 103
+  },
+  {
+   "ru": "Де́ти, где вы бы́ли? — Мы игра́ли в футбо́л на стадио́не.",
+   "en": "Children, where have you been? — We've been playing football at the stadium.",
+   "page": 103
+  },
+  {
+   "ru": "Ната́ша, где ты была́ так до́лго? — Покупа́ла в магази́не проду́кты.",
+   "en": "Natasha, where have you been for such a long time? — I was buying food in a shop.",
+   "page": 103
+  },
+  {
+   "ru": "Что вы де́лали вчера́? — Вчера́ мы бы́ли на дискоте́ке.",
+   "en": "What did you do yesterday? — Yesterday we were at a disco club.",
+   "page": 103
+  },
+  {
+   "ru": "Мари́на, где ты была́? — Я была́ на обе́де. А что? — Тебя́ спра́шивал дире́ктор.",
+   "en": "Marina, where have you been? — I've been having lunch. What's the matter? — The director has asked for you.",
+   "page": 103
+  },
+  {
+   "ru": "Анто́н, где ты был? — Кури́л на у́лице.",
+   "en": "Anthony, where have you been? — I was smoking outside.",
+   "page": 104
+  },
+  {
+   "ru": "Где вы бы́ли так до́лго? — Гуля́ли в па́рке.",
+   "en": "Where have you been for such a long time? — We were walking in the park.",
+   "page": 104
+  },
+  {
+   "ru": "Он уже́ был в Эрмита́же? — Да, уже́ был.",
+   "en": "Has he already been in the Hermitage? — Yes, he has.",
+   "page": 105
+  },
+  {
+   "ru": "Он ещё не был в Эрмита́же.",
+   "en": "He has not been in the Hermitage yet.",
+   "page": 105
+  },
+  {
+   "ru": "Я ещё не говорю́ по-ру́сски, но уже́ понима́ю.",
+   "en": "I don't speak Russian yet but I already understand.",
+   "page": 105
+  },
+  {
+   "ru": "Ты уже́ смотре́л фильм «Трон»? — Да, уже́ смотре́л.",
+   "en": "Have you watched the film “Throne”? — Yes, I have.",
+   "page": 105
+  },
+  {
+   "ru": "Све́та, ты уже́ обе́дала? — Нет, ещё не обе́дала.",
+   "en": "Sveta, have you had lunch? — Not yet.",
+   "page": 105
+  },
+  {
+   "ru": "Ната́ша, ты уже́ была́ на вы́ставке? — Да, уже́ была́. А ты, Анто́н? — А я ещё не был.",
+   "en": "Natasha, have you already been to the exhibition? — Yes, I have. And you, Anton? — I haven't been yet.",
+   "page": 105
+  },
+  {
+   "ru": "У тебя́ уже́ есть ви́за? — Да, уже́ есть. А у тебя́? — У меня́ ещё нет.",
+   "en": "Do you already have a visa? — Yes, I do. And you? — I don't have one yet.",
+   "page": 105
+  },
+  {
+   "ru": "У тебя́ уже́ есть биле́т? — Ещё нет. А у тебя́? — Уже́ есть.",
+   "en": "Do you already have a ticket? — Not yet. And you? — I do.",
+   "page": 105
+  },
+  {
+   "ru": "То́мас уже́ говори́т по-ру́сски? — Да, уже́ говори́т. А Ри́чард? — Ри́чард ещё не говори́т по-ру́сски.",
+   "en": "Does Thomas already speak Russian? — Yes, he does. And Richard? — Richard doesn't speak Russian yet.",
+   "page": 105
+  },
+  {
+   "ru": "У меня́ есть дом. — У меня́ был дом.",
+   "en": "I have a house. — I had a house.",
+   "page": 106
+  },
+  {
+   "ru": "У меня́ есть маши́на. — У меня́ была́ маши́на.",
+   "en": "I have a car. — I had a car.",
+   "page": 106
+  },
+  {
+   "ru": "У меня́ есть вино́. — У меня́ бы́ло вино́.",
+   "en": "I have wine. — I had wine.",
+   "page": 106
+  },
+  {
+   "ru": "У меня́ есть де́ньги. — У меня́ бы́ли де́ньги.",
+   "en": "I have money. — I had money.",
+   "page": 106
+  },
+  {
+   "ru": "У вас есть да́ча? — Ра́ньше у нас была́ да́ча в дере́вне, а сейча́с нет.",
+   "en": "Do you have a summer cottage? — We used to have one in the countryside but now we don't.",
+   "page": 106
+  },
+  {
+   "ru": "Я по́мню, у нас бы́ло вино́ в холоди́льнике. Где оно́? — Извини́, уже́ нет.",
+   "en": "I remember there was some wine in the fridge. Where is it? — Sorry, there's nothing left anymore.",
+   "page": 106
+  },
+  {
+   "ru": "Вчера́ у нас в магази́не бы́ли ски́дки.",
+   "en": "Yesterday we had discounts in our shop.",
+   "page": 106
+  },
+  {
+   "ru": "вчера́ ве́чером",
+   "en": "last night, yesterday evening",
+   "page": 108
+  },
+  {
+   "ru": "сего́дня ве́чером",
+   "en": "tonight, this evening",
+   "page": 108
+  },
+  {
+   "ru": "за́втра ве́чером",
+   "en": "tomorrow night",
+   "page": 108
+  },
+  {
+   "ru": "Иван, что ты де́лал вчера́? — Днём я был до́ма. Снача́ла смотре́л фильм, пото́м рабо́тал на компью́тере. А ве́чером я был в теа́тре на премье́ре.",
+   "en": "Ivan, what did you do yesterday? — During the day I was at home. First, I watched a film, then, worked on my computer. And in the evening I was in the theatre at the premiere.",
+   "page": 109
+  },
+  {
+   "ru": "Сего́дня днём мы гуля́ли в па́рке.",
+   "en": "Today in the afternoon we were walking in the park.",
+   "page": 109
+  },
+  {
+   "ru": "Но́чью мы бы́ли в клу́бе.",
+   "en": "At night we were in a club.",
+   "page": 109
+  },
+  {
+   "ru": "Вчера́ ве́чером у меня́ была́ встре́ча.",
+   "en": "Yesterday evening I had a meeting.",
+   "page": 109
+  },
+  {
+   "ru": "Когда́ Све́та была́ в ба́нке? — Сего́дня у́тром.",
+   "en": "When was Sveta in the bank? — This morning.",
+   "page": 109
+  },
+  {
+   "ru": "Сейча́с ночь. А но́чью метро́ не рабо́тает.",
+   "en": "It is night now. And the metro doesn't work at night.",
+   "page": 109
+  },
+  {
+   "ru": "Когда́ вы бы́ли в теа́тре? — Вчера́ ве́чером.",
+   "en": "When were you at the theatre? — Yesterday evening.",
+   "page": 109
+  },
+  {
+   "ru": "Никола́й, где ты был вчера́? — Вчера́ днём я был на рабо́те, а ве́чером смотре́л футбо́л в спорт-ба́ре.",
+   "en": "Nikolai, where were you yesterday? — Yesterday in the afternoon I was at work and in the evening I watched football in a sports bar.",
+   "page": 109
+  },
+  {
+   "ru": "Когда́ у вас был экза́мен? — Вчера́ у́тром.",
+   "en": "When did you have an exam? — Yesterday morning.",
+   "page": 109
+  },
+  {
+   "ru": "Мари́на, у тебя́ уже́ был о́тпуск? — Да, был. — А когда́? — У меня́ был о́тпуск ле́том в ию́не.",
+   "en": "Marina, have you already had your holiday? — Yes, I have. — And when? — I had my holiday in summer, in June.",
+   "page": 110
+  },
+  {
+   "ru": "Когда́ Анто́н был в командиро́вке? — Он был в командиро́вке в ноябре́.",
+   "en": "When was Anton on a business trip? — He was on a business trip in November.",
+   "page": 111
+  },
+  {
+   "ru": "Никола́й, у тебя́ уже́ бы́ли экза́мены? — Да, бы́ли. — А когда́? — В феврале́.",
+   "en": "Nikolai, have you already had your exams? — Yes, I have. — And when? — In February.",
+   "page": 111
+  },
+  {
+   "ru": "И́горь, когда́ у тебя́ был о́тпуск? — В октябре́. — А почему́ о́сенью, а не ле́том? — Потому́ что ле́том я рабо́тал.",
+   "en": "Igor, when was your holiday? — In October. — Why in autumn and not in summer? — Because I worked in summer.",
+   "page": 111
+  },
+  {
+   "ru": "Сего́дня на у́лице дождь.",
+   "en": "It is raining.",
+   "page": 112
+  },
+  {
+   "ru": "Сего́дня на у́лице снег.",
+   "en": "It is snowing.",
+   "page": 112
+  },
+  {
+   "ru": "Вчера́ на у́лице был дождь.",
+   "en": "Yesterday it was raining.",
+   "page": 112
+  },
+  {
+   "ru": "Вчера́ на у́лице был снег.",
+   "en": "Yesterday it was snowing.",
+   "page": 112
+  },
+  {
+   "ru": "Сейча́с зима́. — Была́ зима́.",
+   "en": "It is winter now. — It was winter.",
+   "page": 112
+  },
+  {
+   "ru": "Сего́дня на у́лице со́лнце. — Вчера́ на у́лице бы́ло со́лнце.",
+   "en": "It is sunny today. — It was sunny yesterday.",
+   "page": 112
+  },
+  {
+   "ru": "Сейча́с уже́ день. — Был день.",
+   "en": "It's daytime already. — It was daytime.",
+   "page": 112
+  },
+  {
+   "ru": "В Вашингто́не сейча́с у́тро, а в Москве́ уже́ ве́чер.",
+   "en": "Now it's morning in Washington but it's evening already in Moscow.",
+   "page": 112
+  },
+  {
+   "ru": "В Вашингто́не бы́ло у́тро, а в Москве́ уже́ был ве́чер.",
+   "en": "It was morning in Washington but in Moscow it was evening already.",
+   "page": 112
+  },
+  {
+   "ru": "Сейча́с ночь. А но́чью магази́ны не рабо́тают.",
+   "en": "It's night now and shops don't work at night.",
+   "page": 112
+  },
+  {
+   "ru": "Была́ ночь. Магази́ны не рабо́тали.",
+   "en": "It was night. Shops didn't work.",
+   "page": 113
+  },
+  {
+   "ru": "В Пари́же уже́ весна́, а в Москве́ на у́лице снег.",
+   "en": "It's spring already in Paris but in Moscow there is still snow in the streets.",
+   "page": 113
+  },
+  {
+   "ru": "В Пари́же была́ весна́, а в Москве́ на у́лице был снег.",
+   "en": "It was spring in Paris but in Moscow there was still snow in the streets.",
+   "page": 113
+  },
+  {
+   "ru": "Там ава́рия! — Там была́ ава́рия.",
+   "en": "There is an accident! — There was an accident.",
+   "page": 113
+  },
+  {
+   "ru": "Где вы бы́ли так до́лго? — В магази́не. Там была́ о́чередь.",
+   "en": "Where have you been for such a long time? — In the shop. There was a queue.",
+   "page": 113
+  },
+  {
+   "ru": "Вчера́ была́ среда́, а сего́дня четве́рг.",
+   "en": "Yesterday it was Wednesday and today it is Thursday.",
+   "page": 113
+  },
+  {
+   "ru": "Сейча́с здесь рестора́н, а ра́ньше здесь был банк.",
+   "en": "Now there is a restaurant here but before there was a bank.",
+   "page": 113
+  },
+  {
+   "ru": "Сейча́с здесь метро́, а ра́ньше здесь была́ це́рковь.",
+   "en": "Now there is a metro here but before there was a church.",
+   "page": 113
+  },
+  {
+   "ru": "Тру́дно. — Бы́ло тру́дно.",
+   "en": "It's difficult. — It was difficult.",
+   "page": 115
+  },
+  {
+   "ru": "Сего́дня тепло́. — Вчера́ бы́ло тепло́.",
+   "en": "It's warm today. — It was warm yesterday.",
+   "page": 115
+  },
+  {
+   "ru": "Там ску́чно. — Там бы́ло ску́чно.",
+   "en": "It's boring there. — It was boring there.",
+   "page": 115
+  },
+  {
+   "ru": "Это ва́жно. — Это бы́ло ва́жно.",
+   "en": "It's important. — It was important.",
+   "page": 115
+  },
+  {
+   "ru": "Это тру́дно? — Нет. Легко́. — Это бы́ло тру́дно? — Нет. Бы́ло легко́.",
+   "en": "Is it difficult? — No. Easy. — Was it difficult? — No. It was easy.",
+   "page": 115
+  },
+  {
+   "ru": "Вчера́ на у́лице бы́ло хо́лодно, а сего́дня тепло́.",
+   "en": "Yesterday it was cold outdoors and today it's warm.",
+   "page": 115
+  },
+  {
+   "ru": "Сего́дня у нас в о́фисе бы́ло о́чень жа́рко, потому́ что пло́хо рабо́тал кондиционе́р.",
+   "en": "Today it was very hot in our office because the air conditioner didn't work well.",
+   "page": 115
+  },
+  {
+   "ru": "Вчера́ мы бы́ли в музе́е на вы́ставке. Бы́ло о́чень интере́сно.",
+   "en": "Yesterday we were in the museum at the exhibition. It was very interesting.",
+   "page": 115
+  },
+  {
+   "ru": "У вас уже́ был экза́мен? — Да, был. — И как? — Это бы́ло не так тру́дно.",
+   "en": "Did you already have an exam? — Yes, we did. — How was it? — It was not so difficult.",
+   "page": 115
+  },
+  {
+   "ru": "Вчера́ у нас до́ма бы́ли го́сти. Мы мно́го говори́ли, игра́ли в ка́рты. Бы́ло ве́село.",
+   "en": "Yesterday we had friends at home. We were talking a lot, played cards. We had fun.",
+   "page": 115
+  },
+  {
+   "ru": "Но́чью у меня́ в ко́мнате бы́ло о́чень жа́рко.",
+   "en": "It was very hot in my room at night.",
+   "page": 115
+  },
+  {
+   "ru": "Вчера́ в метро́ была́ ава́рия. Это бы́ло ужа́сно!",
+   "en": "Yesterday there was an accident in the metro. It was terrible!",
+   "page": 115
+  },
+  {
+   "ru": "Там бы́ло тру́дно рабо́тать.",
+   "en": "It was hard to work there.",
+   "page": 116
+  },
+  {
+   "ru": "Мы отдыха́ли на мо́ре в Ту́рции. Бы́ло хорошо́, но ску́чно.",
+   "en": "We spent our holiday at the seaside in Turkey. It was good but boring.",
+   "page": 116
+  }
+ ],
+ "topics": [
+  {
+   "code": "5.1",
+   "summary": [
+    "Russian has only one past tense, and it is formed the same way for 1st and 2nd conjugation verbs.",
+    "Remove -ть from the infinitive and add -л (masculine), -ла (feminine), -ло (neuter) or -ли (plural).",
+    "Past verbs have no persons: мы, вы and они all take the same form (-ли).",
+    "Я and ты take the gender of the speaker: a man says я работал, a woman says я работала.",
+    "Жить and быть also have regular past forms (жил, жила, жили; был, была, было, были). Быть has no present form, but it is used in the past, e.g. with где.",
+    "In «У меня есть…» the past uses был/была/было/были according to the thing you had (the subject comes after the verb).",
+    "In impersonal sentences with no subject (Трудно, Холодно, Скучно) the past always uses было."
+   ],
+   "table": {
+    "headers": [
+     "Subject",
+     "Ending",
+     "работать (I)",
+     "говорить (II)"
+    ],
+    "rows": [
+     [
+      "я, ты, он",
+      "-л (m.)",
+      "рабо́тал",
+      "говори́л"
+     ],
+     [
+      "я, ты, она",
+      "-ла (f.)",
+      "рабо́тала",
+      "говори́ла"
+     ],
+     [
+      "оно",
+      "-ло (n.)",
+      "рабо́тало",
+      "говори́ло"
+     ],
+     [
+      "мы, вы, они",
+      "-ли (pl.)",
+      "рабо́тали",
+      "говори́ли"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Анто́н, ты вчера́ рабо́тал? — Да, я вчера́ рабо́тал.",
+     "en": "Anton, did you work yesterday? — Yes, I worked yesterday."
+    },
+    {
+     "ru": "Ната́ша, ты обе́дала? — Да, обе́дала.",
+     "en": "Natasha, did you have lunch? — Yes, I did."
+    },
+    {
+     "ru": "Ра́ньше мы жи́ли в А́нглии, а сейча́с мы живём в Аме́рике.",
+     "en": "We used to live in England but now we live in America."
+    },
+    {
+     "ru": "Ната́ша, где ты была́? — Я была́ в магази́не.",
+     "en": "Natasha, where were you? — I was in the shop."
+    },
+    {
+     "ru": "У меня́ была́ маши́на.",
+     "en": "I had a car."
+    },
+    {
+     "ru": "Вчера́ бы́ло тепло́.",
+     "en": "It was warm yesterday."
+    }
+   ]
+  },
+  {
+   "code": "5.2",
+   "summary": [
+    "«Already» is translated as уже́; it shows that the expected action has taken place.",
+    "Уже́ can be used in positive sentences and in questions.",
+    "For negative sentences, «not yet» is ещё нет (with a verb: ещё не).",
+    "The same words work with есть: Уже́ есть / Ещё нет."
+   ],
+   "table": {
+    "headers": [
+     "Meaning",
+     "Russian",
+     "Example"
+    ],
+    "rows": [
+     [
+      "already (question / positive)",
+      "уже́",
+      "Он уже́ был в Эрмита́же?"
+     ],
+     [
+      "not yet (with verb)",
+      "ещё не",
+      "Он ещё не был в Эрмита́же."
+     ],
+     [
+      "not yet (short answer)",
+      "ещё нет",
+      "У меня́ ещё нет."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Он уже́ был в Эрмита́же? — Да, уже́ был.",
+     "en": "Has he already been in the Hermitage? — Yes, he has."
+    },
+    {
+     "ru": "Он ещё не был в Эрмита́же.",
+     "en": "He has not been in the Hermitage yet."
+    },
+    {
+     "ru": "Я ещё не говорю́ по-ру́сски, но уже́ понима́ю.",
+     "en": "I don't speak Russian yet but I already understand."
+    },
+    {
+     "ru": "Све́та, ты уже́ обе́дала? — Нет, ещё не обе́дала.",
+     "en": "Sveta, have you had lunch? — Not yet."
+    },
+    {
+     "ru": "У тебя́ уже́ есть ви́за? — Да, уже́ есть. А у тебя́? — У меня́ ещё нет.",
+     "en": "Do you already have a visa? — Yes, I do. And you? — I don't have one yet."
+    }
+   ]
+  },
+  {
+   "code": "5.3",
+   "summary": [
+    "«In the morning / afternoon / evening / at night» are formed from the nouns у́тро, день, ве́чер, ночь.",
+    "No preposition is used: у́тром, днём, ве́чером, но́чью (answer to КОГДА?).",
+    "These forms are often combined with вчера́, сего́дня, за́втра.",
+    "Example: вчера́ ве́чером = last night, сего́дня ве́чером = tonight, за́втра ве́чером = tomorrow night."
+   ],
+   "table": {
+    "headers": [
+     "Noun",
+     "КОГДА? (When?)"
+    ],
+    "rows": [
+     [
+      "у́тро (morning)",
+      "у́тром (in the morning)"
+     ],
+     [
+      "день (day)",
+      "днём (in the afternoon)"
+     ],
+     [
+      "ве́чер (evening)",
+      "ве́чером (in the evening)"
+     ],
+     [
+      "ночь (night)",
+      "но́чью (at night)"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "вчера́ ве́чером",
+     "en": "last night"
+    },
+    {
+     "ru": "Сего́дня днём мы гуля́ли в па́рке.",
+     "en": "Today in the afternoon we were walking in the park."
+    },
+    {
+     "ru": "Когда́ Све́та была́ в ба́нке? — Сего́дня у́тром.",
+     "en": "When was Sveta in the bank? — This morning."
+    },
+    {
+     "ru": "Но́чью мы бы́ли в клу́бе.",
+     "en": "At night we were in a club."
+    },
+    {
+     "ru": "Когда́ у вас был экза́мен? — Вчера́ у́тром.",
+     "en": "When did you have an exam? — Yesterday morning."
+    }
+   ]
+  },
+  {
+   "code": "5.4",
+   "summary": [
+    "For a season, use a special form: зимо́й, весно́й, ле́том, о́сенью (no preposition).",
+    "For a month, answer КОГДА? with the preposition в + prepositional case.",
+    "Months ending in -ь or a consonant take -е in the prepositional: в январе́, в ма́рте, в ма́е, в ию́не.",
+    "You can give both the season and the month: ле́том в ию́не."
+   ],
+   "table": {
+    "headers": [
+     "КОГДА?",
+     "Season",
+     "Months",
+     "В + prep."
+    ],
+    "rows": [
+     [
+      "зимо́й",
+      "зима́",
+      "дека́брь, янва́рь, февра́ль",
+      "в декабре́, в январе́, в феврале́"
+     ],
+     [
+      "весно́й",
+      "весна́",
+      "март, апре́ль, май",
+      "в ма́рте, в апре́ле, в ма́е"
+     ],
+     [
+      "ле́том",
+      "ле́то",
+      "ию́нь, ию́ль, а́вгуст",
+      "в ию́не, в ию́ле, в а́вгусте"
+     ],
+     [
+      "о́сенью",
+      "о́сень",
+      "сентя́брь, октя́брь, ноя́брь",
+      "в сентябре́, в октябре́, в ноябре́"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "У меня́ был о́тпуск ле́том в ию́не.",
+     "en": "I had my holiday in summer, in June."
+    },
+    {
+     "ru": "Он был в командиро́вке в ноябре́.",
+     "en": "He was on a business trip in November."
+    },
+    {
+     "ru": "Никола́й, у тебя́ уже́ бы́ли экза́мены? — Да, бы́ли. — А когда́? — В феврале́.",
+     "en": "Nikolai, have you already had your exams? — Yes. — When? — In February."
+    },
+    {
+     "ru": "А почему́ о́сенью, а не ле́том? — Потому́ что ле́том я рабо́тал.",
+     "en": "Why in autumn and not in summer? — Because I worked in summer."
+    }
+   ]
+  },
+  {
+   "code": "5.5",
+   "summary": [
+    "Russian has no verbs for «to rain» and «to snow»; the nouns дождь and снег are used instead.",
+    "In «Сего́дня на у́лице дождь» the noun is the subject (there is no formal «it»).",
+    "In the past, the verb быть agrees with that noun: masculine был (дождь, снег), feminine была́ (зима́, среда́, весна́), neuter бы́ло (со́лнце).",
+    "The same applies to times of day and places: Был день, Была́ ночь, Там была́ ава́рия, Здесь был банк.",
+    "In impersonal sentences with no subject (Тру́дно, Хо́лодно, Ску́чно), быть is always neuter: Бы́ло тру́дно.",
+    "In the present tense быть is simply left out."
+   ],
+   "table": {
+    "headers": [
+     "Subject",
+     "Gender",
+     "Past of быть",
+     "Example"
+    ],
+    "rows": [
+     [
+      "дождь, снег, день, ве́чер, банк",
+      "m.",
+      "был",
+      "Вчера́ на у́лице был дождь."
+     ],
+     [
+      "зима́, среда́, ночь, ава́рия, о́чередь",
+      "f.",
+      "была́",
+      "Была́ зима́."
+     ],
+     [
+      "со́лнце, у́тро, вино́",
+      "n.",
+      "бы́ло",
+      "Вчера́ на у́лице бы́ло со́лнце."
+     ],
+     [
+      "no subject (тру́дно, хо́лодно…)",
+      "impersonal",
+      "бы́ло",
+      "Бы́ло тру́дно."
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Сего́дня на у́лице дождь.",
+     "en": "It is raining."
+    },
+    {
+     "ru": "Вчера́ на у́лице был снег.",
+     "en": "Yesterday it was snowing."
+    },
+    {
+     "ru": "Вчера́ на у́лице бы́ло со́лнце.",
+     "en": "Yesterday it was sunny."
+    },
+    {
+     "ru": "Там была́ ава́рия.",
+     "en": "There was an accident."
+    },
+    {
+     "ru": "Вчера́ была́ среда́, а сего́дня четве́рг.",
+     "en": "Yesterday it was Wednesday and today it is Thursday."
+    },
+    {
+     "ru": "Вчера́ на у́лице бы́ло хо́лодно, а сего́дня тепло́.",
+     "en": "Yesterday it was cold outdoors and today it's warm."
+    }
+   ]
+  }
+ ]
+}

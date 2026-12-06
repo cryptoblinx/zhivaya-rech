@@ -1,0 +1,421 @@
+{
+ "id": "tolstoy-16",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 58,
+ "titleRu": "Лгу́н",
+ "titleEn": "The Liar",
+ "level": 3,
+ "summaryEn": "A shepherd boy cries 'Wolf!' as a joke and the villagers come running for nothing. When a real wolf arrives, no one believes him, and the wolf kills the whole flock.",
+ "moral": "A person who lies again and again will not be believed, even when he finally tells the truth.",
+ "culture": [
+  {
+   "title": "Мужики́ and village life",
+   "text": "Мужи́к was the ordinary word for a Russian peasant man in Tolstoy's time. Today it simply means 'guy' or 'bloke' in casual speech. In the 1870s most Russians lived in villages, and the whole village depended on its flocks and fields. A lost flock could mean real hardship, which makes this fable feel serious."
+  },
+  {
+   "title": "Wolves in Russian life",
+   "text": "Wolves were a real danger to livestock in rural Russia, and they appear constantly in folk tales, proverbs and songs. A shepherd's call of «Волк!» would have brought people running at once. This fable is also known in the West as Aesop's 'The Boy Who Cried Wolf'. Tolstoy retells it in plain, short sentences for village children."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Ма́льчик стерёг ове́ц и, бу́дто увида́в во́лка, стал звать: «Помоги́те, волк! волк!»",
+   "en": "A boy was watching the sheep and, pretending he had seen a wolf, began to call: \"Help, wolf! Wolf!\"",
+   "literal": "Boy guarded sheep and, as-if having-seen wolf, began to-call: \"Help, wolf! wolf!\"",
+   "note": "Past tense verbs end in -л for masculine (стерёг is an exception with no -л). Овец and волка are accusative of animate nouns, which look like the genitive. Увидав is an old-style 'having seen' form, now увидев. Будто means 'as if', so he only pretends.",
+   "tokens": [
+    {
+     "t": "Ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "стерёг",
+     "lemma": "стеречь",
+     "gloss": "guarded, watched over",
+     "gram": "verb, past, masc. (imperfective)",
+     "old": true
+    },
+    {
+     "t": "ове́ц",
+     "lemma": "овца́",
+     "gloss": "sheep",
+     "gram": "noun, fem., accusative pl (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "бу́дто",
+     "lemma": "бу́дто",
+     "gloss": "as if, supposedly",
+     "gram": "conjunction"
+    },
+    {
+     "t": "увида́в",
+     "lemma": "уви́деть",
+     "gloss": "having seen",
+     "gram": "verb, past gerund (perfective)",
+     "old": true
+    },
+    {
+     "t": "во́лка",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "звать",
+     "lemma": "звать",
+     "gloss": "to call",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "Помоги́те",
+     "lemma": "помочь",
+     "gloss": "help!",
+     "gram": "verb, imperative, plural/polite"
+    },
+    {
+     "t": "волк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "волк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мужики́ прибежа́ли и ви́дят: непра́вда.",
+   "en": "The peasants came running and saw: it was untrue.",
+   "literal": "Peasants ran-up and see: untruth.",
+   "note": "Видят is present tense, used to make the story vivid. Неправда means 'it's not true' and has no verb 'to be'. The prefix при- in прибежали means 'arrived by running'.",
+   "tokens": [
+    {
+     "t": "Мужики́",
+     "lemma": "мужи́к",
+     "gloss": "peasants, men of the village",
+     "gram": "noun, masc., nominative pl",
+     "old": true
+    },
+    {
+     "t": "прибежа́ли",
+     "lemma": "прибежа́ть",
+     "gloss": "came running",
+     "gram": "verb, past, plural (perfective)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ви́дят",
+     "lemma": "ви́деть",
+     "gloss": "see",
+     "gram": "verb, present, 3rd pl (2nd conjugation)"
+    },
+    {
+     "t": "непра́вда",
+     "lemma": "непра́вда",
+     "gloss": "untruth, not true",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Как сде́лал он так и два и три ра́за, случи́лось — и впра́вду набежа́л во́лк.",
+   "en": "When he had done this two or three times, it happened that a wolf really did come running.",
+   "literal": "When did he so and two and three times, happened — and truly ran-up wolf.",
+   "note": "«и два и три раза» means 'two or three times'. Как here means 'when / after', an older use. Случилось is impersonal ('it happened'). The verb comes before the subject in «набежал волк», so the wolf is the news.",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "when, once",
+     "gram": "conjunction (here)"
+    },
+    {
+     "t": "сде́лал",
+     "lemma": "сде́лать",
+     "gloss": "did",
+     "gram": "verb, past, masc. (perfective)"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so, like that",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "два",
+     "lemma": "два",
+     "gloss": "two",
+     "gram": "numeral"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "три",
+     "lemma": "три",
+     "gloss": "three",
+     "gram": "numeral"
+    },
+    {
+     "t": "ра́за",
+     "lemma": "раз",
+     "gloss": "times",
+     "gram": "noun, masc., genitive sg (after 2, 3)"
+    },
+    {
+     "t": "случи́лось",
+     "lemma": "случи́ться",
+     "gloss": "it happened",
+     "gram": "verb, past, neuter (impersonal)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "впра́вду",
+     "lemma": "вправду",
+     "gloss": "truly, really",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "набежа́л",
+     "lemma": "набежа́ть",
+     "gloss": "came running up",
+     "gram": "verb, past, masc. (perfective)"
+    },
+    {
+     "t": "во́лк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Ма́льчик стал крича́ть: «Сюда́, сюда́ скоре́й, волк!»",
+   "en": "The boy began to shout: \"Here, here, quickly, a wolf!\"",
+   "literal": "Boy began to-shout: \"(To-)here, (to-)here quicker, wolf!\"",
+   "note": "Сюда means 'to here' (direction), while здесь means 'at here' (location). Скорей is a short colloquial form of скорее ('faster, quickly').",
+   "tokens": [
+    {
+     "t": "Ма́льчик",
+     "lemma": "ма́льчик",
+     "gloss": "boy",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "крича́ть",
+     "lemma": "крича́ть",
+     "gloss": "to shout",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "Сюда́",
+     "lemma": "сюда́",
+     "gloss": "(to) here",
+     "gram": "adverb of direction"
+    },
+    {
+     "t": "сюда́",
+     "lemma": "сюда́",
+     "gloss": "(to) here",
+     "gram": "adverb of direction"
+    },
+    {
+     "t": "скоре́й",
+     "lemma": "скоре́е",
+     "gloss": "quicker, hurry",
+     "gram": "adverb, comparative (colloquial)"
+    },
+    {
+     "t": "волк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мужики́ поду́мали, что опя́ть по-всегда́шнему обма́нывает, — не послу́шали его́.",
+   "en": "The peasants thought he was deceiving them again as usual, and did not listen to him.",
+   "literal": "Peasants thought, that again as-always deceives, — not listened him.",
+   "note": "Russian keeps the present tense after «подумали, что»: literally 'thought that he deceives'. English shifts to 'was deceiving'. По-всегдашнему is an old-fashioned way of saying 'as always'. The person you listen to (его) is in the accusative.",
+   "tokens": [
+    {
+     "t": "Мужики́",
+     "lemma": "мужи́к",
+     "gloss": "peasants",
+     "gram": "noun, masc., nominative pl",
+     "old": true
+    },
+    {
+     "t": "поду́мали",
+     "lemma": "поду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, plural (perfective)"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction (here)"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "по-всегда́шнему",
+     "lemma": "по-всегда́шнему",
+     "gloss": "as always, as usual",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "обма́нывает",
+     "lemma": "обма́нывать",
+     "gloss": "is deceiving",
+     "gram": "verb, present, 3rd sg (imperfective)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "послу́шали",
+     "lemma": "послу́шать",
+     "gloss": "listened to",
+     "gram": "verb, past, plural (perfective)"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Во́лк ви́дит, боя́ться не́чего: на просто́ре перере́зал все ста́до.",
+   "en": "The wolf sees there is nothing to fear: out in the open, he killed the whole flock.",
+   "literal": "Wolf sees, to-fear nothing: in open-space cut-up all herd.",
+   "note": "Нечего + infinitive means 'there is nothing to...': «бояться нечего» = 'nothing to be afraid of'. На просторе is prepositional: 'in the open space, freely'. Перерезал literally means 'cut through' and here 'slaughtered'. Все is neuter-agreeing here with стадо: «всё стадо» in modern spelling.",
+   "tokens": [
+    {
+     "t": "Во́лк",
+     "lemma": "волк",
+     "gloss": "wolf",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ви́дит",
+     "lemma": "ви́деть",
+     "gloss": "sees",
+     "gram": "verb, present, 3rd sg (2nd conjugation)"
+    },
+    {
+     "t": "боя́ться",
+     "lemma": "боя́ться",
+     "gloss": "to fear, to be afraid",
+     "gram": "verb, infinitive (reflexive)"
+    },
+    {
+     "t": "не́чего",
+     "lemma": "не́чего",
+     "gloss": "there is nothing (to)",
+     "gram": "negative pronoun, genitive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "in, on",
+     "gram": "preposition (+ prepositional here)"
+    },
+    {
+     "t": "просто́ре",
+     "lemma": "просто́р",
+     "gloss": "open space",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "перере́зал",
+     "lemma": "перере́зать",
+     "gloss": "slaughtered, killed off",
+     "gram": "verb, past, masc. (perfective)"
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "all, the whole",
+     "gram": "adjective, neuter accusative (old spelling of всё)",
+     "old": true
+    },
+    {
+     "t": "ста́до",
+     "lemma": "ста́до",
+     "gloss": "flock, herd",
+     "gram": "noun, neuter, accusative sg"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "past tense (masculine and plural forms)",
+  "accusative of nouns (овец, волка, стадо)",
+  "plural nouns (мужики, овец)",
+  "imperative (помогите, сюда скорей)"
+ ]
+}

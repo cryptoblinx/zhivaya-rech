@@ -1,0 +1,822 @@
+{
+ "id": "tolstoy-37",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 118,
+ "titleRu": "Кита́йская цари́ца Силинчи́",
+ "titleEn": "The Chinese Empress Silinchi",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "чтобы + past tense",
+  "стать + infinitive"
+ ],
+ "summaryEn": "A Chinese emperor wants his beloved wife to be remembered forever, so he sets her the task of learning about silkworms. She discovers how to make silk and teaches her people, and the Chinese still honor her five thousand years later.",
+ "moral": "Useful work that benefits many people earns lasting memory and gratitude.",
+ "culture": [
+  {
+   "title": "The legend of silk",
+   "text": "Chinese tradition says silk was discovered by Empress Leizu (Xi Ling-shi), wife of the legendary Yellow Emperor. Tolstoy gives the name in a Russian-style spelling, Силинчи. According to the legend, a cocoon fell into her tea and unwound into a thread. Tolstoy's version is simpler and focuses on her work and her teaching."
+  },
+  {
+   "title": "Быль: a «true story»",
+   "text": "Tolstoy labels this text быль, a story told as if it really happened, even when it is closer to legend. The word is related to был (was). It is a common label for short educational tales in his «Азбука» and «Русские книги для чтения», which were written for village schoolchildren."
+  },
+  {
+   "title": "Царица, императрица, император",
+   "text": "Tolstoy calls the empress both царица and императрица. Царица is the older, folk-tale word for a ruler's wife, while императрица is the formal title. Russians used the царь/царица vocabulary for foreign rulers too, so it sounds natural in a story for peasant children."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У китайского императора Гоангчи была любимая жена Силинчи.",
+   "en": "The Chinese emperor Huangchi had a beloved wife, Silinchi.",
+   "literal": "At Chinese emperor Huangchi was beloved wife Silinchi.",
+   "note": "This is the У + genitive way of saying «have» (У кого́ есть …), here in the past: была replaces есть and agrees with the thing possessed, жена (fem.).",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at; (he) had",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "китайского",
+     "lemma": "китайский",
+     "gloss": "Chinese",
+     "gram": "adjective, masc., genitive sg."
+    },
+    {
+     "t": "императора",
+     "lemma": "император",
+     "gloss": "emperor",
+     "gram": "noun, masc., genitive sg."
+    },
+    {
+     "t": "Гоангчи",
+     "lemma": "Гоангчи",
+     "gloss": "Huangchi (the Yellow Emperor)",
+     "gram": "name, indeclinable"
+    },
+    {
+     "t": "была",
+     "lemma": "быть",
+     "gloss": "was (there)",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "любимая",
+     "lemma": "любимый",
+     "gloss": "beloved, favorite",
+     "gram": "adjective, fem., nominative sg."
+    },
+    {
+     "t": "жена",
+     "lemma": "жена",
+     "gloss": "wife",
+     "gram": "noun, fem., nominative sg."
+    },
+    {
+     "t": "Силинчи",
+     "lemma": "Силинчи",
+     "gloss": "Silinchi",
+     "gram": "name, indeclinable"
+    }
+   ]
+  },
+  {
+   "ru": "Император хотел, чтобы весь народ помнил его любимую царицу.",
+   "en": "The emperor wanted all the people to remember his beloved empress.",
+   "literal": "Emperor wanted so-that whole people remembered his beloved empress.",
+   "note": "чтобы + past tense form expresses a wish about someone else's action. The verb помнил is not literally past here: it means «should remember».",
+   "tokens": [
+    {
+     "t": "Император",
+     "lemma": "император",
+     "gloss": "emperor",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "хотел",
+     "lemma": "хотеть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "чтобы",
+     "lemma": "чтобы",
+     "gloss": "so that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "весь",
+     "lemma": "весь",
+     "gloss": "whole, all",
+     "gram": "pronoun, masc., nominative sg."
+    },
+    {
+     "t": "народ",
+     "lemma": "народ",
+     "gloss": "people",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "помнил",
+     "lemma": "помнить",
+     "gloss": "should remember",
+     "gram": "verb, past (after чтобы), masc."
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "his",
+     "gram": "possessive, unchanging"
+    },
+    {
+     "t": "любимую",
+     "lemma": "любимый",
+     "gloss": "beloved",
+     "gram": "adjective, fem., accusative sg."
+    },
+    {
+     "t": "царицу",
+     "lemma": "цари́ца",
+     "gloss": "empress, queen",
+     "gram": "noun, fem., accusative sg.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Он показал жене шелковичного червя и сказал: «Научись, что с этим червяком делать и как его водить, и тебя народ никогда не забудет».",
+   "en": "He showed his wife a silkworm and said: «Learn what to do with this worm and how to raise it, and the people will never forget you.»",
+   "literal": "He showed wife silk-worm and said: «Learn, what with this worm to-do and how it to-lead, and you people never not will-forget.»",
+   "note": "Note the double negative: никогда не забудет (never will not forget). Водить, literally «to lead», is used here in the old sense «to breed, rear». Забудет is future perfective, and the object тебя comes first for emphasis.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "показал",
+     "lemma": "показать",
+     "gloss": "showed",
+     "gram": "verb, past, perfective, masc."
+    },
+    {
+     "t": "жене",
+     "lemma": "жена",
+     "gloss": "to his wife",
+     "gram": "noun, fem., dative sg."
+    },
+    {
+     "t": "шелковичного",
+     "lemma": "шелкови́чный",
+     "gloss": "silk-producing (mulberry)",
+     "gram": "adjective, masc., accusative sg.",
+     "old": true
+    },
+    {
+     "t": "червя",
+     "lemma": "червь",
+     "gloss": "worm",
+     "gram": "noun, masc., animate accusative sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказал",
+     "lemma": "сказать",
+     "gloss": "said",
+     "gram": "verb, past, perfective, masc."
+    },
+    {
+     "t": "Научись",
+     "lemma": "научиться",
+     "gloss": "learn (find out)",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "этим",
+     "lemma": "этот",
+     "gloss": "this",
+     "gram": "demonstrative, masc., instrumental sg."
+    },
+    {
+     "t": "червяком",
+     "lemma": "червяк",
+     "gloss": "worm",
+     "gram": "noun, masc., instrumental sg."
+    },
+    {
+     "t": "делать",
+     "lemma": "делать",
+     "gloss": "to do",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, masc., accusative"
+    },
+    {
+     "t": "водить",
+     "lemma": "водить",
+     "gloss": "to raise, to breed",
+     "gram": "verb, infinitive",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "тебя",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "народ",
+     "lemma": "народ",
+     "gloss": "the people",
+     "gram": "noun, masc., nominative sg."
+    },
+    {
+     "t": "никогда",
+     "lemma": "никогда",
+     "gloss": "never",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "забудет",
+     "lemma": "забыть",
+     "gloss": "will forget",
+     "gram": "verb, future, perfective, 3rd sg."
+    }
+   ]
+  },
+  {
+   "ru": "Силинчи стала смотреть червей и увидала, что когда они замирают, то на них бывает паутина.",
+   "en": "Silinchi began to watch the worms and saw that when they go still, a web appears on them.",
+   "literal": "Silinchi became to-look-at worms and saw, that when they freeze, then on them is web.",
+   "note": "стать + infinitive means «begin to». Смотреть here means «to look after, observe». The когда … то … pattern means «when … then …». Бывает means «happens to be, tends to appear».",
+   "tokens": [
+    {
+     "t": "Силинчи",
+     "lemma": "Силинчи",
+     "gloss": "Silinchi",
+     "gram": "name, indeclinable"
+    },
+    {
+     "t": "стала",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "смотреть",
+     "lemma": "смотреть",
+     "gloss": "to watch, to look after",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "червей",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., animate accusative pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "увидала",
+     "lemma": "увидать",
+     "gloss": "saw",
+     "gram": "verb, past, perfective, fem. (colloquial form of увидела)",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "когда",
+     "lemma": "когда",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они",
+     "lemma": "они",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl."
+    },
+    {
+     "t": "замирают",
+     "lemma": "замирать",
+     "gloss": "freeze, go still",
+     "gram": "verb, present, imperfective, 3rd pl."
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "then",
+     "gram": "conjunction, pairs with когда"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition"
+    },
+    {
+     "t": "них",
+     "lemma": "они",
+     "gloss": "them",
+     "gram": "pronoun, prepositional pl. (after preposition)"
+    },
+    {
+     "t": "бывает",
+     "lemma": "бывать",
+     "gloss": "there is, appears",
+     "gram": "verb, present, 3rd sg."
+    },
+    {
+     "t": "паутина",
+     "lemma": "паути́на",
+     "gloss": "web (here: silk strand)",
+     "gram": "noun, fem., nominative sg."
+    }
+   ]
+  },
+  {
+   "ru": "Она размотала эту паутину, спряла её в нитки и соткала шелковый платок.",
+   "en": "She unwound this web, spun it into threads and wove a silk scarf.",
+   "literal": "She unwound this web, spun it into threads and wove silk scarf.",
+   "note": "Three perfective past verbs in a row show a sequence of completed actions. В нитки means «into threads» (accusative of result).",
+   "tokens": [
+    {
+     "t": "Она",
+     "lemma": "она",
+     "gloss": "she",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "размотала",
+     "lemma": "размотать",
+     "gloss": "unwound",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "эту",
+     "lemma": "этот",
+     "gloss": "this",
+     "gram": "demonstrative, fem., accusative sg."
+    },
+    {
+     "t": "паутину",
+     "lemma": "паутина",
+     "gloss": "web",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "спряла",
+     "lemma": "спрясть",
+     "gloss": "spun",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "её",
+     "lemma": "она",
+     "gloss": "it",
+     "gram": "pronoun, fem., accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (result)"
+    },
+    {
+     "t": "нитки",
+     "lemma": "нитка",
+     "gloss": "threads",
+     "gram": "noun, fem., accusative pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "соткала",
+     "lemma": "соткать",
+     "gloss": "wove",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "шелковый",
+     "lemma": "шелковый",
+     "gloss": "silk",
+     "gram": "adjective, masc., accusative sg."
+    },
+    {
+     "t": "платок",
+     "lemma": "платок",
+     "gloss": "scarf, kerchief",
+     "gram": "noun, masc., accusative sg."
+    }
+   ]
+  },
+  {
+   "ru": "Потом она приметила, что черви водятся на тутовых деревьях.",
+   "en": "Then she noticed that the worms live on mulberry trees.",
+   "literal": "Then she noticed, that worms are-found on mulberry trees.",
+   "note": "Водиться means «to be found, to live (somewhere)». It is a reflexive verb, unrelated to водить in the sense «to lead». Тутовое дерево is the mulberry tree.",
+   "tokens": [
+    {
+     "t": "Потом",
+     "lemma": "потом",
+     "gloss": "then, afterward",
+     "gram": "adverb"
+    },
+    {
+     "t": "она",
+     "lemma": "она",
+     "gloss": "she",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "приметила",
+     "lemma": "приметить",
+     "gloss": "noticed",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "черви",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., nominative pl."
+    },
+    {
+     "t": "водятся",
+     "lemma": "водиться",
+     "gloss": "are found, live",
+     "gram": "verb, present, 3rd pl., reflexive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional (location)"
+    },
+    {
+     "t": "тутовых",
+     "lemma": "тутовый",
+     "gloss": "mulberry",
+     "gram": "adjective, prepositional pl.",
+     "old": true
+    },
+    {
+     "t": "деревьях",
+     "lemma": "дерево",
+     "gloss": "trees",
+     "gram": "noun, neut., prepositional pl."
+    }
+   ]
+  },
+  {
+   "ru": "Она стала собирать лист с тутового дерева и кормить им червей.",
+   "en": "She began to gather leaves from the mulberry tree and feed the worms with them.",
+   "literal": "She became to-gather leaf from mulberry tree and to-feed with-it worms.",
+   "note": "Лист is singular but means «leaves» in general, as a collective. Кормить им червей: им is instrumental («with it»), червей is the animate accusative object.",
+   "tokens": [
+    {
+     "t": "Она",
+     "lemma": "она",
+     "gloss": "she",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "стала",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "собирать",
+     "lemma": "собирать",
+     "gloss": "to gather",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "лист",
+     "lemma": "лист",
+     "gloss": "leaf, leaves",
+     "gram": "noun, masc., accusative sg."
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тутового",
+     "lemma": "тутовый",
+     "gloss": "mulberry",
+     "gram": "adjective, neut., genitive sg.",
+     "old": true
+    },
+    {
+     "t": "дерева",
+     "lemma": "дерево",
+     "gloss": "tree",
+     "gram": "noun, neut., genitive sg."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "кормить",
+     "lemma": "кормить",
+     "gloss": "to feed",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "им",
+     "lemma": "он",
+     "gloss": "with it",
+     "gram": "pronoun, instrumental"
+    },
+    {
+     "t": "червей",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., animate accusative pl."
+    }
+   ]
+  },
+  {
+   "ru": "Она развела много червей и научила свой народ, как водить их.",
+   "en": "She raised many worms and taught her people how to raise them.",
+   "literal": "She bred many worms and taught own people, how to-lead them.",
+   "note": "Свой means «her own» and refers back to the subject. Много червей uses the genitive plural after много. Развести (and водить) means «to breed, rear» here.",
+   "tokens": [
+    {
+     "t": "Она",
+     "lemma": "она",
+     "gloss": "she",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "развела",
+     "lemma": "развести",
+     "gloss": "bred, raised",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "много",
+     "lemma": "много",
+     "gloss": "many",
+     "gram": "adverb of quantity + genitive"
+    },
+    {
+     "t": "червей",
+     "lemma": "червь",
+     "gloss": "worms",
+     "gram": "noun, masc., genitive pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "научила",
+     "lemma": "научить",
+     "gloss": "taught",
+     "gram": "verb, past, perfective, fem."
+    },
+    {
+     "t": "свой",
+     "lemma": "свой",
+     "gloss": "her own",
+     "gram": "possessive, masc., accusative sg."
+    },
+    {
+     "t": "народ",
+     "lemma": "народ",
+     "gloss": "people",
+     "gram": "noun, masc., accusative sg."
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "водить",
+     "lemma": "водить",
+     "gloss": "to raise, to breed",
+     "gram": "verb, infinitive",
+     "old": true
+    },
+    {
+     "t": "их",
+     "lemma": "они",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "С тех пор прошло пять тысяч лет, а китайцы до сих пор помнят императрицу Силинчи и в честь её празднуют.",
+   "en": "Five thousand years have passed since then, and the Chinese still remember Empress Silinchi and hold a celebration in her honor.",
+   "literal": "From those time passed five thousand years, and Chinese until these time remember empress Silinchi and in honor of-her celebrate.",
+   "note": "С тех пор means «since then», and до сих пор means «until now, still». After пять the verb прошло is neuter singular and the noun is genitive plural (лет). Празднуют has no object here: «they celebrate (in her honor)».",
+   "tokens": [
+    {
+     "t": "С",
+     "lemma": "с",
+     "gloss": "from, since",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, genitive pl."
+    },
+    {
+     "t": "пор",
+     "lemma": "пора",
+     "gloss": "time",
+     "gram": "noun, fem., genitive pl. (fixed phrase с тех пор)"
+    },
+    {
+     "t": "прошло",
+     "lemma": "пройти",
+     "gloss": "passed",
+     "gram": "verb, past, perfective, neut."
+    },
+    {
+     "t": "пять",
+     "lemma": "пять",
+     "gloss": "five",
+     "gram": "numeral"
+    },
+    {
+     "t": "тысяч",
+     "lemma": "тысяча",
+     "gloss": "thousand",
+     "gram": "noun, fem., genitive pl."
+    },
+    {
+     "t": "лет",
+     "lemma": "год",
+     "gloss": "years",
+     "gram": "noun, genitive pl. (after numeral)"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction (contrast)"
+    },
+    {
+     "t": "китайцы",
+     "lemma": "китаец",
+     "gloss": "the Chinese",
+     "gram": "noun, masc., nominative pl."
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "until",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "сих",
+     "lemma": "сей",
+     "gloss": "this (bookish)",
+     "gram": "demonstrative, genitive pl. (fixed phrase до сих пор)",
+     "old": true
+    },
+    {
+     "t": "пор",
+     "lemma": "пора",
+     "gloss": "time",
+     "gram": "noun, fem., genitive pl."
+    },
+    {
+     "t": "помнят",
+     "lemma": "помнить",
+     "gloss": "remember",
+     "gram": "verb, present, 3rd pl."
+    },
+    {
+     "t": "императрицу",
+     "lemma": "императрица",
+     "gloss": "empress",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "Силинчи",
+     "lemma": "Силинчи",
+     "gloss": "Silinchi",
+     "gram": "name, indeclinable"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition (в честь + genitive)"
+    },
+    {
+     "t": "честь",
+     "lemma": "честь",
+     "gloss": "honor",
+     "gram": "noun, fem., accusative sg."
+    },
+    {
+     "t": "её",
+     "lemma": "она",
+     "gloss": "her",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "празднуют",
+     "lemma": "праздновать",
+     "gloss": "celebrate",
+     "gram": "verb, present, 3rd pl."
+    }
+   ]
+  }
+ ]
+}

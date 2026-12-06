@@ -1,0 +1,511 @@
+{
+ "id": "tolstoy-18",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 71,
+ "titleRu": "Осёл и ло́шадь",
+ "titleEn": "The Donkey and the Horse",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "imperative",
+  "dative with «мне»"
+ ],
+ "summaryEn": "A donkey asks a horse to take a little of his load, but the horse refuses. The donkey collapses and dies, and the master puts everything, even the donkey's skin, on the horse.",
+ "moral": "If you refuse to help with a small burden, you may end up carrying a much bigger one. Helping others is also in your own interest.",
+ "culture": [
+  {
+   "title": "A fable from Aesop",
+   "text": "Tolstoy took many of the short stories in his “Азбука” (ABC book) from Aesop and other old fables and retold them in very simple Russian. The animals stand for people, and the story ends with a plain lesson. Children in Russian schools still read these texts."
+  },
+  {
+   "title": "Donkey and horse in Russian life",
+   "text": "In rural Russia the horse was the main working animal, and every peasant family depended on it. Donkeys were rare in the Russian climate, so осёл is mostly a figure from fables and proverbs. Calling someone «осёл» is an insult meaning stubborn or stupid, much like in English."
+  },
+  {
+   "title": "The language of lament",
+   "text": "The horse's cry «Ох, горе мне, бедной, горюшко мне, несчастной!» imitates a traditional Russian folk lament (причитание). These laments use repeated, synonymous words and affectionate diminutives such as «горюшко». Here the effect is a little comic, because the horse is feeling sorry for herself."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У одного́ челове́ка бы́ли осёл и ло́шадь.",
+   "en": "A certain man had a donkey and a horse.",
+   "literal": "At one man were donkey and horse.",
+   "note": "«У + genitive» plus «был/была/были» is the Russian way to say «had». The verb «были» is plural because there are two things owned.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by (here: «had»)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "одного́",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., genitive sg"
+    },
+    {
+     "t": "челове́ка",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "бы́ли",
+     "lemma": "быть",
+     "gloss": "were",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "осёл",
+     "lemma": "осёл",
+     "gloss": "donkey",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Шли они́ по доро́ге; осёл сказа́л ло́шади: «Мне тяжело́, не дотащу́ я всего́, возьми́ с меня́ хоть немно́го».",
+   "en": "They were walking along the road; the donkey said to the horse: «It is hard for me, I won't manage to drag all of it; take at least a little from me.»",
+   "literal": "Went they along road; donkey said to-horse: «To-me heavy, not I-will-drag-to-the-end I all, take from me at-least a-little.»",
+   "note": "The verb comes first («Шли они») for storytelling effect. «Мне тяжело» uses the dative and has no subject: literally «to me [it is] heavy». «Не дотащу» is perfective future: «I won't manage to drag it all the way».",
+   "tokens": [
+    {
+     "t": "Шли",
+     "lemma": "идти́",
+     "gloss": "were walking, went",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "доро́ге",
+     "lemma": "доро́га",
+     "gloss": "road",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "осёл",
+     "lemma": "осёл",
+     "gloss": "donkey",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ло́шади",
+     "lemma": "ло́шадь",
+     "gloss": "to the horse",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "Мне",
+     "lemma": "я",
+     "gloss": "to me, for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "тяжело́",
+     "lemma": "тяжело́",
+     "gloss": "heavy, hard",
+     "gram": "predicative adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "дотащу́",
+     "lemma": "дотащи́ть",
+     "gloss": "I will drag (all the way)",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "всего́",
+     "lemma": "всё",
+     "gloss": "all, everything",
+     "gram": "pronoun, genitive sg"
+    },
+    {
+     "t": "возьми́",
+     "lemma": "взять",
+     "gloss": "take!",
+     "gram": "verb, imperative, sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "хоть",
+     "lemma": "хоть",
+     "gloss": "at least",
+     "gram": null
+    },
+    {
+     "t": "немно́го",
+     "lemma": "немно́го",
+     "gloss": "a little",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Ло́шадь не послу́шалась.",
+   "en": "The horse did not listen.",
+   "literal": "Horse not listened.",
+   "note": "«Послушаться» means to heed or obey someone's request or advice. It is perfective, so it stresses that she did not comply on this occasion.",
+   "tokens": [
+    {
+     "t": "Ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "послу́шалась",
+     "lemma": "послу́шаться",
+     "gloss": "listened, heeded",
+     "gram": "verb, past, fem., perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Осёл упа́л от нату́ги и у́мер.",
+   "en": "The donkey collapsed from the strain and died.",
+   "literal": "Donkey fell from strain and died.",
+   "note": "«От + genitive» gives the cause: «from, because of».",
+   "tokens": [
+    {
+     "t": "Осёл",
+     "lemma": "осёл",
+     "gloss": "donkey",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "упа́л",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, because of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "нату́ги",
+     "lemma": "нату́га",
+     "gloss": "strain, exertion",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "у́мер",
+     "lemma": "умере́ть",
+     "gloss": "died",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Хозя́ин как наложи́л всё с осла́ на ло́шадь, да ещё и шку́ру осли́ную, ло́шадь и взвы́ла: «Ох, го́ре мне, бе́дной, го́рюшко мне, несча́стной!»",
+   "en": "As soon as the master had loaded everything from the donkey onto the horse, and the donkey's hide besides, the horse burst out wailing: «Oh, woe is me, poor thing, my grief, unhappy me!»",
+   "literal": "Master as loaded all from donkey onto horse, and also and hide donkey's, horse and howled: «Oh, grief to-me, to-poor, grief-dear to-me, to-unhappy!»",
+   "note": "«Как + past tense» here means «as soon as». «Да ещё и» means «and on top of that». «Горе мне» has no verb: «grief [is] to me». The dative «бедной, несчастной» agrees with «мне» and is feminine.",
+   "tokens": [
+    {
+     "t": "Хозя́ин",
+     "lemma": "хозя́ин",
+     "gloss": "master, owner",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "as soon as",
+     "gram": "conjunction"
+    },
+    {
+     "t": "наложи́л",
+     "lemma": "наложи́ть",
+     "gloss": "loaded, piled on",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "everything",
+     "gram": "pronoun, accusative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "осла́",
+     "lemma": "осёл",
+     "gloss": "donkey",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and (colloquial)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "also, in addition",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even, also",
+     "gram": "particle"
+    },
+    {
+     "t": "шку́ру",
+     "lemma": "шку́ра",
+     "gloss": "hide, skin",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "осли́ную",
+     "lemma": "осли́ный",
+     "gloss": "donkey's",
+     "gram": "adjective, fem., accusative sg"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and (then)",
+     "gram": null
+    },
+    {
+     "t": "взвы́ла",
+     "lemma": "взвыть",
+     "gloss": "burst out wailing, howled",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Ох",
+     "lemma": "ох",
+     "gloss": "oh",
+     "gram": "interjection"
+    },
+    {
+     "t": "го́ре",
+     "lemma": "го́ре",
+     "gloss": "grief, woe",
+     "gram": "noun, neuter, nominative sg"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бе́дной",
+     "lemma": "бе́дный",
+     "gloss": "poor (me)",
+     "gram": "adjective, fem., dative sg"
+    },
+    {
+     "t": "го́рюшко",
+     "lemma": "горю́шко",
+     "gloss": "dear grief, sorrow",
+     "gram": "noun, neuter, nominative sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "несча́стной",
+     "lemma": "несча́стный",
+     "gloss": "unhappy, unlucky (me)",
+     "gram": "adjective, fem., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Не хоте́ла я немно́жко ему́ подсоби́ть, тепе́рь вот всё тащу́ да ещё и шку́ру.",
+   "en": "I didn't want to help him a little, and now here I am dragging everything, and his hide too.",
+   "literal": "Not wanted I a-little to-him to-help, now here all I-drag and also and hide.",
+   "note": "The verb «тащу» is present tense, with «шкуру» as a second object. The verb is left out after «ещё и шкуру» (understood: «и шкуру [тащу]»). «Вот» adds emphasis, like «here I am».",
+   "tokens": [
+    {
+     "t": "Не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "хоте́ла",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "немно́жко",
+     "lemma": "немно́жко",
+     "gloss": "a little",
+     "gram": "adverb"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "him, to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "подсоби́ть",
+     "lemma": "подсоби́ть",
+     "gloss": "to help out",
+     "gram": "verb, infinitive, perfective",
+     "old": true
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "вот",
+     "lemma": "вот",
+     "gloss": "here, look",
+     "gram": "particle"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "everything",
+     "gram": "pronoun, accusative sg"
+    },
+    {
+     "t": "тащу́",
+     "lemma": "таска́ть/тащи́ть",
+     "gloss": "I drag, haul",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and (colloquial)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "also, in addition",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even, also",
+     "gram": "particle"
+    },
+    {
+     "t": "шку́ру",
+     "lemma": "шку́ра",
+     "gloss": "hide, skin",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  }
+ ]
+}

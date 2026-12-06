@@ -1,0 +1,1768 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 121,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "У тебя́ есть ___ ?",
+     "options": [
+      "кни́га «Война́ и мир»",
+      "кни́гу «Война́ и мир»"
+     ],
+     "answers": [
+      "кни́га «Война́ и мир»"
+     ],
+     "en": "Do you have the book 'War and Peace'?"
+    },
+    {
+     "prompt": "Что ты сейча́с чита́ешь? – Я чита́ю ___ .",
+     "options": [
+      "кни́га «Война́ и мир»",
+      "кни́гу «Война́ и мир»"
+     ],
+     "answers": [
+      "кни́гу «Война́ и мир»"
+     ],
+     "en": "What are you reading now? – I am reading the book 'War and Peace'."
+    },
+    {
+     "prompt": "Что ты смо́тришь? – Я смотрю́ ___ .",
+     "options": [
+      "фильм «Казино́ роя́ль»",
+      "в фи́льме «Казино́ роя́ль»"
+     ],
+     "answers": [
+      "фильм «Казино́ роя́ль»"
+     ],
+     "en": "What are you watching? – I am watching the film 'Casino Royale'."
+    },
+    {
+     "prompt": "___ игра́ет Даниэ́ль Крейг.",
+     "options": [
+      "Фильм «Казино́ роя́ль»",
+      "В фи́льме «Казино́ роя́ль»"
+     ],
+     "answers": [
+      "В фи́льме «Казино́ роя́ль»"
+     ],
+     "en": "Daniel Craig plays in the film 'Casino Royale'."
+    },
+    {
+     "prompt": "Вчера́ мы бы́ли в теа́тре ___ .",
+     "options": [
+      "о́перу «Карме́н»",
+      "на о́пере «Карме́н»"
+     ],
+     "answers": [
+      "на о́пере «Карме́н»"
+     ],
+     "en": "Yesterday we were at the theatre at the opera 'Carmen'."
+    },
+    {
+     "prompt": "Вчера́ мы слу́шали ___ .",
+     "options": [
+      "о́перу «Карме́н»",
+      "на о́пере «Карме́н»"
+     ],
+     "answers": [
+      "о́перу «Карме́н»"
+     ],
+     "en": "Yesterday we listened to the opera 'Carmen'."
+    },
+    {
+     "prompt": "В институ́те Мари́на изуча́ла ___ .",
+     "options": [
+      "эконо́мика и пра́во",
+      "эконо́мику и пра́во"
+     ],
+     "answers": [
+      "эконо́мику и пра́во"
+     ],
+     "en": "At the institute Marina studied economics and law."
+    },
+    {
+     "prompt": "Где Све́та? – Она́ в магази́не, покупа́ет ___ .",
+     "options": [
+      "о́вощи и ры́ба",
+      "о́вощи и ры́бу"
+     ],
+     "answers": [
+      "о́вощи и ры́бу"
+     ],
+     "en": "Where is Sveta? – She is in the shop, buying vegetables and fish."
+    },
+    {
+     "prompt": "Что э́то? – Э́то ___ .",
+     "options": [
+      "смета́на и молоко́",
+      "смета́ну и молоко́"
+     ],
+     "answers": [
+      "смета́на и молоко́"
+     ],
+     "en": "What is this? – This is sour cream and milk."
+    },
+    {
+     "prompt": "Что ты покупа́ешь? – Я покупа́ю ___ .",
+     "options": [
+      "смета́на и молоко́",
+      "смета́ну и молоко́"
+     ],
+     "answers": [
+      "смета́ну и молоко́"
+     ],
+     "en": "What are you buying? – I am buying sour cream and milk."
+    },
+    {
+     "prompt": "Он ре́дко покупа́ет ___ .",
+     "options": [
+      "о́бувь и оде́жда",
+      "о́бувь и оде́жду"
+     ],
+     "answers": [
+      "о́бувь и оде́жду"
+     ],
+     "en": "He rarely buys shoes and clothes."
+    },
+    {
+     "prompt": "У вас есть ___ ?",
+     "options": [
+      "да́ча",
+      "да́чу"
+     ],
+     "answers": [
+      "да́ча"
+     ],
+     "en": "Do you have a summer cottage?"
+    },
+    {
+     "prompt": "В шко́ле я не понима́л ___ .",
+     "options": [
+      "хи́мию и матема́тику",
+      "хи́мия и матема́тика"
+     ],
+     "answers": [
+      "хи́мию и матема́тику"
+     ],
+     "en": "At school I did not understand chemistry and mathematics."
+    },
+    {
+     "prompt": "Ты чита́л ___ ?",
+     "options": [
+      "статья́ «Мир и Мы»",
+      "статью́ «Мир и Мы»"
+     ],
+     "answers": [
+      "статью́ «Мир и Мы»"
+     ],
+     "en": "Have you read the article 'World and We'?"
+    },
+    {
+     "prompt": "У тебя́ есть ___ ?",
+     "options": [
+      "статья́ «Мир и Мы»",
+      "статью́ «Мир и Мы»"
+     ],
+     "answers": [
+      "статья́ «Мир и Мы»"
+     ],
+     "en": "Do you have the article 'World and We'?"
+    },
+    {
+     "prompt": "Никола́й живёт ___ .",
+     "options": [
+      "Петербу́рг",
+      "в Петербу́рге"
+     ],
+     "answers": [
+      "в Петербу́рге"
+     ],
+     "en": "Nikolai lives in Petersburg."
+    },
+    {
+     "prompt": "Он хорошо́ зна́ет ___ .",
+     "options": [
+      "Петербу́рг",
+      "в Петербу́рге"
+     ],
+     "answers": [
+      "Петербу́рг"
+     ],
+     "en": "He knows Petersburg well."
+    },
+    {
+     "prompt": "Где ты был? – Я покупа́л ___ .",
+     "options": [
+      "торт и вода́",
+      "торт и во́ду"
+     ],
+     "answers": [
+      "торт и во́ду"
+     ],
+     "en": "Where were you? – I was buying a cake and water."
+    },
+    {
+     "prompt": "Что ты смо́тришь? – Я смотрю́ ___ .",
+     "options": [
+      "коме́дия «Ки́ллеры»",
+      "коме́дию «Ки́ллеры»"
+     ],
+     "answers": [
+      "коме́дию «Ки́ллеры»"
+     ],
+     "en": "What are you watching? – I am watching the comedy 'Killers'."
+    },
+    {
+     "prompt": "У вас есть ___ ?",
+     "options": [
+      "коме́дия «Ки́ллеры»",
+      "коме́дию «Ки́ллеры»"
+     ],
+     "answers": [
+      "коме́дия «Ки́ллеры»"
+     ],
+     "en": "Do you have the comedy 'Killers'?"
+    },
+    {
+     "prompt": "На уро́ке мы повторя́ли ___ .",
+     "options": [
+      "грамма́тика",
+      "грамма́тику"
+     ],
+     "answers": [
+      "грамма́тику"
+     ],
+     "en": "In the lesson we reviewed grammar."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 122,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Э́то ___ .",
+     "options": [
+      "Ю́ля",
+      "Ю́лю"
+     ],
+     "answers": [
+      "Ю́ля"
+     ],
+     "en": "This is Yulya."
+    },
+    {
+     "prompt": "Ты по́мнишь ___ ?",
+     "options": [
+      "Ю́ля",
+      "Ю́лю"
+     ],
+     "answers": [
+      "Ю́лю"
+     ],
+     "en": "Do you remember Yulya?"
+    },
+    {
+     "prompt": "Э́то ___ .",
+     "options": [
+      "Ната́ша",
+      "Ната́шу"
+     ],
+     "answers": [
+      "Ната́ша"
+     ],
+     "en": "This is Natasha."
+    },
+    {
+     "prompt": "Ты зна́ешь ___ ?",
+     "options": [
+      "Ната́ша",
+      "Ната́шу"
+     ],
+     "answers": [
+      "Ната́шу"
+     ],
+     "en": "Do you know Natasha?"
+    },
+    {
+     "prompt": "Я по́мню ___ .",
+     "options": [
+      "Ири́на",
+      "Ири́ну"
+     ],
+     "answers": [
+      "Ири́ну"
+     ],
+     "en": "I remember Irina."
+    },
+    {
+     "prompt": "Но ___ не по́мнит меня́.",
+     "options": [
+      "Ири́на",
+      "Ири́ну"
+     ],
+     "answers": [
+      "Ири́на"
+     ],
+     "en": "But Irina does not remember me."
+    },
+    {
+     "prompt": "Где сейча́с ___ ? – Она́ до́ма.",
+     "options": [
+      "Тама́ра",
+      "Тама́ру"
+     ],
+     "answers": [
+      "Тама́ра"
+     ],
+     "en": "Where is Tamara now? – She is at home."
+    },
+    {
+     "prompt": "Дире́ктор спра́шивает ___ .",
+     "options": [
+      "Тама́ра",
+      "Тама́ру"
+     ],
+     "answers": [
+      "Тама́ру"
+     ],
+     "en": "The director is asking for Tamara."
+    },
+    {
+     "prompt": "Де́ти всегда́ слу́шают ___ .",
+     "options": [
+      "ма́ма и па́па",
+      "ма́му и па́пу"
+     ],
+     "answers": [
+      "ма́му и па́пу"
+     ],
+     "en": "The children always listen to mum and dad."
+    },
+    {
+     "prompt": "Де́ти не слу́шают ___ .",
+     "options": [
+      "ба́бушка и де́душка",
+      "ба́бушку и де́душку"
+     ],
+     "answers": [
+      "ба́бушку и де́душку"
+     ],
+     "en": "The children do not listen to grandmother and grandfather."
+    },
+    {
+     "prompt": "Э́то Анто́н. У него́ есть ___ .",
+     "options": [
+      "жена́",
+      "жену́"
+     ],
+     "answers": [
+      "жена́"
+     ],
+     "en": "This is Anton. He has a wife."
+    },
+    {
+     "prompt": "Анто́н всегда́ слу́шает ___ .",
+     "options": [
+      "жена́",
+      "жену́"
+     ],
+     "answers": [
+      "жену́"
+     ],
+     "en": "Anton always listens to his wife."
+    },
+    {
+     "prompt": "У меня́ есть ___ .",
+     "options": [
+      "сестра́",
+      "сестру́"
+     ],
+     "answers": [
+      "сестра́"
+     ],
+     "en": "I have a sister."
+    },
+    {
+     "prompt": "Я не всегда́ понима́ю ___ .",
+     "options": [
+      "сестра́",
+      "сестру́"
+     ],
+     "answers": [
+      "сестру́"
+     ],
+     "en": "I do not always understand my sister."
+    },
+    {
+     "prompt": "___ э́то? – Э́то Мари́на.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is this? – This is Marina."
+    },
+    {
+     "prompt": "___ ты здесь зна́ешь? – Я здесь зна́ю то́лько Мари́ну.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кого́"
+     ],
+     "en": "Whom do you know here? – I know only Marina here."
+    },
+    {
+     "prompt": "___ меня́ спра́шивал? – Тебя́ спра́шивал дире́ктор.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who was asking for me? – The director was asking for you."
+    },
+    {
+     "prompt": "___ он спра́шивает? – Окса́ну.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кого́"
+     ],
+     "en": "Whom is he asking for? – Oksana."
+    },
+    {
+     "prompt": "___ сейча́с до́ма? – До́ма ба́бушка.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is at home now? – Grandmother is at home."
+    },
+    {
+     "prompt": "___ де́ти слу́шают? – Они́ слу́шают то́лько ба́бушку.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кого́"
+     ],
+     "en": "Whom do the children listen to? – They listen only to grandmother."
+    },
+    {
+     "prompt": "___ Ива́н по́мнит? – Он по́мнит Еле́ну.",
+     "options": [
+      "Кто",
+      "Кого́"
+     ],
+     "answers": [
+      "Кого́"
+     ],
+     "en": "Whom does Ivan remember? – He remembers Elena."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 124,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ты смо́тришь ___ (телеви́зор)? – Нет. Я слу́шаю ___ (му́зыка).",
+     "answers": [
+      "телеви́зор / му́зыку"
+     ],
+     "en": "Are you watching TV? – No. I am listening to music."
+    },
+    {
+     "prompt": "Мы покупа́ем ___ (да́ча)!",
+     "answers": [
+      "да́чу"
+     ],
+     "en": "We are buying a summer cottage!"
+    },
+    {
+     "prompt": "Что ты чита́ешь? – ___ (Статья́ «Евро́па сего́дня»).",
+     "answers": [
+      "Статью́ «Евро́па сего́дня»"
+     ],
+     "en": "What are you reading? – The article 'Europe Today'."
+    },
+    {
+     "prompt": "Све́та чита́ет ___ (газе́та), а Мари́на чита́ет ___ (журна́л).",
+     "answers": [
+      "газе́ту / журна́л"
+     ],
+     "en": "Sveta is reading a newspaper, and Marina is reading a magazine."
+    },
+    {
+     "prompt": "В шко́ле мы изуча́ли ___ (биоло́гия) и ___ (хи́мия).",
+     "answers": [
+      "биоло́гию / хи́мию"
+     ],
+     "en": "At school we studied biology and chemistry."
+    },
+    {
+     "prompt": "Что вы де́лали на уро́ке? – Мы повторя́ли ___ (грамма́тика), чита́ли ___ (текст) и де́лали ___ (зада́ние).",
+     "answers": [
+      "грамма́тику / текст / зада́ние"
+     ],
+     "en": "What did you do in the lesson? – We reviewed grammar, read a text and did an exercise."
+    },
+    {
+     "prompt": "Где Ви́ктор? – Он в магази́не, покупа́ет ___ (ры́ба) и ___ (вино́).",
+     "answers": [
+      "ры́бу / вино́"
+     ],
+     "en": "Where is Viktor? – He is in the shop, buying fish and wine."
+    },
+    {
+     "prompt": "Я по́мню ___ (Ка́тя), но Ка́тя не по́мнит ___ (я).",
+     "answers": [
+      "Ка́тю / меня́"
+     ],
+     "en": "I remember Katya, but Katya does not remember me."
+    },
+    {
+     "prompt": "Макси́м, ты вчера́ смотре́л ___ (програ́мма «Собы́тия в ми́ре»)?",
+     "answers": [
+      "програ́мму «Собы́тия в ми́ре»"
+     ],
+     "en": "Maxim, did you watch the programme 'Events in the World' yesterday?"
+    },
+    {
+     "prompt": "Ната́ша покупа́ет ___ (молоко́), ___ (смета́на), ___ (чай) и ___ (торт).",
+     "answers": [
+      "молоко́ / смета́ну / чай / торт"
+     ],
+     "en": "Natasha is buying milk, sour cream, tea and a cake."
+    },
+    {
+     "prompt": "Кого́ спра́шивает дире́ктор? – Он спра́шивает ___ (Мари́я).",
+     "answers": [
+      "Мари́ю"
+     ],
+     "en": "Whom is the director asking for? – He is asking for Maria."
+    },
+    {
+     "prompt": "Дми́трий, ты по́мнишь ___ (Ната́ша)? – Да, по́мню. Ра́ньше мы вме́сте рабо́тали в компа́нии «Де́льта».",
+     "answers": [
+      "Ната́шу"
+     ],
+     "en": "Dmitry, do you remember Natasha? – Yes, I do. We used to work together at the company 'Delta'."
+    },
+    {
+     "prompt": "Никола́й, ты смотре́л ___ (коме́дия «Такси́ 2»)?",
+     "answers": [
+      "коме́дию «Такси́ 2»"
+     ],
+     "en": "Nikolai, did you watch the comedy 'Taxi 2'?"
+    },
+    {
+     "prompt": "Вчера́ мы бы́ли в теа́тре, слу́шали ___ (о́пера «Карме́н»).",
+     "answers": [
+      "о́перу «Карме́н»"
+     ],
+     "en": "Yesterday we were at the theatre, we listened to the opera 'Carmen'."
+    },
+    {
+     "prompt": "Анто́н и Мари́на студе́нты. Анто́н изуча́ет ___ (пра́во), а Мари́на изуча́ет ___ (психоло́гия).",
+     "answers": [
+      "пра́во / психоло́гию"
+     ],
+     "en": "Anton and Marina are students. Anton studies law and Marina studies psychology."
+    },
+    {
+     "prompt": "В шко́ле я не понима́ла ___ (фи́зика) и ___ (геоме́трия).",
+     "answers": [
+      "фи́зику / геоме́трию"
+     ],
+     "en": "At school I did not understand physics and geometry."
+    },
+    {
+     "prompt": "Что ты покупа́ешь? – Я покупа́ю ___ (бана́ны), ___ (вода́) и ___ (ко́фе).",
+     "answers": [
+      "бана́ны / во́ду / ко́фе"
+     ],
+     "en": "What are you buying? – I am buying bananas, water and coffee."
+    },
+    {
+     "prompt": "Де́ти слу́шают то́лько ___ (ма́ма).",
+     "answers": [
+      "ма́му"
+     ],
+     "en": "The children listen only to mum."
+    },
+    {
+     "prompt": "Я хорошо́ зна́ю ___ (О́льга). Мы вме́сте рабо́таем. Она́ секрета́рь.",
+     "answers": [
+      "О́льгу"
+     ],
+     "en": "I know Olga well. We work together. She is a secretary."
+    },
+    {
+     "prompt": "Где Тама́ра? – Не зна́ю. А что? – ___ (Тама́ра) спра́шивает клие́нт.",
+     "answers": [
+      "Тама́ру"
+     ],
+     "en": "Where is Tamara? – I don't know. Why? – A client is asking for Tamara."
+    },
+    {
+     "prompt": "Я ду́мала, ты смо́тришь ___ (фильм). – Нет. Я чита́ю ___ (кни́га).",
+     "answers": [
+      "фильм / кни́гу"
+     ],
+     "en": "I thought you were watching a film. – No. I am reading a book."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 126,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "У меня́ есть ___ .",
+     "options": [
+      "сестра́",
+      "сестру́"
+     ],
+     "answers": [
+      "сестра́"
+     ],
+     "en": "I have a sister."
+    },
+    {
+     "prompt": "Как ___ зову́т?",
+     "options": [
+      "она́",
+      "её"
+     ],
+     "answers": [
+      "её"
+     ],
+     "en": "What is her name?"
+    },
+    {
+     "prompt": "___ зову́т Мари́на.",
+     "options": [
+      "Сестра́",
+      "Сестру́"
+     ],
+     "answers": [
+      "Сестру́"
+     ],
+     "en": "My sister's name is Marina."
+    },
+    {
+     "prompt": "У тебя́ есть ___ ? – Да, есть.",
+     "options": [
+      "жена́",
+      "жену́"
+     ],
+     "answers": [
+      "жена́"
+     ],
+     "en": "Do you have a wife? – Yes, I do."
+    },
+    {
+     "prompt": "Как ___ зову́т?",
+     "options": [
+      "она́",
+      "её"
+     ],
+     "answers": [
+      "её"
+     ],
+     "en": "What is her name?"
+    },
+    {
+     "prompt": "___ зову́т Ка́тя.",
+     "options": [
+      "Жена́",
+      "Жену́"
+     ],
+     "answers": [
+      "Жену́"
+     ],
+     "en": "The wife's name is Katya."
+    },
+    {
+     "prompt": "У тебя́ есть ___ ?",
+     "options": [
+      "дя́дя",
+      "дя́дю"
+     ],
+     "answers": [
+      "дя́дя"
+     ],
+     "en": "Do you have an uncle?"
+    },
+    {
+     "prompt": "Как ___ зову́т?",
+     "options": [
+      "он",
+      "его́"
+     ],
+     "answers": [
+      "его́"
+     ],
+     "en": "What is his name?"
+    },
+    {
+     "prompt": "___ зову́т Михаи́л Петро́вич.",
+     "options": [
+      "Дя́дя",
+      "Дя́дю"
+     ],
+     "answers": [
+      "Дя́дю"
+     ],
+     "en": "The uncle's name is Mikhail Petrovich."
+    },
+    {
+     "prompt": "У меня́ есть ___ .",
+     "options": [
+      "ба́бушка и де́душка",
+      "ба́бушку и де́душку"
+     ],
+     "answers": [
+      "ба́бушка и де́душка"
+     ],
+     "en": "I have a grandmother and a grandfather."
+    },
+    {
+     "prompt": "Как ___ зову́т?",
+     "options": [
+      "они́",
+      "их"
+     ],
+     "answers": [
+      "их"
+     ],
+     "en": "What are their names?"
+    },
+    {
+     "prompt": "___ зову́т Мари́я Петро́вна,",
+     "options": [
+      "Ба́бушка",
+      "Ба́бушку"
+     ],
+     "answers": [
+      "Ба́бушку"
+     ],
+     "en": "The grandmother's name is Maria Petrovna,"
+    },
+    {
+     "prompt": "а ___ зову́т Фёдор Алекса́ндрович.",
+     "options": [
+      "де́душка",
+      "де́душку"
+     ],
+     "answers": [
+      "де́душку"
+     ],
+     "en": "and the grandfather's name is Fyodor Aleksandrovich."
+    },
+    {
+     "prompt": "___ пенсионе́ры.",
+     "options": [
+      "Они́",
+      "Их"
+     ],
+     "answers": [
+      "Они́"
+     ],
+     "en": "They are pensioners."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 129,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ра́ньше Ната́ша о́чень ___ (люби́ть) ___ (ры́ба), а сейча́с не ___ (люби́ть).",
+     "answers": [
+      "люби́ла / ры́бу / лю́бит"
+     ],
+     "en": "Natasha used to like fish very much, but now she doesn't."
+    },
+    {
+     "prompt": "Све́та, ты ___ (люби́ть) ___ (шокола́д)? – Да, о́чень ___ (люби́ть)!",
+     "answers": [
+      "лю́бишь / шокола́д / люблю́"
+     ],
+     "en": "Sveta, do you like chocolate? – Yes, very much!"
+    },
+    {
+     "prompt": "Де́ти, вы ___ (люби́ть) ___ (пече́нье cookies)? – Да, ___ (люби́ть).",
+     "answers": [
+      "лю́бите / пече́нье / лю́бим"
+     ],
+     "en": "Children, do you like cookies? – Yes, we do."
+    },
+    {
+     "prompt": "Я не ___ (люби́ть) ___ (зима́). Зимо́й о́чень хо́лодно!",
+     "answers": [
+      "люблю́ / зи́му"
+     ],
+     "en": "I don't like winter. It is very cold in winter!"
+    },
+    {
+     "prompt": "Анто́н не ___ (люби́ть) ___ (смета́на) и ___ (лук).",
+     "answers": [
+      "лю́бит / смета́ну / лук"
+     ],
+     "en": "Anton doesn't like sour cream and onion."
+    },
+    {
+     "prompt": "Ра́ньше в шко́ле И́горь ___ (люби́ть) ___ (фи́зика) и не ___ (люби́ть) ___ (биоло́гия).",
+     "answers": [
+      "люби́л / фи́зику / люби́л / биоло́гию"
+     ],
+     "en": "At school Igor used to like physics and didn't like biology."
+    },
+    {
+     "prompt": "Я о́чень ___ (люби́ть) ___ (ба́бушка) и ___ (де́душка).",
+     "answers": [
+      "люблю́ / ба́бушку / де́душку"
+     ],
+     "en": "I love my grandmother and grandfather very much."
+    },
+    {
+     "prompt": "Я не понима́ю! Ты живёшь в Брази́лии и не ___ (люби́ть) ___ (футбо́л)?!",
+     "answers": [
+      "лю́бишь / футбо́л"
+     ],
+     "en": "I don't understand! You live in Brazil and you don't like football?!"
+    },
+    {
+     "prompt": "Де́ти, кто ___ (хоте́ть) ___ (ры́ба)? – Я ___ (хоте́ть)! – Фёдор, а ты ___ (хоте́ть)? – Нет, я не ___ (хоте́ть)!",
+     "answers": [
+      "хо́чет / ры́бу / хочу́ / хо́чешь / хочу́"
+     ],
+     "en": "Children, who wants fish? – I do! – Fyodor, do you want some? – No, I don't!"
+    },
+    {
+     "prompt": "Ната́ша о́чень ___ (хоте́ть) ___ (маши́на).",
+     "answers": [
+      "хо́чет / маши́ну"
+     ],
+     "en": "Natasha wants a car very much."
+    },
+    {
+     "prompt": "Я бо́льше не ___ (хоте́ть) рабо́тать!",
+     "answers": [
+      "хочу́"
+     ],
+     "en": "I don't want to work any more!"
+    },
+    {
+     "prompt": "Что Вы бо́льше ___ (люби́ть), ___ (о́пера) и́ли ___ (бале́т)?",
+     "answers": [
+      "лю́бите / о́перу / бале́т"
+     ],
+     "en": "What do you like more, opera or ballet?"
+    },
+    {
+     "prompt": "Све́та, тебя́ спра́шивал Никола́й. – Что он ___ (хоте́ть)?",
+     "answers": [
+      "хо́чет"
+     ],
+     "en": "Sveta, Nikolai was asking for you. – What does he want?"
+    },
+    {
+     "prompt": "Ра́ньше Дми́трий о́чень ___ (люби́ть) ___ (ка́ша).",
+     "answers": [
+      "люби́л / ка́шу"
+     ],
+     "en": "Dmitry used to like porridge very much."
+    },
+    {
+     "prompt": "Я не зна́л, что ты ___ (люби́ть) ___ (пи́во)!",
+     "answers": [
+      "лю́бишь / пи́во"
+     ],
+     "en": "I didn't know that you like beer!"
+    },
+    {
+     "prompt": "Ра́ньше Анто́н о́чень ___ (хоте́ть) ___ (соба́ка), а сейча́с не ___ (хоте́ть).",
+     "answers": [
+      "хоте́л / соба́ку / хо́чет"
+     ],
+     "en": "Anton used to want a dog very much, but now he doesn't."
+    },
+    {
+     "prompt": "Я ___ (люби́ть) ___ (суббо́та) и не ___ (люби́ть) ___ (понеде́льник).",
+     "answers": [
+      "люблю́ / суббо́ту / люблю́ / понеде́льник"
+     ],
+     "en": "I like Saturday and don't like Monday."
+    },
+    {
+     "prompt": "Они́ бо́льше не ___ (хоте́ть) игра́ть в ка́рты.",
+     "answers": [
+      "хотя́т"
+     ],
+     "en": "They don't want to play cards any more."
+    },
+    {
+     "prompt": "Я не ___ (хоте́ть) смотре́ть ___ (футбо́л).",
+     "answers": [
+      "хочу́ / футбо́л"
+     ],
+     "en": "I don't want to watch football."
+    },
+    {
+     "prompt": "Де́ти ___ (хоте́ть) ___ (компью́тер).",
+     "answers": [
+      "хотя́т / компью́тер"
+     ],
+     "en": "The children want a computer."
+    },
+    {
+     "prompt": "Я ___ (люби́ть) ___ (дере́вня) и не ___ (хоте́ть) жить в го́роде.",
+     "answers": [
+      "люблю́ / дере́вню / хочу́"
+     ],
+     "en": "I like the countryside and don't want to live in the city."
+    },
+    {
+     "prompt": "Де́ти, кого́ вы ___ (хоте́ть), ___ (соба́ка) и́ли ___ (ко́шка)? – Я ___ (хоте́ть) ___ (ко́шка)! – А я ___ (соба́ка)!",
+     "answers": [
+      "хоти́те / соба́ку / ко́шку / хочу́ / ко́шку / соба́ку"
+     ],
+     "en": "Children, which do you want, a dog or a cat? – I want a cat! – And I want a dog!"
+    },
+    {
+     "prompt": "Ма́ма, мы ___ (хоте́ть) гуля́ть!",
+     "answers": [
+      "хоти́м"
+     ],
+     "en": "Mum, we want to go for a walk!"
+    },
+    {
+     "prompt": "Что ты ___ (люби́ть) бо́льше, ро́зы и́ли тюльпа́ны?",
+     "answers": [
+      "лю́бишь"
+     ],
+     "en": "What do you like more, roses or tulips?"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 131,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ (Пя́тница) ___ (ве́чер) Анто́н был ___ (клуб) ___ (дискоте́ка).",
+     "answers": [
+      "В пя́тницу / ве́чером / в клу́бе / на дискоте́ке"
+     ],
+     "en": "On Friday evening Anton was at a club at a disco."
+    },
+    {
+     "prompt": "___ (Понеде́льник) ___ (у́тро) де́ти бы́ли ___ (шко́ла).",
+     "answers": [
+      "В понеде́льник / у́тром / в шко́ле"
+     ],
+     "en": "On Monday morning the children were at school."
+    },
+    {
+     "prompt": "___ (Среда́) ___ (день) Све́та была́ ___ (Эрмита́ж) ___ (экску́рсия).",
+     "answers": [
+      "В сре́ду / днём / в Эрмита́же / на экску́рсии"
+     ],
+     "en": "On Wednesday during the day Sveta was at the Hermitage on an excursion."
+    },
+    {
+     "prompt": "___ (Выходны́е) Мари́на и Ви́ктор отдыха́ли ___ (да́ча).",
+     "answers": [
+      "В выходны́е / на да́че"
+     ],
+     "en": "At the weekend Marina and Viktor relaxed at their summer cottage."
+    },
+    {
+     "prompt": "___ (Суббо́та) мы бы́ли ___ (конце́рт) ___ (филармо́ния).",
+     "answers": [
+      "В суббо́ту / на конце́рте / в филармо́нии"
+     ],
+     "en": "On Saturday we were at a concert at the philharmonic hall."
+    },
+    {
+     "prompt": "___ (Воскресе́нье) ___ (день) мы гуля́ли ___ (парк).",
+     "answers": [
+      "В воскресе́нье / днём / в па́рке"
+     ],
+     "en": "On Sunday during the day we walked in the park."
+    },
+    {
+     "prompt": "___ (Четве́рг) ___ (ве́чер) Све́та была́ ___ (трениро́вка) ___ (фи́тнес-клуб).",
+     "answers": [
+      "В четве́рг / ве́чером / на трениро́вке / в фи́тнес-клу́бе"
+     ],
+     "en": "On Thursday evening Sveta was at a training session at the fitness club."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 131,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Когда́ вы бы́ли в музе́е? – ___ .",
+     "options": [
+      "Четве́рг",
+      "В четве́рг"
+     ],
+     "answers": [
+      "В четве́рг"
+     ],
+     "en": "When were you at the museum? – On Thursday."
+    },
+    {
+     "prompt": "Анто́н был в ба́нке ___ днём.",
+     "options": [
+      "среда́",
+      "сре́ду",
+      "в сре́ду"
+     ],
+     "answers": [
+      "в сре́ду"
+     ],
+     "en": "Anton was at the bank on Wednesday during the day."
+    },
+    {
+     "prompt": "Де́ти бы́ли на экску́рсии ___ .",
+     "options": [
+      "воскресе́нье",
+      "в воскресе́нье"
+     ],
+     "answers": [
+      "в воскресе́нье"
+     ],
+     "en": "The children were on an excursion on Sunday."
+    },
+    {
+     "prompt": "Я не люблю́ ___ !",
+     "options": [
+      "понеде́льник",
+      "в понеде́льник"
+     ],
+     "answers": [
+      "понеде́льник"
+     ],
+     "en": "I don't like Monday!"
+    },
+    {
+     "prompt": "Мы бы́ли в Эрмита́же ___ .",
+     "options": [
+      "вто́рник",
+      "во вто́рник"
+     ],
+     "answers": [
+      "во вто́рник"
+     ],
+     "en": "We were at the Hermitage on Tuesday."
+    },
+    {
+     "prompt": "Я люблю́ ___ .",
+     "options": [
+      "пя́тница",
+      "пя́тницу",
+      "в пя́тницу"
+     ],
+     "answers": [
+      "пя́тницу"
+     ],
+     "en": "I like Friday."
+    },
+    {
+     "prompt": "Мы бы́ли в теа́тре ___ .",
+     "options": [
+      "воскресе́нье",
+      "в воскресе́нье"
+     ],
+     "answers": [
+      "в воскресе́нье"
+     ],
+     "en": "We were at the theatre on Sunday."
+    },
+    {
+     "prompt": "Сего́дня ___ .",
+     "options": [
+      "суббо́та",
+      "суббо́ту",
+      "в суббо́ту"
+     ],
+     "answers": [
+      "суббо́та"
+     ],
+     "en": "Today is Saturday."
+    },
+    {
+     "prompt": "Вчера́ был ___ .",
+     "options": [
+      "четве́рг",
+      "в четве́рг"
+     ],
+     "answers": [
+      "четве́рг"
+     ],
+     "en": "Yesterday was Thursday."
+    },
+    {
+     "prompt": "___ мы отдыха́ли на да́че.",
+     "options": [
+      "Выходны́е",
+      "В выходны́е"
+     ],
+     "answers": [
+      "В выходны́е"
+     ],
+     "en": "At the weekend we relaxed at the summer cottage."
+    },
+    {
+     "prompt": "___ И́горь был на трениро́вке.",
+     "options": [
+      "Среда́",
+      "В сре́ду"
+     ],
+     "answers": [
+      "В сре́ду"
+     ],
+     "en": "On Wednesday Igor was at a training session."
+    },
+    {
+     "prompt": "Сего́дня ___ .",
+     "options": [
+      "воскресе́нье",
+      "в воскресе́нье"
+     ],
+     "answers": [
+      "воскресе́нье"
+     ],
+     "en": "Today is Sunday."
+    },
+    {
+     "prompt": "Вчера́ бы́ло ___ .",
+     "options": [
+      "воскресе́нье",
+      "суббо́та"
+     ],
+     "answers": [
+      "воскресе́нье"
+     ],
+     "en": "Yesterday was Sunday."
+    },
+    {
+     "prompt": "Вчера́ была́ ___ .",
+     "options": [
+      "пя́тница",
+      "четве́рг"
+     ],
+     "answers": [
+      "пя́тница"
+     ],
+     "en": "Yesterday was Friday."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 135,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Что ты ___ де́лать за́втра?",
+     "options": [
+      "бу́дешь",
+      "бу́ду",
+      "бу́дет"
+     ],
+     "answers": [
+      "бу́дешь"
+     ],
+     "en": "What will you do tomorrow?"
+    },
+    {
+     "prompt": "За́втра я ___ рабо́тать.",
+     "options": [
+      "бу́дем",
+      "бу́ду",
+      "бу́дут"
+     ],
+     "answers": [
+      "бу́ду"
+     ],
+     "en": "Tomorrow I will work."
+    },
+    {
+     "prompt": "Вы ___ за́втракать?",
+     "options": [
+      "бу́дешь",
+      "бу́дете",
+      "бу́дут"
+     ],
+     "answers": [
+      "бу́дете"
+     ],
+     "en": "Will you have breakfast?"
+    },
+    {
+     "prompt": "Сего́дня ве́чером Андре́й ___ повторя́ть грамма́тику.",
+     "options": [
+      "бу́дет",
+      "бу́ду",
+      "бу́дешь"
+     ],
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "This evening Andrei will review grammar."
+    },
+    {
+     "prompt": "Ско́ро Ната́ша ___ отдыха́ть на мо́ре в Испа́нии.",
+     "options": [
+      "бу́ду",
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Soon Natasha will be relaxing at the seaside in Spain."
+    },
+    {
+     "prompt": "За́втра мы ___ смотре́ть фильм «Фо́рест Гамп».",
+     "options": [
+      "бу́ду",
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дем"
+     ],
+     "en": "Tomorrow we will watch the film 'Forrest Gump'."
+    },
+    {
+     "prompt": "За́втра на у́лице ___ о́чень жа́рко.",
+     "options": [
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Tomorrow it will be very hot outside."
+    },
+    {
+     "prompt": "Ве́чером я ___ в клу́бе.",
+     "options": [
+      "бу́ду",
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́ду"
+     ],
+     "en": "In the evening I will be at the club."
+    },
+    {
+     "prompt": "Ты за́втра ___ в о́фисе?",
+     "options": [
+      "бу́дешь",
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дешь"
+     ],
+     "en": "Will you be in the office tomorrow?"
+    },
+    {
+     "prompt": "Ско́ро у меня́ ___ экза́мены.",
+     "options": [
+      "бу́дет",
+      "бу́дут",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дут"
+     ],
+     "en": "Soon I will have exams."
+    },
+    {
+     "prompt": "За́втра у него́ ___ го́сти.",
+     "options": [
+      "бу́дут",
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дут"
+     ],
+     "en": "Tomorrow he will have guests."
+    },
+    {
+     "prompt": "Ско́ро у них ___ ребёнок.",
+     "options": [
+      "бу́дут",
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Soon they will have a child."
+    },
+    {
+     "prompt": "Ско́ро ___ выходны́е.",
+     "options": [
+      "бу́дут",
+      "бу́дет",
+      "бу́дем"
+     ],
+     "answers": [
+      "бу́дут"
+     ],
+     "en": "Soon it will be the weekend."
+    },
+    {
+     "prompt": "Э́то ___ интере́сно!",
+     "options": [
+      "бу́дут",
+      "бу́дем",
+      "бу́дет"
+     ],
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "This will be interesting!"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 136,
+   "instruction": "Fill in the blanks with the correct form of the verb БЫТЬ (future tense).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Анто́н, ты ___ (быть) за́втракать? – Да, ___ (быть).",
+     "answers": [
+      "бу́дешь / бу́ду"
+     ],
+     "en": "Anton, will you have breakfast? – Yes, I will."
+    },
+    {
+     "prompt": "Све́та, ты ___ (быть) у́жинать? – Нет, не ___ (быть). – Почему́? – Я не хочу́.",
+     "answers": [
+      "бу́дешь / бу́ду"
+     ],
+     "en": "Sveta, will you have dinner? – No, I won't. – Why? – I don't want to."
+    },
+    {
+     "prompt": "У нас за́втра ___ (быть) го́сти? – Да, ___ (быть).",
+     "answers": [
+      "бу́дут / бу́дут"
+     ],
+     "en": "Will we have guests tomorrow? – Yes, we will."
+    },
+    {
+     "prompt": "Сего́дня де́ти ___ (быть) гуля́ть? – Нет, не ___ (быть). На у́лице хо́лодно.",
+     "answers": [
+      "бу́дут / бу́дут"
+     ],
+     "en": "Will the children go for a walk today? – No, they won't. It is cold outside."
+    },
+    {
+     "prompt": "Дире́ктор в о́фисе? – Ещё нет, но ско́ро ___ (быть).",
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Is the director in the office? – Not yet, but he will be soon."
+    },
+    {
+     "prompt": "У нас за́втра ___ (быть) встре́ча? – Да, ___ (быть).",
+     "answers": [
+      "бу́дет / бу́дет"
+     ],
+     "en": "Will we have a meeting tomorrow? – Yes, we will."
+    },
+    {
+     "prompt": "Тама́ра, Све́та! Вы ___ (быть) обе́дать? – Я ___ (быть), а Тама́ра не ___ (быть). Она́ не хо́чет.",
+     "answers": [
+      "бу́дете / бу́ду / бу́дет"
+     ],
+     "en": "Tamara, Sveta! Will you have lunch? – I will, but Tamara won't. She doesn't want to."
+    },
+    {
+     "prompt": "Ната́ша ___ (быть) в клу́бе сего́дня ве́чером? – Да, ___ (быть).",
+     "answers": [
+      "бу́дет / бу́дет"
+     ],
+     "en": "Will Natasha be at the club this evening? – Yes, she will."
+    },
+    {
+     "prompt": "Де́ти ___ (быть) смотре́ть фильм? – Нет, не ___ (быть).",
+     "answers": [
+      "бу́дут / бу́дут"
+     ],
+     "en": "Will the children watch the film? – No, they won't."
+    },
+    {
+     "prompt": "У тебя́ за́втра ___ (быть) вре́мя? – Да, ___ (быть).",
+     "answers": [
+      "бу́дет / бу́дет"
+     ],
+     "en": "Will you have time tomorrow? – Yes, I will."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 136,
+   "instruction": "Fill in the blanks with the correct form of the verb БЫТЬ (past and future).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Вчера́ днём мы ___ (быть) на вы́ставке, а за́втра ве́чером ___ (быть) в теа́тре на о́пере.",
+     "answers": [
+      "бы́ли / бу́дем"
+     ],
+     "en": "Yesterday during the day we were at an exhibition, and tomorrow evening we will be at the theatre at the opera."
+    },
+    {
+     "prompt": "Ско́ро у них ___ (быть) ребёнок.",
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Soon they will have a child."
+    },
+    {
+     "prompt": "Сейча́с дире́ктор в ба́нке, а пото́м у него́ ___ (быть) встре́ча.",
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Now the director is at the bank, and then he will have a meeting."
+    },
+    {
+     "prompt": "Вчера́ ___ (быть) пя́тница, сего́дня суббо́та, а за́втра ___ (быть) воскресе́нье.",
+     "answers": [
+      "была́ / бу́дет"
+     ],
+     "en": "Yesterday was Friday, today is Saturday, and tomorrow will be Sunday."
+    },
+    {
+     "prompt": "Алло́! Ты где сейча́с? – В магази́не. Я ско́ро ___ (быть) до́ма.",
+     "answers": [
+      "бу́ду"
+     ],
+     "en": "Hello! Where are you now? – In the shop. I will be home soon."
+    },
+    {
+     "prompt": "Вчера́ мы ___ (быть) на конце́рте.",
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday we were at a concert."
+    },
+    {
+     "prompt": "Све́та, ты за́втра ___ (быть) на рабо́те? – Нет. За́втра я ___ (быть) до́ма.",
+     "answers": [
+      "бу́дешь / бу́ду"
+     ],
+     "en": "Sveta, will you be at work tomorrow? – No. Tomorrow I will be at home."
+    },
+    {
+     "prompt": "За́втра у нас в клу́бе ___ (быть) шоу-програ́мма.",
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Tomorrow there will be a show at our club."
+    },
+    {
+     "prompt": "Мари́на, у тебя́ уже ___ (быть) о́тпуск? – Ещё нет, но ско́ро ___ (быть).",
+     "answers": [
+      "был / бу́дет"
+     ],
+     "en": "Marina, have you had your holiday yet? – Not yet, but I will soon."
+    },
+    {
+     "prompt": "За́втра у нас в магази́не ___ (быть) ски́дки.",
+     "answers": [
+      "бу́дут"
+     ],
+     "en": "Tomorrow there will be discounts at our shop."
+    },
+    {
+     "prompt": "Вчера́ ___ (быть) среда́. Сего́дня четве́рг. А за́втра ___ (быть) пя́тница.",
+     "answers": [
+      "была́ / бу́дет"
+     ],
+     "en": "Yesterday was Wednesday. Today is Thursday. And tomorrow will be Friday."
+    },
+    {
+     "prompt": "Вчера́ на у́лице ___ (быть) хо́лодно. За́втра то́же ___ (быть) хо́лодно.",
+     "answers": [
+      "бы́ло / бу́дет"
+     ],
+     "en": "Yesterday it was cold outside. Tomorrow it will be cold too."
+    },
+    {
+     "prompt": "Вчера́ на у́лице ___ (быть) дождь. Говоря́т, за́втра то́же ___ (быть) дождь.",
+     "answers": [
+      "был / бу́дет"
+     ],
+     "en": "Yesterday it rained. They say it will rain tomorrow too."
+    },
+    {
+     "prompt": "Ра́ньше здесь ___ (быть) рестора́н, а сейча́с здесь банк.",
+     "answers": [
+      "был"
+     ],
+     "en": "There used to be a restaurant here, and now there is a bank."
+    },
+    {
+     "prompt": "Ско́ро у нас в го́роде ___ (быть) метро́.",
+     "answers": [
+      "бу́дет"
+     ],
+     "en": "Soon there will be a metro in our city."
+    },
+    {
+     "prompt": "Ра́ньше у них ___ (быть) маши́на, а сейча́с нет.",
+     "answers": [
+      "была́"
+     ],
+     "en": "They used to have a car, but now they don't."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "page": 137,
+   "instruction": "Fill in the blanks with the correct form of the verbs in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "За́втра я не ___ (рабо́тать).",
+     "answers": [
+      "бу́ду рабо́тать"
+     ],
+     "en": "Tomorrow I will not work."
+    },
+    {
+     "prompt": "Анто́н вчера́ не ___ (рабо́тать).",
+     "answers": [
+      "рабо́тал"
+     ],
+     "en": "Anton did not work yesterday."
+    },
+    {
+     "prompt": "Что ты сейча́с ___ (де́лать)? – Я ___ (рабо́тать) на компью́тере.",
+     "answers": [
+      "де́лаешь / рабо́таю"
+     ],
+     "en": "What are you doing now? – I am working on the computer."
+    },
+    {
+     "prompt": "Что вы ___ (де́лать) за́втра? – Мы ___ (отдыха́ть) на да́че.",
+     "answers": [
+      "бу́дете де́лать / бу́дем отдыха́ть"
+     ],
+     "en": "What will you do tomorrow? – We will relax at the summer cottage."
+    },
+    {
+     "prompt": "Све́та, что ты ___ (де́лать) вчера́ ве́чером? – Вчера́ ве́чером я ___ (рабо́тать).",
+     "answers": [
+      "де́лала / рабо́тала"
+     ],
+     "en": "Sveta, what did you do yesterday evening? – Yesterday evening I worked."
+    },
+    {
+     "prompt": "Ма́ма, когда́ мы ___ (обе́дать)? – Уже́ ско́ро!",
+     "answers": [
+      "бу́дем обе́дать"
+     ],
+     "en": "Mum, when will we have lunch? – Very soon!"
+    },
+    {
+     "prompt": "Ива́н, ты ___ (у́жинать)? – Нет, спаси́бо. Я не хочу́.",
+     "answers": [
+      "бу́дешь у́жинать"
+     ],
+     "en": "Ivan, will you have dinner? – No, thank you. I don't want to."
+    },
+    {
+     "prompt": "Ско́ро у нас в райо́не ___ (стро́ить) аквапа́рк.",
+     "answers": [
+      "бу́дут стро́ить"
+     ],
+     "en": "Soon they will build an aqua park in our district."
+    },
+    {
+     "prompt": "Ра́ньше мы ___ (жить) в Мю́нхене, а сейча́с ___ (жить) в Берди́не.",
+     "answers": [
+      "жи́ли / живём"
+     ],
+     "en": "We used to live in Munich, and now we live in Berdin."
+    },
+    {
+     "prompt": "Ма́ма говори́т, что ско́ро мы ___ (жить) в Ло́ндоне.",
+     "answers": [
+      "бу́дем жить"
+     ],
+     "en": "Mum says that soon we will live in London."
+    },
+    {
+     "prompt": "Что здесь сейча́с ___ (стро́ить)? – Здесь ско́ро ___ (быть) би́знес-це́нтр.",
+     "answers": [
+      "стро́ят / бу́дет"
+     ],
+     "en": "What are they building here now? – There will soon be a business centre here."
+    },
+    {
+     "prompt": "Что ты ___ (де́лать) за́втра? – ___ (Отдыха́ть)!",
+     "answers": [
+      "бу́дешь де́лать / Бу́ду отдыха́ть"
+     ],
+     "en": "What will you do tomorrow? – Relax!"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "page": 140,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Где Андре́й? – Он на у́лице ___ (ждать) ___ (Мари́на).",
+     "answers": [
+      "ждёт / Мари́ну"
+     ],
+     "en": "Where is Andrei? – He is outside waiting for Marina."
+    },
+    {
+     "prompt": "Анто́н, ты где был? Уже́ так по́здно! – Я до́лго ___ (ждать) ___ (авто́бус).",
+     "answers": [
+      "ждал / авто́бус"
+     ],
+     "en": "Anton, where were you? It is so late already! – I waited for the bus for a long time."
+    },
+    {
+     "prompt": "Алло́! Све́та, ты где? Мы ___ (ждать) ___ (ты) ___ (клуб). – Я ско́ро ___ (быть)!",
+     "answers": [
+      "ждём / тебя́ / в клу́бе / бу́ду"
+     ],
+     "en": "Hello! Sveta, where are you? We are waiting for you at the club. – I will be there soon!"
+    },
+    {
+     "prompt": "Где де́ти? – Они́ до́ма ___ (ждать) ___ (ба́бушка) и ___ (де́душка).",
+     "answers": [
+      "ждут / ба́бушку / де́душку"
+     ],
+     "en": "Where are the children? – They are at home waiting for grandmother and grandfather."
+    },
+    {
+     "prompt": "___ (Кто) вы здесь ___ (ждать)? – Мы ___ (ждать) ___ (Ната́ша). – А где она́ сейча́с? – Она́ в магази́не покупа́ет ___ (вода́).",
+     "answers": [
+      "Кого́ / ждёте / ждём / Ната́шу / во́ду"
+     ],
+     "en": "Whom are you waiting for here? – We are waiting for Natasha. – And where is she now? – She is in the shop buying water."
+    },
+    {
+     "prompt": "___ (Плане́та) ___ (ждать) катастро́фа!",
+     "answers": [
+      "Плане́ту / ждёт"
+     ],
+     "en": "A catastrophe awaits the planet!"
+    },
+    {
+     "prompt": "Де́ти! До́ма ___ (вы) ___ (ждать) сюрпри́з!",
+     "answers": [
+      "вас / ждёт"
+     ],
+     "en": "Children! A surprise is waiting for you at home!"
+    },
+    {
+     "prompt": "Спортсме́ны ___ (ждать) ___ (олимпиа́да).",
+     "answers": [
+      "ждут / олимпиа́ду"
+     ],
+     "en": "The sportsmen are waiting for the Olympics."
+    },
+    {
+     "prompt": "Говоря́т, ___ (эконо́мика) ___ (ждать) кри́зис.",
+     "answers": [
+      "эконо́мику / ждёт"
+     ],
+     "en": "They say a crisis awaits the economy."
+    },
+    {
+     "prompt": "Ты уже́ здесь! Мы не ___ (ждать) ___ (ты) так ра́но!",
+     "answers": [
+      "ждали / тебя́"
+     ],
+     "en": "You are here already! We didn't expect you so early!"
+    },
+    {
+     "prompt": "Ви́ктор Никола́евич, ___ (Вы) спра́шивал дире́ктор. – Он сейча́с ___ (ме́сто)? – Да. Он ___ (Вы) ___ (ждать) в кабине́те.",
+     "answers": [
+      "Вас / на ме́сте / Вас / ждёт"
+     ],
+     "en": "Viktor Nikolaevich, the director was asking for you. – Is he in now? – Yes. He is waiting for you in his office."
+    },
+    {
+     "prompt": "Я чита́л в интерне́те, что ___ (Евро́па) ___ (ждать) дожди́.",
+     "answers": [
+      "Евро́пу / ждут"
+     ],
+     "en": "I read on the Internet that rains await Europe."
+    },
+    {
+     "prompt": "Эко́логи говоря́т, что ___ (Земля́) ___ (ждать) катакли́змы.",
+     "answers": [
+      "Зе́млю / ждут"
+     ],
+     "en": "Environmental scientists say that cataclysms await the Earth."
+    },
+    {
+     "prompt": "Я ду́маю, ___ (Росси́я) ___ (ждать) рефо́рмы.",
+     "answers": [
+      "Росси́ю / ждут"
+     ],
+     "en": "I think reforms await Russia."
+    }
+   ]
+  }
+ ]
+}

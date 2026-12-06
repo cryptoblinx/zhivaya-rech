@@ -1,0 +1,203 @@
+{
+ "id": "tolstoy-30",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 27,
+ "titleRu": "Ло́шадь и ко́нюх",
+ "titleEn": "The Horse and the Stableman",
+ "level": 3,
+ "summaryEn": "A stableman steals his horse's oats to sell them, but grooms the horse carefully every day. The horse tells him what really matters.",
+ "moral": "Looking after someone only for show is worthless if you take away what they really need. Real care means honesty, not just outward polish.",
+ "culture": [
+  {
+   "title": "Horses and the stable",
+   "text": "In Tolstoy's Russia the horse was central to both peasant and noble life, used for farming, travel and transport. On large estates a конюх (stable hand) looked after the master's horses. Stealing a little feed to sell on the side was a familiar kind of petty dishonesty, and people often joked or complained about it."
+  },
+  {
+   "title": "The fable (басня)",
+   "text": "Russians know the fable well from school, where they learn the verse fables of Krylov by heart. Like Aesop's, the characters are animals who speak, and the point is a short, sharp moral. Tolstoy wrote this one in very plain prose for village children."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Ко́нюх крал у ло́шади овёс и продава́л, а ло́шадь ка́ждый день чи́стил.",
+   "en": "The stableman stole oats from the horse and sold them, but he groomed the horse every day.",
+   "literal": "Stableman stole from horse oats and sold, but horse every day cleaned.",
+   "note": "The object «его» (it/them) is left out after «продавал», and «он» (he) is left out before «чистил». Russian often drops what is obvious. «У + genitive» here means 'from' someone. Both past verbs are imperfective, which shows repeated, habitual action. «Лошадь» is the object of «чистил» (accusative, same form as nominative).",
+   "tokens": [
+    {
+     "t": "Ко́нюх",
+     "lemma": "ко́нюх",
+     "gloss": "stableman, groom",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "крал",
+     "lemma": "красть",
+     "gloss": "stole (used to steal)",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ло́шади",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "овёс",
+     "lemma": "овёс",
+     "gloss": "oats",
+     "gram": "noun, masc., accusative sg (direct object)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "продава́л",
+     "lemma": "продава́ть",
+     "gloss": "sold (used to sell)",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, whereas",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg (direct object)"
+    },
+    {
+     "t": "ка́ждый",
+     "lemma": "ка́ждый",
+     "gloss": "every",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "день",
+     "lemma": "день",
+     "gloss": "day",
+     "gram": "noun, masc., accusative sg (time expression)"
+    },
+    {
+     "t": "чи́стил",
+     "lemma": "чи́стить",
+     "gloss": "cleaned, groomed",
+     "gram": "verb, past, masc., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ло́шадь и говори́т: «Е́сли впра́вду хо́чешь, чтоб я была́ хороша́, — овёс мой не продава́й».",
+   "en": "The horse says: \"If you truly want me to look good, don't sell my oats.\"",
+   "literal": "Horse and says: \"If truly you-want, so-that I was good, — oats my not sell.\"",
+   "note": "In storytelling, «и» before a verb means 'and so / and then', and is not translated. «Чтоб» is a short form of «чтобы» ('so that') and is followed by the past tense form, here «была». «Хороша» is a short adjective ('is good, looks fine'), and «быть» is not needed in the present. «Не продавай» is a negative command with an imperfective verb, which is normal for prohibitions. The object «овёс мой» comes first for emphasis.",
+   "tokens": [
+    {
+     "t": "Ло́шадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and (so)",
+     "gram": "particle/conjunction"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg, 2nd conjugation"
+    },
+    {
+     "t": "Е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "впра́вду",
+     "lemma": "впра́вду",
+     "gloss": "truly, in earnest",
+     "gram": "adverb",
+     "old": true
+    },
+    {
+     "t": "хо́чешь",
+     "lemma": "хоте́ть",
+     "gloss": "you want",
+     "gram": "verb, present, 2nd sg, irregular"
+    },
+    {
+     "t": "чтоб",
+     "lemma": "чтобы",
+     "gloss": "so that",
+     "gram": "conjunction (short form of чтобы)"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, 1st sg, nominative"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was, were",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "хороша́",
+     "lemma": "хороша́",
+     "gloss": "good, fine-looking",
+     "gram": "short adjective, fem. sg"
+    },
+    {
+     "t": "овёс",
+     "lemma": "овёс",
+     "gloss": "oats",
+     "gram": "noun, masc., accusative sg (direct object)"
+    },
+    {
+     "t": "мой",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, masc., accusative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "продава́й",
+     "lemma": "продава́ть",
+     "gloss": "sell!",
+     "gram": "verb, imperative, 2nd sg, imperfective"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (крал, продавал, чистил, была)",
+  "Accusative of nouns as direct objects (овёс, лошадь, каждый день)",
+  "Possessive pronoun мой",
+  "Imperative (продавай)"
+ ]
+}

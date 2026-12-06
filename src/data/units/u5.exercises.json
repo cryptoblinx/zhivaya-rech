@@ -1,0 +1,1553 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 100,
+   "instruction": "Choose the correct past-tense ending.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ра́ньше Анто́н рабо́та___ в институ́те.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–л"
+     ],
+     "en": "Before, Anton worked at the institute."
+    },
+    {
+     "prompt": "Вчера́ де́ти гуля́___ в па́рке.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ли"
+     ],
+     "en": "Yesterday the children walked in the park."
+    },
+    {
+     "prompt": "Где Вы отдыха́___?",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ли"
+     ],
+     "en": "Where did you spend your holiday?"
+    },
+    {
+     "prompt": "Ната́ша, что ты вчера́ де́ла___?",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ла"
+     ],
+     "en": "Natasha, what did you do yesterday?"
+    },
+    {
+     "prompt": "Ра́ньше Вита́лий жи___ в Москве́.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–л"
+     ],
+     "en": "Before, Vitaly lived in Moscow."
+    },
+    {
+     "prompt": "Ра́ньше мы жи___ в Герма́нии.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ли"
+     ],
+     "en": "Before, we lived in Germany."
+    },
+    {
+     "prompt": "Никола́й, что ты де́ла___ вчера́?",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–л"
+     ],
+     "en": "Nikolay, what did you do yesterday?"
+    },
+    {
+     "prompt": "Мари́на, где ты рабо́та___ ра́ньше?",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ла"
+     ],
+     "en": "Marina, where did you work before?"
+    },
+    {
+     "prompt": "Михаи́л, ты чита́___ рома́н «Идио́т»?",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–л"
+     ],
+     "en": "Mikhail, have you read the novel «The Idiot»?"
+    },
+    {
+     "prompt": "Ра́ньше мы покупа́___ проду́кты на ры́нке.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ли"
+     ],
+     "en": "Before, we bought groceries at the market."
+    },
+    {
+     "prompt": "Ната́ша, ты смотре́___ фильм «Казино́ Роя́ль»?",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ла"
+     ],
+     "en": "Natasha, have you seen the film «Casino Royale»?"
+    },
+    {
+     "prompt": "Вчера́ мы не рабо́та___.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ли"
+     ],
+     "en": "Yesterday we didn't work."
+    },
+    {
+     "prompt": "Вчера́ Анто́н ужи́на___ в рестора́не.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–л"
+     ],
+     "en": "Yesterday Anton had dinner in a restaurant."
+    },
+    {
+     "prompt": "Что они́ де́ла___ вчера́?",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ли"
+     ],
+     "en": "What did they do yesterday?"
+    },
+    {
+     "prompt": "Никола́й Петро́вич, Вы меня́ спра́шива___? – Да.",
+     "options": [
+      "–л",
+      "–ла",
+      "–ли"
+     ],
+     "answers": [
+      "–ли"
+     ],
+     "en": "Nikolay Petrovich, did you ask for me? – Yes."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 102,
+   "instruction": "Fill in the blanks with the correct form of the verbs in brackets (past or present).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Вчера́ Ната́ша ___ (рабо́тать), а сего́дня она́ ___ (отдыха́ть).",
+     "answers": [
+      "рабо́тала / отдыха́ет"
+     ],
+     "en": "Yesterday Natasha worked, and today she is resting."
+    },
+    {
+     "prompt": "Анто́н, ты вчера́ ___ (смотре́ть) но́вости? – Нет, не ___ (смотре́ть).",
+     "answers": [
+      "смотре́л / смотре́л"
+     ],
+     "en": "Anton, did you watch the news yesterday? – No, I didn't."
+    },
+    {
+     "prompt": "Что сейча́с ___ (де́лать) Анто́н? – Он ___ (смотре́ть) но́вости.",
+     "answers": [
+      "де́лает / смо́трит"
+     ],
+     "en": "What is Anton doing now? – He is watching the news."
+    },
+    {
+     "prompt": "Ра́ньше И́горь ___ (кури́ть), а сейча́с не ___ (кури́ть).",
+     "answers": [
+      "кури́л / ку́рит"
+     ],
+     "en": "Before, Igor smoked, but now he doesn't smoke."
+    },
+    {
+     "prompt": "Ма́ша, что ты сейча́с ___ (де́лать)? – Я ___ (слу́шать) ра́дио.",
+     "answers": [
+      "де́лаешь / слу́шаю"
+     ],
+     "en": "Masha, what are you doing now? – I am listening to the radio."
+    },
+    {
+     "prompt": "Ра́ньше мы ___ (жить) в Берли́не, а сейча́с ___ (жить) в Мю́нхене.",
+     "answers": [
+      "жи́ли / живём"
+     ],
+     "en": "Before, we lived in Berlin, and now we live in Munich."
+    },
+    {
+     "prompt": "Андре́й, что ты ___ (де́лать) вчера́? – Вчера́ я ___ (рабо́тать). – А что ты ___ (де́лать) сейча́с? – Сейча́с я ___ (игра́ть) на компью́тере.",
+     "answers": [
+      "де́лал / рабо́тал / де́лаешь / игра́ю"
+     ],
+     "en": "Andrey, what did you do yesterday? – Yesterday I worked. – And what are you doing now? – Now I am playing on the computer."
+    },
+    {
+     "prompt": "Ра́ньше Мари́на ___ (жить) в Но́вгороде, а сейча́с она́ ___ (жить) в Петербу́рге.",
+     "answers": [
+      "жила́ / живёт"
+     ],
+     "en": "Before, Marina lived in Novgorod, and now she lives in Petersburg."
+    },
+    {
+     "prompt": "Что сейча́с ___ (де́лать) де́ти? – Они́ ___ (смотре́ть) телеви́зор.",
+     "answers": [
+      "де́лают / смо́трят"
+     ],
+     "en": "What are the children doing now? – They are watching TV."
+    },
+    {
+     "prompt": "Что вчера́ ___ (де́лать) де́ти? – Они́ ___ (гуля́ть), ___ (игра́ть) на компью́тере и ___ (смотре́ть) телеви́зор.",
+     "answers": [
+      "де́лали / гуля́ли / игра́ли / смотре́ли"
+     ],
+     "en": "What did the children do yesterday? – They walked, played on the computer and watched TV."
+    },
+    {
+     "prompt": "Ра́ньше Ри́чард ___ (жить) в Кана́де, а сейча́с он ___ (жить) в Аме́рике в Вашингто́не.",
+     "answers": [
+      "жил / живёт"
+     ],
+     "en": "Before, Richard lived in Canada, and now he lives in America, in Washington."
+    },
+    {
+     "prompt": "Ра́ньше она́ не ___ (понима́ть) тебя́, а сейча́с ___ (понима́ть).",
+     "answers": [
+      "понима́ла / понима́ет"
+     ],
+     "en": "Before, she didn't understand you, but now she understands."
+    },
+    {
+     "prompt": "Где сейча́с Све́та и Кири́лл? – Они́ сейча́с в теа́тре ___ (смотре́ть) спекта́кль.",
+     "answers": [
+      "смо́трят"
+     ],
+     "en": "Where are Sveta and Kirill now? – They are at the theatre now, watching a play."
+    },
+    {
+     "prompt": "Вчера́ Све́та и Кири́лл ___ (смотре́ть) спекта́кль в теа́тре.",
+     "answers": [
+      "смотре́ли"
+     ],
+     "en": "Yesterday Sveta and Kirill watched a play at the theatre."
+    },
+    {
+     "prompt": "Вчера́ метро́ не ___ (рабо́тать), а сего́дня ___ (рабо́тать).",
+     "answers": [
+      "рабо́тало / рабо́тает"
+     ],
+     "en": "Yesterday the metro didn't work, but today it works."
+    },
+    {
+     "prompt": "Та́ня, ты ___ (чита́ть) рома́н «Джейн Эйр»? – Нет, не ___ (чита́ть), но я ___ (смотре́ть) фильм.",
+     "answers": [
+      "чита́ла / чита́ла / смотре́ла"
+     ],
+     "en": "Tanya, have you read the novel «Jane Eyre»? – No, I haven't, but I have seen the film."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то Ви́ктор. Ты его́ не ___ (по́мнить)? Он ра́ньше ___ (рабо́тать) у нас в компа́нии.",
+     "answers": [
+      "по́мнишь / рабо́тал"
+     ],
+     "en": "Who is this? – This is Viktor. Don't you remember him? He used to work at our company."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 104,
+   "instruction": "Choose the correct form of the verb быть.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Вчера́ мы ___ в теа́тре.",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday we were at the theatre."
+    },
+    {
+     "prompt": "Ната́ша вчера́ ___ в фи́тнес-клу́бе на трениро́вке.",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Yesterday Natasha was at the fitness club at a workout."
+    },
+    {
+     "prompt": "Андре́й вчера́ ___ на вы́ставке.",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday Andrey was at an exhibition."
+    },
+    {
+     "prompt": "Ири́на, где ты вчера́ ___?",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Irina, where were you yesterday?"
+    },
+    {
+     "prompt": "Ви́ктор и Ната́ша вчера́ ___ в рестора́не.",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday Viktor and Natasha were in a restaurant."
+    },
+    {
+     "prompt": "Ива́н, ты вчера́ ___ в клу́бе?",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Ivan, were you at the club yesterday?"
+    },
+    {
+     "prompt": "Де́ти вчера́ ___ на спекта́кле.",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday the children were at a play."
+    },
+    {
+     "prompt": "Серге́й Ива́нович, когда́ Вы ___ в командиро́вке?",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Sergey Ivanovich, when were you on a business trip?"
+    },
+    {
+     "prompt": "Вчера́ Макси́м ___ на презента́ции в аге́нтстве «Турэкспре́сс».",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday Maxim was at a presentation at the «Turexpress» agency."
+    },
+    {
+     "prompt": "Ма́ша, где ты ___? – В магази́не.",
+     "options": [
+      "был",
+      "была",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Masha, where were you? – In a shop."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 105,
+   "instruction": "Fill in the blanks with УЖЕ / ЕЩЁ.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ты ___ смотре́л фильм «Та́кси 3»? – Да, ___ смотре́л.",
+     "answers": [
+      "уже́ / уже́"
+     ],
+     "en": "Have you already seen the film «Taxi 3»? – Yes, I have already seen it."
+    },
+    {
+     "prompt": "Ты ___ был в Эрмита́же? – Нет, ___ не был.",
+     "answers": [
+      "уже́ / ещё"
+     ],
+     "en": "Have you already been to the Hermitage? – No, not yet."
+    },
+    {
+     "prompt": "Ты ___ чита́л рома́н «Война́ и мир»? – Нет, ___ не чита́л.",
+     "answers": [
+      "уже́ / ещё"
+     ],
+     "en": "Have you already read the novel «War and Peace»? – No, not yet."
+    },
+    {
+     "prompt": "Ви́ктор, ты ___ был в клу́бе «Метро́»? – Да, ___ был.",
+     "answers": [
+      "уже́ / уже́"
+     ],
+     "en": "Viktor, have you already been to the «Metro» club? – Yes, I already have."
+    },
+    {
+     "prompt": "Ты ___ был в Москве́? – Нет, ___ не был.",
+     "answers": [
+      "уже́ / ещё"
+     ],
+     "en": "Have you already been to Moscow? – No, not yet."
+    },
+    {
+     "prompt": "Ната́ша, ты ___ обе́дала? – Нет, ___ не обе́дала.",
+     "answers": [
+      "уже́ / ещё"
+     ],
+     "en": "Natasha, have you already had lunch? – No, not yet."
+    },
+    {
+     "prompt": "Све́та, И́горь! Вы сего́дня ___ не смотре́ли но́вости? – Нет, ___ не смотре́ли. А что?",
+     "answers": [
+      "ещё / ещё"
+     ],
+     "en": "Sveta, Igor! Haven't you watched the news yet today? – No, not yet. Why?"
+    },
+    {
+     "prompt": "Де́ти сего́дня ___ гуля́ли? – Да, ___ гуля́ли.",
+     "answers": [
+      "уже́ / уже́"
+     ],
+     "en": "Have the children already been out for a walk today? – Yes, they already have."
+    },
+    {
+     "prompt": "Ты ___ был в Эрмита́же? – Нет, ___ не был.",
+     "answers": [
+      "уже́ / ещё"
+     ],
+     "en": "Have you already been to the Hermitage? – No, not yet."
+    },
+    {
+     "prompt": "Тома́с, ты ___ понима́ешь по-ру́сски? – Да, ___ понима́ю.",
+     "answers": [
+      "уже́ / уже́"
+     ],
+     "en": "Thomas, do you already understand Russian? – Yes, I already understand."
+    },
+    {
+     "prompt": "Ри́чард ___ говори́т по-ру́сски? – Нет, ___ не говори́т.",
+     "answers": [
+      "уже́ / ещё"
+     ],
+     "en": "Does Richard already speak Russian? – No, not yet."
+    },
+    {
+     "prompt": "Ты сего́дня ___ был в ба́нке? – Да, ___ был.",
+     "answers": [
+      "уже́ / уже́"
+     ],
+     "en": "Have you already been to the bank today? – Yes, I already have."
+    },
+    {
+     "prompt": "У тебя́ ___ есть биле́т? – Нет, ___ нет.",
+     "answers": [
+      "уже́ / ещё"
+     ],
+     "en": "Do you already have a ticket? – No, not yet."
+    },
+    {
+     "prompt": "У него́ ___ есть ви́за? – Да, ___ есть.",
+     "answers": [
+      "уже́ / уже́"
+     ],
+     "en": "Does he already have a visa? – Yes, he already has."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 107,
+   "instruction": "Choose the correct form of the verb быть in the construction «У меня… был/была/было/были».",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ра́ньше у него́ ___ маши́на.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Before, he had a car."
+    },
+    {
+     "prompt": "Вчера́ у меня́ ___ го́сти.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday I had guests."
+    },
+    {
+     "prompt": "У нас ___ вино́.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "We had wine."
+    },
+    {
+     "prompt": "У неё ___ вопро́с.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "She had a question."
+    },
+    {
+     "prompt": "У нас ___ пробле́ма.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "We had a problem."
+    },
+    {
+     "prompt": "Ра́ньше у них ___ да́ча.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Before, they had a summer cottage."
+    },
+    {
+     "prompt": "Вчера́ у меня́ ___ уро́к.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday I had a lesson."
+    },
+    {
+     "prompt": "Вчера́ у тебя́ ___ вре́мя?",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "Did you have time yesterday?"
+    },
+    {
+     "prompt": "Вчера́ у нас ___ пи́во.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "Yesterday we had beer."
+    },
+    {
+     "prompt": "Вчера́ у меня́ ___ друзья́.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday I had friends over."
+    },
+    {
+     "prompt": "У них ___ молоко́.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "They had milk."
+    },
+    {
+     "prompt": "У тебя́ ___ пробле́мы?",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Did you have problems?"
+    },
+    {
+     "prompt": "Ра́ньше у вас ___ соба́ка?",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Did you have a dog before?"
+    },
+    {
+     "prompt": "У неё ___ часы́.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "She had a watch."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 109,
+   "instruction": "Fill in the blanks with the correct form of the words in brackets (time of day, past of быть, place).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Сего́дня ___ (у́тро) Мари́на ___ (быть) ___ (трениро́вка) ___ (фи́тнес-клуб).",
+     "answers": [
+      "у́тром / была́ / на трениро́вке / в фи́тнес-клубе"
+     ],
+     "en": "This morning Marina was at a workout at the fitness club."
+    },
+    {
+     "prompt": "Вчера́ ___ (день) студе́нты ___ (быть) ___ (Эрмита́ж) ___ (экску́рсия).",
+     "answers": [
+      "днём / бы́ли / в Эрмита́же / на экску́рсии"
+     ],
+     "en": "Yesterday afternoon the students were at the Hermitage on an excursion."
+    },
+    {
+     "prompt": "Сего́дня ___ (день) Ната́ша ___ (быть) ___ (конфере́нция) ___ (институ́т).",
+     "answers": [
+      "днём / была́ / на конфере́нции / в институ́те"
+     ],
+     "en": "Today in the afternoon Natasha was at a conference at the institute."
+    },
+    {
+     "prompt": "Вчера́ ___ (ночь) мы ___ (быть) ___ (клуб) ___ (шо́у-програ́мма).",
+     "answers": [
+      "но́чью / бы́ли / в клу́бе / на шо́у-програ́мме"
+     ],
+     "en": "Last night we were at a club at a show."
+    },
+    {
+     "prompt": "Никола́й охра́нник. Обы́чно он ___ (рабо́тать) ___ (ночь) и ___ (отдыха́ть) ___ (день).",
+     "answers": [
+      "рабо́тает / но́чью / отдыха́ет / днём"
+     ],
+     "en": "Nikolay is a security guard. He usually works at night and rests during the day."
+    },
+    {
+     "prompt": "Вчера́ ___ (ве́чер) у нас до́ма ___ (быть) го́сти.",
+     "answers": [
+      "ве́чером / бы́ли"
+     ],
+     "en": "Yesterday evening we had guests at home."
+    },
+    {
+     "prompt": "Вчера́ ___ (ве́чер) мы ___ (быть) ___ (клуб) ___ (дискоте́ка).",
+     "answers": [
+      "ве́чером / бы́ли / в клу́бе / на дискоте́ке"
+     ],
+     "en": "Yesterday evening we were at a club at a disco."
+    },
+    {
+     "prompt": "Сего́дня ___ (у́тро) он ___ (за́втракать) ___ (кафе́).",
+     "answers": [
+      "у́тром / за́втракал / в кафе́"
+     ],
+     "en": "This morning he had breakfast in a café."
+    },
+    {
+     "prompt": "Сего́дня ___ (у́тро) у меня́ ___ (быть) встре́ча.",
+     "answers": [
+      "у́тром / была́"
+     ],
+     "en": "This morning I had a meeting."
+    },
+    {
+     "prompt": "Вчера́ ___ (день) друзья́ ___ (быть) ___ (стадио́н). Они́ ___ (смотре́ть) футбо́л.",
+     "answers": [
+      "днём / бы́ли / на стадио́не / смотре́ли"
+     ],
+     "en": "Yesterday afternoon my friends were at the stadium. They watched football."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 111,
+   "instruction": "Fill in the blanks with the correct form of the words in brackets (months, seasons, places).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ (Я) был о́тпуск ___ (ле́то) ___ (а́вгуст).",
+     "answers": [
+      "У меня́ / ле́том / в а́вгусте"
+     ],
+     "en": "I had my holiday in summer, in August."
+    },
+    {
+     "prompt": "Он был на мо́ре в Испа́нии ___ (май).",
+     "answers": [
+      "в ма́е"
+     ],
+     "en": "He was at the seaside in Spain in May."
+    },
+    {
+     "prompt": "Мы отдыха́ли ___ (Ту́рция) ___ (ию́нь).",
+     "answers": [
+      "в Ту́рции / в ию́не"
+     ],
+     "en": "We spent our holiday in Turkey in June."
+    },
+    {
+     "prompt": "___ (Она́) бы́ли экза́мены ___ (апре́ль).",
+     "answers": [
+      "У неё / в апре́ле"
+     ],
+     "en": "She had exams in April."
+    },
+    {
+     "prompt": "Ната́ша была́ ___ (командиро́вка) ___ (сентя́брь).",
+     "answers": [
+      "в командиро́вке / в сентябре́"
+     ],
+     "en": "Natasha was on a business trip in September."
+    },
+    {
+     "prompt": "Я был ___ (Ита́лия) ___ (о́сень) ___ (октя́брь).",
+     "answers": [
+      "в Ита́лии / о́сенью / в октябре́"
+     ],
+     "en": "I was in Italy in autumn, in October."
+    },
+    {
+     "prompt": "Тома́с был ___ (Петербу́рг) ___ (янва́рь).",
+     "answers": [
+      "в Петербу́рге / в январе́"
+     ],
+     "en": "Thomas was in Petersburg in January."
+    },
+    {
+     "prompt": "Ната́ша, когда́ ___ (ты) был о́тпуск? – ___ (Февра́ль). – А почему́ ___ (зима́)? – Потому́ что ___ (ле́то) я обы́чно рабо́таю.",
+     "answers": [
+      "у тебя́ / в феврале́ / зимо́й / ле́том"
+     ],
+     "en": "Natasha, when was your holiday? – In February. – And why in winter? – Because in summer I usually work."
+    },
+    {
+     "prompt": "___ (Ле́то) де́ти бы́ли ___ (дере́вня) ___ (да́ча).",
+     "answers": [
+      "Ле́том / в дере́вне / на да́че"
+     ],
+     "en": "In summer the children were at the summer cottage in the countryside."
+    },
+    {
+     "prompt": "Дире́ктор был ___ (командиро́вка) ___ (А́нглия) ___ (март).",
+     "answers": [
+      "в командиро́вке / в А́нглии / в ма́рте"
+     ],
+     "en": "The director was on a business trip in England in March."
+    },
+    {
+     "prompt": "Ива́н был ___ (Пари́ж) ___ (весна́) ___ (май).",
+     "answers": [
+      "в Пари́же / весно́й / в ма́е"
+     ],
+     "en": "Ivan was in Paris in spring, in May."
+    },
+    {
+     "prompt": "А́нна и Михаи́л бы́ли ___ (Герма́ния) ___ (ноя́брь).",
+     "answers": [
+      "в Герма́нии / в ноябре́"
+     ],
+     "en": "Anna and Mikhail were in Germany in November."
+    },
+    {
+     "prompt": "Ви́ктор был ___ (командиро́вка) ___ (А́встрия) ___ (о́сень) ___ (сентя́брь).",
+     "answers": [
+      "в командиро́вке / в А́встрии / о́сенью / в сентябре́"
+     ],
+     "en": "Viktor was on a business trip in Austria in autumn, in September."
+    },
+    {
+     "prompt": "Она́ была́ ___ (Аме́рика) ___ (дека́брь).",
+     "answers": [
+      "в Аме́рике / в декабре́"
+     ],
+     "en": "She was in America in December."
+    },
+    {
+     "prompt": "Когда́ ___ (вы) был о́тпуск? – ___ (Зима́) ___ (янва́рь).",
+     "answers": [
+      "у вас / Зимо́й / в январе́"
+     ],
+     "en": "When was your holiday? – In winter, in January."
+    },
+    {
+     "prompt": "Я был ___ (Ма́льта) ___ (весна́) ___ (апре́ль).",
+     "answers": [
+      "на Ма́льте / весно́й / в апре́ле"
+     ],
+     "en": "I was in Malta in spring, in April."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 113,
+   "instruction": "Change the present-tense sentences into the past tense, according to the model.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Сего́дня на у́лице дождь. → Вчера́ на у́лице ___.",
+     "answers": [
+      "был дождь"
+     ],
+     "en": "Yesterday it was raining outside."
+    },
+    {
+     "prompt": "Сего́дня среда́. → Вчера́ ___.",
+     "answers": [
+      "была́ среда́"
+     ],
+     "en": "Yesterday was Wednesday."
+    },
+    {
+     "prompt": "Мы в магази́не. → ___.",
+     "answers": [
+      "Мы бы́ли в магази́не."
+     ],
+     "en": "We were in the shop."
+    },
+    {
+     "prompt": "Здесь о́чередь. → Там ___.",
+     "answers": [
+      "была́ о́чередь"
+     ],
+     "en": "There was a queue there."
+    },
+    {
+     "prompt": "Зима́. → ___.",
+     "answers": [
+      "Была́ зима́."
+     ],
+     "en": "It was winter."
+    },
+    {
+     "prompt": "У́тро. → ___.",
+     "answers": [
+      "Бы́ло у́тро."
+     ],
+     "en": "It was morning."
+    },
+    {
+     "prompt": "Сейча́с здесь рестора́н. → Ра́ньше здесь ___.",
+     "answers": [
+      "был рестора́н"
+     ],
+     "en": "Before, there was a restaurant here."
+    },
+    {
+     "prompt": "Сего́дня на у́лице снег. → Вчера́ на у́лице ___.",
+     "answers": [
+      "был снег"
+     ],
+     "en": "Yesterday it was snowing outside."
+    },
+    {
+     "prompt": "Сейча́с здесь це́рковь. → Ра́ньше здесь ___.",
+     "answers": [
+      "была́ це́рковь"
+     ],
+     "en": "Before, there was a church here."
+    },
+    {
+     "prompt": "Ночь. → ___.",
+     "answers": [
+      "Была́ ночь."
+     ],
+     "en": "It was night."
+    },
+    {
+     "prompt": "Сего́дня четве́рг. → Вчера́ ___.",
+     "answers": [
+      "был четве́рг"
+     ],
+     "en": "Yesterday was Thursday."
+    },
+    {
+     "prompt": "Там ава́рия. → Вчера́ ___.",
+     "answers": [
+      "там была́ ава́рия",
+      "была́ ава́рия"
+     ],
+     "en": "Yesterday there was an accident there."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 114,
+   "instruction": "Choose the correct form of the verb быть.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Вчера́ на у́лице ___ дождь.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday it was raining outside."
+    },
+    {
+     "prompt": "В Москве́ ___ день, в Вашингто́не уже́ ___ ночь.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "был / была́"
+     ],
+     "en": "In Moscow it was day, in Washington it was already night."
+    },
+    {
+     "prompt": "Вчера́ на у́лице ___ со́лнце.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "Yesterday it was sunny outside."
+    },
+    {
+     "prompt": "Вчера́ на у́лице ___ снег.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday it was snowing outside."
+    },
+    {
+     "prompt": "Ра́ньше здесь ___ о́зеро.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "Before, there was a lake here."
+    },
+    {
+     "prompt": "Вчера́ ___ среда́.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Yesterday was Wednesday."
+    },
+    {
+     "prompt": "В Австра́лии ___ ле́то, а в Росси́и ___ зима́.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "бы́ло / была́"
+     ],
+     "en": "In Australia it was summer, and in Russia it was winter."
+    },
+    {
+     "prompt": "Магази́ны не рабо́тали, пото́му что уже́ ___ ночь.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "The shops didn't work because it was already night."
+    },
+    {
+     "prompt": "Где ты был так до́лго? – В магази́не. Там ___ о́чередь.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Where have you been for so long? – In the shop. There was a queue there."
+    },
+    {
+     "prompt": "Вчера́ ___ понеде́льник.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday was Monday."
+    },
+    {
+     "prompt": "Вчера́ метро́ не рабо́тало. Там ___ ава́рия.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Yesterday the metro didn't work. There was an accident there."
+    },
+    {
+     "prompt": "Ра́ньше здесь ___ це́рковь.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Before, there was a church here."
+    },
+    {
+     "prompt": "Ра́ньше здесь ___ мо́ре.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "Before, there was a sea here."
+    },
+    {
+     "prompt": "Ра́ньше на Ма́рсе ___ жизнь.",
+     "options": [
+      "был",
+      "была",
+      "было"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Before, there was life on Mars."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 116,
+   "instruction": "Change the present-tense sentences into the past tense, according to the model.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Э́то ва́жно. → ___.",
+     "answers": [
+      "Э́то бы́ло ва́жно."
+     ],
+     "en": "This was important."
+    },
+    {
+     "prompt": "Здесь ску́чно. → Там ___.",
+     "answers": [
+      "бы́ло ску́чно"
+     ],
+     "en": "It was boring there."
+    },
+    {
+     "prompt": "Сего́дня на у́лице хо́лодно. → Вчера́ на у́лице ___.",
+     "answers": [
+      "бы́ло хо́лодно"
+     ],
+     "en": "Yesterday it was cold outside."
+    },
+    {
+     "prompt": "Э́то не о́чень тру́дно. → ___.",
+     "answers": [
+      "Э́то бы́ло не о́чень тру́дно."
+     ],
+     "en": "It wasn't very difficult."
+    },
+    {
+     "prompt": "Сего́дня жа́рко! → Вчера́ ___.",
+     "answers": [
+      "бы́ло жа́рко"
+     ],
+     "en": "Yesterday it was hot!"
+    },
+    {
+     "prompt": "У меня́ в ко́мнате хо́лодно. → Вчера́ ___.",
+     "answers": [
+      "у меня́ в ко́мнате бы́ло хо́лодно"
+     ],
+     "en": "Yesterday it was cold in my room."
+    },
+    {
+     "prompt": "Э́то до́рого. → ___.",
+     "answers": [
+      "Э́то бы́ло до́рого."
+     ],
+     "en": "It was expensive."
+    },
+    {
+     "prompt": "О́чень интере́сно! → ___.",
+     "answers": [
+      "Бы́ло о́чень интере́сно."
+     ],
+     "en": "It was very interesting!"
+    },
+    {
+     "prompt": "Э́то хорошо́. → ___.",
+     "answers": [
+      "Э́то бы́ло хорошо́."
+     ],
+     "en": "It was good."
+    },
+    {
+     "prompt": "Здесь опа́сно! → Там ___.",
+     "answers": [
+      "бы́ло опа́сно"
+     ],
+     "en": "It was dangerous there."
+    },
+    {
+     "prompt": "Э́то ужа́сно! → ___.",
+     "answers": [
+      "Э́то бы́ло ужа́сно!"
+     ],
+     "en": "It was terrible!"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "page": 116,
+   "instruction": "Choose the correct form of the verb быть.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ива́н, у тебя́ вчера́ ___ трениро́вка?",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Ivan, did you have a workout yesterday?"
+    },
+    {
+     "prompt": "Вчера́ на у́лице ___ дождь.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday it was raining outside."
+    },
+    {
+     "prompt": "Э́то ___ так легко́!",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "It was not so easy!"
+    },
+    {
+     "prompt": "Магази́ны не рабо́тали, пото́му что уже́ ___ ночь.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "The shops didn't work because it was already night."
+    },
+    {
+     "prompt": "Вчера́ у нас в магази́не ___ ски́дки.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday we had discounts in our shop."
+    },
+    {
+     "prompt": "Вчера́ у меня́ до́ма ___ го́сти.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday I had guests at home."
+    },
+    {
+     "prompt": "Но́чью у нас в ко́мнате ___ хо́лодно.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "At night it was cold in our room."
+    },
+    {
+     "prompt": "Вчера́ днём у меня́ ___ встре́ча.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Yesterday afternoon I had a meeting."
+    },
+    {
+     "prompt": "Вчера́ мы ___ клу́бе.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday we were at the club."
+    },
+    {
+     "prompt": "Там ___ ску́чно.",
+     "options": [
+      "был",
+      "была",
+      "было",
+      "были"
+     ],
+     "answers": [
+      "бы́ло"
+     ],
+     "en": "It was boring there."
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "page": 118,
+   "instruction": "Fill in the blanks with the correct form of the words in brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ро́берт, ты о́чень хорошо́ говори́шь по-ру́сски! Где ты ___ (изуча́ть) ру́сский?",
+     "answers": [
+      "изуча́л"
+     ],
+     "en": "Robert, you speak Russian very well! Where did you study Russian?"
+    },
+    {
+     "prompt": "Мари́на, где ты ___ (быть) так до́лго?! Тебя́ ___ (спра́шивать) дире́ктор.",
+     "answers": [
+      "была́ / спра́шивал"
+     ],
+     "en": "Marina, where have you been for so long?! The director was asking for you."
+    },
+    {
+     "prompt": "О́льга, у тебя́ уже́ ___ (быть) о́тпуск? – Да. – А когда́? – ___ (Март).",
+     "answers": [
+      "был / в ма́рте"
+     ],
+     "en": "Olga, have you already had your holiday? – Yes. – And when? – In March."
+    },
+    {
+     "prompt": "Вчера́ ___ (ве́чер) у нас до́ма не ___ (рабо́тать) интерне́т.",
+     "answers": [
+      "ве́чером / рабо́тал"
+     ],
+     "en": "Yesterday evening the internet didn't work at our home."
+    },
+    {
+     "prompt": "Сего́дня ___ (ночь) у меня́ в ко́мнате ___ (быть) о́чень жа́рко.",
+     "answers": [
+      "но́чью / бы́ло"
+     ],
+     "en": "Tonight it was very hot in my room."
+    },
+    {
+     "prompt": "Где вы ___ (быть) так до́лго? – ___ (Магази́н). Там ___ (быть) о́чередь.",
+     "answers": [
+      "бы́ли / В магази́не / была́"
+     ],
+     "en": "Where have you been for so long? – In the shop. There was a queue there."
+    },
+    {
+     "prompt": "Вчера́ у нас в магази́не ___ (быть) ски́дки.",
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday we had discounts in our shop."
+    },
+    {
+     "prompt": "___ (О́сень) ___ (сентя́брь) Никола́й ___ (быть) в командиро́вке в Кита́е.",
+     "answers": [
+      "О́сенью / в сентябре́ / был"
+     ],
+     "en": "In autumn, in September, Nikolay was on a business trip in China."
+    },
+    {
+     "prompt": "Что вы ___ (де́лать) вчера́ ___ (день)? – ___ (День) мы ___ (быть) ___ (экску́рсия).",
+     "answers": [
+      "де́лали / днём / Днём / бы́ли / на экску́рсии"
+     ],
+     "en": "What did you do yesterday afternoon? – In the afternoon we were on an excursion."
+    },
+    {
+     "prompt": "Где Никола́й сейча́с ___ (рабо́тать)? – Он ___ (рабо́тать) ___ (мэ́рия). – А где он ___ (рабо́тать) ра́ньше? – ___ (Институ́т).",
+     "answers": [
+      "рабо́тает / рабо́тает / в мэ́рии / рабо́тал / В институ́те"
+     ],
+     "en": "Where does Nikolay work now? – He works at the city hall. – And where did he work before? – At the institute."
+    },
+    {
+     "prompt": "Ната́ша, ты уже́ ___ (смотре́ть) фильм «Тури́ст»? – Нет, ещё не ___ (смотре́ть). А кто там игра́ет? – Там игра́ют Джо́нни Депп и Андже́лина Джо́ли.",
+     "answers": [
+      "смотре́ла / смотре́ла"
+     ],
+     "en": "Natasha, have you already seen the film «The Tourist»? – No, not yet. And who plays in it? – Johnny Depp and Angelina Jolie play in it."
+    },
+    {
+     "prompt": "Тома́с, где ты сейча́с ___ (жить)? – Я ___ (жить) ___ (Швейца́рия) ___ (Жене́ва). – А где ты ___ (жить) ра́ньше? – Ра́ньше я ___ (жить) ___ (Ита́лия) ___ (Рим).",
+     "answers": [
+      "живёшь / живу́ / в Швейца́рии / в Жене́ве / жил / жил / в Ита́лии / в Ри́ме"
+     ],
+     "en": "Thomas, where do you live now? – I live in Switzerland, in Geneva. – And where did you live before? – Before, I lived in Italy, in Rome."
+    },
+    {
+     "prompt": "___ (Ты) есть сестра́? – Да, есть. – Как ___ (она́) зову́т? – ___ (Она́) зову́т Мари́на. – Где она́ сейча́с ___ (жить)? – ___ (А́нглия) ___ (Ло́ндон). А ра́ньше она́ ___ (жить) ___ (Манче́стер).",
+     "answers": [
+      "У тебя́ / её / Её / живёт / В А́нглии / в Ло́ндоне / жила́ / в Манче́стере"
+     ],
+     "en": "Do you have a sister? – Yes. – What is her name? – Her name is Marina. – Where does she live now? – In England, in London. And before she lived in Manchester."
+    },
+    {
+     "prompt": "Де́ти вчера́ не ___ (гуля́ть), пото́му что на у́лице ___ (быть) хо́лодно.",
+     "answers": [
+      "гуля́ли / бы́ло"
+     ],
+     "en": "The children didn't go for a walk yesterday because it was cold outside."
+    },
+    {
+     "prompt": "Вчера́ ___ (день) метро́ не ___ (рабо́тать), пото́му что там ___ (быть) ава́рия.",
+     "answers": [
+      "днём / рабо́тало / была́"
+     ],
+     "en": "Yesterday afternoon the metro didn't work because there was an accident."
+    },
+    {
+     "prompt": "Сего́дня ___ (день) ___ (быть) о́чень жа́рко! А ___ (мы) ___ (о́фис) не ___ (рабо́тать) кондицио́нер. Э́то ___ (быть) ужа́сно!",
+     "answers": [
+      "днём / бы́ло / у нас / в о́фисе / рабо́тал / бы́ло"
+     ],
+     "en": "Today in the afternoon it was very hot! And in our office the air conditioner didn't work. It was terrible!"
+    }
+   ]
+  }
+ ]
+}

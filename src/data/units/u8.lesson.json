@@ -1,0 +1,1825 @@
+{
+ "vocab": [
+  {
+   "ru": "сиде́ть",
+   "en": "to sit; to stay (at home)",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я сижу́, ты сиди́шь, они́ сидя́т)",
+   "page": 160
+  },
+  {
+   "ru": "ви́деть",
+   "en": "to see",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я ви́жу, ты ви́дишь, они́ ви́дят)",
+   "page": 160
+  },
+  {
+   "ru": "плати́ть",
+   "en": "to pay",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я плачу́, ты пла́тишь, они́ пла́тят); + за что? (за + acc.)",
+   "page": 160
+  },
+  {
+   "ru": "звони́ть",
+   "en": "to call, to phone",
+   "pos": "verb",
+   "gram": "verb, 2nd conj.; + куда? (в / на + acc.)",
+   "page": 165
+  },
+  {
+   "ru": "писа́ть",
+   "en": "to write",
+   "pos": "verb",
+   "gram": "verb; + что? + куда? (я пишу́, он пи́шет, мы пи́шем)",
+   "page": 166
+  },
+  {
+   "ru": "опа́здывать",
+   "en": "to be late",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я опа́здываю); + куда? (в / на + acc.)",
+   "page": 165
+  },
+  {
+   "ru": "хоте́ть",
+   "en": "to want",
+   "pos": "verb",
+   "gram": "verb (я хочу́, он хо́чет, мы хоти́м, они́ хотя́т); + куда?",
+   "page": 165
+  },
+  {
+   "ru": "ходи́ть",
+   "en": "to go, to walk (regularly, there and back)",
+   "pos": "verb",
+   "gram": "verb, 2nd conj., multidirectional (я хожу́, ты хо́дишь, они́ хо́дят; past ходи́л)",
+   "page": 170
+  },
+  {
+   "ru": "идти́",
+   "en": "to go (one way, now or a definite plan)",
+   "pos": "verb",
+   "gram": "verb, 1st conj., unidirectional (я иду́, ты идёшь, они́ иду́т)",
+   "page": 170
+  },
+  {
+   "ru": "люби́ть",
+   "en": "to love, to like",
+   "pos": "verb",
+   "gram": "verb, 2nd conj. (я люблю́, ты лю́бишь)",
+   "page": 160
+  },
+  {
+   "ru": "понима́ть",
+   "en": "to understand",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я понима́ю)",
+   "page": 160
+  },
+  {
+   "ru": "по́мнить",
+   "en": "to remember",
+   "pos": "verb",
+   "gram": "verb (я по́мню)",
+   "page": 162
+  },
+  {
+   "ru": "де́лать",
+   "en": "to do, to make",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я де́лаю, ты де́лаешь)",
+   "page": 161
+  },
+  {
+   "ru": "повторя́ть",
+   "en": "to repeat, to review",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я повторя́ю)",
+   "page": 161
+  },
+  {
+   "ru": "чита́ть",
+   "en": "to read",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я чита́ю)",
+   "page": 161
+  },
+  {
+   "ru": "ду́мать",
+   "en": "to think",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я ду́маю, ты ду́маешь)",
+   "page": 161
+  },
+  {
+   "ru": "ждать",
+   "en": "to wait (for)",
+   "pos": "verb",
+   "gram": "verb (он ждёт)",
+   "page": 161
+  },
+  {
+   "ru": "рабо́тать",
+   "en": "to work",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я рабо́таю)",
+   "page": 161
+  },
+  {
+   "ru": "отдыха́ть",
+   "en": "to rest, to be on holiday",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (они́ отдыха́ют)",
+   "page": 166
+  },
+  {
+   "ru": "за́втракать",
+   "en": "to have breakfast",
+   "pos": "verb",
+   "gram": "verb, 1st conj.",
+   "page": 165
+  },
+  {
+   "ru": "обе́дать",
+   "en": "to have lunch",
+   "pos": "verb",
+   "gram": "verb, 1st conj.",
+   "page": 175
+  },
+  {
+   "ru": "смотре́ть",
+   "en": "to watch, to look at",
+   "pos": "verb",
+   "gram": "verb (я смотрю́)",
+   "page": 172
+  },
+  {
+   "ru": "знать",
+   "en": "to know",
+   "pos": "verb",
+   "gram": "verb, 1st conj. (я зна́ю, ты зна́ешь)",
+   "page": 162
+  },
+  {
+   "ru": "сто́ить",
+   "en": "to cost",
+   "pos": "verb",
+   "gram": "verb (сто́ит, стоя́т)",
+   "page": 162
+  },
+  {
+   "ru": "мечта́ть",
+   "en": "to dream (of)",
+   "pos": "verb",
+   "gram": "verb, 1st conj.; мечта́ть о + prep.",
+   "page": 166
+  },
+  {
+   "ru": "жить",
+   "en": "to live",
+   "pos": "verb",
+   "gram": "verb (он живёт, они́ живу́т)",
+   "page": 165
+  },
+  {
+   "ru": "быть",
+   "en": "to be",
+   "pos": "verb",
+   "gram": "verb (past был, была́, бы́ли; future бу́ду, бу́дешь)",
+   "page": 160
+  },
+  {
+   "ru": "ме́сто",
+   "en": "place, seat",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 160
+  },
+  {
+   "ru": "сестра́",
+   "en": "sister",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 160
+  },
+  {
+   "ru": "океа́н",
+   "en": "ocean",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 160
+  },
+  {
+   "ru": "кафе́",
+   "en": "cafe",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 160
+  },
+  {
+   "ru": "рабо́та",
+   "en": "work, job",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 160
+  },
+  {
+   "ru": "библиоте́ка",
+   "en": "library",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 161
+  },
+  {
+   "ru": "экза́мен",
+   "en": "exam",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 161
+  },
+  {
+   "ru": "интерне́т",
+   "en": "the Internet",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 161
+  },
+  {
+   "ru": "грамма́тика",
+   "en": "grammar",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 161
+  },
+  {
+   "ru": "но́вости",
+   "en": "news",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 161
+  },
+  {
+   "ru": "выходны́е",
+   "en": "weekend, days off",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 161
+  },
+  {
+   "ru": "суббо́та",
+   "en": "Saturday",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 161
+  },
+  {
+   "ru": "понеде́льник",
+   "en": "Monday",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 161
+  },
+  {
+   "ru": "пя́тница",
+   "en": "Friday",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 162
+  },
+  {
+   "ru": "воскресе́нье",
+   "en": "Sunday",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 181
+  },
+  {
+   "ru": "шокола́д",
+   "en": "chocolate",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 161
+  },
+  {
+   "ru": "дие́та",
+   "en": "diet",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 161
+  },
+  {
+   "ru": "здоро́вье",
+   "en": "health",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 161
+  },
+  {
+   "ru": "телефо́н",
+   "en": "telephone",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 162
+  },
+  {
+   "ru": "очки́",
+   "en": "glasses, spectacles",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 162
+  },
+  {
+   "ru": "компа́ния",
+   "en": "company",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 162
+  },
+  {
+   "ru": "биле́т",
+   "en": "ticket",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 165
+  },
+  {
+   "ru": "друг",
+   "en": "friend",
+   "pos": "noun",
+   "gram": "m. (pl. друзья́)",
+   "page": 162
+  },
+  {
+   "ru": "кварти́ра",
+   "en": "flat, apartment",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 162
+  },
+  {
+   "ru": "вода́",
+   "en": "water",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 162
+  },
+  {
+   "ru": "газ",
+   "en": "gas",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 162
+  },
+  {
+   "ru": "электри́чество",
+   "en": "electricity",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 162
+  },
+  {
+   "ru": "у́жин",
+   "en": "dinner",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 163
+  },
+  {
+   "ru": "терпе́ние",
+   "en": "patience",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 163
+  },
+  {
+   "ru": "сюрпри́з",
+   "en": "surprise",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 163
+  },
+  {
+   "ru": "секре́т",
+   "en": "secret",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 163
+  },
+  {
+   "ru": "метро́",
+   "en": "metro, tube",
+   "pos": "noun",
+   "gram": "n., indeclinable",
+   "page": 162
+  },
+  {
+   "ru": "термина́л",
+   "en": "terminal (payment machine)",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 162
+  },
+  {
+   "ru": "клуб",
+   "en": "club",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 164
+  },
+  {
+   "ru": "дискоте́ка",
+   "en": "disco",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 164
+  },
+  {
+   "ru": "музе́й",
+   "en": "museum",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 164
+  },
+  {
+   "ru": "экску́рсия",
+   "en": "excursion, tour",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 164
+  },
+  {
+   "ru": "мо́ре",
+   "en": "sea",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 164
+  },
+  {
+   "ru": "теа́тр",
+   "en": "theatre",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 165
+  },
+  {
+   "ru": "премье́ра",
+   "en": "premiere, new production",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 165
+  },
+  {
+   "ru": "институ́т",
+   "en": "institute, university",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 165
+  },
+  {
+   "ru": "ле́кция",
+   "en": "lecture",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 165
+  },
+  {
+   "ru": "письмо́",
+   "en": "letter",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 166
+  },
+  {
+   "ru": "статья́",
+   "en": "article",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 166
+  },
+  {
+   "ru": "газе́та",
+   "en": "newspaper",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 166
+  },
+  {
+   "ru": "о́тпуск",
+   "en": "holiday, leave",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 166
+  },
+  {
+   "ru": "бале́т",
+   "en": "ballet",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 166
+  },
+  {
+   "ru": "о́пера",
+   "en": "opera",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 166
+  },
+  {
+   "ru": "пое́здка",
+   "en": "trip",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 166
+  },
+  {
+   "ru": "ви́за",
+   "en": "visa",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 166
+  },
+  {
+   "ru": "цирк",
+   "en": "circus",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 167
+  },
+  {
+   "ru": "встре́ча",
+   "en": "meeting",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 167
+  },
+  {
+   "ru": "вы́ставка",
+   "en": "exhibition",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 168
+  },
+  {
+   "ru": "филармо́ния",
+   "en": "philharmonic hall",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 168
+  },
+  {
+   "ru": "конце́рт",
+   "en": "concert",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 168
+  },
+  {
+   "ru": "о́фис",
+   "en": "office",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 168
+  },
+  {
+   "ru": "банк",
+   "en": "bank",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 169
+  },
+  {
+   "ru": "презента́ция",
+   "en": "presentation",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 169
+  },
+  {
+   "ru": "магази́н",
+   "en": "shop",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 171
+  },
+  {
+   "ru": "трениро́вка",
+   "en": "training session, workout",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 171
+  },
+  {
+   "ru": "телеви́зор",
+   "en": "TV set",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 172
+  },
+  {
+   "ru": "фильм",
+   "en": "film",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 172
+  },
+  {
+   "ru": "парк",
+   "en": "park",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 176
+  },
+  {
+   "ru": "рестора́н",
+   "en": "restaurant",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 173
+  },
+  {
+   "ru": "футбо́л",
+   "en": "football",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 177
+  },
+  {
+   "ru": "стадио́н",
+   "en": "stadium",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 178
+  },
+  {
+   "ru": "да́ча",
+   "en": "dacha, country house",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 183
+  },
+  {
+   "ru": "вре́мя",
+   "en": "time",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 170
+  },
+  {
+   "ru": "жизнь",
+   "en": "life",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 170
+  },
+  {
+   "ru": "дождь",
+   "en": "rain",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 170
+  },
+  {
+   "ru": "ребёнок",
+   "en": "child",
+   "pos": "noun",
+   "gram": "m. (pl. де́ти)",
+   "page": 170
+  },
+  {
+   "ru": "спекта́кль",
+   "en": "performance, play",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 181
+  },
+  {
+   "ru": "пла́тье",
+   "en": "dress",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 181
+  },
+  {
+   "ru": "пи́во",
+   "en": "beer",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 181
+  },
+  {
+   "ru": "вино́",
+   "en": "wine",
+   "pos": "noun",
+   "gram": "n.",
+   "page": 181
+  },
+  {
+   "ru": "я́блоко",
+   "en": "apple",
+   "pos": "noun",
+   "gram": "n. (pl. я́блоки)",
+   "page": 181
+  },
+  {
+   "ru": "ру́чка",
+   "en": "pen",
+   "pos": "noun",
+   "gram": "f.",
+   "page": 182
+  },
+  {
+   "ru": "часы́",
+   "en": "watch, clock",
+   "pos": "noun",
+   "gram": "pl. only",
+   "page": 183
+  },
+  {
+   "ru": "го́род",
+   "en": "city, town",
+   "pos": "noun",
+   "gram": "m.",
+   "page": 181
+  },
+  {
+   "ru": "где",
+   "en": "where (location)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "куда́",
+   "en": "where to (direction)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "здесь",
+   "en": "here",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "сюда́",
+   "en": "(to) here",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "там",
+   "en": "there",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "туда́",
+   "en": "(to) there",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "до́ма",
+   "en": "at home",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "домо́й",
+   "en": "(to) home",
+   "pos": "adverb",
+   "gram": null,
+   "page": 164
+  },
+  {
+   "ru": "всегда́",
+   "en": "always",
+   "pos": "adverb",
+   "gram": null,
+   "page": 160
+  },
+  {
+   "ru": "ча́сто",
+   "en": "often",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "ре́дко",
+   "en": "rarely",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "иногда́",
+   "en": "sometimes",
+   "pos": "adverb",
+   "gram": null,
+   "page": 171
+  },
+  {
+   "ru": "никогда́",
+   "en": "never",
+   "pos": "adverb",
+   "gram": null,
+   "page": 160
+  },
+  {
+   "ru": "обы́чно",
+   "en": "usually",
+   "pos": "adverb",
+   "gram": null,
+   "page": 160
+  },
+  {
+   "ru": "опя́ть",
+   "en": "again",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "ско́ро",
+   "en": "soon",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "ра́ньше",
+   "en": "before, earlier",
+   "pos": "adverb",
+   "gram": null,
+   "page": 162
+  },
+  {
+   "ru": "пло́хо",
+   "en": "badly, poorly",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "хорошо́",
+   "en": "well",
+   "pos": "adverb",
+   "gram": null,
+   "page": 160
+  },
+  {
+   "ru": "о́чень",
+   "en": "very",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "темно́",
+   "en": "dark (it is dark)",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "по́здно",
+   "en": "late",
+   "pos": "adverb",
+   "gram": null,
+   "page": 172
+  },
+  {
+   "ru": "до́лго",
+   "en": "for a long time",
+   "pos": "adverb",
+   "gram": null,
+   "page": 165
+  },
+  {
+   "ru": "пешко́м",
+   "en": "on foot",
+   "pos": "adverb",
+   "gram": null,
+   "page": 170
+  },
+  {
+   "ru": "вку́сно",
+   "en": "tasty, delicious",
+   "pos": "adverb",
+   "gram": null,
+   "page": 163
+  },
+  {
+   "ru": "ва́жно",
+   "en": "important",
+   "pos": "adverb",
+   "gram": null,
+   "page": 163
+  },
+  {
+   "ru": "специа́льно",
+   "en": "specially",
+   "pos": "adverb",
+   "gram": null,
+   "page": 163
+  },
+  {
+   "ru": "сейча́с",
+   "en": "now",
+   "pos": "adverb",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "вчера́",
+   "en": "yesterday",
+   "pos": "adverb",
+   "gram": null,
+   "page": 171
+  },
+  {
+   "ru": "за́втра",
+   "en": "tomorrow",
+   "pos": "adverb",
+   "gram": null,
+   "page": 172
+  },
+  {
+   "ru": "сего́дня",
+   "en": "today",
+   "pos": "adverb",
+   "gram": null,
+   "page": 172
+  },
+  {
+   "ru": "ве́чером",
+   "en": "in the evening",
+   "pos": "adverb",
+   "gram": null,
+   "page": 171
+  },
+  {
+   "ru": "для",
+   "en": "for (a gift, benefit)",
+   "pos": "preposition",
+   "gram": "+ gen.",
+   "page": 163
+  },
+  {
+   "ru": "за",
+   "en": "for (a price, thanks)",
+   "pos": "preposition",
+   "gram": "+ acc.",
+   "page": 162
+  },
+  {
+   "ru": "потому́ что",
+   "en": "because",
+   "pos": "conjunction",
+   "gram": null,
+   "page": 165
+  },
+  {
+   "ru": "э́тот",
+   "en": "this (m.)",
+   "pos": "pronoun",
+   "gram": "m.",
+   "page": 180
+  },
+  {
+   "ru": "э́та",
+   "en": "this (f.)",
+   "pos": "pronoun",
+   "gram": "f.",
+   "page": 180
+  },
+  {
+   "ru": "э́то",
+   "en": "this (n.)",
+   "pos": "pronoun",
+   "gram": "n.",
+   "page": 180
+  },
+  {
+   "ru": "э́ти",
+   "en": "these",
+   "pos": "pronoun",
+   "gram": "pl.",
+   "page": 180
+  },
+  {
+   "ru": "ско́лько",
+   "en": "how much, how many",
+   "pos": "other",
+   "gram": null,
+   "page": 162
+  },
+  {
+   "ru": "спаси́бо",
+   "en": "thank you",
+   "pos": "phrase",
+   "gram": null,
+   "page": 161
+  },
+  {
+   "ru": "извини́те",
+   "en": "excuse me, sorry",
+   "pos": "phrase",
+   "gram": null,
+   "page": 160
+  },
+  {
+   "ru": "приве́т",
+   "en": "hi",
+   "pos": "phrase",
+   "gram": null,
+   "page": 171
+  }
+ ],
+ "phrases": [
+  {
+   "ru": "Моя́ сестра́ никогда́ не ви́дела океа́н.",
+   "en": "My sister has never seen the ocean.",
+   "page": 160
+  },
+  {
+   "ru": "Где вы бы́ли? — Мы сиде́ли в кафе́, говори́ли о рабо́те.",
+   "en": "Where were you? — We sat in a cafe and talked about work.",
+   "page": 160
+  },
+  {
+   "ru": "Извини́те, но э́то моё ме́сто. Я всегда́ сижу́ здесь.",
+   "en": "Sorry, but this is my place. I always sit here.",
+   "page": 160
+  },
+  {
+   "ru": "Где обы́чно сиди́т Мари́на? — Вот её ме́сто.",
+   "en": "Where does Marina usually sit? — This is her place.",
+   "page": 160
+  },
+  {
+   "ru": "Моя́ сестра́ не лю́бит сиде́ть до́ма. — Я её хорошо́ понима́ю. Я то́же не люблю́ сиде́ть до́ма.",
+   "en": "My sister doesn't like staying at home. — I can understand her. I don't like staying at home either.",
+   "page": 160
+  },
+  {
+   "ru": "А где Ви́ктор? — Он опя́ть сиди́т в библиоте́ке. У него́ ско́ро бу́дут экза́мены.",
+   "en": "Where is Victor? — He is in the library again. He will have exams soon.",
+   "page": 161
+  },
+  {
+   "ru": "Что де́лает Ива́н? — Он опя́ть сиди́т в интерне́те.",
+   "en": "What is Ivan doing? — He is surfing the Internet again.",
+   "page": 161
+  },
+  {
+   "ru": "Анто́н, что ты де́лал в суббо́ту? — Сиде́л до́ма, повторя́л грамма́тику.",
+   "en": "Anton, what did you do on Saturday? — I stayed at home and reviewed grammar.",
+   "page": 161
+  },
+  {
+   "ru": "Что ты де́лаешь? — Сижу́ в интерне́те, чита́ю но́вости о ситуа́ции в Япо́нии.",
+   "en": "What are you doing? — I'm on the Internet, reading news about the situation in Japan.",
+   "page": 161
+  },
+  {
+   "ru": "Что ты бу́дешь де́лать в выходны́е? — Бу́ду сиде́ть до́ма, повторя́ть грамма́тику. У меня́ в понеде́льник бу́дет экза́мен.",
+   "en": "What will you do at the weekend? — I'll stay at home and review grammar. I have an exam on Monday.",
+   "page": 161
+  },
+  {
+   "ru": "Ната́ша, бу́дешь шокола́д? — Нет, спаси́бо. Я сейча́с сижу́ на дие́те.",
+   "en": "Natasha, would you like some chocolate? — No, thank you. I am on a diet now.",
+   "page": 161
+  },
+  {
+   "ru": "Я пло́хо ви́жу. Здесь о́чень темно́.",
+   "en": "I can't see well. It's very dark here.",
+   "page": 161
+  },
+  {
+   "ru": "Что ты там ви́дишь? — Я ви́жу океа́н!",
+   "en": "What do you see there? — I see the ocean!",
+   "page": 161
+  },
+  {
+   "ru": "Андре́й, ты не ви́дел Ната́шу? — Ви́дел. Она́ на у́лице ждёт Све́ту.",
+   "en": "Andrew, have you seen Natalie? — Yes, I have. She is waiting for Sveta in the street.",
+   "page": 161
+  },
+  {
+   "ru": "Мы ча́сто ви́дим Ната́шу в клу́бе «Панте́ра».",
+   "en": "We often see (meet) Natalie in the club “Panther”.",
+   "page": 161
+  },
+  {
+   "ru": "Сейча́с я мно́го рабо́таю и ре́дко ви́жу сестру́.",
+   "en": "Now I work a lot and rarely see my sister.",
+   "page": 161
+  },
+  {
+   "ru": "Вы не ви́дите там Ле́ну? — Нет, не ви́дим.",
+   "en": "Do you see Helen there? — No, we don't.",
+   "page": 162
+  },
+  {
+   "ru": "Де́ти, вы не ви́дели мой телефо́н? — Нет, не ви́дели.",
+   "en": "Children, have you seen my phone? — No, we haven't.",
+   "page": 162
+  },
+  {
+   "ru": "Ири́на, ты не ви́дела мои́ очки́? — Ви́дела, но не по́мню, где.",
+   "en": "Irene, have you seen my spectacles? — Yes, I have, but I can't remember where.",
+   "page": 162
+  },
+  {
+   "ru": "Я никогда́ ра́ньше её не ви́дел.",
+   "en": "I have never seen her before.",
+   "page": 162
+  },
+  {
+   "ru": "Я не по́мню, где я ви́дел её ра́ньше.",
+   "en": "I don't remember where I saw her before.",
+   "page": 162
+  },
+  {
+   "ru": "Где ты обы́чно пла́тишь за интерне́т? — В метро́ есть термина́л. Я обы́чно плачу́ там.",
+   "en": "Where do you usually pay for the Internet? — There is a terminal in the tube. Usually I pay there.",
+   "page": 162
+  },
+  {
+   "ru": "Ско́лько ты пла́тишь за телефо́н? — Не зна́ю. За мой телефо́н пла́тит компа́ния, где я рабо́таю.",
+   "en": "How much is your telephone bill? — I don't know. The company where I work pays my bills.",
+   "page": 162
+  },
+  {
+   "ru": "Ско́лько стоя́т биле́ты? — Не зна́ю. За биле́ты плати́л мой друг.",
+   "en": "How much are the tickets? — I don't know. My friend paid for the tickets.",
+   "page": 162
+  },
+  {
+   "ru": "Когда́ ты бу́дешь плати́ть за интерне́т? — В пя́тницу.",
+   "en": "When will you pay for the Internet? — On Friday.",
+   "page": 162
+  },
+  {
+   "ru": "Ско́лько ты обы́чно пла́тишь за кварти́ру? — Я плачу́ 400 е́вро.",
+   "en": "How much do you usually pay for the flat? — I pay 400 euros.",
+   "page": 162
+  },
+  {
+   "ru": "Э́то о́чень ва́жно для меня́.",
+   "en": "This is very important for me.",
+   "page": 163
+  },
+  {
+   "ru": "Спаси́бо за у́жин! Бы́ло о́чень вку́сно!",
+   "en": "Thank you for the dinner! It was delicious!",
+   "page": 163
+  },
+  {
+   "ru": "Для меня́ э́то не секре́т.",
+   "en": "It's not a secret for me.",
+   "page": 163
+  },
+  {
+   "ru": "Ско́лько ты пла́тишь за во́ду и газ?",
+   "en": "How much do you pay for water and gas?",
+   "page": 163
+  },
+  {
+   "ru": "Специа́льно для Вас!",
+   "en": "Specially for you!",
+   "page": 163
+  },
+  {
+   "ru": "Спаси́бо за ва́ше терпе́ние!",
+   "en": "Thank you for your patience!",
+   "page": 163
+  },
+  {
+   "ru": "У меня́ есть сюрпри́з для тебя́.",
+   "en": "I have a surprise for you.",
+   "page": 163
+  },
+  {
+   "ru": "Где? — На рабо́те. Куда́? — На рабо́ту.",
+   "en": "Where? — At work. Where to? — To work.",
+   "page": 164
+  },
+  {
+   "ru": "Где? — В Петербу́рге. Куда́? — В Петербу́рг.",
+   "en": "Where? — In St. Petersburg. Where to? — To St. Petersburg.",
+   "page": 164
+  },
+  {
+   "ru": "Где? — В клу́бе на дискоте́ке. Куда́? — В клуб на дискоте́ку.",
+   "en": "Where? — In the club at the disco. Where to? — To the club, to the disco.",
+   "page": 164
+  },
+  {
+   "ru": "Где? — В музе́е на экску́рсии. Куда́? — В музе́й на экску́рсию.",
+   "en": "Where? — In the museum on a tour. Where to? — To the museum, on a tour.",
+   "page": 164
+  },
+  {
+   "ru": "Где? — В Ту́рции на мо́ре. Куда́? — В Ту́рцию на мо́ре.",
+   "en": "Where? — In Turkey at the seaside. Where to? — To Turkey, to the seaside.",
+   "page": 164
+  },
+  {
+   "ru": "Где? — До́ма. Куда́? — Домо́й.",
+   "en": "Where? — At home. Where to? — Home.",
+   "page": 164
+  },
+  {
+   "ru": "Где? — Здесь. Куда́? — Сюда́.",
+   "en": "Where? — Here. Where to? — (To) here.",
+   "page": 164
+  },
+  {
+   "ru": "Где? — Там. Куда́? — Туда́.",
+   "en": "Where? — There. Where to? — (To) there.",
+   "page": 164
+  },
+  {
+   "ru": "Я ча́сто звоню́ в Испа́нию, потому́ что моя́ сестра́ сейча́с живёт в Мадри́де.",
+   "en": "I often call Spain because my sister lives in Madrid now.",
+   "page": 165
+  },
+  {
+   "ru": "Он ча́сто звони́т в Москву́.",
+   "en": "He often calls Moscow.",
+   "page": 165
+  },
+  {
+   "ru": "Мы ча́сто звони́м в Петербу́рг, потому́ что у нас есть клие́нты в Петербу́рге.",
+   "en": "We often phone St. Petersburg, because we have clients there.",
+   "page": 165
+  },
+  {
+   "ru": "Я ча́сто звоню́ в Аме́рику, потому́ что мои́ друзья́ живу́т в Аме́рике.",
+   "en": "I often phone America, because my friends live there.",
+   "page": 165
+  },
+  {
+   "ru": "Куда́ ты звони́шь? — Я звоню́ домо́й.",
+   "en": "Where are you phoning? — I am phoning home.",
+   "page": 165
+  },
+  {
+   "ru": "Они́ опа́здывают в теа́тр на премье́ру.",
+   "en": "They are late for the theatre premiere.",
+   "page": 165
+  },
+  {
+   "ru": "Она́ никогда́ не опа́здывает на рабо́ту.",
+   "en": "She is never late for her work.",
+   "page": 165
+  },
+  {
+   "ru": "Ты бу́дешь за́втракать? — Нет, спаси́бо. Я опа́здываю в институ́т на ле́кцию.",
+   "en": "Are you going to have breakfast? — No, thanks. I am late for the university lecture.",
+   "page": 165
+  },
+  {
+   "ru": "Ты ещё до́лго бу́дешь пить ко́фе? Мы опа́здываем в теа́тр.",
+   "en": "How much longer will you drink your coffee? We will be late to the theatre.",
+   "page": 165
+  },
+  {
+   "ru": "Де́ти, вы ещё до́лго бу́дете за́втракать? Вы опа́здываете в шко́лу!",
+   "en": "Children, how long will you keep having breakfast? You are going to be late for school.",
+   "page": 165
+  },
+  {
+   "ru": "Све́та ча́сто пи́шет пи́сьма в Москву́, потому́ что её сестра́ сейча́с живёт в Москве́.",
+   "en": "Sveta often writes letters to Moscow because her sister lives there now.",
+   "page": 166
+  },
+  {
+   "ru": "Мы пи́шем статью́ в газе́ту.",
+   "en": "We are writing an article for the newspaper.",
+   "page": 166
+  },
+  {
+   "ru": "Что ты де́лаешь? — Пишу́ письмо́ домо́й в Пари́ж.",
+   "en": "What are you doing? — I am writing a letter home to Paris.",
+   "page": 166
+  },
+  {
+   "ru": "Я хочу́ в о́тпуск на мо́ре.",
+   "en": "I want to go on holiday to the sea / I want a seaside holiday.",
+   "page": 166
+  },
+  {
+   "ru": "Мои́ друзья́ сейча́с отдыха́ют на мо́ре в Испа́нии. Я то́же хочу́ на мо́ре в Испа́нию.",
+   "en": "My friends are on a seaside holiday in Spain now. I want to go to the seaside in Spain too.",
+   "page": 166
+  },
+  {
+   "ru": "Анто́н хо́чет в теа́тр на бале́т «Щелку́нчик».",
+   "en": "Anton wants to go to the theatre to see the ballet “Nutcracker”.",
+   "page": 166
+  },
+  {
+   "ru": "Я хочу́ домо́й.",
+   "en": "I want to go home.",
+   "page": 166
+  },
+  {
+   "ru": "Он мечта́л о пое́здке в Аме́рику.",
+   "en": "He dreamed of a trip to America.",
+   "page": 166
+  },
+  {
+   "ru": "У меня́ есть биле́ты в теа́тр на о́перу.",
+   "en": "I have tickets to the theatre for the opera.",
+   "page": 166
+  },
+  {
+   "ru": "У тебя́ уже́ есть ви́за в Росси́ю?",
+   "en": "Do you already have a visa for Russia?",
+   "page": 166
+  },
+  {
+   "ru": "Мы хоти́м туда́!!!",
+   "en": "We want to go THERE!!!",
+   "page": 166
+  },
+  {
+   "ru": "Мои́ друзья́ сейча́с отдыха́ют в Ита́лии, я то́же хочу́ в Ита́лию.",
+   "en": "My friends are on holiday in Italy now, I want to go to Italy too.",
+   "page": 168
+  },
+  {
+   "ru": "Я люблю́ ходи́ть пешко́м.",
+   "en": "I like to walk.",
+   "page": 170
+  },
+  {
+   "ru": "Ребёнок уже́ хо́дит.",
+   "en": "The child is already walking.",
+   "page": 170
+  },
+  {
+   "ru": "Вре́мя идёт.",
+   "en": "Time is going by.",
+   "page": 170
+  },
+  {
+   "ru": "Жизнь идёт.",
+   "en": "Life is passing.",
+   "page": 170
+  },
+  {
+   "ru": "На у́лице идёт дождь.",
+   "en": "It is raining.",
+   "page": 170
+  },
+  {
+   "ru": "В теа́тре идёт премье́ра.",
+   "en": "There is a new production in the theatre.",
+   "page": 170
+  },
+  {
+   "ru": "Где ты был вчера́ ве́чером? — Я ходи́л в теа́тр.",
+   "en": "Where were you yesterday evening? — I went to the theatre.",
+   "page": 171
+  },
+  {
+   "ru": "Ты ча́сто хо́дишь в теа́тр? — Я ча́сто хожу́ в теа́тр.",
+   "en": "Do you often go to the theatre? — I often go to the theatre.",
+   "page": 171
+  },
+  {
+   "ru": "Приве́т! Ты куда́ идёшь? — Я иду́ в теа́тр!",
+   "en": "Hi! Where are you going? — I'm going to the theatre!",
+   "page": 171
+  },
+  {
+   "ru": "Что ты бу́дешь де́лать ве́чером? — Я иду́ в теа́тр.",
+   "en": "What will you do in the evening? — I'm going to the theatre.",
+   "page": 171
+  },
+  {
+   "ru": "Ты куда́ сейча́с идёшь? — Я иду́ на трениро́вку в фи́тнес-клуб.",
+   "en": "Where are you going now? — I am going to the fitness club for training.",
+   "page": 171
+  },
+  {
+   "ru": "Ты ча́сто хо́дишь туда́? — Нет, я ре́дко хожу́ в фи́тнес-клуб.",
+   "en": "Do you often go there? — No, I seldom go to the fitness club.",
+   "page": 171
+  },
+  {
+   "ru": "Ната́ша, где ты была́? — Я ходи́ла в магази́н.",
+   "en": "Natalie, where have you been? — I went shopping.",
+   "page": 171
+  },
+  {
+   "ru": "Анто́н, где ты был вчера́? — Вчера́ ве́чером я ходи́л в клуб «Метро́».",
+   "en": "Anton, where were you yesterday? — Yesterday evening I went to the club “Metro”.",
+   "page": 172
+  },
+  {
+   "ru": "Ты ча́сто хо́дишь туда́? — Да, хожу́ ча́сто.",
+   "en": "Do you often go there? — Yes, I go often.",
+   "page": 172
+  },
+  {
+   "ru": "Приве́т! Ты куда́ идёшь? — Я иду́ домо́й. А вы куда́ идёте? — Мы идём в теа́тр.",
+   "en": "Hi! Where are you going? — I'm going home. And where are you going? — We're going to the theatre.",
+   "page": 172
+  },
+  {
+   "ru": "Что вы бу́дете де́лать ве́чером? — Ве́чером мы идём на конце́рт.",
+   "en": "What are you doing in the evening? — In the evening we are going to a concert.",
+   "page": 172
+  },
+  {
+   "ru": "Све́та, ты ещё до́лго здесь бу́дешь? — Нет, я уже́ ско́ро иду́ домо́й.",
+   "en": "Sveta, will you stay here long? — No, I am going home soon.",
+   "page": 172
+  },
+  {
+   "ru": "Ты бу́дешь смотре́ть фильм? — Нет, не бу́ду. Уже́ по́здно. Я иду́ спать.",
+   "en": "Will you watch the film? — No, I won't. It's late. I am going to bed.",
+   "page": 172
+  },
+  {
+   "ru": "Ты сего́дня был на рабо́те? — Нет, сего́дня я не ходи́л на рабо́ту.",
+   "en": "Have you been at work today? — No, I didn't go to work today.",
+   "page": 172
+  },
+  {
+   "ru": "А за́втра ты идёшь на рабо́ту? — Нет, за́втра я то́же не иду́ на рабо́ту. Я в о́тпуске!",
+   "en": "Will you go to work tomorrow? — No, I won't go tomorrow either. I'm on holiday!",
+   "page": 172
+  },
+  {
+   "ru": "Ты куда́? — В магази́н. Ско́ро бу́ду!",
+   "en": "Where are you going? — To the shop. I'll be back soon!",
+   "page": 172
+  },
+  {
+   "ru": "Де́ти, вы ещё до́лго бу́дете смотре́ть телеви́зор? — Нет, мы уже́ идём спать.",
+   "en": "Children, will you watch TV for a long time? — No, we are going to bed.",
+   "page": 172
+  },
+  {
+   "ru": "Све́та, ты смотре́ла фильм «Лю́ди Икс»? — Да, смотре́ла. Но я пло́хо по́мню, о чём э́тот фильм.",
+   "en": "Sveta, have you seen the film “X-Men”? — Yes, I have. But I don't remember well what this film is about.",
+   "page": 181
+  },
+  {
+   "ru": "За́втра ве́чером мы идём в клуб «Метро́». — Я то́же ча́сто хожу́ в э́тот клуб.",
+   "en": "Tomorrow evening we are going to the club “Metro”. — I often go to this club too.",
+   "page": 181
+  },
+  {
+   "ru": "О чём я то́лько ду́мала, когда́ покупа́ла э́то пла́тье?!",
+   "en": "What was I thinking when I was buying this dress?!",
+   "page": 181
+  },
+  {
+   "ru": "В э́то воскресе́нье мы идём в теа́тр на спекта́кль «Дя́дя Ва́ня». — А я уже́ смотре́л э́тот спекта́кль.",
+   "en": "This Sunday we are going to the theatre to see “Uncle Vanya”. — I have already seen this play.",
+   "page": 181
+  },
+  {
+   "ru": "В э́ти выходны́е я бу́ду рабо́тать.",
+   "en": "This weekend I will be working.",
+   "page": 181
+  },
+  {
+   "ru": "У вас есть пи́во «Ба́лтика»? — Да, у нас есть э́то пи́во.",
+   "en": "Do you have “Baltika” beer? — Yes, we have this beer.",
+   "page": 181
+  },
+  {
+   "ru": "Ско́лько стоя́т э́ти я́блоки? — Они́ стоя́т 35.90.",
+   "en": "How much are these apples? — They cost 35.90.",
+   "page": 181
+  },
+  {
+   "ru": "Ско́лько сто́ит э́то вино́? — Оно́ сто́ит 850.90.",
+   "en": "How much is this wine? — It costs 850.90.",
+   "page": 181
+  },
+  {
+   "ru": "Ско́лько сто́ит э́та кни́га? — Она́ сто́ит 530.",
+   "en": "How much is this book? — It costs 530.",
+   "page": 181
+  },
+  {
+   "ru": "Мы вчера́ бы́ли в рестора́не «Марче́лиз». — Мы то́же ча́сто хо́дим в э́тот рестора́н.",
+   "en": "Yesterday we were at the restaurant “Marcheliz”. — We often go to this restaurant too.",
+   "page": 181
+  },
+  {
+   "ru": "Ты хорошо́ зна́ешь Москву́? — Да, я хорошо́ зна́ю и люблю́ э́тот го́род.",
+   "en": "Do you know Moscow well? — Yes, I know and love this city.",
+   "page": 181
+  }
+ ],
+ "topics": [
+  {
+   "code": "8.1",
+   "summary": [
+    "Second-conjugation verbs usually have a consonant alternation in the first-person singular (я) only.",
+    "The alternations are д → ж (сидеть → я сижу, видеть → я вижу) and т → ч (платить → я плачу).",
+    "All other forms (ты, он, мы, вы, они) keep the original consonant: сидишь, сидит, сидим, сидите, сидят.",
+    "In the past tense these verbs have standard forms: видел, видела, сидели.",
+    "ПЛАТИТЬ is used with за + accusative: платить за квартиру, за интернет, за воду, за газ.",
+    "English FOR = ДЛЯ in the sense of a gift or benefit (подарок для тебя), but ЗА with платить and with Спасибо за что?."
+   ],
+   "table": {
+    "headers": [
+     "",
+     "сиде́ть (to sit) д → ж",
+     "ви́деть (to see) д → ж",
+     "плати́ть (to pay) т → ч"
+    ],
+    "rows": [
+     [
+      "я",
+      "сижу́",
+      "ви́жу",
+      "плачу́"
+     ],
+     [
+      "ты",
+      "сиди́шь",
+      "ви́дишь",
+      "пла́тишь"
+     ],
+     [
+      "он",
+      "сиди́т",
+      "ви́дит",
+      "пла́тит"
+     ],
+     [
+      "мы",
+      "сиди́м",
+      "ви́дим",
+      "пла́тим"
+     ],
+     [
+      "вы",
+      "сиди́те",
+      "ви́дите",
+      "пла́тите"
+     ],
+     [
+      "они́",
+      "сидя́т",
+      "ви́дят",
+      "пла́тят"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Я всегда́ сижу́ здесь.",
+     "en": "I always sit here."
+    },
+    {
+     "ru": "Я пло́хо ви́жу. Здесь о́чень темно́.",
+     "en": "I can't see well. It's very dark here."
+    },
+    {
+     "ru": "Я обы́чно плачу́ там.",
+     "en": "Usually I pay there."
+    },
+    {
+     "ru": "Спаси́бо за у́жин!",
+     "en": "Thank you for the dinner!"
+    },
+    {
+     "ru": "Э́то о́чень ва́жно для меня́.",
+     "en": "This is very important for me."
+    }
+   ]
+  },
+  {
+   "code": "8.2",
+   "summary": [
+    "ГДЕ? asks about location; КУДА? (where to?) asks about direction towards something.",
+    "Где? uses в / на + prepositional; Куда? uses в / на + accusative.",
+    "Russian separates ГДЕ and КУДА strictly and logically, unlike English.",
+    "Special words: дома (where) ↔ домой (where to); здесь ↔ сюда; там ↔ туда.",
+    "Verbs like звонить, писать, опаздывать, хотеть and nouns like поездка, билет, виза answer the question КУДА (в / на + acc.)."
+   ],
+   "table": {
+    "headers": [
+     "Где? (в / на + prep.)",
+     "Куда? (в / на + acc.)"
+    ],
+    "rows": [
+     [
+      "На рабо́те",
+      "На рабо́ту"
+     ],
+     [
+      "В Петербу́рге",
+      "В Петербу́рг"
+     ],
+     [
+      "В клу́бе на дискоте́ке",
+      "В клуб на дискоте́ку"
+     ],
+     [
+      "В музе́е на экску́рсии",
+      "В музе́й на экску́рсию"
+     ],
+     [
+      "В Ту́рции на мо́ре",
+      "В Ту́рцию на мо́ре"
+     ],
+     [
+      "До́ма",
+      "Домо́й"
+     ],
+     [
+      "Здесь",
+      "Сюда́"
+     ],
+     [
+      "Там",
+      "Туда́"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Куда́ ты звони́шь? — Я звоню́ домо́й.",
+     "en": "Where are you phoning? — I am phoning home."
+    },
+    {
+     "ru": "Она́ никогда́ не опа́здывает на рабо́ту.",
+     "en": "She is never late for her work."
+    },
+    {
+     "ru": "Я хочу́ в о́тпуск на мо́ре.",
+     "en": "I want to go on holiday to the sea."
+    },
+    {
+     "ru": "Мы пи́шем статью́ в газе́ту.",
+     "en": "We are writing an article for the newspaper."
+    },
+    {
+     "ru": "У тебя́ уже́ есть ви́за в Росси́ю?",
+     "en": "Do you already have a visa for Russia?"
+    }
+   ]
+  },
+  {
+   "code": "8.3",
+   "summary": [
+    "ХОДИТЬ is multidirectional: regular, repeated movement or a trip there and back (часто, редко, иногда, всегда, никогда не…).",
+    "ИДТИ is unidirectional: movement in one definite direction, in process now (процесс) or a definite plan (план).",
+    "ХОДИТЬ is 2nd conjugation with д → ж in 'я' (я хожу, ты ходишь…); past: ходил, ходила, ходили.",
+    "ИДТИ is 1st conjugation: я иду, ты идёшь, они идут. At this level it is used only in the present and future.",
+    "Present and future forms of ИДТИ are the same; «буду идти» for an exact plan is incorrect.",
+    "Learn the Russian logic; don't just translate English “to go”."
+   ],
+   "table": {
+    "headers": [
+     "",
+     "ходи́ть (II) past",
+     "ходи́ть (II) present",
+     "идти́ (I) present = future"
+    ],
+    "rows": [
+     [
+      "я",
+      "—",
+      "хожу́ (д → ж)",
+      "иду́"
+     ],
+     [
+      "ты",
+      "—",
+      "хо́дишь",
+      "идёшь"
+     ],
+     [
+      "он / она́",
+      "ходи́л / ходи́ла",
+      "хо́дит",
+      "идёт"
+     ],
+     [
+      "мы",
+      "—",
+      "хо́дим",
+      "идём"
+     ],
+     [
+      "вы",
+      "—",
+      "хо́дите",
+      "идёте"
+     ],
+     [
+      "они́",
+      "ходи́ли",
+      "хо́дят",
+      "иду́т"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Ты ча́сто хо́дишь в теа́тр? — Я ча́сто хожу́ в теа́тр.",
+     "en": "Do you often go to the theatre? — I often go to the theatre."
+    },
+    {
+     "ru": "Приве́т! Ты куда́ идёшь? — Я иду́ в теа́тр!",
+     "en": "Hi! Where are you going? — I'm going to the theatre!"
+    },
+    {
+     "ru": "Что ты бу́дешь де́лать ве́чером? — Я иду́ в теа́тр.",
+     "en": "What will you do in the evening? — I'm going to the theatre."
+    },
+    {
+     "ru": "Где ты был вчера́ ве́чером? — Я ходи́л в теа́тр.",
+     "en": "Where were you yesterday evening? — I went to the theatre."
+    },
+    {
+     "ru": "Нет, я уже́ ско́ро иду́ домо́й.",
+     "en": "No, I am going home soon."
+    }
+   ]
+  },
+  {
+   "code": "8.4",
+   "summary": [
+    "Russian demonstrative pronouns change by gender and number.",
+    "ЭТОТ is masculine, ЭТА is feminine, ЭТО is neuter, ЭТИ is plural.",
+    "The pronoun agrees with the noun: этот театр, эта книга, это письмо, эти книги.",
+    "Use them with nouns in any case, e.g. в этот клуб, в это воскресенье, в эти выходные."
+   ],
+   "table": {
+    "headers": [
+     "m.",
+     "f.",
+     "n.",
+     "pl."
+    ],
+    "rows": [
+     [
+      "э́тот (this)",
+      "э́та (this)",
+      "э́то (this)",
+      "э́ти (these)"
+     ],
+     [
+      "э́тот теа́тр",
+      "э́та кни́га",
+      "э́то письмо́",
+      "э́ти кни́ги"
+     ],
+     [
+      "э́тот музе́й",
+      "э́та неде́ля",
+      "э́то собы́тие",
+      "э́ти собы́тия"
+     ]
+    ]
+   },
+   "examples": [
+    {
+     "ru": "Я то́же ча́сто хожу́ в э́тот клуб.",
+     "en": "I often go to this club too."
+    },
+    {
+     "ru": "Ско́лько сто́ит э́то вино́?",
+     "en": "How much is this wine?"
+    },
+    {
+     "ru": "Ско́лько сто́ит э́та кни́га?",
+     "en": "How much is this book?"
+    },
+    {
+     "ru": "Ско́лько стоя́т э́ти я́блоки?",
+     "en": "How much are these apples?"
+    },
+    {
+     "ru": "В э́ти выходны́е я бу́ду рабо́тать.",
+     "en": "This weekend I will be working."
+    }
+   ]
+  }
+ ]
+}

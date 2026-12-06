@@ -1,0 +1,1186 @@
+{
+ "id": "tolstoy-48",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Сказка",
+ "words": 172,
+ "titleRu": "Визи́рь Абду́л",
+ "titleEn": "Vizier Abdul",
+ "level": 3,
+ "unit": 6,
+ "grammar": [
+  "past tense (perfective verbs)",
+  "accusative (incl. animate)",
+  "subordinate clauses (что, чтобы, который, если)",
+  "imperative"
+ ],
+ "summaryEn": "A just vizier is roughed up by a rioting crowd, but he asks the king to go easy on them. When a shopkeeper informs on the neighbour who tugged his beard, the vizier does not punish the man. Instead he warns him about the informer.",
+ "moral": "Someone who betrays his neighbour cannot be trusted. A just and wise man does not take revenge, and he can still warn others about a false friend.",
+ "culture": [
+  {
+   "title": "A Persian setting",
+   "text": "Tolstoy often set his moral tales in the East, in Persia or Turkey, so that the lesson would feel timeless and distant. A визирь was the chief minister of a Muslim ruler, so the story is about a just official and a king. Russian peasant children of the 1870s would have known such figures mostly from tales."
+  },
+  {
+   "title": "Упасть в ноги",
+   "text": "To «fall at someone's feet» was a normal Russian way of begging for mercy from a powerful person. It shows fear and complete submission. Today the phrase is used figuratively, but it is still easy to understand."
+  },
+  {
+   "title": "Ступай с богом",
+   "text": "«С богом» is a traditional blessing for someone who is leaving, roughly «go in peace». Many Russians still say «С богом!» as a kind send-off, even if they are not especially religious. «Ступай» is an old-fashioned or folksy way to say «go»."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Был у персидского царя правдивый визирь Абдул.",
+   "en": "The Persian king had an honest vizier, Abdul.",
+   "literal": "Was at Persian tsar honest vizier Abdul.",
+   "note": "«У + genitive» with «был» is the Russian way to say «had». The verb comes first, which is common at the start of a story.",
+   "tokens": [
+    {
+     "t": "Был",
+     "lemma": "быть",
+     "gloss": "was / there was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at / by (У + genitive = 'has')",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "персидского",
+     "lemma": "перси́дский",
+     "gloss": "Persian",
+     "gram": "adjective, masc., genitive sg"
+    },
+    {
+     "t": "царя",
+     "lemma": "царь",
+     "gloss": "tsar, king",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "правдивый",
+     "lemma": "правди́вый",
+     "gloss": "truthful, honest",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "визирь",
+     "lemma": "визи́рь",
+     "gloss": "vizier (chief minister)",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "Абдул",
+     "lemma": "Абду́л",
+     "gloss": "Abdul (name)",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Поехал он раз к царю через город.",
+   "en": "One day he set out to see the king, passing through the city.",
+   "literal": "Set-off he once to tsar through city.",
+   "note": "«Поехать» is the perfective of «ехать»: it means to set off by vehicle or horse. «К + dative» means «to (a person)». «Через + accusative» means «through».",
+   "tokens": [
+    {
+     "t": "Поехал",
+     "lemma": "пое́хать",
+     "gloss": "set off, went (by transport)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "once, one time",
+     "gram": "noun/adverb"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards (a person)",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "царю",
+     "lemma": "царь",
+     "gloss": "tsar, king",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "через",
+     "lemma": "че́рез",
+     "gloss": "through",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "город",
+     "lemma": "го́род",
+     "gloss": "city",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "А в городе собрался народ бунтовать.",
+   "en": "And in the city, a crowd had gathered to riot.",
+   "literal": "And in city gathered people to-riot.",
+   "note": "«Народ» is a singular collective noun («people, crowd») and takes a singular verb. The subject comes after the verb.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "городе",
+     "lemma": "го́род",
+     "gloss": "city",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "собрался",
+     "lemma": "собра́ться",
+     "gloss": "gathered",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "народ",
+     "lemma": "наро́д",
+     "gloss": "people, crowd",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "бунтовать",
+     "lemma": "бунтова́ть",
+     "gloss": "to riot, to rebel",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Как только увидали визиря, обступили его, остановили лошадь и стали грозить ему, что они его убьют, если он по-ихнему не сделает.",
+   "en": "As soon as they saw the vizier, they surrounded him, stopped his horse and began to threaten him that they would kill him if he did not do things their way.",
+   "literal": "As only saw vizier, surrounded him, stopped horse and began to-threaten to-him, that they him will-kill, if he their-way not will-do.",
+   "note": "The first verbs have no subject word: «they» is understood from the ending. For masculine animate nouns the accusative looks like the genitive (визиря). «Стали + infinitive» means «began to». «По-ихнему» is a colloquial form of «по-их», meaning «their way».",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "as",
+     "gram": "conjunction"
+    },
+    {
+     "t": "только",
+     "lemma": "то́лько",
+     "gloss": "only (как только = as soon as)",
+     "gram": "particle"
+    },
+    {
+     "t": "увидали",
+     "lemma": "уви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "визиря",
+     "lemma": "визи́рь",
+     "gloss": "vizier",
+     "gram": "noun, masc., animate accusative sg"
+    },
+    {
+     "t": "обступили",
+     "lemma": "обступи́ть",
+     "gloss": "surrounded, crowded around",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "остановили",
+     "lemma": "останови́ть",
+     "gloss": "stopped",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "лошадь",
+     "lemma": "ло́шадь",
+     "gloss": "horse",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "стали",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "грозить",
+     "lemma": "грози́ть",
+     "gloss": "to threaten",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "ему",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "убьют",
+     "lemma": "уби́ть",
+     "gloss": "will kill",
+     "gram": "verb, future, 3rd plural, perfective"
+    },
+    {
+     "t": "если",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "по-ихнему",
+     "lemma": "по-и́хнему",
+     "gloss": "their way, as they want",
+     "gram": "adverb, colloquial",
+     "old": true
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "сделает",
+     "lemma": "сде́лать",
+     "gloss": "will do",
+     "gram": "verb, future, 3rd sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Один человек так осмелился, что взял его за бороду и подёргал ему бороду.",
+   "en": "One man grew so bold that he took him by the beard and tugged his beard.",
+   "literal": "One man so dared, that took him by beard and tugged to-him beard.",
+   "note": "«Подёргал ему бороду» is literally «tugged to him the beard». Russian often uses the dative for the owner of a body part, where English says «his». «Взять за + accusative» means «to grab by».",
+   "tokens": [
+    {
+     "t": "Один",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "человек",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "осмелился",
+     "lemma": "осме́литься",
+     "gloss": "dared, grew bold",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took, grabbed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by (за + accusative: grab by)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "бороду",
+     "lemma": "борода́",
+     "gloss": "beard",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "подёргал",
+     "lemma": "подёргать",
+     "gloss": "tugged, pulled a few times",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ему",
+     "lemma": "он",
+     "gloss": "his (lit. to him)",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бороду",
+     "lemma": "борода́",
+     "gloss": "beard",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда они отпустили визиря, он приехал к царю и упросил его помочь народу и не наказывать за то, что они его так обидели.",
+   "en": "When they let the vizier go, he came to the king and begged him to help the people and not to punish them for having insulted him like that.",
+   "literal": "When they let-go vizier, he arrived to tsar and begged him to-help people and not to-punish for that, that they him so offended.",
+   "note": "«Помочь» takes the dative (народу). «За то, что» means «for the fact that». After «не», Russian uses the imperfective infinitive (не наказывать). Here «его» in «упросил его» refers to the king.",
+   "tokens": [
+    {
+     "t": "Когда",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "отпустили",
+     "lemma": "отпусти́ть",
+     "gloss": "let go, released",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "визиря",
+     "lemma": "визи́рь",
+     "gloss": "vizier",
+     "gram": "noun, masc., animate accusative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "приехал",
+     "lemma": "прие́хать",
+     "gloss": "arrived (by transport)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "царю",
+     "lemma": "царь",
+     "gloss": "tsar, king",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "упросил",
+     "lemma": "упроси́ть",
+     "gloss": "persuaded by begging",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him (the king)",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "помочь",
+     "lemma": "помо́чь",
+     "gloss": "to help",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "народу",
+     "lemma": "наро́д",
+     "gloss": "the people",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "наказывать",
+     "lemma": "нака́зывать",
+     "gloss": "to punish",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so, like that",
+     "gram": "adverb"
+    },
+    {
+     "t": "обидели",
+     "lemma": "оби́деть",
+     "gloss": "offended, insulted",
+     "gram": "verb, past, plural, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "На другое утро пришёл к визирю лавочник.",
+   "en": "The next morning a shopkeeper came to the vizier.",
+   "literal": "On other morning came to vizier shopkeeper.",
+   "note": "«На другое утро» (на + accusative) means «the next morning». The subject (лавочник) comes last, so the new character is introduced at the end of the sentence.",
+   "tokens": [
+    {
+     "t": "На",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "другое",
+     "lemma": "друго́й",
+     "gloss": "other, next",
+     "gram": "adjective, neut., accusative sg"
+    },
+    {
+     "t": "утро",
+     "lemma": "у́тро",
+     "gloss": "morning",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came (on foot)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "визирю",
+     "lemma": "визи́рь",
+     "gloss": "vizier",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "лавочник",
+     "lemma": "ла́вочник",
+     "gloss": "shopkeeper",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Визирь спросил, что ему надо.",
+   "en": "The vizier asked what he wanted.",
+   "literal": "Vizier asked, what to-him necessary.",
+   "note": "«Ему надо» is an impersonal construction: «to him (it is) necessary», meaning «he needs / wants». Russian has no «is» here.",
+   "tokens": [
+    {
+     "t": "Визирь",
+     "lemma": "визи́рь",
+     "gloss": "vizier",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "спросил",
+     "lemma": "спроси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ему",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "надо",
+     "lemma": "на́до",
+     "gloss": "(it is) necessary, needed",
+     "gram": "predicate adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Лавочник говорит: «Я пришёл выдать тебе того самого человека, который тебя обидел вчера.",
+   "en": "The shopkeeper says: «I have come to hand over to you the very man who insulted you yesterday.",
+   "literal": "Shopkeeper says: «I came to-hand-over to-you that very man, who you offended yesterday.",
+   "note": "Tolstoy switches to the present tense («говорит») to make the story more vivid. «Того самого человека» is accusative animate: «that very man». «Который» introduces a relative clause.",
+   "tokens": [
+    {
+     "t": "Лавочник",
+     "lemma": "ла́вочник",
+     "gloss": "shopkeeper",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "говорит",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came, have come",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "выдать",
+     "lemma": "вы́дать",
+     "gloss": "to hand over, to give up",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "тебе",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "того",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "pronoun, masc., animate accusative"
+    },
+    {
+     "t": "самого",
+     "lemma": "са́мый",
+     "gloss": "very, same",
+     "gram": "adjective, masc., animate accusative"
+    },
+    {
+     "t": "человека",
+     "lemma": "челове́к",
+     "gloss": "man, person",
+     "gram": "noun, masc., animate accusative sg"
+    },
+    {
+     "t": "который",
+     "lemma": "кото́рый",
+     "gloss": "who, which",
+     "gram": "relative pronoun, masc., nominative"
+    },
+    {
+     "t": "тебя",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "обидел",
+     "lemma": "оби́деть",
+     "gloss": "offended, insulted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "вчера",
+     "lemma": "вчера́",
+     "gloss": "yesterday",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Я его знаю — это мой сосед, его звать Нагим; пошли за ним и накажи его!»",
+   "en": "I know him. He is my neighbour, his name is Nagim. Send for him and punish him!»",
+   "literal": "I him know — this my neighbour, him to-call Nagim; send for him and punish him!»",
+   "note": "«Его звать Нагим» is an old-fashioned way to say «his name is Nagim» (lit. «him to call Nagim»). Today people say «его зовут». «Пошли» and «накажи» are imperatives. «Это» works like «is» here: «это мой сосед».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "знаю",
+     "lemma": "знать",
+     "gloss": "know",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "это",
+     "lemma": "э́то",
+     "gloss": "this is",
+     "gram": "demonstrative pronoun"
+    },
+    {
+     "t": "мой",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive pronoun, masc., nominative"
+    },
+    {
+     "t": "сосед",
+     "lemma": "сосе́д",
+     "gloss": "neighbour",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "звать",
+     "lemma": "звать",
+     "gloss": "to call (его звать = his name is)",
+     "gram": "verb, infinitive",
+     "old": true
+    },
+    {
+     "t": "Нагим",
+     "lemma": "Наги́м",
+     "gloss": "Nagim (name)",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "пошли",
+     "lemma": "посла́ть",
+     "gloss": "send",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for (послать за = send for)",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ним",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, instrumental (after preposition)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "накажи",
+     "lemma": "нака́зать",
+     "gloss": "punish",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Визирь отпустил лавочника и послал за Нагимом.",
+   "en": "The vizier dismissed the shopkeeper and sent for Nagim.",
+   "literal": "Vizier let-go shopkeeper and sent for Nagim.",
+   "note": "«Послать за + instrumental» means «to send for (someone)». Here the instrumental is used after «за», a case not yet covered in your course.",
+   "tokens": [
+    {
+     "t": "Визирь",
+     "lemma": "визи́рь",
+     "gloss": "vizier",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "отпустил",
+     "lemma": "отпусти́ть",
+     "gloss": "let go, dismissed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "лавочника",
+     "lemma": "ла́вочник",
+     "gloss": "shopkeeper",
+     "gram": "noun, masc., animate accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "послал",
+     "lemma": "посла́ть",
+     "gloss": "sent",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "Нагимом",
+     "lemma": "Наги́м",
+     "gloss": "Nagim",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "Нагим догадался, что его выдали, пришёл ни жив ни мёртв к визирю и упал в ноги.",
+   "en": "Nagim guessed that he had been betrayed. He came to the vizier more dead than alive with fear and fell at his feet.",
+   "literal": "Nagim guessed, that him gave-up, came neither alive nor dead to vizier and fell in legs.",
+   "note": "«Его выдали» has no subject: «they gave him up», which in English is passive («he had been betrayed»). «Ни жив ни мёртв» is an idiom for being frozen with fear. «Упасть в ноги» means to throw oneself at someone's feet.",
+   "tokens": [
+    {
+     "t": "Нагим",
+     "lemma": "Наги́м",
+     "gloss": "Nagim",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "догадался",
+     "lemma": "догада́ться",
+     "gloss": "guessed, realised",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "выдали",
+     "lemma": "вы́дать",
+     "gloss": "gave up, betrayed",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "пришёл",
+     "lemma": "прийти́",
+     "gloss": "came",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ни",
+     "lemma": "ни",
+     "gloss": "neither",
+     "gram": "particle"
+    },
+    {
+     "t": "жив",
+     "lemma": "жив",
+     "gloss": "alive",
+     "gram": "short adjective, masc."
+    },
+    {
+     "t": "ни",
+     "lemma": "ни",
+     "gloss": "nor",
+     "gram": "particle"
+    },
+    {
+     "t": "мёртв",
+     "lemma": "мёртвый",
+     "gloss": "dead",
+     "gram": "short adjective, masc."
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "визирю",
+     "lemma": "визи́рь",
+     "gloss": "vizier",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "упал",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into, at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ноги",
+     "lemma": "но́га",
+     "gloss": "feet, legs",
+     "gram": "noun, fem., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Визирь поднял его и сказал: «Я не затем призвал тебя, чтобы наказывать, а только затем, чтобы сказать тебе, что у тебя сосед нехорош.",
+   "en": "The vizier raised him up and said: «I did not summon you in order to punish you, but only to tell you that you have a bad neighbour.",
+   "literal": "Vizier lifted him and said: «I not for-that summoned you, in-order to-punish, but only for-that, in-order to-tell to-you, that at you neighbour not-good.",
+   "note": "«Не затем … чтобы» means «not in order to»; «а только затем, чтобы» means «but only in order to». «У тебя сосед нехорош» is literally «at you neighbour (is) not good», with no «is» in Russian. «Нехорош» is a short-form adjective.",
+   "tokens": [
+    {
+     "t": "Визирь",
+     "lemma": "визи́рь",
+     "gloss": "vizier",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "поднял",
+     "lemma": "подня́ть",
+     "gloss": "lifted, raised",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "сказал",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "затем",
+     "lemma": "за́тем",
+     "gloss": "for that purpose",
+     "gram": "adverb"
+    },
+    {
+     "t": "призвал",
+     "lemma": "призва́ть",
+     "gloss": "summoned",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "тебя",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "чтобы",
+     "lemma": "что́бы",
+     "gloss": "in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "наказывать",
+     "lemma": "нака́зывать",
+     "gloss": "to punish",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "только",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "затем",
+     "lemma": "за́тем",
+     "gloss": "for that purpose",
+     "gram": "adverb"
+    },
+    {
+     "t": "чтобы",
+     "lemma": "что́бы",
+     "gloss": "in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "сказать",
+     "lemma": "сказа́ть",
+     "gloss": "to tell",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "тебе",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at (у тебя = you have)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тебя",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "сосед",
+     "lemma": "сосе́д",
+     "gloss": "neighbour",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "нехорош",
+     "lemma": "нехоро́ш",
+     "gloss": "not good, bad",
+     "gram": "short adjective, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Он тебя выдал, берегись его.",
+   "en": "He betrayed you, so beware of him.",
+   "literal": "He you gave-up, beware him.",
+   "note": "«Берегись» is the imperative of «беречься» («to beware of»), and it takes the genitive («его»).",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тебя",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "выдал",
+     "lemma": "вы́дать",
+     "gloss": "gave up, betrayed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "берегись",
+     "lemma": "бере́чься",
+     "gloss": "beware, watch out for",
+     "gram": "verb, imperative, reflexive"
+    },
+    {
+     "t": "его",
+     "lemma": "он",
+     "gloss": "him (of him)",
+     "gram": "pronoun, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Ступай с богом».",
+   "en": "Go in peace.»",
+   "literal": "Go with God.»",
+   "note": "«Ступай» is an old-fashioned or folksy imperative meaning «go». «С богом» is a traditional send-off blessing, like «go in peace». «Бог» is traditionally written with a lower-case «б» in the phrase «с богом».",
+   "tokens": [
+    {
+     "t": "Ступай",
+     "lemma": "ступа́й",
+     "gloss": "go (off with you)",
+     "gram": "verb, imperative",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "богом",
+     "lemma": "бог",
+     "gloss": "God",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  }
+ ]
+}

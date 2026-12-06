@@ -1,0 +1,970 @@
+{
+ "id": "tolstoy-9",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Рассказ",
+ "words": 146,
+ "titleRu": "Как тётушка рассказывала о том, как она вы́училась шить",
+ "titleEn": "How Auntie Told How She Learned to Sew",
+ "level": 3,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "infinitive constructions",
+  "genitive after negation"
+ ],
+ "summaryEn": "An aunt remembers how, at six, she begged her mother to let her sew, made uneven stitches, pricked her finger and cried. Now she is grown up and no longer remembers how she learned, and she is surprised that her own little girl cannot hold a needle.",
+ "moral": "Skills that seem impossibly hard when we begin become so natural that we forget the struggle, so we should be patient with beginners, including children.",
+ "culture": [
+  {
+   "title": "Sewing as a girl's first skill",
+   "text": "In peasant families, girls learned needlework very early, often at five or six, because everyone made and mended clothes at home. Sewing was seen as basic preparation for adult life, and a girl's skill was part of her reputation. Here the child asks to start, which shows how much she wants to be grown up."
+  },
+  {
+   "title": "Сундук: the family chest",
+   "text": "A сундук was a big wooden chest, often with metal bands, kept in the corner of the house. It held cloth, clothes, towels and family valuables, and a bride's dowry was stored in one. Today the word is old-fashioned, and people use шкаф (wardrobe) or ящик (box) instead."
+  },
+  {
+   "title": "Tolstoy writing for children",
+   "text": "In the 1870s Tolstoy ran a school for peasant children at Yasnaya Polyana and wrote his «Азбука» and «Новая азбука» readers for them. The stories are short and simple and use everyday speech, often as a spoken memory, like this aunt's. Note the colloquial «да» meaning «but», which is common in folk speech."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Когда́ мне бы́ло шесть лет, я проси́ла мать дать мне шить.",
+   "en": "When I was six years old, I asked my mother to let me sew.",
+   "literal": "When to-me was six years, I asked mother to-give to-me to-sew.",
+   "note": "Age is given with the dative: «мне было шесть лет» (to me was six years). «Дать мне шить» means «to let me sew», literally «to give me to sew».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "шесть",
+     "lemma": "шесть",
+     "gloss": "six",
+     "gram": "numeral"
+    },
+    {
+     "t": "лет",
+     "lemma": "год",
+     "gloss": "years",
+     "gram": "noun, genitive pl"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "проси́ла",
+     "lemma": "проси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "дать",
+     "lemma": "дать",
+     "gloss": "to give, to let",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "шить",
+     "lemma": "шить",
+     "gloss": "to sew",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ сказа́ла: «Ты ещё мала́, ты то́лько па́льцы нако́лешь»; а я всё пристава́ла.",
+   "en": "She said, «You are still too little, you will only prick your fingers»; but I kept pestering her.",
+   "literal": "She said: «You still small, you only fingers will-prick»; but I all pestered.",
+   "note": "«Мала» is a short-form adjective (feminine) meaning «too small / too young». «Всё» here means «all the time, constantly». «Приставать» (imperfective) shows repeated action: «I kept pestering».",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, singular"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "still, yet",
+     "gram": "adverb"
+    },
+    {
+     "t": "мала́",
+     "lemma": "мал",
+     "gloss": "too small, too young",
+     "gram": "adjective, short form, fem."
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "particle"
+    },
+    {
+     "t": "па́льцы",
+     "lemma": "па́лец",
+     "gloss": "fingers",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "нако́лешь",
+     "lemma": "наколо́ть",
+     "gloss": "you will prick",
+     "gram": "verb, future, 2nd sg, perfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all the time, constantly",
+     "gram": "adverb"
+    },
+    {
+     "t": "пристава́ла",
+     "lemma": "приста́ть",
+     "gloss": "pestered, kept bothering",
+     "gram": "verb, past, fem., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Мать доста́ла из сундука́ кра́сный лоску́т и дала́ мне; пото́м вде́ла в иго́лку кра́сную ни́тку и показа́ла мне, как держа́ть.",
+   "en": "Mother took a red scrap of cloth out of the chest and gave it to me; then she threaded a red thread into a needle and showed me how to hold it.",
+   "literal": "Mother took-out from chest red scrap and gave to-me; then threaded in needle red thread and showed to-me how to-hold.",
+   "note": "«Как держать» is «how to hold»: the infinitive follows a question word. The object «it» is missing in Russian («gave to me» with no «it»). «Вдеть нитку в иголку» is the usual phrase for threading a needle.",
+   "tokens": [
+    {
+     "t": "Мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "доста́ла",
+     "lemma": "доста́ть",
+     "gloss": "took out, got",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "сундука́",
+     "lemma": "сунду́к",
+     "gloss": "chest, trunk",
+     "gram": "noun, masc., genitive sg",
+     "old": true
+    },
+    {
+     "t": "кра́сный",
+     "lemma": "кра́сный",
+     "gloss": "red",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "лоску́т",
+     "lemma": "лоску́т",
+     "gloss": "scrap of cloth",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дала́",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, afterwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "вде́ла",
+     "lemma": "вдеть",
+     "gloss": "threaded",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "иго́лку",
+     "lemma": "иго́лка",
+     "gloss": "needle",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "кра́сную",
+     "lemma": "кра́сный",
+     "gloss": "red",
+     "gram": "adjective, fem., accusative sg"
+    },
+    {
+     "t": "ни́тку",
+     "lemma": "ни́тка",
+     "gloss": "thread",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "показа́ла",
+     "lemma": "показа́ть",
+     "gloss": "showed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "держа́ть",
+     "lemma": "держа́ть",
+     "gloss": "to hold",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Я ста́ла шить, но не могла́ де́лать ро́вных стежко́в; оди́н стежо́к выходи́л большо́й, а друго́й попада́л на са́мый край и прорыва́лся наскво́зь.",
+   "en": "I began to sew, but I could not make even stitches; one stitch came out big, and another landed right on the edge and tore through.",
+   "literal": "I began to-sew, but not could make even stitches; one stitch came-out big, and another landed on very edge and tore-through completely.",
+   "note": "After a negated verb, Russian often uses the genitive: «не могла делать ровных стежков» (stitches in the genitive plural). «Выходил большой» means «came out big»: the adjective is in the nominative because it describes the stitch. The imperfective past («выходил», «попадал») describes what kept happening.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "шить",
+     "lemma": "шить",
+     "gloss": "to sew",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "могла́",
+     "lemma": "мочь",
+     "gloss": "could, was able",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "де́лать",
+     "lemma": "де́лать",
+     "gloss": "to make",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "ро́вных",
+     "lemma": "ро́вный",
+     "gloss": "even, straight",
+     "gram": "adjective, genitive pl"
+    },
+    {
+     "t": "стежко́в",
+     "lemma": "стежо́к",
+     "gloss": "stitches",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc."
+    },
+    {
+     "t": "стежо́к",
+     "lemma": "стежо́к",
+     "gloss": "stitch",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "выходи́л",
+     "lemma": "выходи́ть",
+     "gloss": "came out, turned out",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "большо́й",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "друго́й",
+     "lemma": "друго́й",
+     "gloss": "another, the other",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "попада́л",
+     "lemma": "попада́ть",
+     "gloss": "landed, hit",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "са́мый",
+     "lemma": "са́мый",
+     "gloss": "very, right at",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "край",
+     "lemma": "край",
+     "gloss": "edge",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "прорыва́лся",
+     "lemma": "прорыва́ться",
+     "gloss": "tore through",
+     "gram": "verb, past, masc., imperfective, reflexive"
+    },
+    {
+     "t": "наскво́зь",
+     "lemma": "наскво́зь",
+     "gloss": "all the way through",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м я уколо́ла па́лец и хоте́ла не запла́кать, да мать спроси́ла меня́: «Что ты?» — я не удержа́лась и запла́кала.",
+   "en": "Then I pricked my finger and wanted not to cry, but Mother asked me, «What is it?», and I could not hold back and began to cry.",
+   "literal": "Then I pricked finger and wanted not to-cry, but mother asked me: «What you?» — I not held-back and burst-into-tears.",
+   "note": "«Да» here is an old or colloquial «but / and yet». «Что ты?» is a short, caring question: «What's the matter with you?». «Заплакать» is perfective: «burst into tears».",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "уколо́ла",
+     "lemma": "уколо́ть",
+     "gloss": "pricked",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "па́лец",
+     "lemma": "па́лец",
+     "gloss": "finger",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хоте́ла",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "запла́кать",
+     "lemma": "запла́кать",
+     "gloss": "to burst into tears",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "but",
+     "gram": "conjunction, colloquial",
+     "old": true
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "спроси́ла",
+     "lemma": "спроси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "question word"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "удержа́лась",
+     "lemma": "удержа́ться",
+     "gloss": "held myself back",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "запла́кала",
+     "lemma": "запла́кать",
+     "gloss": "burst into tears",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Тогда́ мать веле́ла мне идти́ игра́ть.",
+   "en": "Then Mother told me to go and play.",
+   "literal": "Then mother ordered to-me to-go to-play.",
+   "note": "«Велеть + dative + infinitive» means «to tell someone to do something». «Идти играть» is «to go and play»: two infinitives in a row, with no «and».",
+   "tokens": [
+    {
+     "t": "Тогда́",
+     "lemma": "тогда́",
+     "gloss": "then",
+     "gram": "adverb"
+    },
+    {
+     "t": "мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "веле́ла",
+     "lemma": "веле́ть",
+     "gloss": "told, ordered",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "идти́",
+     "lemma": "идти́",
+     "gloss": "to go (on foot)",
+     "gram": "verb of motion, infinitive"
+    },
+    {
+     "t": "игра́ть",
+     "lemma": "игра́ть",
+     "gloss": "to play",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ я легла́ спать, мне всё мере́щились стежки́: я всё ду́мала о том, как бы мне скоре́е вы́учиться шить, и мне каза́лось так тру́дно, что я никогда́ не вы́учусь.",
+   "en": "When I lay down to sleep, I kept seeing stitches before my eyes: I kept thinking about how I could learn to sew sooner, and it seemed so hard to me that I would never learn.",
+   "literal": "When I lay-down to-sleep, to-me all appeared stitches: I all thought about that, how would to-me sooner to-learn to-sew, and to-me seemed so hard, that I never not will-learn.",
+   "note": "«Мне мерещились стежки» uses the dative: the stitches kept appearing to me, as in a vague vision. «Как бы мне… выучиться» expresses a wish: «how I might learn». «Мне казалось так трудно» is impersonal («it seemed hard to me»). Note the double negative in «никогда не выучусь».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "легла́",
+     "lemma": "лечь",
+     "gloss": "lay down",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "спать",
+     "lemma": "спать",
+     "gloss": "to sleep",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all the time",
+     "gram": "adverb"
+    },
+    {
+     "t": "мере́щились",
+     "lemma": "мере́щиться",
+     "gloss": "kept appearing (as in a vision)",
+     "gram": "verb, past, pl., imperfective, reflexive"
+    },
+    {
+     "t": "стежки́",
+     "lemma": "стежо́к",
+     "gloss": "stitches",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "all the time",
+     "gram": "adverb"
+    },
+    {
+     "t": "ду́мала",
+     "lemma": "ду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "о",
+     "lemma": "о",
+     "gloss": "about",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "том",
+     "lemma": "то",
+     "gloss": "that",
+     "gram": "pronoun, prepositional sg"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would, might",
+     "gram": "particle, wish"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "скоре́е",
+     "lemma": "скоре́е",
+     "gloss": "sooner, faster",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "вы́учиться",
+     "lemma": "вы́учиться",
+     "gloss": "to learn",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "шить",
+     "lemma": "шить",
+     "gloss": "to sew",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "каза́лось",
+     "lemma": "каза́ться",
+     "gloss": "seemed",
+     "gram": "verb, past, neuter, impersonal"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "тру́дно",
+     "lemma": "тру́дно",
+     "gloss": "hard, difficult",
+     "gram": "adverb, predicative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "никогда́",
+     "lemma": "никогда́",
+     "gloss": "never",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "вы́учусь",
+     "lemma": "вы́учиться",
+     "gloss": "will learn",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А тепе́рь я вы́росла больша́я и не по́мню, как вы́училась шить; и когда́ я учу́ шить свою́ де́вочку, удивля́юсь, как она́ не мо́жет держа́ть иго́лку.",
+   "en": "And now I have grown up and do not remember how I learned to sew; and when I teach my little girl to sew, I am surprised that she cannot hold a needle.",
+   "literal": "And now I grew-up big and not remember how I learned to-sew; and when I teach to-sew my girl, I-am-surprised how she not can hold needle.",
+   "note": "«Выросла большая» means «grew up (to be) big»: the adjective is nominative because it describes «я». «Учить шить свою девочку» takes the person in the accusative and the skill as an infinitive. «Удивляюсь, как…» means «I am surprised that…», literally «how».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "вы́росла",
+     "lemma": "вы́расти",
+     "gloss": "grew up",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "больша́я",
+     "lemma": "большо́й",
+     "gloss": "big, grown-up",
+     "gram": "adjective, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "по́мню",
+     "lemma": "по́мнить",
+     "gloss": "remember",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how",
+     "gram": "question word"
+    },
+    {
+     "t": "вы́училась",
+     "lemma": "вы́учиться",
+     "gloss": "learned",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "шить",
+     "lemma": "шить",
+     "gloss": "to sew",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": null
+    },
+    {
+     "t": "учу́",
+     "lemma": "учи́ть",
+     "gloss": "teach",
+     "gram": "verb, present, 1st sg, 2nd conjugation"
+    },
+    {
+     "t": "шить",
+     "lemma": "шить",
+     "gloss": "to sew",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "свою́",
+     "lemma": "свой",
+     "gloss": "my own",
+     "gram": "possessive pronoun, fem., accusative sg"
+    },
+    {
+     "t": "де́вочку",
+     "lemma": "де́вочка",
+     "gloss": "little girl",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "удивля́юсь",
+     "lemma": "удивля́ться",
+     "gloss": "I am surprised",
+     "gram": "verb, present, 1st sg, reflexive"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "how, that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "мо́жет",
+     "lemma": "мочь",
+     "gloss": "can, is able",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "держа́ть",
+     "lemma": "держа́ть",
+     "gloss": "to hold",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "иго́лку",
+     "lemma": "иго́лка",
+     "gloss": "needle",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  }
+ ]
+}

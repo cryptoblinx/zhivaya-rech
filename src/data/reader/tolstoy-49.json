@@ -1,0 +1,1414 @@
+{
+ "id": "tolstoy-49",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 202,
+ "titleRu": "Как вор сам себя́ вы́дал",
+ "titleEn": "How a Thief Gave Himself Away",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "past tense",
+  "verbs of motion (идти́, войти́, уйти́)",
+  "accusative",
+  "subordinate clauses with что / чтобы / куда́ бы"
+ ],
+ "summaryEn": "A thief climbs into a merchant's attic at night and steals a pile of goods, but he makes a noise. He hides in a heap of tobacco leaves, and when the merchant and his worker leave, the thief sneezes and is caught.",
+ "moral": "A thief cannot hide for long, because he gives himself away in the end. Even a clever hiding place cannot stop a sneeze.",
+ "culture": [
+  {
+   "title": "Быль: a true story",
+   "text": "Tolstoy labels this text «быль», a story told as something that really happened. Many of his tales for children are marked this way, as a short, simple event with a lesson. Russian readers meet the same word in folk tales and in school reading books."
+  },
+  {
+   "title": "Купе́ц и рабо́тник",
+   "text": "A купе́ц was a merchant, a respected class in tsarist Russia. Merchants often stored goods such as furs, linen and tobacco in the attic of their house. A рабо́тник was a hired farmhand or household worker who lived on the property. Both words are old-fashioned today, and a modern speaker would say бизнесме́н or рабо́чий."
+  },
+  {
+   "title": "Домово́й",
+   "text": "In Russian folk belief the домово́й is a house spirit who lives behind the stove or in a corner. People blamed him for strange noises at night. When the worker says «либо ко́шка, либо домово́й», he is half joking and half repeating a familiar village belief."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Оди́н вор зале́з но́чью к купцу́ на черда́к.",
+   "en": "One thief climbed into a merchant's attic at night.",
+   "literal": "One thief climbed-in at-night to merchant onto attic.",
+   "note": "зале́з is a perfective past verb meaning 'climbed in', and к купцу́ means 'to the merchant's (place)'. Оди́н here works like the English 'a certain' and introduces a new character.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "вор",
+     "lemma": "вор",
+     "gloss": "thief",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "зале́з",
+     "lemma": "зале́зть",
+     "gloss": "climbed in",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "но́чью",
+     "lemma": "но́чью",
+     "gloss": "at night",
+     "gram": "adverb (time of day)"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, towards",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "купцу́",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, to",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "черда́к",
+     "lemma": "черда́к",
+     "gloss": "attic",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он отобра́л шу́бы, полотна́ и хоте́л слеза́ть, да споткну́лся на перемёт и загреме́л.",
+   "en": "He picked out some fur coats and linen cloths and wanted to climb down, but he tripped on a rope and made a clatter.",
+   "literal": "He selected fur-coats, linens and wanted to-climb-down, but tripped on crossing-rope and rattled.",
+   "note": "да here is an old or colloquial 'but', not 'yes'. Споткну́лся на + accusative means 'tripped on (something)'. Перемёт is a rope or crossbar stretched across the attic, a rural word. Полотна́ is the plural of полотно́, meaning cloth or linen.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "отобра́л",
+     "lemma": "отобра́ть",
+     "gloss": "picked out, selected",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "шу́бы",
+     "lemma": "шу́ба",
+     "gloss": "fur coats",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "полотна́",
+     "lemma": "полотно́",
+     "gloss": "linen cloths",
+     "gram": "noun, neut., accusative pl",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "хоте́л",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "слеза́ть",
+     "lemma": "слеза́ть",
+     "gloss": "to climb down",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "but",
+     "gram": "conjunction (colloquial)",
+     "old": true
+    },
+    {
+     "t": "споткну́лся",
+     "lemma": "споткну́ться",
+     "gloss": "tripped",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "перемёт",
+     "lemma": "перемёт",
+     "gloss": "crossing rope or beam",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "загреме́л",
+     "lemma": "загреме́ть",
+     "gloss": "started to clatter, crashed noisily",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Купе́ц услыха́л, что что́-то зашуме́ло над голово́й, разбуди́л рабо́тника и пошёл со свечо́й на черда́к.",
+   "en": "The merchant heard something make a noise above his head, woke his worker, and went up to the attic with a candle.",
+   "literal": "Merchant heard that something made-noise over head, woke worker and went with candle onto attic.",
+   "note": "Что что́-то has two different words: the first что means 'that', and the second is part of что́-то, 'something'. Зашуме́ло is neuter because что́-то is neuter. Над голово́й means 'over (my) head' with the instrumental case. Пошёл is perfective and means 'set off, went'.",
+   "tokens": [
+    {
+     "t": "Купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услы́хать",
+     "gloss": "heard",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "зашуме́ло",
+     "lemma": "зашуме́ть",
+     "gloss": "made a noise",
+     "gram": "verb, past, neut., perfective"
+    },
+    {
+     "t": "над",
+     "lemma": "над",
+     "gloss": "above",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "голово́й",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "разбуди́л",
+     "lemma": "разбуди́ть",
+     "gloss": "woke up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "рабо́тника",
+     "lemma": "рабо́тник",
+     "gloss": "worker, farmhand",
+     "gram": "noun, masc., accusative sg (animate)",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb, past, masc., perfective (motion)"
+    },
+    {
+     "t": "со",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "свечо́й",
+     "lemma": "свеча́",
+     "gloss": "candle",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, to",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "черда́к",
+     "lemma": "черда́к",
+     "gloss": "attic",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Рабо́тник разоспа́лся и говори́т купцу́: «Что смотре́ть, никого́ нет, не́што ко́шка?»",
+   "en": "The worker, who had fallen deeply asleep, says to the merchant: «What is there to look at? There's nobody there. Surely it's just a cat?»",
+   "literal": "Worker overslept and says to-merchant: «What to-look, nobody not-is, perhaps cat?»",
+   "note": "Никого́ нет is a double negative, which is normal in Russian, and it means 'there is nobody'. Что смотре́ть? is an infinitive question meaning 'why bother to look?'. Не́што is an old colloquial 'perhaps, surely', here with a hopeful, dismissive tone. Разоспа́лся means 'got into a deep sleep'.",
+   "tokens": [
+    {
+     "t": "Рабо́тник",
+     "lemma": "рабо́тник",
+     "gloss": "worker, farmhand",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "разоспа́лся",
+     "lemma": "разоспа́ться",
+     "gloss": "fell deeply asleep",
+     "gram": "verb, past, masc., perfective, reflexive",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "купцу́",
+     "lemma": "купе́ц",
+     "gloss": "to the merchant",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "question word"
+    },
+    {
+     "t": "смотре́ть",
+     "lemma": "смотре́ть",
+     "gloss": "to look",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "никого́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, genitive (after negation)"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is not",
+     "gram": "negative 'there is no'"
+    },
+    {
+     "t": "не́што",
+     "lemma": "не́што",
+     "gloss": "perhaps, surely",
+     "gram": "particle (colloquial)",
+     "old": true
+    },
+    {
+     "t": "ко́шка",
+     "lemma": "ко́шка",
+     "gloss": "cat",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Но купе́ц всё-таки пошёл на черда́к.",
+   "en": "But the merchant went up to the attic anyway.",
+   "literal": "But merchant all-the-same went onto attic.",
+   "note": null,
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "всё-та́ки",
+     "lemma": "всё-та́ки",
+     "gloss": "all the same, anyway",
+     "gram": "adverb"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went",
+     "gram": "verb, past, masc., perfective (motion)"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "черда́к",
+     "lemma": "черда́к",
+     "gloss": "attic",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Как то́лько вор услыха́л, что идёт кто́-то, он положи́л шу́бы и полотна́ на пре́жнее ме́сто и стал иска́ть ме́ста, куда́ бы спря́таться.",
+   "en": "As soon as the thief heard that someone was coming, he put the fur coats and linen back in their old place and began to look for somewhere to hide.",
+   "literal": "As only thief heard that goes someone, he put fur-coats and linens onto former place and began to-look-for place, where would to-hide.",
+   "note": "Как то́лько means 'as soon as'. Идёт кто́-то is in the present tense because it reports what the thief heard at that moment. Куда́ бы спря́таться means 'where (he) could hide'. The бы adds the idea of possibility. Ме́ста is genitive, because иска́ть + genitive means 'look for'.",
+   "tokens": [
+    {
+     "t": "Как",
+     "lemma": "как",
+     "gloss": "as",
+     "gram": null
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only; as soon as",
+     "gram": "particle (in как то́лько)"
+    },
+    {
+     "t": "вор",
+     "lemma": "вор",
+     "gloss": "thief",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "услыха́л",
+     "lemma": "услы́хать",
+     "gloss": "heard",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "идёт",
+     "lemma": "идти́",
+     "gloss": "is coming",
+     "gram": "verb, present, 3rd sg (motion)"
+    },
+    {
+     "t": "кто́-то",
+     "lemma": "кто́-то",
+     "gloss": "someone",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "положи́л",
+     "lemma": "положи́ть",
+     "gloss": "put down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "шу́бы",
+     "lemma": "шу́ба",
+     "gloss": "fur coats",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "полотна́",
+     "lemma": "полотно́",
+     "gloss": "linen cloths",
+     "gram": "noun, neut., accusative pl",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, in",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "пре́жнее",
+     "lemma": "пре́жний",
+     "gloss": "former, old",
+     "gram": "adjective, neut., accusative sg"
+    },
+    {
+     "t": "ме́сто",
+     "lemma": "ме́сто",
+     "gloss": "place",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "иска́ть",
+     "lemma": "иска́ть",
+     "gloss": "to look for",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "ме́ста",
+     "lemma": "ме́сто",
+     "gloss": "place",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "куда́",
+     "lemma": "куда́",
+     "gloss": "where to",
+     "gram": "question word (direction)"
+    },
+    {
+     "t": "бы",
+     "lemma": "бы",
+     "gloss": "would, could",
+     "gram": "particle (possibility)"
+    },
+    {
+     "t": "спря́таться",
+     "lemma": "спря́таться",
+     "gloss": "to hide",
+     "gram": "verb, infinitive, perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Увида́л он: больша́я ку́ча чего́-то.",
+   "en": "He saw a big pile of something.",
+   "literal": "Saw he: big heap of-something.",
+   "note": "The colon replaces the English 'that' and introduces what he saw. There is no verb in the second part: «больша́я ку́ча» is simply what he saw. Чего́-то is the genitive of что́-то, used after ку́ча.",
+   "tokens": [
+    {
+     "t": "Увида́л",
+     "lemma": "уви́деть",
+     "gloss": "saw, caught sight of",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "больша́я",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, fem., nominative sg"
+    },
+    {
+     "t": "ку́ча",
+     "lemma": "ку́ча",
+     "gloss": "heap, pile",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "чего́-то",
+     "lemma": "что́-то",
+     "gloss": "of something",
+     "gram": "pronoun, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "А э́то была́ ку́ча табаку́ листово́го.",
+   "en": "And it was a pile of leaf tobacco.",
+   "literal": "And this was heap of-tobacco leaf.",
+   "note": "Табаку́ is a special genitive ending (-у) used for 'some of a substance'. Листово́го is the genitive of листово́й, meaning 'leaf' (unprocessed tobacco leaves), and it agrees with табаку́.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́то",
+     "gloss": "this, it",
+     "gram": "demonstrative pronoun"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "ку́ча",
+     "lemma": "ку́ча",
+     "gloss": "heap, pile",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "табаку́",
+     "lemma": "таба́к",
+     "gloss": "of tobacco",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "листово́го",
+     "lemma": "листово́й",
+     "gloss": "leaf (as in leaf tobacco)",
+     "gram": "adjective, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Вор раскопа́л таба́к, влез в сере́дину и прикры́лся табако́м.",
+   "en": "The thief dug into the tobacco, climbed into the middle, and covered himself with tobacco.",
+   "literal": "Thief dug-open tobacco, climbed in middle and covered-himself with-tobacco.",
+   "note": "Прикры́лся is reflexive (-ся) and means 'covered himself'. Табако́м is instrumental, which gives the thing used to cover.",
+   "tokens": [
+    {
+     "t": "Вор",
+     "lemma": "вор",
+     "gloss": "thief",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "раскопа́л",
+     "lemma": "раскопа́ть",
+     "gloss": "dug open",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "таба́к",
+     "lemma": "таба́к",
+     "gloss": "tobacco",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "влез",
+     "lemma": "влезть",
+     "gloss": "climbed in",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "сере́дину",
+     "lemma": "сере́дина",
+     "gloss": "middle",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "прикры́лся",
+     "lemma": "прикры́ться",
+     "gloss": "covered himself",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "табако́м",
+     "lemma": "таба́к",
+     "gloss": "with tobacco",
+     "gram": "noun, masc., instrumental sg"
+    }
+   ]
+  },
+  {
+   "ru": "И слы́шит вор, что вошли́ дво́е — вхо́дят и говоря́т.",
+   "en": "And the thief hears two people come in, walking in and talking.",
+   "literal": "And hears thief that entered two — enter and talk.",
+   "note": "Tolstoy switches to the present tense (слы́шит, входя́т) to make the scene vivid, as if it were happening now. Вошли́ is a plural past form, and дво́е means 'two people'.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "слы́шит",
+     "lemma": "слы́шать",
+     "gloss": "hears",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "вор",
+     "lemma": "вор",
+     "gloss": "thief",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "вошли́",
+     "lemma": "войти́",
+     "gloss": "came in",
+     "gram": "verb, past, plural, perfective (motion)"
+    },
+    {
+     "t": "дво́е",
+     "lemma": "дво́е",
+     "gloss": "two (people)",
+     "gram": "collective numeral"
+    },
+    {
+     "t": "вхо́дят",
+     "lemma": "входи́ть",
+     "gloss": "are coming in",
+     "gram": "verb, present, 3rd pl, imperfective (motion)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говоря́т",
+     "lemma": "говори́ть",
+     "gloss": "are talking",
+     "gram": "verb, present, 3rd pl"
+    }
+   ]
+  },
+  {
+   "ru": "Купе́ц говори́т: «Я слы́шал, что́-то тяжёлое загреме́ло».",
+   "en": "The merchant says: «I heard something heavy crash.»",
+   "literal": "Merchant says: «I heard, something heavy rattled.»",
+   "note": "Загреме́ло is neuter singular because it agrees with что́-то тяжёлое. The comma before что́-то is where English would say 'that'. Russian often leaves out 'that' in speech.",
+   "tokens": [
+    {
+     "t": "Купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "слы́шал",
+     "lemma": "слы́шать",
+     "gloss": "heard",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тяжёлое",
+     "lemma": "тяжёлый",
+     "gloss": "heavy",
+     "gram": "adjective, neut., nominative sg"
+    },
+    {
+     "t": "загреме́ло",
+     "lemma": "загреме́ть",
+     "gloss": "crashed, rattled",
+     "gram": "verb, past, neut., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А рабо́тник говори́т: «Чему́ греме́ть, ли́бо ко́шка, ли́бо домово́й».",
+   "en": "And the worker says: «What is there to crash? It's either a cat or the house spirit.»",
+   "literal": "And worker says: «To-what to-rattle, either cat, or house-spirit.»",
+   "note": "Чему́ греме́ть? is a rhetorical question meaning 'what could possibly crash?'. Ли́бо … ли́бо means 'either … or' and is old-fashioned, and today people usually say и́ли … и́ли. Домово́й is the household spirit of folk belief.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": null
+    },
+    {
+     "t": "рабо́тник",
+     "lemma": "рабо́тник",
+     "gloss": "worker, farmhand",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Чему́",
+     "lemma": "что",
+     "gloss": "what (to what)",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "греме́ть",
+     "lemma": "греме́ть",
+     "gloss": "to rattle, to crash",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "ли́бо",
+     "lemma": "ли́бо",
+     "gloss": "either / or",
+     "gram": "conjunction",
+     "old": true
+    },
+    {
+     "t": "ко́шка",
+     "lemma": "ко́шка",
+     "gloss": "cat",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ли́бо",
+     "lemma": "ли́бо",
+     "gloss": "or",
+     "gram": "conjunction",
+     "old": true
+    },
+    {
+     "t": "домово́й",
+     "lemma": "домово́й",
+     "gloss": "house spirit",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Купе́ц прошёл ми́мо табаку́, ничего́ не заме́тил и говори́т: «И то, ви́дно, показа́лось: никого́ нет; ну, пойдём».",
+   "en": "The merchant walked past the tobacco, noticed nothing, and says: «It probably just seemed that way. There's nobody here. Well, let's go.»",
+   "literal": "Merchant passed by tobacco, nothing not noticed and says: «And that, evidently, seemed: nobody not-is; well, let's-go.»",
+   "note": "И то is a colloquial phrase meaning 'you're right, that's probably it'. Ви́дно means 'evidently'. Показа́лось is an impersonal verb that means 'it seemed (to me)'. Пойдём is the 'let's go' form.",
+   "tokens": [
+    {
+     "t": "Купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "прошёл",
+     "lemma": "пройти́",
+     "gloss": "walked past",
+     "gram": "verb, past, masc., perfective (motion)"
+    },
+    {
+     "t": "ми́мо",
+     "lemma": "ми́мо",
+     "gloss": "past, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "табаку́",
+     "lemma": "таба́к",
+     "gloss": "tobacco",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничто́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive (after negation)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "заме́тил",
+     "lemma": "заме́тить",
+     "gloss": "noticed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and, indeed",
+     "gram": "particle (in и то)"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that",
+     "gram": "pronoun (in и то)"
+    },
+    {
+     "t": "ви́дно",
+     "lemma": "ви́дно",
+     "gloss": "evidently, apparently",
+     "gram": "adverb (parenthetical)"
+    },
+    {
+     "t": "показа́лось",
+     "lemma": "показа́ться",
+     "gloss": "seemed",
+     "gram": "verb, past, neut., perfective, reflexive (impersonal)"
+    },
+    {
+     "t": "никого́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, genitive (after negation)"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is not",
+     "gram": "negative 'there is no'"
+    },
+    {
+     "t": "ну",
+     "lemma": "ну",
+     "gloss": "well",
+     "gram": "particle"
+    },
+    {
+     "t": "пойдём",
+     "lemma": "пойти́",
+     "gloss": "let's go",
+     "gram": "verb, 1st pl, perfective (motion)"
+    }
+   ]
+  },
+  {
+   "ru": "И слы́шит вор, что они́ ухо́дят, и ду́мает: «Тепе́рь всё опя́ть соберу́ и вы́лезу в окно́».",
+   "en": "And the thief hears them leaving, and thinks: «Now I'll gather everything up again and climb out through the window.»",
+   "literal": "And hears thief that they leave, and thinks: «Now everything again I-will-collect and I-will-climb-out into window.»",
+   "note": "Соберу́ and вы́лезу are perfective verbs with a future meaning, which is how Russian says 'I will do it (and finish)'. The thief goes out в окно́, literally 'into the window'.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "слы́шит",
+     "lemma": "слы́шать",
+     "gloss": "hears",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "вор",
+     "lemma": "вор",
+     "gloss": "thief",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ухо́дят",
+     "lemma": "уходи́ть",
+     "gloss": "are leaving",
+     "gram": "verb, present, 3rd pl, imperfective (motion)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ду́мает",
+     "lemma": "ду́мать",
+     "gloss": "thinks",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "everything",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "соберу́",
+     "lemma": "собра́ть",
+     "gloss": "I will gather",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "вы́лезу",
+     "lemma": "вы́лезти",
+     "gloss": "I will climb out",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "through, into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "окно́",
+     "lemma": "окно́",
+     "gloss": "window",
+     "gram": "noun, neut., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "То́лько вдруг чу́вствует вор, что ему́ в носу́ защекота́ло от табаку́ и чихну́ть хо́чется.",
+   "en": "But suddenly the thief feels his nose start to tickle from the tobacco, and he feels like sneezing.",
+   "literal": "Only suddenly feels thief that to-him in nose tickled from tobacco and to-sneeze wants-itself.",
+   "note": "Ему́ в носу́ защеко́тало is an impersonal construction: 'to him in the nose it tickled'. Russian uses the dative for the person affected, so there is no 'his'. Чихну́ть хо́чется is also impersonal ('sneezing wants itself') and means 'he feels an urge to sneeze'. То́лько here means 'but, only then'.",
+   "tokens": [
+    {
+     "t": "То́лько",
+     "lemma": "то́лько",
+     "gloss": "but, only (then)",
+     "gram": "particle"
+    },
+    {
+     "t": "вдруг",
+     "lemma": "вдруг",
+     "gloss": "suddenly",
+     "gram": "adverb"
+    },
+    {
+     "t": "чу́вствует",
+     "lemma": "чу́вствовать",
+     "gloss": "feels",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "вор",
+     "lemma": "вор",
+     "gloss": "thief",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "носу́",
+     "lemma": "нос",
+     "gloss": "nose",
+     "gram": "noun, masc., prepositional sg (-у)"
+    },
+    {
+     "t": "защекота́ло",
+     "lemma": "защекота́ть",
+     "gloss": "started to tickle",
+     "gram": "verb, past, neut., perfective (impersonal)"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "табаку́",
+     "lemma": "таба́к",
+     "gloss": "tobacco",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "чихну́ть",
+     "lemma": "чихну́ть",
+     "gloss": "to sneeze",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "хо́чется",
+     "lemma": "хоте́ться",
+     "gloss": "one feels like",
+     "gram": "verb, present, 3rd sg, reflexive (impersonal)"
+    }
+   ]
+  },
+  {
+   "ru": "Зажа́л он рот руко́й, ещё бо́льше щеко́чет, и не мо́жет держа́ться, что́бы не чихну́ть.",
+   "en": "He clamped his hand over his mouth, but it tickled even more, and he could not hold back from sneezing.",
+   "literal": "Clamped he mouth with-hand, still more tickles, and not can hold-himself, in-order-not to-sneeze.",
+   "note": "Щеко́чет has no stated subject. It means 'it tickles', that is, the tickling gets worse. Не мо́жет держа́ться, что́бы не чихну́ть is literally 'he can't restrain himself from sneezing'. The что́бы clause here means 'so as not to'.",
+   "tokens": [
+    {
+     "t": "Зажа́л",
+     "lemma": "зажа́ть",
+     "gloss": "clamped, pressed shut",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "рот",
+     "lemma": "рот",
+     "gloss": "mouth",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "руко́й",
+     "lemma": "рука́",
+     "gloss": "with (his) hand",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "even, still",
+     "gram": "adverb"
+    },
+    {
+     "t": "бо́льше",
+     "lemma": "бо́льше",
+     "gloss": "more",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "щеко́чет",
+     "lemma": "щекота́ть",
+     "gloss": "it tickles",
+     "gram": "verb, present, 3rd sg (impersonal)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "мо́жет",
+     "lemma": "мочь",
+     "gloss": "can",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "держа́ться",
+     "lemma": "держа́ться",
+     "gloss": "to hold on, to hold back",
+     "gram": "verb, infinitive, reflexive"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so as, in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "negation"
+    },
+    {
+     "t": "чихну́ть",
+     "lemma": "чихну́ть",
+     "gloss": "to sneeze",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Купе́ц с рабо́тником уже́ ста́ли выходи́ть.",
+   "en": "The merchant and the worker had already started to leave.",
+   "literal": "Merchant with worker already began to-go-out.",
+   "note": "«Купе́ц с рабо́тником» is literally 'the merchant with the worker', and the verb is plural (ста́ли) because two people act. Уже́ means 'already'. Выходи́ть is imperfective, and it shows the action in progress.",
+   "tokens": [
+    {
+     "t": "Купе́ц",
+     "lemma": "купе́ц",
+     "gloss": "merchant",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "рабо́тником",
+     "lemma": "рабо́тник",
+     "gloss": "worker",
+     "gram": "noun, masc., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "уже́",
+     "lemma": "уже́",
+     "gloss": "already",
+     "gram": "adverb"
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "выходи́ть",
+     "lemma": "выходи́ть",
+     "gloss": "to go out",
+     "gram": "verb, infinitive, imperfective (motion)"
+    }
+   ]
+  },
+  {
+   "ru": "Слы́шат — в углу́ кто́-то чиха́ет.",
+   "en": "They hear someone sneezing in the corner.",
+   "literal": "Hear — in corner someone sneezes.",
+   "note": "The subject «они́» is dropped. Слы́шат is a 3rd person plural form with no pronoun. The dash introduces what they hear, and the present tense keeps the scene lively. В углу́ is a special prepositional ending in -у.",
+   "tokens": [
+    {
+     "t": "Слы́шат",
+     "lemma": "слы́шать",
+     "gloss": "(they) hear",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "углу́",
+     "lemma": "у́гол",
+     "gloss": "corner",
+     "gram": "noun, masc., prepositional sg (-у)"
+    },
+    {
+     "t": "кто́-то",
+     "lemma": "кто́-то",
+     "gloss": "someone",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "чиха́ет",
+     "lemma": "чиха́ть",
+     "gloss": "is sneezing",
+     "gram": "verb, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "«Чих, чих! а чих!»",
+   "en": "«Ah-choo, ah-choo! Ah-choo!»",
+   "literal": "«Sneeze, sneeze! and sneeze!»",
+   "note": "Чих is the word for the sound of a sneeze, like English 'achoo'. It is also the noun for 'a sneeze'.",
+   "tokens": [
+    {
+     "t": "Чих",
+     "lemma": "чих",
+     "gloss": "achoo (sneeze)",
+     "gram": "noun, masc. (sound word)"
+    },
+    {
+     "t": "чих",
+     "lemma": "чих",
+     "gloss": "achoo (sneeze)",
+     "gram": "noun, masc. (sound word)"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and then",
+     "gram": "particle"
+    },
+    {
+     "t": "чих",
+     "lemma": "чих",
+     "gloss": "achoo (sneeze)",
+     "gram": "noun, masc. (sound word)"
+    }
+   ]
+  },
+  {
+   "ru": "Верну́лись и пойма́ли во́ра.",
+   "en": "They came back and caught the thief.",
+   "literal": "Returned and caught thief.",
+   "note": "Верну́лись and пойма́ли are plural past forms with the subject «они́» understood. Во́ра is the accusative of вор. For animate masculine nouns the accusative looks like the genitive.",
+   "tokens": [
+    {
+     "t": "Верну́лись",
+     "lemma": "верну́ться",
+     "gloss": "(they) came back",
+     "gram": "verb, past, plural, perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пойма́ли",
+     "lemma": "пойма́ть",
+     "gloss": "caught",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "во́ра",
+     "lemma": "вор",
+     "gloss": "thief",
+     "gram": "noun, masc., accusative sg (animate)"
+    }
+   ]
+  }
+ ]
+}

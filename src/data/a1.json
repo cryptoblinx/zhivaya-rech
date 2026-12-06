@@ -1,0 +1,6676 @@
+{
+ "book": "Живая речь A1",
+ "units": [
+  {
+   "id": "phonetics",
+   "title": "The Proper Russian Pronunciation",
+   "pages": [
+    8,
+    24
+   ],
+   "topics": [],
+   "vocab": [],
+   "phrases": []
+  },
+  {
+   "id": "u1",
+   "title": "Урок 1",
+   "pages": [
+    25,
+    37
+   ],
+   "topics": [
+    {
+     "code": "1.1",
+     "title": "Questions with КТО and ЧТО",
+     "page": 27
+    },
+    {
+     "code": "1.2",
+     "title": "Gender of nouns",
+     "page": 29
+    },
+    {
+     "code": "1.3",
+     "title": "Personal pronouns",
+     "page": 31
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "человек",
+     "en": "person / human / man",
+     "page": 25
+    },
+    {
+     "ru": "семья",
+     "en": "family",
+     "page": 25
+    },
+    {
+     "ru": "мужчина",
+     "en": "man",
+     "page": 25
+    },
+    {
+     "ru": "муж и жена",
+     "en": "husband and wife",
+     "page": 25
+    },
+    {
+     "ru": "женщина",
+     "en": "woman",
+     "page": 25
+    },
+    {
+     "ru": "папа и мама",
+     "en": "father and mother",
+     "page": 25
+    },
+    {
+     "ru": "молодой человек",
+     "en": "young man",
+     "page": 25
+    },
+    {
+     "ru": "сын и дочка",
+     "en": "son and daughter",
+     "page": 25
+    },
+    {
+     "ru": "девушка",
+     "en": "young woman",
+     "page": 25
+    },
+    {
+     "ru": "брат и сестра",
+     "en": "brother and sister",
+     "page": 25
+    },
+    {
+     "ru": "мальчик",
+     "en": "boy",
+     "page": 25
+    },
+    {
+     "ru": "дядя и тётя",
+     "en": "uncle and aunt",
+     "page": 25
+    },
+    {
+     "ru": "девочка",
+     "en": "girl",
+     "page": 25
+    },
+    {
+     "ru": "дедушка",
+     "en": "grandfather",
+     "page": 25
+    },
+    {
+     "ru": "дети",
+     "en": "children",
+     "page": 25
+    },
+    {
+     "ru": "бабушка",
+     "en": "grandmother",
+     "page": 25
+    },
+    {
+     "ru": "деревня",
+     "en": "village",
+     "page": 25
+    },
+    {
+     "ru": "клуб",
+     "en": "club",
+     "page": 25
+    },
+    {
+     "ru": "озеро",
+     "en": "lake",
+     "page": 25
+    },
+    {
+     "ru": "ресторан",
+     "en": "restaurant",
+     "page": 25
+    },
+    {
+     "ru": "река",
+     "en": "river",
+     "page": 25
+    },
+    {
+     "ru": "бар",
+     "en": "bar",
+     "page": 25
+    },
+    {
+     "ru": "дача",
+     "en": "Summer Cottage",
+     "page": 25
+    },
+    {
+     "ru": "кафе",
+     "en": "cafe",
+     "page": 25
+    },
+    {
+     "ru": "церковь",
+     "en": "church",
+     "page": 25
+    },
+    {
+     "ru": "стадион",
+     "en": "stadium",
+     "page": 25
+    },
+    {
+     "ru": "город",
+     "en": "city / town",
+     "page": 25
+    },
+    {
+     "ru": "музей",
+     "en": "museum",
+     "page": 25
+    },
+    {
+     "ru": "парк",
+     "en": "park",
+     "page": 25
+    },
+    {
+     "ru": "аптека",
+     "en": "pharmacy",
+     "page": 25
+    },
+    {
+     "ru": "магазин",
+     "en": "shop",
+     "page": 25
+    },
+    {
+     "ru": "вокзал",
+     "en": "railway station",
+     "page": 25
+    },
+    {
+     "ru": "улица",
+     "en": "street",
+     "page": 25
+    },
+    {
+     "ru": "почта",
+     "en": "post office",
+     "page": 25
+    },
+    {
+     "ru": "проспект",
+     "en": "avenue / prospectus",
+     "page": 25
+    },
+    {
+     "ru": "школа",
+     "en": "school",
+     "page": 25
+    },
+    {
+     "ru": "площадь",
+     "en": "square",
+     "page": 25
+    },
+    {
+     "ru": "институт",
+     "en": "institute",
+     "page": 25
+    },
+    {
+     "ru": "театр",
+     "en": "theater",
+     "page": 25
+    },
+    {
+     "ru": "университет",
+     "en": "university",
+     "page": 25
+    },
+    {
+     "ru": "здесь / там",
+     "en": "here / there",
+     "page": 25
+    },
+    {
+     "ru": "рынок",
+     "en": "market",
+     "page": 25
+    },
+    {
+     "ru": "транспорт",
+     "en": "transportation",
+     "page": 25
+    },
+    {
+     "ru": "журнал",
+     "en": "magazine",
+     "page": 25
+    },
+    {
+     "ru": "ручка",
+     "en": "pen",
+     "page": 25
+    },
+    {
+     "ru": "машина",
+     "en": "car / machine",
+     "page": 25
+    },
+    {
+     "ru": "газета",
+     "en": "newspaper",
+     "page": 25
+    },
+    {
+     "ru": "карандаш",
+     "en": "pencil",
+     "page": 25
+    },
+    {
+     "ru": "автобус",
+     "en": "bus",
+     "page": 25
+    },
+    {
+     "ru": "книга",
+     "en": "book",
+     "page": 25
+    },
+    {
+     "ru": "сумка",
+     "en": "bag",
+     "page": 25
+    },
+    {
+     "ru": "трамвай",
+     "en": "tram",
+     "page": 25
+    },
+    {
+     "ru": "статья",
+     "en": "article",
+     "page": 25
+    },
+    {
+     "ru": "урок",
+     "en": "lesson",
+     "page": 25
+    },
+    {
+     "ru": "троллейбус",
+     "en": "trolleybus",
+     "page": 25
+    },
+    {
+     "ru": "слово",
+     "en": "word",
+     "page": 25
+    },
+    {
+     "ru": "перерыв",
+     "en": "break",
+     "page": 25
+    },
+    {
+     "ru": "такси",
+     "en": "taxi",
+     "page": 25
+    },
+    {
+     "ru": "словарь",
+     "en": "dictionary",
+     "page": 25
+    },
+    {
+     "ru": "лекция",
+     "en": "lecture",
+     "page": 25
+    },
+    {
+     "ru": "метро",
+     "en": "subway",
+     "page": 25
+    },
+    {
+     "ru": "письмо",
+     "en": "letter",
+     "page": 25
+    },
+    {
+     "ru": "стол",
+     "en": "table",
+     "page": 25
+    },
+    {
+     "ru": "скорость",
+     "en": "speed",
+     "page": 25
+    },
+    {
+     "ru": "поэзия",
+     "en": "poetry",
+     "page": 25
+    },
+    {
+     "ru": "погода",
+     "en": "weather",
+     "page": 25
+    },
+    {
+     "ru": "опасность",
+     "en": "danger",
+     "page": 25
+    },
+    {
+     "ru": "жизнь",
+     "en": "life",
+     "page": 25
+    },
+    {
+     "ru": "билет",
+     "en": "ticket",
+     "page": 25
+    },
+    {
+     "ru": "авария",
+     "en": "accident",
+     "page": 25
+    },
+    {
+     "ru": "кровь",
+     "en": "blood",
+     "page": 25
+    },
+    {
+     "ru": "премьера",
+     "en": "premiere",
+     "page": 25
+    },
+    {
+     "ru": "сок",
+     "en": "juice",
+     "page": 26
+    },
+    {
+     "ru": "время",
+     "en": "time",
+     "page": 26
+    },
+    {
+     "ru": "работа",
+     "en": "work / job",
+     "page": 26
+    },
+    {
+     "ru": "молоко",
+     "en": "milk",
+     "page": 26
+    },
+    {
+     "ru": "год",
+     "en": "year",
+     "page": 26
+    },
+    {
+     "ru": "дело",
+     "en": "business / deal",
+     "page": 26
+    },
+    {
+     "ru": "вода",
+     "en": "water",
+     "page": 26
+    },
+    {
+     "ru": "неделя",
+     "en": "week",
+     "page": 26
+    },
+    {
+     "ru": "место",
+     "en": "place",
+     "page": 26
+    },
+    {
+     "ru": "чай",
+     "en": "tea",
+     "page": 26
+    },
+    {
+     "ru": "месяц",
+     "en": "month",
+     "page": 26
+    },
+    {
+     "ru": "решение",
+     "en": "decision",
+     "page": 26
+    },
+    {
+     "ru": "кофе",
+     "en": "coffee",
+     "page": 26
+    },
+    {
+     "ru": "утро",
+     "en": "morning",
+     "page": 26
+    },
+    {
+     "ru": "событие",
+     "en": "event",
+     "page": 26
+    },
+    {
+     "ru": "вино",
+     "en": "wine",
+     "page": 26
+    },
+    {
+     "ru": "день",
+     "en": "day",
+     "page": 26
+    },
+    {
+     "ru": "новость",
+     "en": "news",
+     "page": 26
+    },
+    {
+     "ru": "пиво",
+     "en": "beer",
+     "page": 26
+    },
+    {
+     "ru": "вечер",
+     "en": "evening",
+     "page": 26
+    },
+    {
+     "ru": "вещь",
+     "en": "thing",
+     "page": 26
+    },
+    {
+     "ru": "рыба",
+     "en": "fish",
+     "page": 26
+    },
+    {
+     "ru": "ночь",
+     "en": "night",
+     "page": 26
+    },
+    {
+     "ru": "обувь",
+     "en": "shoes",
+     "page": 26
+    },
+    {
+     "ru": "сыр",
+     "en": "cheese",
+     "page": 26
+    },
+    {
+     "ru": "сейчас",
+     "en": "now",
+     "page": 26
+    },
+    {
+     "ru": "одежда",
+     "en": "clothes",
+     "page": 26
+    },
+    {
+     "ru": "мы",
+     "en": "we",
+     "page": 31
+    },
+    {
+     "ru": "ты",
+     "en": "you",
+     "page": 31
+    },
+    {
+     "ru": "вы",
+     "en": "you",
+     "page": 31
+    },
+    {
+     "ru": "он",
+     "en": "he",
+     "page": 31
+    },
+    {
+     "ru": "они",
+     "en": "they",
+     "page": 31
+    },
+    {
+     "ru": "она",
+     "en": "she",
+     "page": 31
+    },
+    {
+     "ru": "оно",
+     "en": "it",
+     "page": 31
+    },
+    {
+     "ru": "инженер",
+     "en": "engineer",
+     "page": 32
+    },
+    {
+     "ru": "продавец",
+     "en": "seller",
+     "page": 32
+    },
+    {
+     "ru": "дизайнер",
+     "en": "designer",
+     "page": 32
+    },
+    {
+     "ru": "бизнесмен",
+     "en": "businessman",
+     "page": 32
+    },
+    {
+     "ru": "секретарь",
+     "en": "secretary",
+     "page": 32
+    },
+    {
+     "ru": "писатель",
+     "en": "writer",
+     "page": 32
+    },
+    {
+     "ru": "экскурсовод",
+     "en": "guide",
+     "page": 32
+    },
+    {
+     "ru": "строитель",
+     "en": "builder",
+     "page": 32
+    },
+    {
+     "ru": "официант",
+     "en": "waiter",
+     "page": 32
+    },
+    {
+     "ru": "архитектор",
+     "en": "architect",
+     "page": 32
+    },
+    {
+     "ru": "охранник",
+     "en": "security guard",
+     "page": 32
+    },
+    {
+     "ru": "экономист",
+     "en": "economist",
+     "page": 32
+    },
+    {
+     "ru": "музыкант",
+     "en": "musician",
+     "page": 32
+    },
+    {
+     "ru": "шофёр",
+     "en": "driver",
+     "page": 32
+    },
+    {
+     "ru": "преподаватель",
+     "en": "teacher",
+     "page": 32
+    },
+    {
+     "ru": "врач",
+     "en": "doctor",
+     "page": 32
+    },
+    {
+     "ru": "менеджер",
+     "en": "manager",
+     "page": 32
+    },
+    {
+     "ru": "актёр / актриса",
+     "en": "actor / actress",
+     "page": 32
+    },
+    {
+     "ru": "юрист",
+     "en": "jurist",
+     "page": 32
+    },
+    {
+     "ru": "художник",
+     "en": "artist",
+     "page": 32
+    },
+    {
+     "ru": "переводчик",
+     "en": "translator",
+     "page": 32
+    },
+    {
+     "ru": "веб-дизайнер",
+     "en": "web designer",
+     "page": 32
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "Это молоко?",
+     "en": "Is this milk?",
+     "page": 26
+    },
+    {
+     "ru": "Да, это молоко.",
+     "en": "Yes, it is.",
+     "page": 26
+    },
+    {
+     "ru": "Это чай?",
+     "en": "Is this tea?",
+     "page": 26
+    },
+    {
+     "ru": "Нет, это не чай.",
+     "en": "No, it isn't.",
+     "page": 26
+    },
+    {
+     "ru": "Это вода?",
+     "en": "Is this water?",
+     "page": 26
+    },
+    {
+     "ru": "Да.",
+     "en": "Yes, it is.",
+     "page": 26
+    },
+    {
+     "ru": "Это Наташа?",
+     "en": "Is this Natalie?",
+     "page": 26
+    },
+    {
+     "ru": "Нет.",
+     "en": "No, she isn't.",
+     "page": 26
+    },
+    {
+     "ru": "Николай инженер?",
+     "en": "Is Nicholas an engineer?",
+     "page": 26
+    },
+    {
+     "ru": "Да, Николай инженер.",
+     "en": "Yes, he is.",
+     "page": 26
+    },
+    {
+     "ru": "Света секретарь?",
+     "en": "Is Sveta a secretary?",
+     "page": 26
+    },
+    {
+     "ru": "Нет, Света не секретарь.",
+     "en": "No, she isn't.",
+     "page": 26
+    },
+    {
+     "ru": "Это Антон?",
+     "en": "Is this Anton?",
+     "page": 26
+    },
+    {
+     "ru": "Да, это Антон.",
+     "en": "Yes, he is.",
+     "page": 26
+    },
+    {
+     "ru": "Это Иван?",
+     "en": "Is this Ivan?",
+     "page": 27
+    },
+    {
+     "ru": "Нет, это не Иван.",
+     "en": "No, he isn't.",
+     "page": 27
+    },
+    {
+     "ru": "Это шофёр?",
+     "en": "Is this a driver?",
+     "page": 27
+    },
+    {
+     "ru": "Да, шофёр.",
+     "en": "Yes, he is.",
+     "page": 27
+    },
+    {
+     "ru": "Это директор?",
+     "en": "Is this a director?",
+     "page": 27
+    },
+    {
+     "ru": "Нет, это не директор.",
+     "en": "No, he isn't.",
+     "page": 27
+    },
+    {
+     "ru": "Это Марина?",
+     "en": "Is this Marina?",
+     "page": 27
+    },
+    {
+     "ru": "Это сок?",
+     "en": "Is this juice?",
+     "page": 27
+    },
+    {
+     "ru": "Кто это?",
+     "en": "Who is it?",
+     "page": 28
+    },
+    {
+     "ru": "Это Антон и Наташа.",
+     "en": "These are Anton and Natasha.",
+     "page": 28
+    },
+    {
+     "ru": "Что это?",
+     "en": "What is it?",
+     "page": 28
+    },
+    {
+     "ru": "Это словарь?",
+     "en": "This is a dictionary.",
+     "page": 28
+    },
+    {
+     "ru": "Это собака.",
+     "en": "This is a dog",
+     "page": 28
+    },
+    {
+     "ru": "Это секретарь.",
+     "en": "This is a secretary.",
+     "page": 28
+    },
+    {
+     "ru": "Это пиво.",
+     "en": "This is beer.",
+     "page": 28
+    },
+    {
+     "ru": "Это кошка.",
+     "en": "This is a cat.",
+     "page": 28
+    },
+    {
+     "ru": "Кто он? – Он директор.",
+     "en": "What is he? – He is the director.",
+     "page": 32
+    },
+    {
+     "ru": "Кто она? – Она секретарь.",
+     "en": "What is she? – She is a secretary.",
+     "page": 32
+    },
+    {
+     "ru": "Кто они? – Они муж и жена.",
+     "en": "What are they? – They are husband and wife.",
+     "page": 32
+    },
+    {
+     "ru": "Кто Вы? – Я дизайнер.",
+     "en": "What is your profession?",
+     "page": 32
+    },
+    {
+     "ru": "Кто ты? – Я врач.",
+     "en": "What is your profession?",
+     "page": 32
+    },
+    {
+     "ru": "Кто вы? – Мы студенты.",
+     "en": "What are they?",
+     "page": 32
+    },
+    {
+     "ru": "Я студент.",
+     "en": "Russian conjunction A",
+     "page": 33
+    },
+    {
+     "ru": "Метро здесь, а банк там.",
+     "en": "The metro is here and the bank is there.",
+     "page": 33
+    },
+    {
+     "ru": "Он менеджер, а она секретарь.",
+     "en": "He is a manager and she is a secretary.",
+     "page": 33
+    },
+    {
+     "ru": "Выход не здесь, а там.",
+     "en": "The exit isn’t here, it is there.",
+     "page": 33
+    },
+    {
+     "ru": "Это чай.",
+     "en": "It is tea.",
+     "page": 33
+    },
+    {
+     "ru": "А это?",
+     "en": "And what is this?",
+     "page": 33
+    },
+    {
+     "ru": "Это сок.",
+     "en": "It is juice.",
+     "page": 33
+    },
+    {
+     "ru": "Я художник. А Вы, Светлана?",
+     "en": "I am an artist. And what about you, Svetlana?",
+     "page": 33
+    },
+    {
+     "ru": "Я врач.",
+     "en": "I am a doctor.",
+     "page": 33
+    },
+    {
+     "ru": "Джон, кто Вы?",
+     "en": "John, what are you?",
+     "page": 33
+    },
+    {
+     "ru": "Я программист. А Вы, Наташа?",
+     "en": "I am a programmer. And you, Natalie?",
+     "page": 33
+    },
+    {
+     "ru": "Я экономист.",
+     "en": "I am an economist.",
+     "page": 33
+    },
+    {
+     "ru": "Ольга секретарь?",
+     "en": "Is Olga secretary?",
+     "page": 34
+    },
+    {
+     "ru": "Нет, Ольга не секретарь.",
+     "en": "No, she is not.",
+     "page": 34
+    },
+    {
+     "ru": "А кто она?",
+     "en": "And what is she?",
+     "page": 34
+    },
+    {
+     "ru": "Она менеджер.",
+     "en": "She is a manager.",
+     "page": 34
+    },
+    {
+     "ru": "Я инженер.",
+     "en": "In Russian there is no fixed word order in sentences!",
+     "page": 34
+    },
+    {
+     "ru": " Света, Игорь! Вы где?",
+     "en": "Sveta, Igor! Where are you?",
+     "page": 34
+    },
+    {
+     "ru": " Мы здесь.",
+     "en": "We are here.",
+     "page": 34
+    },
+    {
+     "ru": "Кто здесь?",
+     "en": "Who is here?",
+     "page": 34
+    },
+    {
+     "ru": "Здесь я.",
+     "en": "It's me.",
+     "page": 34
+    },
+    {
+     "ru": "А Вы кто?",
+     "en": "And who are you?",
+     "page": 34
+    },
+    {
+     "ru": "Я охранник.",
+     "en": "I am a security.",
+     "page": 34
+    },
+    {
+     "ru": "Сейчас урок?",
+     "en": "Are we having a lesson now?",
+     "page": 34
+    },
+    {
+     "ru": "Нет, сейчас перерыв.",
+     "en": "No, it's a break.",
+     "page": 34
+    },
+    {
+     "ru": "Что здесь?",
+     "en": "What is here?",
+     "page": 35
+    },
+    {
+     "ru": "Здесь метро.",
+     "en": "Here is a metro.",
+     "page": 35
+    },
+    {
+     "ru": "А там что?",
+     "en": "And what is there?",
+     "page": 35
+    },
+    {
+     "ru": "Там музей.",
+     "en": "There is a museum.",
+     "page": 35
+    },
+    {
+     "ru": "Здесь кафе.",
+     "en": "Here is a cafe.",
+     "page": 35
+    },
+    {
+     "ru": "А клуб где?",
+     "en": "Where is the club?",
+     "page": 35
+    },
+    {
+     "ru": "Клуб там.",
+     "en": "The club is there!",
+     "page": 35
+    },
+    {
+     "ru": "Дети, вы где?",
+     "en": "Children, where are you?",
+     "page": 35
+    },
+    {
+     "ru": "Мы здесь!",
+     "en": "We are here.",
+     "page": 35
+    },
+    {
+     "ru": "Наташа, ты где?",
+     "en": "Natalie, where are you?",
+     "page": 35
+    },
+    {
+     "ru": "Я здесь!",
+     "en": "I am here.",
+     "page": 35
+    },
+    {
+     "ru": "А где Антон?",
+     "en": "And where is Anton?",
+     "page": 35
+    },
+    {
+     "ru": "Он там.",
+     "en": "He is there.",
+     "page": 35
+    }
+   ]
+  },
+  {
+   "id": "u2",
+   "title": "Урок 2",
+   "pages": [
+    38,
+    58
+   ],
+   "topics": [
+    {
+     "code": "2.1",
+     "title": "Present tense of the 1st conjugation verbs",
+     "page": 38
+    },
+    {
+     "code": "2.2",
+     "title": "Object forms of the personal pronouns",
+     "page": 45
+    },
+    {
+     "code": "2.3",
+     "title": "Special questions",
+     "page": 49
+    },
+    {
+     "code": "2.4",
+     "title": "Russian way to say «My name is Ivan»",
+     "page": 56
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "делать",
+     "en": "to do, to make",
+     "page": 38
+    },
+    {
+     "ru": "говорить",
+     "en": "to talk, to speak, to say",
+     "page": 38
+    },
+    {
+     "ru": "работать",
+     "en": "to work",
+     "page": 38
+    },
+    {
+     "ru": "смотреть",
+     "en": "to watch",
+     "page": 38
+    },
+    {
+     "ru": "отдыхать",
+     "en": "to rest",
+     "page": 38
+    },
+    {
+     "ru": "курить",
+     "en": "to smoke",
+     "page": 38
+    },
+    {
+     "ru": "гулять",
+     "en": "to walk",
+     "page": 38
+    },
+    {
+     "ru": "помнить",
+     "en": "to remember",
+     "page": 38
+    },
+    {
+     "ru": "знать",
+     "en": "to know",
+     "page": 38
+    },
+    {
+     "ru": "строить",
+     "en": "to build",
+     "page": 38
+    },
+    {
+     "ru": "понимать",
+     "en": "to understand",
+     "page": 38
+    },
+    {
+     "ru": "повторять",
+     "en": "to repeat",
+     "page": 38
+    },
+    {
+     "ru": "думать",
+     "en": "to think",
+     "page": 38
+    },
+    {
+     "ru": "слушать",
+     "en": "to listen",
+     "page": 38
+    },
+    {
+     "ru": "изучать",
+     "en": "to study, to learn",
+     "page": 38
+    },
+    {
+     "ru": "спрашивать",
+     "en": "to ask",
+     "page": 38
+    },
+    {
+     "ru": "отвечать",
+     "en": "to answer, to respond",
+     "page": 38
+    },
+    {
+     "ru": "играть",
+     "en": "to play",
+     "page": 38
+    },
+    {
+     "ru": "читать",
+     "en": "to read",
+     "page": 38
+    },
+    {
+     "ru": "завтракать",
+     "en": "to have breakfast",
+     "page": 38
+    },
+    {
+     "ru": "обедать",
+     "en": "to have lunch",
+     "page": 38
+    },
+    {
+     "ru": "ужинать",
+     "en": "to have dinner",
+     "page": 38
+    },
+    {
+     "ru": "покупать",
+     "en": "to buy",
+     "page": 38
+    },
+    {
+     "ru": "меня",
+     "en": "me",
+     "page": 45
+    },
+    {
+     "ru": "Ты",
+     "en": "You",
+     "page": 45
+    },
+    {
+     "ru": "тебя",
+     "en": "you",
+     "page": 45
+    },
+    {
+     "ru": "Он",
+     "en": "He",
+     "page": 45
+    },
+    {
+     "ru": "его [йэво]",
+     "en": "him",
+     "page": 45
+    },
+    {
+     "ru": "Она",
+     "en": "She",
+     "page": 45
+    },
+    {
+     "ru": "её [йэйо]",
+     "en": "her",
+     "page": 45
+    },
+    {
+     "ru": "Мы",
+     "en": "We",
+     "page": 45
+    },
+    {
+     "ru": "нас",
+     "en": "us",
+     "page": 45
+    },
+    {
+     "ru": "Вы",
+     "en": "You",
+     "page": 45
+    },
+    {
+     "ru": "вас",
+     "en": "you",
+     "page": 45
+    },
+    {
+     "ru": "Они",
+     "en": "They",
+     "page": 45
+    },
+    {
+     "ru": "их",
+     "en": "them",
+     "page": 45
+    },
+    {
+     "ru": "имя",
+     "en": "to be doesn’t exist",
+     "page": 56
+    },
+    {
+     "ru": "Иван",
+     "en": "But Russians actually never say so, they use another construction. In the literal",
+     "page": 56
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "ЕМ",
+     "en": "Second",
+     "page": 39
+    },
+    {
+     "ru": "ЕТЕ",
+     "en": "Third",
+     "page": 39
+    },
+    {
+     "ru": "Сейчас я читаю журнал.",
+     "en": "I’m now reading a journal.",
+     "page": 40
+    },
+    {
+     "ru": "Дети играют.",
+     "en": "The children are playing.",
+     "page": 40
+    },
+    {
+     "ru": "Компьютер работает.",
+     "en": "The computer is working.",
+     "page": 40
+    },
+    {
+     "ru": "Сейчас мы отдыхаем.",
+     "en": "We are relaxing.",
+     "page": 40
+    },
+    {
+     "ru": "Он работает здесь.",
+     "en": "He works here.",
+     "page": 40
+    },
+    {
+     "ru": "Ты знаешь, что это.",
+     "en": "You know, what this/that is.",
+     "page": 40
+    },
+    {
+     "ru": "Мы слушаем радио.",
+     "en": "We’re listening to the radio.",
+     "page": 40
+    },
+    {
+     "ru": "Мы слушаем джаз.",
+     "en": "We listen to jazz.",
+     "page": 40
+    },
+    {
+     "ru": "Они слушают рок.",
+     "en": "They listen to rock.",
+     "page": 40
+    },
+    {
+     "ru": "Я слушаю концерт.",
+     "en": "I’m listening to a concert.",
+     "page": 40
+    },
+    {
+     "ru": "Наташа сейчас работает?",
+     "en": "Is Natasha working?",
+     "page": 41
+    },
+    {
+     "ru": "Нет, она сейчас отдыхает.",
+     "en": "No, she isn’t. She is relaxing.",
+     "page": 41
+    },
+    {
+     "ru": "Они изучают русский.",
+     "en": "They learn Russian.",
+     "page": 41
+    },
+    {
+     "ru": "Антон студент. Он изучает право.",
+     "en": "Anton is a student. He is studying law.",
+     "page": 41
+    },
+    {
+     "ru": "Где сейчас Фёдор и Маша?",
+     "en": "Where are Fyodor and Masha now?",
+     "page": 41
+    },
+    {
+     "ru": "Они гуляют.",
+     "en": "They are taking a walk.",
+     "page": 41
+    },
+    {
+     "ru": "Там играет музыка.",
+     "en": "The music is playing there.",
+     "page": 41
+    },
+    {
+     "ru": "Мы покупаем дом.",
+     "en": "We’re buying a house.",
+     "page": 41
+    },
+    {
+     "ru": "Магазин работает.",
+     "en": "The shop is open.",
+     "page": 41
+    },
+    {
+     "ru": "Компьютер не работает.",
+     "en": "The computer doesn’t work.",
+     "page": 41
+    },
+    {
+     "ru": "Магазин сейчас не работает.",
+     "en": "Now the shop is closed.",
+     "page": 41
+    },
+    {
+     "ru": "Метро не работает.",
+     "en": "The metro doesn’t go.",
+     "page": 41
+    },
+    {
+     "ru": "Ты не знаешь, что это?",
+     "en": "Do you know by chance, what this is?",
+     "page": 41
+    },
+    {
+     "ru": "Я думаю, это чай.",
+     "en": "I think this is tea.",
+     "page": 41
+    },
+    {
+     "ru": "Ты не знаешь, где Игорь?",
+     "en": "Do you know by chance, where Igor is?",
+     "page": 41
+    },
+    {
+     "ru": "Он покупает молоко.",
+     "en": "He is buying milk.",
+     "page": 41
+    },
+    {
+     "ru": "Ты не знаешь, где мама?",
+     "en": "Do you know by chance, where Mum is?",
+     "page": 41
+    },
+    {
+     "ru": "Она делает завтрак.",
+     "en": "She’s making breakfast.",
+     "page": 41
+    },
+    {
+     "ru": "Я не знаю, что думать.",
+     "en": "I don’t know, what to think.",
+     "page": 41
+    },
+    {
+     "ru": "Я не знаю, что это.",
+     "en": "I don’t know, what’s this/that.",
+     "page": 41
+    },
+    {
+     "ru": "Он не знает, кто это.",
+     "en": "He doesn’t know, who he/she is.",
+     "page": 41
+    },
+    {
+     "ru": "Она не знает, что делать.",
+     "en": "She doesn’t know, what to do.",
+     "page": 41
+    },
+    {
+     "ru": "Я думаю, вы знаете, кто это.",
+     "en": "I think, you know, who he/she is.",
+     "page": 41
+    },
+    {
+     "ru": "Дети играют в футбол.",
+     "en": "Children are playing soccer.",
+     "page": 41
+    },
+    {
+     "ru": "Ты работаешь?",
+     "en": "Are you working?",
+     "page": 44
+    },
+    {
+     "ru": "Вы отдыхаете?",
+     "en": "Are you relaxing?",
+     "page": 44
+    },
+    {
+     "ru": "Нет, не отдыхаем.",
+     "en": "No, we are not.",
+     "page": 44
+    },
+    {
+     "ru": "Игорь работает?",
+     "en": "Is Igor working?",
+     "page": 44
+    },
+    {
+     "ru": "Да, работает.",
+     "en": "Yes, he is.",
+     "page": 44
+    },
+    {
+     "ru": "Света отдыхает?",
+     "en": "Is Sveta relaxing?",
+     "page": 44
+    },
+    {
+     "ru": "Нет, не отдыхает.",
+     "en": "No, she isn’t.",
+     "page": 44
+    },
+    {
+     "ru": "Ты не знаешь, магазин",
+     "en": "Do you know whether the shop",
+     "page": 44
+    },
+    {
+     "ru": "сейчас работает?",
+     "en": "is open now?",
+     "page": 44
+    },
+    {
+     "ru": "Нет, не работает.",
+     "en": "No, it isn't.",
+     "page": 44
+    },
+    {
+     "ru": "А метро?",
+     "en": "And what about the metro?",
+     "page": 44
+    },
+    {
+     "ru": "Работает.",
+     "en": "It is.",
+     "page": 44
+    },
+    {
+     "ru": "Я знаю её.",
+     "en": "I know her.",
+     "page": 45
+    },
+    {
+     "ru": "Ты не понимаешь меня.",
+     "en": "You don’t understand me.",
+     "page": 45
+    },
+    {
+     "ru": "Она спрашивает его.",
+     "en": "She’s asking him.",
+     "page": 45
+    },
+    {
+     "ru": "Они не понимают нас.",
+     "en": "They don’t understand us.",
+     "page": 45
+    },
+    {
+     "ru": "Он не слушает вас.",
+     "en": "He doesn’t listen to you.",
+     "page": 45
+    },
+    {
+     "ru": "Здесь я знаю только тебя.",
+     "en": "Here I only know you.",
+     "page": 45
+    },
+    {
+     "ru": "Я понимаю тебя, но ты не понимаешь меня.",
+     "en": "I understand you, but you do not understand me.",
+     "page": 46
+    },
+    {
+     "ru": "Вы знаете его, но он не знает вас.",
+     "en": "You know him, but he does not know you.",
+     "page": 46
+    },
+    {
+     "ru": "Вы знаете его.",
+     "en": "You know him.",
+     "page": 46
+    },
+    {
+     "ru": "Его знаете вы.",
+     "en": "The main meaning of the sentence doesn’t change. Parts of the sentence on different",
+     "page": 46
+    },
+    {
+     "ru": "Она его не знает.",
+     "en": "She doesn’t know him.",
+     "page": 47
+    },
+    {
+     "ru": "Алло! Я Вас слушаю.",
+     "en": "Hello. I’m listening to you.",
+     "page": 47
+    },
+    {
+     "ru": "Наташа! Тебя спрашивает директор!",
+     "en": "Natasha! The director is calling you!",
+     "page": 47
+    },
+    {
+     "ru": "Он её не слушает.",
+     "en": "He doesn’t listen to her.",
+     "page": 47
+    },
+    {
+     "ru": "Извините! Я вас не понимаю.",
+     "en": "Sorry! I don’t understand you.",
+     "page": 47
+    },
+    {
+     "ru": "Я так не думаю.",
+     "en": "I don’t think so.",
+     "page": 47
+    },
+    {
+     "ru": "Он тоже так думает.",
+     "en": "He thinks so as well.",
+     "page": 47
+    },
+    {
+     "ru": "Ты не знаешь, где Света?",
+     "en": "Do you know where Sveta is?",
+     "page": 47
+    },
+    {
+     "ru": "Нет. А что?",
+     "en": "No, I don't. What's the matter?",
+     "page": 47
+    },
+    {
+     "ru": "Её спрашивает клиент.",
+     "en": "A client asks about her.",
+     "page": 47
+    },
+    {
+     "ru": "Ты его знаешь?",
+     "en": "Do you know him?",
+     "page": 47
+    },
+    {
+     "ru": "Нет, не знаю. А ты?",
+     "en": "No, I don't. And you?",
+     "page": 47
+    },
+    {
+     "ru": "Я тоже не знаю.",
+     "en": "Neither do I.",
+     "page": 47
+    },
+    {
+     "ru": "Я думаю, он нас не слушает.",
+     "en": "I think he isn't listening to us.",
+     "page": 47
+    },
+    {
+     "ru": "А ты что думаешь?",
+     "en": "And what do you think?",
+     "page": 47
+    },
+    {
+     "ru": "Я тоже так думаю.",
+     "en": "The same.",
+     "page": 47
+    },
+    {
+     "ru": "Он меня не понимает!",
+     "en": "He doesn't understand me!",
+     "page": 47
+    },
+    {
+     "ru": "Извини3! Я тоже тебя не понимаю.",
+     "en": "Sorry! Neither do I.",
+     "page": 47
+    },
+    {
+     "ru": "Кто тоже так думает?",
+     "en": "Who thinks so, as well?",
+     "page": 50
+    },
+    {
+     "ru": "Кто знает, что это?",
+     "en": "Who knows, what’s this/that?",
+     "page": 50
+    },
+    {
+     "ru": "Я знаю, что это.",
+     "en": "Question about the verb",
+     "page": 50
+    },
+    {
+     "ru": "Что делают дети?",
+     "en": "What are the children doing?",
+     "page": 50
+    },
+    {
+     "ru": "Гуляют.",
+     "en": "They are taking a walk.",
+     "page": 50
+    },
+    {
+     "ru": "Что она здесь делает?",
+     "en": "What is she doing here?",
+     "page": 51
+    },
+    {
+     "ru": "Мы не знаем, что она здесь делает.",
+     "en": "We don’t know, what she is doing here.",
+     "page": 51
+    },
+    {
+     "ru": "Что они делают?",
+     "en": "What are they doing?",
+     "page": 51
+    },
+    {
+     "ru": "Я не понимаю, что они делают.",
+     "en": "I don’t understand, what they’re doing.",
+     "page": 51
+    },
+    {
+     "ru": "Я не понимаю, что ты делаешь?",
+     "en": "I don’t understand, what you’re doing?",
+     "page": 51
+    },
+    {
+     "ru": "Я тоже не понимаю, что я делаю.",
+     "en": "I also don’t understand, what I’m doing.",
+     "page": 51
+    },
+    {
+     "ru": "Что ты думаешь?",
+     "en": "What do you think?",
+     "page": 51
+    },
+    {
+     "ru": "Что она читает?",
+     "en": "What is she reading?",
+     "page": 51
+    },
+    {
+     "ru": "Я не знаю, что она читает.",
+     "en": "I don’t know what she’s reading.",
+     "page": 51
+    },
+    {
+     "ru": "Кого ты знаешь здесь?",
+     "en": "Who do you know here?",
+     "page": 52
+    },
+    {
+     "ru": "Кого ты слушаешь?",
+     "en": "To whom are you listening?",
+     "page": 52
+    },
+    {
+     "ru": "Кого она спрашивает?",
+     "en": "Who is she asking?",
+     "page": 52
+    },
+    {
+     "ru": "Я не знаю, кого она спрашивает.",
+     "en": "I don’t know, who she’s asking.",
+     "page": 52
+    },
+    {
+     "ru": "Кого спрашивает директор?",
+     "en": "Who is director is calling?",
+     "page": 53
+    },
+    {
+     "ru": "Тебя!",
+     "en": "You.",
+     "page": 53
+    },
+    {
+     "ru": "Как он это делает?",
+     "en": "How is he doing this?",
+     "page": 53
+    },
+    {
+     "ru": "Где здесь метро?",
+     "en": "Where is the nearest metro station?",
+     "page": 53
+    },
+    {
+     "ru": "Почему она не отвечает?",
+     "en": "Why doesn't she answer?",
+     "page": 53
+    },
+    {
+     "ru": "Где она работает?",
+     "en": "Where does she work?",
+     "page": 53
+    },
+    {
+     "ru": "Ты не знаешь, как",
+     "en": "Do you know by chance, how",
+     "page": 53
+    },
+    {
+     "ru": "работает метро?",
+     "en": "the metro works?",
+     "page": 53
+    },
+    {
+     "ru": "Извини, не знаю.",
+     "en": "Sorry. I don’t.",
+     "page": 53
+    },
+    {
+     "ru": "где здесь выход?",
+     "en": "where the exit is?",
+     "page": 53
+    },
+    {
+     "ru": "Выход там!",
+     "en": "The exit is there!",
+     "page": 53
+    },
+    {
+     "ru": "Иван меня понимает?",
+     "en": "does Ivan understand me?",
+     "page": 53
+    },
+    {
+     "ru": "Думаю, он тебя не понимает.",
+     "en": "I think he doesn’t understand you.",
+     "page": 53
+    },
+    {
+     "ru": "Почему компьютер не работает?",
+     "en": "Why does the computer not work?",
+     "page": 53
+    },
+    {
+     "ru": "Я не знаю, почему компьютер",
+     "en": "I don’t know why the computer",
+     "page": 53
+    },
+    {
+     "ru": "не работает.",
+     "en": "doesn’t work.",
+     "page": 53
+    },
+    {
+     "ru": "Потому что она тебя не понимает.",
+     "en": "Because she doesn’t understand you.",
+     "page": 53
+    },
+    {
+     "ru": "Почему не работает магазин?",
+     "en": "Why isn't the shop open now?",
+     "page": 53
+    },
+    {
+     "ru": "Потому что там сейчас перерыв.",
+     "en": "Because it's closed for the break (lunch)",
+     "page": 53
+    },
+    {
+     "ru": "Почему ты это делаешь?",
+     "en": "Why are you doing this?",
+     "page": 54
+    },
+    {
+     "ru": "Почему вы не работаете?",
+     "en": "Why are you not working?",
+     "page": 54
+    },
+    {
+     "ru": "«Моё имя Иван».",
+     "en": "My",
+     "page": 56
+    },
+    {
+     "ru": "Иван.",
+     "en": "They",
+     "page": 56
+    },
+    {
+     "ru": "Кто это?",
+     "en": "Who is this?",
+     "page": 56
+    },
+    {
+     "ru": "Это секретарь.",
+     "en": "She is a secretary.",
+     "page": 56
+    },
+    {
+     "ru": "Как её зовут?",
+     "en": "What is her name?",
+     "page": 56
+    },
+    {
+     "ru": "Её зовут Марина.",
+     "en": "Her name is Marina",
+     "page": 56
+    }
+   ]
+  },
+  {
+   "id": "u3",
+   "title": "Урок 3",
+   "pages": [
+    59,
+    79
+   ],
+   "topics": [
+    {
+     "code": "3.1",
+     "title": "The plural of nouns",
+     "page": 59
+    },
+    {
+     "code": "3.2",
+     "title": "Russian way to say «I have»",
+     "page": 63
+    },
+    {
+     "code": "3.3",
+     "title": "Present tense of the 2nd conjugation",
+     "page": 69
+    },
+    {
+     "code": "3.4",
+     "title": "Russian adverbs",
+     "page": 73
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "миссис Смит». Там играют",
+     "en": "Brad Pitt and Angelina Jolie act in this film.",
+     "page": 70
+    },
+    {
+     "ru": "по-английски",
+     "en": "and so on",
+     "page": 77
+    },
+    {
+     "ru": "Россия",
+     "en": "Russia",
+     "page": 78
+    },
+    {
+     "ru": "/ по-русски",
+     "en": "Russian",
+     "page": 78
+    },
+    {
+     "ru": "Англия",
+     "en": "England",
+     "page": 78
+    },
+    {
+     "ru": "/ по-английски",
+     "en": "English",
+     "page": 78
+    },
+    {
+     "ru": "Франция",
+     "en": "France",
+     "page": 78
+    },
+    {
+     "ru": "французский / по-французски",
+     "en": "French",
+     "page": 78
+    },
+    {
+     "ru": "Германия",
+     "en": "Germany",
+     "page": 78
+    },
+    {
+     "ru": "/ по-немецки",
+     "en": "German",
+     "page": 78
+    },
+    {
+     "ru": "Китай",
+     "en": "China",
+     "page": 78
+    },
+    {
+     "ru": "/ по-китайски",
+     "en": "Chinese",
+     "page": 78
+    },
+    {
+     "ru": "Япония",
+     "en": "Japan",
+     "page": 78
+    },
+    {
+     "ru": "/ по-японски",
+     "en": "Japanese",
+     "page": 78
+    },
+    {
+     "ru": "Испания",
+     "en": "Spain",
+     "page": 78
+    },
+    {
+     "ru": "/ по-испански",
+     "en": "Spanish",
+     "page": 78
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "есть журнал.",
+     "en": "Subject",
+     "page": 63
+    },
+    {
+     "ru": "Наташа, у тебя сегодня есть",
+     "en": "Natasha, do you have",
+     "page": 64
+    },
+    {
+     "ru": "тренировка?",
+     "en": "a training today?",
+     "page": 64
+    },
+    {
+     "ru": "Да, есть. А у тебя?",
+     "en": "Yes, I do. What about you?",
+     "page": 64
+    },
+    {
+     "ru": "У меня нет.",
+     "en": "No, I don't.",
+     "page": 64
+    },
+    {
+     "ru": "У тебя сегодня есть встреча?",
+     "en": "Do you have a meeting today?",
+     "page": 64
+    },
+    {
+     "ru": "У меня тоже есть.",
+     "en": "So do I.",
+     "page": 64
+    },
+    {
+     "ru": "У тебя сегодня есть время?",
+     "en": "Do you have time today?",
+     "page": 64
+    },
+    {
+     "ru": "Да, есть.",
+     "en": "Yes, I do.",
+     "page": 64
+    },
+    {
+     "ru": "Кто это?",
+     "en": "Who is this?",
+     "page": 64
+    },
+    {
+     "ru": "Это Антон.",
+     "en": "This is Anton.",
+     "page": 64
+    },
+    {
+     "ru": "Ты не знаешь, у него есть жена?",
+     "en": "Do you know whether he is married?",
+     "page": 64
+    },
+    {
+     "ru": "У вас есть проблема, а у нас",
+     "en": "You have a problem, we",
+     "page": 64
+    },
+    {
+     "ru": "есть решение.",
+     "en": "have a solution.",
+     "page": 64
+    },
+    {
+     "ru": "Извините, у Вас есть ручка?",
+     "en": "Excuse me, do you have a pen?",
+     "page": 65
+    },
+    {
+     "ru": "Да, есть. Вот, пожалуйста.",
+     "en": "Yes, I do. Here you are.",
+     "page": 65
+    },
+    {
+     "ru": "Это Николай. Он студент.",
+     "en": "This is Nicholas. He is a student.",
+     "page": 65
+    },
+    {
+     "ru": "У него есть подруга.",
+     "en": "He has a girlfriend.",
+     "page": 65
+    },
+    {
+     "ru": "Её зовут Наташа.",
+     "en": "Her name is Natasha.",
+     "page": 65
+    },
+    {
+     "ru": "Наташа тоже студентка.",
+     "en": "She is a student too.",
+     "page": 65
+    },
+    {
+     "ru": "У вас есть права?",
+     "en": "Do you have a driving license?",
+     "page": 65
+    },
+    {
+     "ru": "Да есть.",
+     "en": "Yes, I do.",
+     "page": 65
+    },
+    {
+     "ru": "Нет.",
+     "en": "In dialogues the conversational partners often exchange the same questions. For not repeating the",
+     "page": 68
+    },
+    {
+     "ru": "Да, говорю.",
+     "en": "Yes, I do.",
+     "page": 70
+    },
+    {
+     "ru": "Что ты делаешь?",
+     "en": "What are you doing?",
+     "page": 70
+    },
+    {
+     "ru": "Смотрю фильм «Мистер и",
+     "en": "I’m watching «Mr. and Mrs. Smith».",
+     "page": 70
+    },
+    {
+     "ru": "как Вас зовут.",
+     "en": "your name.",
+     "page": 70
+    },
+    {
+     "ru": "Говорят, у вас есть дача?",
+     "en": "They say you have a summer cottage, don't you?",
+     "page": 70
+    },
+    {
+     "ru": "Говорят, Наташа сейчас не работает.",
+     "en": "They say Natasha doesn't work now.",
+     "page": 70
+    },
+    {
+     "ru": "Меня зовут Иван.",
+     "en": "They call me Ivan.",
+     "page": 71
+    },
+    {
+     "ru": "Говорят, что вы покупаете дом.",
+     "en": "They say you are buying a house.",
+     "page": 71
+    },
+    {
+     "ru": "Это правда?",
+     "en": "Is it true?",
+     "page": 71
+    },
+    {
+     "ru": "Да, правда. Покупаем.",
+     "en": "Yes, it is. We are buying it.",
+     "page": 71
+    },
+    {
+     "ru": "Ты не знаешь, что здесь строят?",
+     "en": "Do you know what is being built here?",
+     "page": 71
+    },
+    {
+     "ru": "Здесь строят бизнес-центр.",
+     "en": "A business centre.",
+     "page": 71
+    },
+    {
+     "ru": "Здесь не курят.",
+     "en": "No smoking here.",
+     "page": 71
+    },
+    {
+     "ru": "Здесь строят стадион.",
+     "en": "A stadium is being built here.",
+     "page": 71
+    },
+    {
+     "ru": "Как он работает?",
+     "en": "How does he work?",
+     "page": 73
+    },
+    {
+     "ru": "Хорошо.",
+     "en": "He works well.",
+     "page": 73
+    },
+    {
+     "ru": "Ты мало отдыхаешь.",
+     "en": "You don't rest enough.",
+     "page": 74
+    },
+    {
+     "ru": "Она много говорит.",
+     "en": "She talk a lot.",
+     "page": 74
+    },
+    {
+     "ru": "Сегодня тепло.",
+     "en": "It's warm today.",
+     "page": 74
+    },
+    {
+     "ru": "Там скучно.",
+     "en": "It's dull there.",
+     "page": 74
+    },
+    {
+     "ru": "(Это) трудно, но интересно.",
+     "en": "It's difficult but interesting.",
+     "page": 74
+    },
+    {
+     "ru": "Там трудно работать.",
+     "en": "It's difficult to work there.",
+     "page": 74
+    },
+    {
+     "ru": "Почему здесь так жарко?",
+     "en": "Why is it so hot here?",
+     "page": 74
+    },
+    {
+     "ru": "Потому что кондиционер",
+     "en": "Because the air-conditioner doesn't",
+     "page": 74
+    },
+    {
+     "ru": "плохо работает.",
+     "en": "work well.",
+     "page": 74
+    },
+    {
+     "ru": "Это трудно?",
+     "en": "Is it difficult?",
+     "page": 75
+    },
+    {
+     "ru": "Нет. Легко.",
+     "en": "No, it's easy.",
+     "page": 75
+    },
+    {
+     "ru": "Сегодня жарко.",
+     "en": "It's hot today.",
+     "page": 75
+    },
+    {
+     "ru": "Там скучно, а здесь интересно.",
+     "en": "It's dull there and here it's interesting.",
+     "page": 75
+    },
+    {
+     "ru": "Очень плохо!",
+     "en": "It's very bad.",
+     "page": 75
+    },
+    {
+     "ru": "Слишком дорого!",
+     "en": "It's too expensive.",
+     "page": 75
+    },
+    {
+     "ru": "Это важно, а это не очень важно.",
+     "en": "This is important and this is not.",
+     "page": 75
+    },
+    {
+     "ru": "Это трудно, но интересно.",
+     "en": "This is difficult but interesting.",
+     "page": 75
+    },
+    {
+     "ru": "А это легко, но скучно.",
+     "en": "And this is easy but dull.",
+     "page": 75
+    },
+    {
+     "ru": "Я тебя внимательно слушаю.",
+     "en": "I am listening to you attentively.",
+     "page": 75
+    },
+    {
+     "ru": "я тебя хорошо понимаю.",
+     "en": "I understand you well.",
+     "page": 75
+    },
+    {
+     "ru": "Она тебя хорошо помнит. А ты её?",
+     "en": "She remembers you well. And you?",
+     "page": 75
+    },
+    {
+     "ru": "Он её плохо знает.",
+     "en": "He doesn't know her well.",
+     "page": 75
+    },
+    {
+     "ru": "Что ты читаешь?",
+     "en": "What are you reading?",
+     "page": 75
+    },
+    {
+     "ru": "Роман «Идиот».",
+     "en": "I am reading the novel “Idiot”.",
+     "page": 75
+    },
+    {
+     "ru": "И как?",
+     "en": "How is it?",
+     "page": 75
+    },
+    {
+     "ru": "Очень интересно, но трудно.",
+     "en": "It's very interesting but difficult.",
+     "page": 75
+    },
+    {
+     "ru": "Говорят, там трудно работать.",
+     "en": "They say it's difficult to work there.",
+     "page": 75
+    },
+    {
+     "ru": "Как ты думаешь, здесь опасно?",
+     "en": "Do you think it is dangerous here?",
+     "page": 75
+    },
+    {
+     "ru": "как говорят.",
+     "en": "so dangerous as it is believed to be.",
+     "page": 75
+    },
+    {
+     "ru": "Трудно изучать русский?",
+     "en": "Is it difficult to study Russian?",
+     "page": 75
+    },
+    {
+     "ru": "Почему здесь так холодно?",
+     "en": "Why is it so cold here?",
+     "page": 76
+    },
+    {
+     "ru": "Не знаю.",
+     "en": "I don't know.",
+     "page": 76
+    },
+    {
+     "ru": "Вы меня понимаете?",
+     "en": "Do you understand me?",
+     "page": 76
+    },
+    {
+     "ru": "Да, немного.",
+     "en": "Yes, I understand you a little.",
+     "page": 76
+    },
+    {
+     "ru": "Там авария! Это ужасно!",
+     "en": "There is an accident. It’s terrible.",
+     "page": 76
+    },
+    {
+     "ru": "Джон изучает русский.",
+     "en": "John learns Russian.",
+     "page": 77
+    },
+    {
+     "ru": "Джон говорит по-русски.",
+     "en": "John speaks Russian.",
+     "page": 77
+    },
+    {
+     "ru": "Джон хорошо читает по-русски.",
+     "en": "John reads well in Russian.",
+     "page": 77
+    },
+    {
+     "ru": "Я плохо говорю по-английски.",
+     "en": "I speak English badly.",
+     "page": 77
+    },
+    {
+     "ru": "Дети изучают английский.",
+     "en": "Children learn English.",
+     "page": 77
+    },
+    {
+     "ru": "Я немного говорю по-английски.",
+     "en": "I speak a little English",
+     "page": 77
+    },
+    {
+     "ru": "Он знает испанский.",
+     "en": "He knows Spanish.",
+     "page": 77
+    },
+    {
+     "ru": "Я говорю только по-русски.",
+     "en": "I just speak Russian.",
+     "page": 77
+    },
+    {
+     "ru": "но не говорю.",
+     "en": "but cannot speak it.",
+     "page": 77
+    }
+   ]
+  },
+  {
+   "id": "u4",
+   "title": "Урок 4",
+   "pages": [
+    80,
+    97
+   ],
+   "topics": [
+    {
+     "code": "4.1",
+     "title": "The prepositional of nouns",
+     "page": 80
+    },
+    {
+     "code": "4.2",
+     "title": "Adverbs of frequency",
+     "page": 92
+    },
+    {
+     "code": "4.3",
+     "title": "Russian way to say «there is / there are»",
+     "page": 93
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "в городе",
+     "en": "in a city",
+     "page": 80
+    },
+    {
+     "ru": "в школе",
+     "en": "at school",
+     "page": 80
+    },
+    {
+     "ru": "в деревне",
+     "en": "in/at a/the village",
+     "page": 80
+    },
+    {
+     "ru": "в России",
+     "en": "in Russia",
+     "page": 80
+    },
+    {
+     "ru": "площадь*→ на площади",
+     "en": "in/on a square",
+     "page": 80
+    },
+    {
+     "ru": "в стране",
+     "en": "in a/the country",
+     "page": 89
+    },
+    {
+     "ru": "в университете",
+     "en": "at an university",
+     "page": 89
+    },
+    {
+     "ru": "на юге",
+     "en": "in the south",
+     "page": 89
+    },
+    {
+     "ru": "на стадионе",
+     "en": "in a stadium",
+     "page": 89
+    },
+    {
+     "ru": "на экскурсии",
+     "en": "on an excursion",
+     "page": 89
+    },
+    {
+     "ru": "на компьютере",
+     "en": "on the computer",
+     "page": 89
+    },
+    {
+     "ru": "в интернете",
+     "en": "on the internet",
+     "page": 89
+    },
+    {
+     "ru": "В библиотеке есть газеты",
+     "en": "There are newspapers and",
+     "page": 94
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "Где дети?",
+     "en": "Where are the children?",
+     "page": 82
+    },
+    {
+     "ru": "Они гуляют в парке.",
+     "en": "They are walking in the park.",
+     "page": 82
+    },
+    {
+     "ru": "но очень скучно.",
+     "en": "but very dull.",
+     "page": 82
+    },
+    {
+     "ru": "Где мама?",
+     "en": "Where is mum?",
+     "page": 82
+    },
+    {
+     "ru": "Она в саду.",
+     "en": "She is in the garden.",
+     "page": 82
+    },
+    {
+     "ru": "Сегодня на улице очень холодно.",
+     "en": "It's very cold today outdoors.",
+     "page": 82
+    },
+    {
+     "ru": "Света и Маша гуляют на улице.",
+     "en": "Sveta and Masha are walking in the street.",
+     "page": 82
+    },
+    {
+     "ru": "Директор в офисе?",
+     "en": "Is the director in the office?",
+     "page": 82
+    },
+    {
+     "ru": "Да, он на месте.",
+     "en": "Yes, he is there.",
+     "page": 82
+    },
+    {
+     "ru": "А где Иван? Что он делает?",
+     "en": "And where is Ivan? What is he doing?",
+     "page": 82
+    },
+    {
+     "ru": "Он в комнате.",
+     "en": "He is in his room.",
+     "page": 82
+    },
+    {
+     "ru": "Работает на компьютере.",
+     "en": "He is working at the computer.",
+     "page": 82
+    },
+    {
+     "ru": "У меня есть друзья в Америке.",
+     "en": "I have friends in America.",
+     "page": 82
+    },
+    {
+     "ru": "кто играет в фильме «Мумия»?",
+     "en": "who acts in «The Mummy»?",
+     "page": 82
+    },
+    {
+     "ru": "Не помню.",
+     "en": "I don’t remember.",
+     "page": 82
+    },
+    {
+     "ru": "Иван и Марина живут вместе.",
+     "en": "Ivan and Marina live together.",
+     "page": 86
+    },
+    {
+     "ru": "если ты не знаешь русский язык.",
+     "en": "if you don't know the Russian language.",
+     "page": 87
+    },
+    {
+     "ru": "Мы живём хорошо!",
+     "en": "We live well.",
+     "page": 87
+    },
+    {
+     "ru": "У меня в Америке есть друзья.",
+     "en": "I have friends in America.",
+     "page": 87
+    },
+    {
+     "ru": "Их зовут Ричард и Томас.",
+     "en": "Their names are Richard and Thomas.",
+     "page": 87
+    },
+    {
+     "ru": "а Ричард в Бостоне.",
+     "en": "and Richard lives in Boston.",
+     "page": 87
+    },
+    {
+     "ru": "Она живёт в Мюнхене.",
+     "en": "She lives in Munich.",
+     "page": 87
+    },
+    {
+     "ru": "Где?",
+     "en": "Where?",
+     "page": 89
+    },
+    {
+     "ru": "Иван никогда не курит в квартире.",
+     "en": "Ivan never smokes in his flat.",
+     "page": 92
+    },
+    {
+     "ru": "Виктор никогда не смотрит сериалы.",
+     "en": "Victor never watches soaps.",
+     "page": 92
+    },
+    {
+     "ru": "Я никогда не играю в карты.",
+     "en": "I never play cards.",
+     "page": 93
+    },
+    {
+     "ru": "Дети меня никогда не слушают.",
+     "en": "Children never listen to me.",
+     "page": 93
+    },
+    {
+     "ru": "Он никогда не читает газеты",
+     "en": "He never reads newspapers",
+     "page": 93
+    },
+    {
+     "ru": "и не смотрит новости.",
+     "en": "or watches news.",
+     "page": 93
+    },
+    {
+     "ru": "У меня есть книга.",
+     "en": "I have a book.",
+     "page": 93
+    },
+    {
+     "ru": "В городе есть театр.",
+     "en": "There is a theater in the town.",
+     "page": 93
+    },
+    {
+     "ru": "У нас в городе есть театр.",
+     "en": "There is a theater in our town.",
+     "page": 94
+    },
+    {
+     "ru": "У них в городе есть музей.",
+     "en": "There is a museum in their town.",
+     "page": 94
+    },
+    {
+     "ru": "У них в офисе есть сканер.",
+     "en": "There is a scanner in their office.",
+     "page": 94
+    },
+    {
+     "ru": "У нас в офисе не работает сканер.",
+     "en": "In our office the scanner doesn't work.",
+     "page": 94
+    },
+    {
+     "ru": "У нас в семье курит только дедушка.",
+     "en": "In our family only grandfather smokes.",
+     "page": 94
+    },
+    {
+     "ru": "Света, у нас дома есть словарь?",
+     "en": "Sveta, do we have a dictionary at home?",
+     "page": 94
+    },
+    {
+     "ru": "Нет. Но у меня на работе словарь есть.",
+     "en": "No, we don't . But I have a dictionary",
+     "page": 94
+    },
+    {
+     "ru": "Здесь есть лифт.",
+     "en": "Here is a lift.",
+     "page": 94
+    },
+    {
+     "ru": "и журналы.",
+     "en": "journals at the library.",
+     "page": 94
+    },
+    {
+     "ru": "У неё в сумке есть аспирин.",
+     "en": "She has aspirin in her bag.",
+     "page": 94
+    },
+    {
+     "ru": "У неё в комнате есть телевизор.",
+     "en": "She has a TV in her room.",
+     "page": 94
+    },
+    {
+     "ru": "У вас в квартире есть электричество?",
+     "en": "Is there electricity in your flat?",
+     "page": 95
+    },
+    {
+     "ru": "Да, есть. А у вас?",
+     "en": "Yes, there is. And in your flat?",
+     "page": 95
+    },
+    {
+     "ru": "А у нас нет.",
+     "en": "No, there isn’t.",
+     "page": 95
+    },
+    {
+     "ru": "У тебя дома есть интернет?",
+     "en": "Is there internet at your home?",
+     "page": 95
+    },
+    {
+     "ru": "Да, есть. А у тебя?",
+     "en": "Yes, there is. And at your home?",
+     "page": 95
+    },
+    {
+     "ru": "У меня тоже есть.",
+     "en": "Yes, there is, too.",
+     "page": 95
+    },
+    {
+     "ru": "У вас дома есть кондиционер?",
+     "en": "Do you have an air-conditioner at home?",
+     "page": 95
+    },
+    {
+     "ru": "У нас нет.",
+     "en": "No, we don't.",
+     "page": 95
+    },
+    {
+     "ru": "У них в офисе не работает кондиционер.",
+     "en": "The air-conditioner in their office",
+     "page": 95
+    },
+    {
+     "ru": "У нас в городе строят метро.",
+     "en": "The metro is built in our city.",
+     "page": 95
+    },
+    {
+     "ru": "Извините, но у нас в ресторане не курят!",
+     "en": "Sorry, smoking is not allowed",
+     "page": 95
+    },
+    {
+     "ru": "Мама, у тебя в комнате работает",
+     "en": "Mum, does the air-conditioner",
+     "page": 95
+    },
+    {
+     "ru": "кондиционер?",
+     "en": "work in your room?",
+     "page": 95
+    },
+    {
+     "ru": "Да, работает.",
+     "en": "Yes, it does.",
+     "page": 95
+    },
+    {
+     "ru": "А у меня (в комнате) не работает.",
+     "en": "But in mine it doesn't.",
+     "page": 95
+    },
+    {
+     "ru": "Антон, у вас в квартире",
+     "en": "Anthony, does the Internet wok in",
+     "page": 95
+    },
+    {
+     "ru": "интернет работает?",
+     "en": "your flat?",
+     "page": 95
+    },
+    {
+     "ru": "Да, работает. А у вас?",
+     "en": "Yes, it does. And in yours?",
+     "page": 95
+    },
+    {
+     "ru": "А у нас не работает.",
+     "en": "No, it doesn't.",
+     "page": 95
+    },
+    {
+     "ru": "Почему дети смотрят телевизор",
+     "en": "Why do the children watch TV",
+     "page": 95
+    },
+    {
+     "ru": "у нас в комнате?",
+     "en": "in our room?",
+     "page": 95
+    },
+    {
+     "ru": "Потому что у них в комнате",
+     "en": "Because TV in their room",
+     "page": 95
+    },
+    {
+     "ru": "телевизор не работает.",
+     "en": "doesn't work.",
+     "page": 95
+    }
+   ]
+  },
+  {
+   "id": "u5",
+   "title": "Урок 5",
+   "pages": [
+    98,
+    118
+   ],
+   "topics": [
+    {
+     "code": "5.1",
+     "title": "The past tense",
+     "page": 98
+    },
+    {
+     "code": "5.2",
+     "title": "«Already» and «not yet»",
+     "page": 105
+    },
+    {
+     "code": "5.3",
+     "title": "Specifying the time of day",
+     "page": 108
+    },
+    {
+     "code": "5.4",
+     "title": "Specifying the month and season",
+     "page": 110
+    },
+    {
+     "code": "5.5",
+     "title": "Russian way to say «It is raining»",
+     "page": 112
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "были",
+     "en": "Compare:",
+     "page": 103
+    },
+    {
+     "ru": "вечером",
+     "en": "in the evening",
+     "page": 108
+    },
+    {
+     "ru": "вчера вечером",
+     "en": "last night",
+     "page": 108
+    },
+    {
+     "ru": "сегодня вечером",
+     "en": "tonight",
+     "page": 108
+    },
+    {
+     "ru": "завтра вечером",
+     "en": "tomorrow night",
+     "page": 108
+    },
+    {
+     "ru": "быть",
+     "en": "Subject",
+     "page": 117
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "а раньше он работал в банке.",
+     "en": "but before he worked in a bank.",
+     "page": 99
+    },
+    {
+     "ru": "а сейчас мы живём в Америке.",
+     "en": "but now we live in America.",
+     "page": 99
+    },
+    {
+     "ru": "Что вы делали вчера?",
+     "en": "What did you do yesterday?",
+     "page": 99
+    },
+    {
+     "ru": "Вчера мы гуляли в парке.",
+     "en": "Yesterday we walked in the park.",
+     "page": 99
+    },
+    {
+     "ru": "Марина, ты читала роман «Идиот»?",
+     "en": "Marina, have you read the novel “Idiot”?",
+     "page": 99
+    },
+    {
+     "ru": "Да, читала.",
+     "en": "Yes, I have.",
+     "page": 99
+    },
+    {
+     "ru": "Егор, ты смотрел фильм «Мумия»?",
+     "en": "Egor, have you seen the film “Mummy”?",
+     "page": 99
+    },
+    {
+     "ru": "Нет, не смотрел.",
+     "en": "No, I haven't.",
+     "page": 99
+    },
+    {
+     "ru": "Где вы отдыхали?",
+     "en": "Where have you spent your holidays?",
+     "page": 99
+    },
+    {
+     "ru": "Мы отдыхали на море в Италии.",
+     "en": "We have been at the seaside in Italy.",
+     "page": 99
+    },
+    {
+     "ru": "Света, что ты вчера делала?",
+     "en": "Sveta, what did you do yesterday?",
+     "page": 99
+    },
+    {
+     "ru": "Я вчера отдыхала на даче.",
+     "en": "Yesterday I was relaxing",
+     "page": 99
+    },
+    {
+     "ru": "Игорь, ты завтракал сегодня?",
+     "en": "Igor, have you had breakfast today?",
+     "page": 99
+    },
+    {
+     "ru": "Нет, не завтракал.",
+     "en": "No, I haven't.",
+     "page": 99
+    },
+    {
+     "ru": "а сейчас не курит.",
+     "en": "but now he doesn't.",
+     "page": 99
+    },
+    {
+     "ru": "а сегодня работает.",
+     "en": "but it works today.",
+     "page": 99
+    },
+    {
+     "ru": "В парке играла музыка.",
+     "en": "The music was played in the park.",
+     "page": 99
+    },
+    {
+     "ru": "что я делал вчера.",
+     "en": "what I did yesterday.",
+     "page": 100
+    },
+    {
+     "ru": "но плохо помню сюжет.",
+     "en": "but don't remember the plot well.",
+     "page": 100
+    },
+    {
+     "ru": "Я думала, ты смотришь фильм.",
+     "en": "I thought you were watching a film.",
+     "page": 100
+    },
+    {
+     "ru": "Нет, я читаю.",
+     "en": "No, I am reading.",
+     "page": 100
+    },
+    {
+     "ru": "Я не знала, что ты здесь!",
+     "en": "I haven't known that you are here!",
+     "page": 100
+    },
+    {
+     "ru": "Я не знал, что ты сегодня дома!",
+     "en": "I haven't known that you are",
+     "page": 100
+    },
+    {
+     "ru": "Что вы делали на уроке?",
+     "en": "What did you do at the lesson?",
+     "page": 100
+    },
+    {
+     "ru": "потом делали задание.",
+     "en": "then, we did the task.",
+     "page": 100
+    },
+    {
+     "ru": "Джон, ты очень хорошо говоришь",
+     "en": "John, you speak Russian very well!",
+     "page": 100
+    },
+    {
+     "ru": "по-русски! Где ты изучал русский?",
+     "en": "Where did you study it?",
+     "page": 100
+    },
+    {
+     "ru": "потом в университете.",
+     "en": "then, in the university.",
+     "page": 100
+    },
+    {
+     "ru": "но не говорю так хорошо.",
+     "en": "but I don't speak it so well.",
+     "page": 100
+    },
+    {
+     "ru": "а сегодня отдыхает.",
+     "en": "today he is recovering.",
+     "page": 100
+    },
+    {
+     "ru": "Дети, где вы были?",
+     "en": "Children, where have you been?",
+     "page": 103
+    },
+    {
+     "ru": "Мы играли в футбол на стадионе.",
+     "en": "We've been playing football at the stadium.",
+     "page": 103
+    },
+    {
+     "ru": "Наташа, где ты была так долго?",
+     "en": "Natasha, where have you been",
+     "page": 103
+    },
+    {
+     "ru": "Покупала в магазине продукты.",
+     "en": "I was bying food in a shop.",
+     "page": 103
+    },
+    {
+     "ru": "Вчера мы были на дискотеке.",
+     "en": "Yesterday we were in a disco club.",
+     "page": 103
+    },
+    {
+     "ru": "Марина, где ты была?",
+     "en": "Marina, where have you been?",
+     "page": 103
+    },
+    {
+     "ru": "Я была на обеде. А что?",
+     "en": "I've been having lunch. What's the matter?",
+     "page": 103
+    },
+    {
+     "ru": "Тебя спрашивал директор.",
+     "en": "The director has called for you.",
+     "page": 103
+    },
+    {
+     "ru": "Антон, где ты был?",
+     "en": "Anthony, where have you been?",
+     "page": 104
+    },
+    {
+     "ru": "Курил на улице.",
+     "en": "I was smoking outside.",
+     "page": 104
+    },
+    {
+     "ru": "Где вы были так долго?",
+     "en": "Where have you been for such a long time?",
+     "page": 104
+    },
+    {
+     "ru": "Гуляли в парке.",
+     "en": "We were walking in the park.",
+     "page": 104
+    },
+    {
+     "ru": "Ты уже смотрел фильм «Трон»?",
+     "en": "Have you watched the film “Throne”?",
+     "page": 105
+    },
+    {
+     "ru": "Да, уже смотрел.",
+     "en": "Yes, I have",
+     "page": 105
+    },
+    {
+     "ru": "Света, ты уже обедала?",
+     "en": "Sveta, have you had lunch?",
+     "page": 105
+    },
+    {
+     "ru": "Нет, ещё не обедала.",
+     "en": "Not yet.",
+     "page": 105
+    },
+    {
+     "ru": "У меня были деньги (pl.).",
+     "en": "Remember that unlike English in Russian in these constructions the subject and the",
+     "page": 106
+    },
+    {
+     "ru": "У вас есть дача?",
+     "en": "Do you have a summer cottage?",
+     "page": 106
+    },
+    {
+     "ru": "а сейчас нет.",
+     "en": "countryside. but now we don't.",
+     "page": 106
+    },
+    {
+     "ru": "Я помню, у нас было вино",
+     "en": "I remember there was some wine",
+     "page": 106
+    },
+    {
+     "ru": "в холодильнике. Где оно?",
+     "en": "in the fridge. Where is it?",
+     "page": 106
+    },
+    {
+     "ru": "Извини, уже нет.",
+     "en": "Sorry, there's nothing left anymore.",
+     "page": 106
+    },
+    {
+     "ru": "Вчера у нас в магазине были скидки.",
+     "en": "Yesterday we had discounts in our shop.",
+     "page": 106
+    },
+    {
+     "ru": "Иван, что ты делал вчера?",
+     "en": "Ivan, what did you do yesterday?",
+     "page": 109
+    },
+    {
+     "ru": "Днём я был дома. Сначала смотрел",
+     "en": "During the day I was at home. First,",
+     "page": 109
+    },
+    {
+     "ru": "фильм, потом работал на компьютере.",
+     "en": "I watched a film, then, worked",
+     "page": 109
+    },
+    {
+     "ru": "А вечером я был в театре на премьере.",
+     "en": "on my computer. And in the evening",
+     "page": 109
+    },
+    {
+     "ru": "Сегодня на улице снег.",
+     "en": "It is snowing.",
+     "page": 112
+    },
+    {
+     "ru": "Вчера на улице был снег.",
+     "en": "If the subject is a feminine noun, for example:",
+     "page": 112
+    },
+    {
+     "ru": "Была зима.",
+     "en": "The same way is when the subject is a neutral noun:",
+     "page": 112
+    },
+    {
+     "ru": "Сейчас уже день.",
+     "en": "It's a day / a daytime already.",
+     "page": 112
+    },
+    {
+     "ru": "Был день.",
+     "en": "It was a day / a daytime.",
+     "page": 112
+    },
+    {
+     "ru": "а в Москве уже вечер.",
+     "en": "but it's evening already in Moscow.",
+     "page": 112
+    },
+    {
+     "ru": "а в Москве уже был вечер.",
+     "en": "in Moscow it was evening already.",
+     "page": 112
+    },
+    {
+     "ru": "Сейчас ночь.",
+     "en": "It's a nighttime now",
+     "page": 112
+    },
+    {
+     "ru": "А ночью магазины не работают.",
+     "en": "and shops don't work at night.",
+     "page": 112
+    },
+    {
+     "ru": "Была ночь. Магазины не работали.",
+     "en": "It was a nighttime. Shops didn't work.",
+     "page": 113
+    },
+    {
+     "ru": "а в Москве на улице снег.",
+     "en": "there is still snow in the streets.",
+     "page": 113
+    },
+    {
+     "ru": "а в Москве на улице был снег.",
+     "en": "there was still snow in the streets.",
+     "page": 113
+    },
+    {
+     "ru": "Там авария!",
+     "en": "There is an accident.",
+     "page": 113
+    },
+    {
+     "ru": "Там была авария.",
+     "en": "There was an accident.",
+     "page": 113
+    },
+    {
+     "ru": "В магазине. Там была очередь (f.).",
+     "en": "In the shop. There have been a queue.",
+     "page": 113
+    },
+    {
+     "ru": "а сегодня четверг.",
+     "en": "and today it is Thursday.",
+     "page": 113
+    },
+    {
+     "ru": "а раньше здесь был банк.",
+     "en": "but before there was a bank.",
+     "page": 113
+    },
+    {
+     "ru": "а раньше здесь была церковь.",
+     "en": "but before there was a church.",
+     "page": 113
+    },
+    {
+     "ru": "→ Вчера был вторник.",
+     "en": "Present",
+     "page": 113
+    },
+    {
+     "ru": "а сегодня тепло.",
+     "en": "and today it's warm.",
+     "page": 115
+    },
+    {
+     "ru": "потому что плохо работал кондиционер.",
+     "en": "the air-conditioner didn't work well.",
+     "page": 115
+    },
+    {
+     "ru": "Вчера мы были в музее на выставке.",
+     "en": "Yesterday we were in the museum",
+     "page": 115
+    },
+    {
+     "ru": "Было очень интересно.",
+     "en": "at the exhibition. It was very interesting.",
+     "page": 115
+    },
+    {
+     "ru": "У вас уже был экзамен?",
+     "en": "Did you have an exam?",
+     "page": 115
+    },
+    {
+     "ru": "Да, был.",
+     "en": "Yes, we did.",
+     "page": 115
+    },
+    {
+     "ru": "И как?",
+     "en": "How was it?",
+     "page": 115
+    },
+    {
+     "ru": "Это было не так трудно.",
+     "en": "It was not so difficult.",
+     "page": 115
+    },
+    {
+     "ru": "Вчера у нас дома были гости.",
+     "en": "Yesterday we had friends at home.",
+     "page": 115
+    },
+    {
+     "ru": "Мы много говорили, играли в карты.",
+     "en": "We were talking a lot, played cards.",
+     "page": 115
+    },
+    {
+     "ru": "Было весело.",
+     "en": "We had fun.",
+     "page": 115
+    },
+    {
+     "ru": "Ночью у меня в комнате было очень жарко.",
+     "en": "It was very hot in my room at night.",
+     "page": 115
+    },
+    {
+     "ru": "Вчера в метро7 была авария.",
+     "en": "Yesterday there was an accident",
+     "page": 115
+    },
+    {
+     "ru": "Это было ужасно!",
+     "en": "in the metro. It was terrible!",
+     "page": 115
+    },
+    {
+     "ru": "Там было трудно работать.",
+     "en": "It was hard to work there.",
+     "page": 116
+    },
+    {
+     "ru": "→ Там было весело.",
+     "en": "Present",
+     "page": 116
+    },
+    {
+     "ru": "Было холодно.",
+     "en": "Subject",
+     "page": 117
+    }
+   ]
+  },
+  {
+   "id": "u6",
+   "title": "Урок 6",
+   "pages": [
+    119,
+    140
+   ],
+   "topics": [
+    {
+     "code": "6.1",
+     "title": "The accusative of nouns",
+     "page": 119
+    },
+    {
+     "code": "6.2",
+     "title": "Specifying the day of the week",
+     "page": 130
+    },
+    {
+     "code": "6.3",
+     "title": "The future tense",
+     "page": 132
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "Понедельник",
+     "en": "Monday",
+     "page": 130
+    },
+    {
+     "ru": "Вторник",
+     "en": "Tuesday",
+     "page": 130
+    },
+    {
+     "ru": "Среда",
+     "en": "Wednesday",
+     "page": 130
+    },
+    {
+     "ru": "Четверг",
+     "en": "Thursday",
+     "page": 130
+    },
+    {
+     "ru": "Пятница",
+     "en": "Friday",
+     "page": 130
+    },
+    {
+     "ru": "Суббота",
+     "en": "Saturday",
+     "page": 130
+    },
+    {
+     "ru": "Воскресенье",
+     "en": "Sunday",
+     "page": 130
+    },
+    {
+     "ru": "Выходные (дни)",
+     "en": "days off (Weekend)",
+     "page": 130
+    },
+    {
+     "ru": "быть",
+     "en": "Sujet",
+     "page": 134
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "→ Директор спрашивает Наташу.",
+     "en": "inanimate object",
+     "page": 119
+    },
+    {
+     "ru": "ЧТО?",
+     "en": "= nominative",
+     "page": 119
+    },
+    {
+     "ru": "Игорь студент.",
+     "en": "Igor is a student.",
+     "page": 120
+    },
+    {
+     "ru": "Он изучает экономику и право.",
+     "en": "He studies economics and law.",
+     "page": 120
+    },
+    {
+     "ru": "Что она покупает?",
+     "en": "What is she buying?",
+     "page": 120
+    },
+    {
+     "ru": "Морковь и капусту.",
+     "en": "Some carrots and cabbage.",
+     "page": 120
+    },
+    {
+     "ru": "Что ты сейчас читаешь?",
+     "en": "What are you reading now?",
+     "page": 120
+    },
+    {
+     "ru": "Статью «Спорт сегодня». А ты?",
+     "en": "An article “Sports today”. And you?",
+     "page": 120
+    },
+    {
+     "ru": "А я читаю роман «Война и мир».",
+     "en": "And I am reading a novel “War and Peace”.",
+     "page": 120
+    },
+    {
+     "ru": "Что ты смотришь в интернете?",
+     "en": "What are surfing the Internet for?",
+     "page": 120
+    },
+    {
+     "ru": "Погоду. А ты?",
+     "en": "For the weather forecast. And you?",
+     "page": 120
+    },
+    {
+     "ru": "Новости.",
+     "en": "For the news.",
+     "page": 120
+    },
+    {
+     "ru": "Я плохо понимаю грамматику.",
+     "en": "I understand grammar badly.",
+     "page": 120
+    },
+    {
+     "ru": "Антон не понимает сестру.",
+     "en": "Anthony doesn't understand his sister.",
+     "page": 120
+    },
+    {
+     "ru": "Дети бабушку не слушают.",
+     "en": "The children don't listen to their grandmother.",
+     "page": 120
+    },
+    {
+     "ru": "Директор спрашивает Свету",
+     "en": "Does the director asks for Sveta or",
+     "page": 120
+    },
+    {
+     "ru": "или Наташу?",
+     "en": "Natasha?",
+     "page": 120
+    },
+    {
+     "ru": "Свету.",
+     "en": "For Sveta.",
+     "page": 120
+    },
+    {
+     "ru": "Кого ты здесь знаешь?",
+     "en": "Who do you know here?",
+     "page": 120
+    },
+    {
+     "ru": "Я знаю Тамару и Свету. А ты?",
+     "en": "I know Tamara and Sveta. And you?",
+     "page": 120
+    },
+    {
+     "ru": "Только тебя.",
+     "en": "I know only you.",
+     "page": 120
+    },
+    {
+     "ru": "У меня есть подруга.",
+     "en": "Prepositional",
+     "page": 121
+    },
+    {
+     "ru": "Когда у тебя был отпуск? – В марте.",
+     "en": "Accusative",
+     "page": 121
+    },
+    {
+     "ru": "Что ты читаешь? – Статью «Геополитика».",
+     "en": "Compare:",
+     "page": 121
+    },
+    {
+     "ru": "где?",
+     "en": "Subject = Nom.",
+     "page": 121
+    },
+    {
+     "ru": "Что это?",
+     "en": "What is this?",
+     "page": 127
+    },
+    {
+     "ru": "Это каша.",
+     "en": "It is porridge.",
+     "page": 127
+    },
+    {
+     "ru": "Я не люблю кашу.",
+     "en": "I don't like porridge.",
+     "page": 127
+    },
+    {
+     "ru": "А что ты любишь?",
+     "en": "And what do you like?",
+     "page": 127
+    },
+    {
+     "ru": "Шоколад.",
+     "en": "Chocolate.",
+     "page": 127
+    },
+    {
+     "ru": "Что ты любишь больше, чай или кофе?",
+     "en": "What do you like more, tea or coffee?",
+     "page": 128
+    },
+    {
+     "ru": "Я хочу машину.",
+     "en": "I want to have a car.",
+     "page": 128
+    },
+    {
+     "ru": "Дети хотят гулять.",
+     "en": "Children want to walk.",
+     "page": 128
+    },
+    {
+     "ru": "мы хотим бананы и шоколад.",
+     "en": "we want bananas and chocolate.",
+     "page": 128
+    },
+    {
+     "ru": "Что вы хотите, воду или сок?",
+     "en": "What would you like, water or juice?",
+     "page": 128
+    },
+    {
+     "ru": "Сок, пожалуйста.",
+     "en": "Juice, please.",
+     "page": 128
+    },
+    {
+     "ru": "Кого ты хочешь, черепаху или собаку?",
+     "en": "What do you want, a tortoise or a dog?",
+     "page": 128
+    },
+    {
+     "ru": "Собаку!",
+     "en": "A dog!",
+     "page": 128
+    },
+    {
+     "ru": "а сейчас не хочет.",
+     "en": "motorbike, but now he doesn't want it.",
+     "page": 128
+    },
+    {
+     "ru": "Сейчас он хочет машину.",
+     "en": "Now he wants to have a car.",
+     "page": 128
+    },
+    {
+     "ru": "Извини! Мы не хотели!",
+     "en": "Sorry! We didn't mean that!",
+     "page": 128
+    },
+    {
+     "ru": "Я хочу свободно говорить по-русски.",
+     "en": "I want to speak Russian fluently.",
+     "page": 129
+    },
+    {
+     "ru": "Я люблю субботу и",
+     "en": "I like Saturday and",
+     "page": 129
+    },
+    {
+     "ru": "не люблю понедельник.",
+     "en": "don't like Monday.",
+     "page": 129
+    },
+    {
+     "ru": "А я люблю пятницу и",
+     "en": "And I like Friday and",
+     "page": 129
+    },
+    {
+     "ru": "не люблю воскресенье.",
+     "en": "don't like Sunday.",
+     "page": 129
+    },
+    {
+     "ru": "Я больше не хочу работать.",
+     "en": "I don’t want to work anymore.",
+     "page": 129
+    },
+    {
+     "ru": "Что вы делали в выходные?",
+     "en": "What did you do during your days off?",
+     "page": 130
+    },
+    {
+     "ru": "В субботу мы были в Эрмитаже",
+     "en": "On Saturday we were at the exhibition",
+     "page": 130
+    },
+    {
+     "ru": "на выставке, в воскресенье днём",
+     "en": "in the Hermitage, on Sunday during the day",
+     "page": 130
+    },
+    {
+     "ru": "гуляли в парке, а вечером были",
+     "en": "we were walking in the park and in the evening",
+     "page": 130
+    },
+    {
+     "ru": "в театре, слушали оперу.",
+     "en": "we were in the theatre and listened to the opera.",
+     "page": 130
+    },
+    {
+     "ru": "В среду у меня был экзамен.",
+     "en": "On Wednesday I had an exam.",
+     "page": 130
+    },
+    {
+     "ru": "А в четверг я отдыхал.",
+     "en": "And on Thursday I relaxed.",
+     "page": 130
+    },
+    {
+     "ru": "Вчера была пятница.",
+     "en": "Yesterday it was Friday.",
+     "page": 131
+    },
+    {
+     "ru": "В пятницу Антон не работал.",
+     "en": "On Friday Anthony didn't work.",
+     "page": 131
+    },
+    {
+     "ru": "Он был дома.",
+     "en": "He was at home.",
+     "page": 131
+    },
+    {
+     "ru": "Завтра я буду отдыхать.",
+     "en": "Compare:",
+     "page": 132
+    },
+    {
+     "ru": "В выходные я буду на даче.",
+     "en": "I will be in my summer cottage.",
+     "page": 133
+    },
+    {
+     "ru": "Завтра на улице будет дождь.",
+     "en": "Compare:",
+     "page": 133
+    },
+    {
+     "ru": "Завтра у нас в магазине будут скидки.",
+     "en": "Compare:",
+     "page": 133
+    },
+    {
+     "ru": "Это будет трудно, но интересно.",
+     "en": "Compare:",
+     "page": 133
+    },
+    {
+     "ru": " Что ты будешь делать завтра вечером?",
+     "en": "What will you do tomorrow evening?",
+     "page": 133
+    },
+    {
+     "ru": " Я буду отдыхать дома.",
+     "en": "I will relax at home.",
+     "page": 133
+    },
+    {
+     "ru": "Дети, вы будете ужинать?",
+     "en": "Children, will you have dinner?",
+     "page": 134
+    },
+    {
+     "ru": "Да, будем.",
+     "en": "Yes, we will.",
+     "page": 134
+    },
+    {
+     "ru": "Иван, ты будешь смотреть фильм?",
+     "en": "Ivan, will you watch the film?",
+     "page": 134
+    },
+    {
+     "ru": "Нет, не буду?",
+     "en": "No, I won't.",
+     "page": 134
+    },
+    {
+     "ru": "Вчера на улице было очень холодно.",
+     "en": "Yesterday it was very cold outdoors.",
+     "page": 134
+    },
+    {
+     "ru": "Говорят, завтра тоже будет холодно.",
+     "en": "They say, it will be cold tomorrow too.",
+     "page": 134
+    },
+    {
+     "ru": "Скоро у них будет ребёнок.",
+     "en": "They will have a child soon.",
+     "page": 134
+    },
+    {
+     "ru": "Когда у тебя будет отпуск?",
+     "en": "When will you have a holiday?",
+     "page": 134
+    },
+    {
+     "ru": "Ещё не скоро.",
+     "en": "Not soon.",
+     "page": 134
+    },
+    {
+     "ru": "У вас есть дача?",
+     "en": "Do you have a summer cottage?",
+     "page": 134
+    },
+    {
+     "ru": "Ещё нет, но скоро будет!",
+     "en": "Not yet, but soon we will have!",
+     "page": 134
+    },
+    {
+     "ru": "Мы сейчас покупаем дачу!",
+     "en": "We are buying it now.",
+     "page": 134
+    },
+    {
+     "ru": "Скоро у меня будут экзамены.",
+     "en": "I will have exams soon.",
+     "page": 134
+    },
+    {
+     "ru": "Когда?",
+     "en": "When?",
+     "page": 134
+    },
+    {
+     "ru": "В марте.",
+     "en": "In March.",
+     "page": 134
+    },
+    {
+     "ru": "У тебя уже есть виза?",
+     "en": "Have you got the visa already?",
+     "page": 134
+    },
+    {
+     "ru": "Еще нет, но скоро будет.",
+     "en": "Not yet, but I will have it soon.",
+     "page": 134
+    },
+    {
+     "ru": " Где директор?",
+     "en": "Where is the director?",
+     "page": 134
+    },
+    {
+     "ru": " Он в банке. Скоро будет.",
+     "en": "He is in a bank. He will be back soon.",
+     "page": 134
+    },
+    {
+     "ru": "Было холодно.",
+     "en": "Sujet",
+     "page": 134
+    },
+    {
+     "ru": "Будет холодно.",
+     "en": "Sujet",
+     "page": 134
+    },
+    {
+     "ru": "ждать (I) + кого?/ что? + где?",
+     "en": "Past",
+     "page": 138
+    },
+    {
+     "ru": " Алло! Иван, ты где? Мы тебя ждём!",
+     "en": "Ivan, where are you? We are waiting for you!",
+     "page": 138
+    },
+    {
+     "ru": " Скоро уже буду!",
+     "en": "I will come soon!",
+     "page": 138
+    },
+    {
+     "ru": "Дети, вы ещё долго будете обедать?",
+     "en": "Children, are you going to have lunch for a long",
+     "page": 138
+    },
+    {
+     "ru": "Вас на улице ждут друзья.",
+     "en": "time? You friends are waiting for you in the street.",
+     "page": 138
+    },
+    {
+     "ru": "когда ждут меня.",
+     "en": "when somebody waits for me.",
+     "page": 138
+    },
+    {
+     "ru": "Ты ещё долго? Директор не будет",
+     "en": "When will you be ready? The director",
+     "page": 138
+    },
+    {
+     "ru": "нас ждать!",
+     "en": "won't wait for us!",
+     "page": 138
+    },
+    {
+     "ru": " Кого вы ждёте?",
+     "en": "Who are you waiting for?",
+     "page": 138
+    },
+    {
+     "ru": " Максим, ты что здесь делаешь?",
+     "en": "Maxim, what are you doing here?",
+     "page": 138
+    },
+    {
+     "ru": " Жду жену. Она обувь покупает.",
+     "en": "I am waiting for my wife. She is buying shoes.",
+     "page": 138
+    },
+    {
+     "ru": "Я буду ждать тебя на улице в машине.",
+     "en": "I will wait for you outside in the car.",
+     "page": 138
+    },
+    {
+     "ru": " Как ты думаешь, что нас ждёт?",
+     "en": "What do you think lays in store for us?",
+     "page": 138
+    },
+    {
+     "ru": " Не знаю.",
+     "en": "I don't know.",
+     "page": 138
+    },
+    {
+     "ru": "Вы уже здесь! Мы не ждали",
+     "en": "You are here already! We didn't expect",
+     "page": 139
+    },
+    {
+     "ru": "вас так рано! Думали, вы",
+     "en": "you to come so early! We thought you",
+     "page": 139
+    },
+    {
+     "ru": "будете только вечером.",
+     "en": "would come only in the evening.",
+     "page": 139
+    },
+    {
+     "ru": "Где вы были?",
+     "en": "Where have you been?",
+     "page": 139
+    },
+    {
+     "ru": "Почему так поздно?",
+     "en": "Why have you come so late?",
+     "page": 139
+    },
+    {
+     "ru": " Мы долго ждали троллейбус.",
+     "en": "We have been long waiting for a bus.",
+     "page": 139
+    },
+    {
+     "ru": "Экономику ждёт кризис.",
+     "en": "Economies is expecting a crisis.",
+     "page": 139
+    },
+    {
+     "ru": "↔ Россию ждут реформы.",
+     "en": "Russia needs reforms, that is it wants",
+     "page": 139
+    },
+    {
+     "ru": "Тебя ждёт сюрприз.",
+     "en": "There is a surprise for you.",
+     "page": 139
+    },
+    {
+     "ru": "Планету ждёт катастрофа.",
+     "en": "The planet is expecting a catastrophe.",
+     "page": 139
+    },
+    {
+     "ru": "Их ждёт успех!",
+     "en": "They will succeed.",
+     "page": 139
+    }
+   ]
+  },
+  {
+   "id": "u7",
+   "title": "Урок 7",
+   "pages": [
+    141,
+    159
+   ],
+   "topics": [
+    {
+     "code": "7.1",
+     "title": "Cardinal numbers",
+     "page": 141
+    },
+    {
+     "code": "7.2",
+     "title": "Possessive pronouns",
+     "page": 150
+    },
+    {
+     "code": "7.3",
+     "title": "Questions О ком? / О чём?",
+     "page": 153
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "Я редко покупаю одежду",
+     "en": "I seldom buy clothes in the shop",
+     "page": 142
+    },
+    {
+     "ru": "мои",
+     "en": "my / mine",
+     "page": 150
+    },
+    {
+     "ru": "твои",
+     "en": "your/yours",
+     "page": 150
+    },
+    {
+     "ru": "наши",
+     "en": "our/ours",
+     "page": 150
+    },
+    {
+     "ru": "ваши",
+     "en": "your/yours",
+     "page": 150
+    },
+    {
+     "ru": "его",
+     "en": "his/his",
+     "page": 150
+    },
+    {
+     "ru": "её",
+     "en": "her/hers",
+     "page": 150
+    },
+    {
+     "ru": "их",
+     "en": "their/theirs",
+     "page": 150
+    },
+    {
+     "ru": "Мы смотрели фильм",
+     "en": "We watched a film",
+     "page": 153
+    },
+    {
+     "ru": "Мама часто спрашивает",
+     "en": "The mother often asks",
+     "page": 153
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "Сколько стоят бананы?",
+     "en": "How much are the bananas?",
+     "page": 142
+    },
+    {
+     "ru": "Они стоят 33.50 (тридцать три пятьдесят).",
+     "en": "The bananas are 33.50 Rub",
+     "page": 142
+    },
+    {
+     "ru": "Сколько раньше",
+     "en": "How much was the US dollar",
+     "page": 142
+    },
+    {
+     "ru": "стоил доллар?",
+     "en": "in the past?",
+     "page": 142
+    },
+    {
+     "ru": "Раньше он стоил 27.30.",
+     "en": "It was 27.30.",
+     "page": 142
+    },
+    {
+     "ru": "А сейчас?",
+     "en": "And now?",
+     "page": 142
+    },
+    {
+     "ru": "Сейчас доллар стоит 55.60.",
+     "en": "Now the US dollar is 55.60.",
+     "page": 142
+    },
+    {
+     "ru": "Сегодня это стоит 300 € (евро). И я",
+     "en": "Today it costs 300 €. And I",
+     "page": 142
+    },
+    {
+     "ru": "не знаю, сколько это будет стоить",
+     "en": "don't know how much it will",
+     "page": 142
+    },
+    {
+     "ru": "завтра. Инфляция!",
+     "en": "cost tomorrow. Inflation!",
+     "page": 142
+    },
+    {
+     "ru": "А сколько это стоило раньше?",
+     "en": "How much was it in the past?",
+     "page": 142
+    },
+    {
+     "ru": "в магазине «Пассаж», потому что",
+     "en": "“Passage” because it is very",
+     "page": 142
+    },
+    {
+     "ru": "там одежда стоит очень дорого.",
+     "en": "expensive there.",
+     "page": 142
+    },
+    {
+     "ru": "Почему сегодня бананы стоят",
+     "en": "Why are bananas so cheap",
+     "page": 142
+    },
+    {
+     "ru": "так дёшево?",
+     "en": "today?",
+     "page": 142
+    },
+    {
+     "ru": "Потому что сегодня скидки.",
+     "en": "Because there are discounts",
+     "page": 142
+    },
+    {
+     "ru": "Сколько у вас в Петербурге стоит",
+     "en": "How much is a bus ticket",
+     "page": 142
+    },
+    {
+     "ru": "проезд в автобусе?",
+     "en": "in St.Petersburg?",
+     "page": 142
+    },
+    {
+     "ru": "А в метро?",
+     "en": "And a metro ticket?",
+     "page": 142
+    },
+    {
+     "ru": "Сколько сейчас (времени)?",
+     "en": "What time is it?",
+     "page": 143
+    },
+    {
+     "ru": "Во сколько?",
+     "en": "At what time?",
+     "page": 143
+    },
+    {
+     "ru": "Сколько сейчас времени?",
+     "en": "What is the time now?",
+     "page": 143
+    },
+    {
+     "ru": "Сейчас 11.00.",
+     "en": "It’s 11 o’clock.",
+     "page": 143
+    },
+    {
+     "ru": "Когда у тебя будет встреча?",
+     "en": "When do you have the meeting?",
+     "page": 143
+    },
+    {
+     "ru": "В понедельник.",
+     "en": "On Monday.",
+     "page": 143
+    },
+    {
+     "ru": "А во сколько?",
+     "en": "At what time?",
+     "page": 143
+    },
+    {
+     "ru": "В 15.30 (в пятнадцать тридцать).",
+     "en": "At 15.30.",
+     "page": 143
+    },
+    {
+     "ru": "Директор на месте?",
+     "en": "Is the director in?",
+     "page": 143
+    },
+    {
+     "ru": "Нет.",
+     "en": "No, he isn't.",
+     "page": 143
+    },
+    {
+     "ru": "А когда он будет?",
+     "en": "And when will he come?",
+     "page": 143
+    },
+    {
+     "ru": "Только завтра.",
+     "en": "Tomorrow only.",
+     "page": 143
+    },
+    {
+     "ru": "А во сколько завтра?",
+     "en": "What time tomorrow?",
+     "page": 143
+    },
+    {
+     "ru": "Во сколько ты будешь дома",
+     "en": "When will you be at home",
+     "page": 144
+    },
+    {
+     "ru": "сегодня вечером?",
+     "en": "tonight?",
+     "page": 144
+    },
+    {
+     "ru": "пить (I) + что?",
+     "en": "Past",
+     "page": 145
+    },
+    {
+     "ru": "Марина, ты сегодня уже пила кофе?",
+     "en": "Marina, have you already drunk coffee today?",
+     "page": 145
+    },
+    {
+     "ru": "Нет, ещё не пила.",
+     "en": "No, not yet.",
+     "page": 145
+    },
+    {
+     "ru": "Что это?",
+     "en": "What is this?",
+     "page": 146
+    },
+    {
+     "ru": "Коктейль: водка и сок.",
+     "en": "It's a cocktail: vodka and juice.",
+     "page": 146
+    },
+    {
+     "ru": "Не понимаю, как ты это пьёшь!",
+     "en": "I don't understand how you drink this!",
+     "page": 146
+    },
+    {
+     "ru": "Николай, что ты будешь (пить)?",
+     "en": "Nicholas, what would you like",
+     "page": 146
+    },
+    {
+     "ru": "Чай или кофе?",
+     "en": "(to drink)? Tea or coffee?",
+     "page": 146
+    },
+    {
+     "ru": "Чай, пожалуйста.",
+     "en": "Tea, please.",
+     "page": 146
+    },
+    {
+     "ru": "Наташа, будешь (пить) воду?",
+     "en": "Natasha, would you like some water?",
+     "page": 146
+    },
+    {
+     "ru": "Да, буду!",
+     "en": "Yes, please.",
+     "page": 146
+    },
+    {
+     "ru": "есть +что? + на завтрак / на обед / на ужин",
+     "en": "Past",
+     "page": 146
+    },
+    {
+     "ru": "Наташа вегетарианка и не ест мясо.",
+     "en": "Natasha is a vegetarian and doesn't eat meat.",
+     "page": 146
+    },
+    {
+     "ru": "Дети, что вы ели на завтрак",
+     "en": "Children, what have you eaten",
+     "page": 146
+    },
+    {
+     "ru": "сегодня в школе?",
+     "en": "for breakfast today at school?",
+     "page": 146
+    },
+    {
+     "ru": "Мы ели кашу!",
+     "en": "We have eaten porridge!",
+     "page": 146
+    },
+    {
+     "ru": "Икра.",
+     "en": "It is caviar.",
+     "page": 147
+    },
+    {
+     "ru": "Не понимаю, как ты это ешь!",
+     "en": "I don't understand how you eat this!",
+     "page": 147
+    },
+    {
+     "ru": "Я не люблю икру и никогда не ем её.",
+     "en": "I don't like caviar and never eat it.",
+     "page": 147
+    },
+    {
+     "ru": "Ты будешь рыбу?",
+     "en": "Will you eat fish?",
+     "page": 147
+    },
+    {
+     "ru": "Нет, спасибо. Я не хочу есть.",
+     "en": "No, thanks. I don't want to eat.",
+     "page": 147
+    },
+    {
+     "ru": "Что ты делаешь?",
+     "en": "What are you doing?",
+     "page": 149
+    },
+    {
+     "ru": "Я готовлю завтрак.",
+     "en": "I am cooking breakfast.",
+     "page": 149
+    },
+    {
+     "ru": "А что ты готовишь на завтрак?",
+     "en": "And what are you cooking for breakfast?",
+     "page": 149
+    },
+    {
+     "ru": "Я готовлю кашу.",
+     "en": "I am cooking porridge.",
+     "page": 149
+    },
+    {
+     "ru": "Игорь, ты уже спишь?",
+     "en": "Igor, are you sleeping?",
+     "page": 149
+    },
+    {
+     "ru": "Нет, я ещё не сплю.",
+     "en": "No, not yet.",
+     "page": 149
+    },
+    {
+     "ru": "Я смотрю телевизор.",
+     "en": "I am watching TV.",
+     "page": 149
+    },
+    {
+     "ru": "Кого?",
+     "en": "Object",
+     "page": 150
+    },
+    {
+     "ru": "КТО?",
+     "en": "Subject",
+     "page": 150
+    },
+    {
+     "ru": "Чей это словарь?",
+     "en": "Whose dictionary is this?",
+     "page": 150
+    },
+    {
+     "ru": "Это мой словарь.",
+     "en": "It’s my dictionary.",
+     "page": 150
+    },
+    {
+     "ru": "Чья это машина?",
+     "en": "Whose car is this?",
+     "page": 150
+    },
+    {
+     "ru": "Это наша машина.",
+     "en": "It’s our car.",
+     "page": 150
+    },
+    {
+     "ru": "Это её дело, а не ваше.",
+     "en": "That's her own business, not yours.",
+     "page": 151
+    },
+    {
+     "ru": "Вот ваша ручка, а где моя?",
+     "en": "Here is your pen, but where is mine?",
+     "page": 151
+    },
+    {
+     "ru": "о его истории и архитектуре.",
+     "en": "about its history and its architecture.",
+     "page": 153
+    },
+    {
+     "ru": "о принцессе Диане.",
+     "en": "about Princess Diana.",
+     "page": 153
+    },
+    {
+     "ru": "Я не хочу больше слушать",
+     "en": "I don’t want to listen to you talk",
+     "page": 153
+    },
+    {
+     "ru": "ваши разговоры о бизнесе!",
+     "en": "about business anymore.",
+     "page": 153
+    },
+    {
+     "ru": "Это статья об8 актёре Дэниеле Крэйге и",
+     "en": "This article is about Daniel Craig and",
+     "page": 153
+    },
+    {
+     "ru": "о его роли9 в фильме «Казино Рояль».",
+     "en": "his role in «Casino Royale».",
+     "page": 153
+    },
+    {
+     "ru": "дочку о её работе.",
+     "en": "her daughter about her work.",
+     "page": 153
+    },
+    {
+     "ru": "О чём тебя спрашивал директор?",
+     "en": "What did the director ask you about?",
+     "page": 153
+    },
+    {
+     "ru": "О проекте.",
+     "en": "About the project.",
+     "page": 153
+    },
+    {
+     "ru": "О ком они спрашивают?",
+     "en": "About whom do they ask?",
+     "page": 153
+    },
+    {
+     "ru": "Читаю статью.",
+     "en": "I am reading an article.",
+     "page": 154
+    },
+    {
+     "ru": "О чём статья?",
+     "en": "What is it about?",
+     "page": 154
+    },
+    {
+     "ru": "О политике.",
+     "en": "About politics.",
+     "page": 154
+    },
+    {
+     "ru": "Мы смотрим фильм о войне.",
+     "en": "We are watching a film about the war.",
+     "page": 154
+    },
+    {
+     "ru": "о его жизни10, любви и смерти.",
+     "en": "Nicholas, his life, love and death.",
+     "page": 154
+    },
+    {
+     "ru": "потому что долго там жил.",
+     "en": "because he lived there for a long time.",
+     "page": 154
+    },
+    {
+     "ru": "потому что много читает.",
+     "en": "Moscow because he reads a lot.",
+     "page": 154
+    },
+    {
+     "ru": "потому что мы вместе работаем.",
+     "en": "because we work together.",
+     "page": 154
+    },
+    {
+     "ru": "о его жизни и творчестве.",
+     "en": "his life and creativity.",
+     "page": 154
+    },
+    {
+     "ru": "Я не люблю говорить о политике.",
+     "en": "I don't like to talk about politics.",
+     "page": 155
+    },
+    {
+     "ru": "О ком вы говорили?",
+     "en": "Who did you talk about?",
+     "page": 155
+    },
+    {
+     "ru": "Мы говорили о маме и папе.",
+     "en": "We talked about the mother and the father.",
+     "page": 155
+    },
+    {
+     "ru": "О чём вы говорите?",
+     "en": "What are you talking about?",
+     "page": 155
+    },
+    {
+     "ru": "О погоде.",
+     "en": "About the weather.",
+     "page": 155
+    },
+    {
+     "ru": "Мама всегда думает о сыне.",
+     "en": "A mother always thinks about her son.",
+     "page": 155
+    },
+    {
+     "ru": "О чём ты думаешь?",
+     "en": "What are you thinking about?",
+     "page": 155
+    },
+    {
+     "ru": "О работе.",
+     "en": "About work.",
+     "page": 155
+    },
+    {
+     "ru": "Это так дорого!",
+     "en": "This is so expensive!",
+     "page": 155
+    },
+    {
+     "ru": "когда покупал это?!",
+     "en": "when you were buying this?!",
+     "page": 155
+    },
+    {
+     "ru": "О чём ты мечтаешь?",
+     "en": "What are you dreaming of?",
+     "page": 155
+    },
+    {
+     "ru": "о море.",
+     "en": "a sea.",
+     "page": 155
+    },
+    {
+     "ru": "Моя сестра мечтает о принце.",
+     "en": "My sister dreams of a prince.",
+     "page": 155
+    },
+    {
+     "ru": "писать +что? + о ком? / о чём?",
+     "en": "Past",
+     "page": 156
+    },
+    {
+     "ru": " О ком вы сейчас пишете статью?",
+     "en": "Who are you writing an article about?",
+     "page": 156
+    },
+    {
+     "ru": " Я пишу статью о президенте.",
+     "en": "I am writing an article about the president.",
+     "page": 156
+    },
+    {
+     "ru": " О чём Вы пишете книгу?",
+     "en": "What are you writing a book about?",
+     "page": 156
+    },
+    {
+     "ru": " Я пишу книгу о Петербурге",
+     "en": "I am writing a book about St.Petersburg,",
+     "page": 156
+    },
+    {
+     "ru": "о его архитектуре и истории.",
+     "en": "its architecture and history.",
+     "page": 156
+    },
+    {
+     "ru": " Раньше наши газеты много",
+     "en": "In the past our newspapers wrote",
+     "page": 156
+    },
+    {
+     "ru": "писали о ситуации в Ираке.",
+     "en": "a lot about the situation in Iraq.",
+     "page": 156
+    },
+    {
+     "ru": " А о чём сейчас пишут?",
+     "en": "And what do they write about now?",
+     "page": 156
+    },
+    {
+     "ru": " Сейчас пишут о ситуации",
+     "en": "Now they write about the situation",
+     "page": 156
+    },
+    {
+     "ru": "в России.",
+     "en": "in Russia.",
+     "page": 156
+    },
+    {
+     "ru": "планету ждёт катастрофа!",
+     "en": "the planet is expecting a crisis!",
+     "page": 156
+    }
+   ]
+  },
+  {
+   "id": "u8",
+   "title": "Урок 8",
+   "pages": [
+    160,
+    183
+   ],
+   "topics": [
+    {
+     "code": "8.1",
+     "title": "2nd conjugation verbs with consonant alternation",
+     "page": 160
+    },
+    {
+     "code": "8.2",
+     "title": "ГДЕ and КУДА",
+     "page": 164
+    },
+    {
+     "code": "8.3",
+     "title": "Verbs of motion ХОДИТЬ / ИДТИ",
+     "page": 170
+    },
+    {
+     "code": "8.4",
+     "title": "Demonstrative pronouns",
+     "page": 180
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "Мы часто видим Наташу",
+     "en": "We often see (meet) Natalie",
+     "page": 161
+    },
+    {
+     "ru": "за электричество",
+     "en": "and so on",
+     "page": 162
+    },
+    {
+     "ru": "Дети, вы ещё долго",
+     "en": "Children, when will you finish",
+     "page": 165
+    },
+    {
+     "ru": "Мои друзья сейчас отдыхают",
+     "en": "My friends are on a seaside holiday",
+     "page": 166
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "Извините, но это моё место.",
+     "en": "Sorry, but this is my place.",
+     "page": 160
+    },
+    {
+     "ru": "Я всегда сижу здесь.",
+     "en": "I always sit here.",
+     "page": 160
+    },
+    {
+     "ru": "Где обычно сидит Марина?",
+     "en": "Where does Marina usually sit?",
+     "page": 160
+    },
+    {
+     "ru": "Вот её место.",
+     "en": "This is her place.",
+     "page": 160
+    },
+    {
+     "ru": "Моя сестра не любит сидеть дома.",
+     "en": "My sister doesn't like staying at home.",
+     "page": 160
+    },
+    {
+     "ru": "Я её хорошо понимаю.",
+     "en": "I can understand her.",
+     "page": 160
+    },
+    {
+     "ru": "Я тоже не люблю сидеть дома.",
+     "en": "I don't like staying at home too.",
+     "page": 160
+    },
+    {
+     "ru": "А где Виктор?",
+     "en": "Where is Victor?",
+     "page": 161
+    },
+    {
+     "ru": "Он опять сидит в библиотеке.",
+     "en": "He is in the library again.",
+     "page": 161
+    },
+    {
+     "ru": "У него скоро будут экзамены.",
+     "en": "He will have exams soon.",
+     "page": 161
+    },
+    {
+     "ru": "Что делает Иван?",
+     "en": "What is Ivan doing?",
+     "page": 161
+    },
+    {
+     "ru": "Он опять сидит в интернете.",
+     "en": "He is surfing the Internet again.",
+     "page": 161
+    },
+    {
+     "ru": "Наташа, будешь шоколад?",
+     "en": "Natasha, would you like some chocolate?",
+     "page": 161
+    },
+    {
+     "ru": "Нет, спасибо. Я сейчас сижу на диете.",
+     "en": "No, thank you. I am on a diet now.",
+     "page": 161
+    },
+    {
+     "ru": "Опять!? Конечно, хорошо, что ты",
+     "en": "Again!? Of course, it's good that you",
+     "page": 161
+    },
+    {
+     "ru": "когда ты будешь думать о здоровье?",
+     "en": "understand when you will start",
+     "page": 161
+    },
+    {
+     "ru": "Я плохо вижу. Здесь очень темно.",
+     "en": "I can't see well. It's very dark here.",
+     "page": 161
+    },
+    {
+     "ru": "Что ты там видишь?",
+     "en": "What do you see there?",
+     "page": 161
+    },
+    {
+     "ru": "Я вижу океан!",
+     "en": "I sea the ocean there!",
+     "page": 161
+    },
+    {
+     "ru": "Андрей, ты не видел Наташу?",
+     "en": "Andrew, have you seen Natalie?",
+     "page": 161
+    },
+    {
+     "ru": "Видел. Она на улице ждёт Свету.",
+     "en": "Yes, I have. She is waiting for Sveta",
+     "page": 161
+    },
+    {
+     "ru": "в клубе «Пантера».",
+     "en": "in the club “Panther”.",
+     "page": 161
+    },
+    {
+     "ru": "Вы не видите там Лену?",
+     "en": "Do you see Helen there?",
+     "page": 162
+    },
+    {
+     "ru": "Нет, не видим.",
+     "en": "No, we don't.",
+     "page": 162
+    },
+    {
+     "ru": "Ирина, ты не видела мои очки?",
+     "en": "Irene, have you seen my spectacles?",
+     "page": 162
+    },
+    {
+     "ru": "Видела, но не помню, где.",
+     "en": "Yes, I have but I can't remember where.",
+     "page": 162
+    },
+    {
+     "ru": "Я никогда раньше её не видел.",
+     "en": "I have never seen her before.",
+     "page": 162
+    },
+    {
+     "ru": "Я не помню, где я видел её раньше.",
+     "en": "I don't remember where I saw her before.",
+     "page": 162
+    },
+    {
+     "ru": "Где ты обычно платишь за интернет?",
+     "en": "Where do you usually pay for the Internet?",
+     "page": 162
+    },
+    {
+     "ru": "В метро есть терминал.",
+     "en": "There is a terminal in the tube.",
+     "page": 162
+    },
+    {
+     "ru": "Я обычно плачу там.",
+     "en": "Usually I pay there.",
+     "page": 162
+    },
+    {
+     "ru": "Сколько ты платишь за телефон?",
+     "en": "How much is your telephone bill?",
+     "page": 162
+    },
+    {
+     "ru": "Не знаю. За мой телефон платит",
+     "en": "I don't know. The company where",
+     "page": 162
+    },
+    {
+     "ru": "компания, где я работаю.",
+     "en": "I work pays my bills.",
+     "page": 162
+    },
+    {
+     "ru": "Сколько стоят билеты?",
+     "en": "How much are the tickets?",
+     "page": 162
+    },
+    {
+     "ru": "Не знаю. За билеты платил мой друг.",
+     "en": "I don't know. My friend payed the tickets.",
+     "page": 162
+    },
+    {
+     "ru": "Это очень важно для меня.",
+     "en": "This is very important for me.",
+     "page": 163
+    },
+    {
+     "ru": "Спасибо за ужин!",
+     "en": "Thank you for the dinner!",
+     "page": 163
+    },
+    {
+     "ru": "Было очень вкусно!",
+     "en": "It was delicious!",
+     "page": 163
+    },
+    {
+     "ru": "Для меня это не секрет.",
+     "en": "It' not a secret for me.",
+     "page": 163
+    },
+    {
+     "ru": "Сколько ты платишь за воду и газ?",
+     "en": "How much do you pay for water and gas?",
+     "page": 163
+    },
+    {
+     "ru": "Специально для Вас!",
+     "en": "Specially for you!",
+     "page": 163
+    },
+    {
+     "ru": "Спасибо за ваше терпение!",
+     "en": "Thank you for your patience!",
+     "page": 163
+    },
+    {
+     "ru": "У меня есть сюрприз для тебя.",
+     "en": "I have a surprise for you.",
+     "page": 163
+    },
+    {
+     "ru": "Куда? – в / на + асс.",
+     "en": "In contrast to the English language, in the Russian grammar constructions with question",
+     "page": 164
+    },
+    {
+     "ru": "Он часто звонит в Москву.",
+     "en": "He often calls Moscow.",
+     "page": 165
+    },
+    {
+     "ru": "Мы часто звоним в Петербург, потому что",
+     "en": "We often phone St.Petersburg, because",
+     "page": 165
+    },
+    {
+     "ru": "у нас есть клиенты в Петербурге.",
+     "en": "we have clients there.",
+     "page": 165
+    },
+    {
+     "ru": "Я часто звоню в Америку, потому что",
+     "en": "I often phone America, because",
+     "page": 165
+    },
+    {
+     "ru": "мои друзья живут в Америке.",
+     "en": "my friends live there.",
+     "page": 165
+    },
+    {
+     "ru": "Куда ты звонишь?",
+     "en": "Where are you phoning?",
+     "page": 165
+    },
+    {
+     "ru": "Я звоню домой.",
+     "en": "I am phoning home.",
+     "page": 165
+    },
+    {
+     "ru": "Она никогда не опаздывает на работу.",
+     "en": "She is never late for her work.",
+     "page": 165
+    },
+    {
+     "ru": "Ты будешь завтракать?",
+     "en": "Are you going to have breakfast?",
+     "page": 165
+    },
+    {
+     "ru": "Нет, спасибо. Я опаздываю",
+     "en": "No, thanks. I am late",
+     "page": 165
+    },
+    {
+     "ru": "в институт на лекцию.",
+     "en": "for the university lecture.",
+     "page": 165
+    },
+    {
+     "ru": "Ты ещё долго будешь пить кофе? Мы",
+     "en": "How much time do you still need to drink",
+     "page": 165
+    },
+    {
+     "ru": "опаздываем в театр.",
+     "en": "your coffee? We will be late to the theatre.",
+     "page": 165
+    },
+    {
+     "ru": "будете завтракать?",
+     "en": "your breakfast?",
+     "page": 165
+    },
+    {
+     "ru": "Вы опаздываете в школу!",
+     "en": "You are going to be late for school.",
+     "page": 165
+    },
+    {
+     "ru": "Мы пишем статью в газету.",
+     "en": "We are writing a letter to the newspaper.",
+     "page": 166
+    },
+    {
+     "ru": "Я хочу в отпуск на море.",
+     "en": "I want on holiday to the sea / I want a",
+     "page": 166
+    },
+    {
+     "ru": "на море в Испании.",
+     "en": "now. I want to be on the seaside",
+     "page": 166
+    },
+    {
+     "ru": "Я тоже хочу на море в Испанию.",
+     "en": "in Spain too.",
+     "page": 166
+    },
+    {
+     "ru": "Антон хочет в театр на балет",
+     "en": "Anthony wants to go to the",
+     "page": 166
+    },
+    {
+     "ru": "«Щелкунчик».",
+     "en": "“Nutcracker” ballet. /Anthony wants",
+     "page": 166
+    },
+    {
+     "ru": "Я хочу домой.",
+     "en": "I want to go home.",
+     "page": 166
+    },
+    {
+     "ru": "Он мечтал о поездке в Америку.",
+     "en": "He dreamed of a trip to America.",
+     "page": 166
+    },
+    {
+     "ru": "Ребёнок уже ходит.",
+     "en": "A child has been walking already.",
+     "page": 170
+    },
+    {
+     "ru": "В театре идёт премьера.",
+     "en": "There is a new production in the theatre.",
+     "page": 170
+    },
+    {
+     "ru": " Ты куда сейчас идёшь?",
+     "en": "Where are you going now?",
+     "page": 171
+    },
+    {
+     "ru": " Я иду на тренировку в фитнес-клуб.",
+     "en": "I am going to the fitness club.",
+     "page": 171
+    },
+    {
+     "ru": " Ты часто ходишь туда?",
+     "en": "Do you often go there?",
+     "page": 171
+    },
+    {
+     "ru": " Нет, я редко хожу в фитнес-клуб.",
+     "en": "No, I go seldom there (No, not really).",
+     "page": 171
+    },
+    {
+     "ru": "Наташа, где ты была?",
+     "en": "Natalie, where have you been?",
+     "page": 171
+    },
+    {
+     "ru": " Я ходила в магазин.",
+     "en": "I went shopping.",
+     "page": 171
+    },
+    {
+     "ru": " Что вы будете делать вечером?",
+     "en": "What are you doing in the evening?",
+     "page": 172
+    },
+    {
+     "ru": " Вечером мы идём на концерт.",
+     "en": "We are going to the concert.",
+     "page": 172
+    },
+    {
+     "ru": " Света, ты ещё долго здесь будешь?",
+     "en": "Sveta, will you stay long here?",
+     "page": 172
+    },
+    {
+     "ru": " Нет, я уже скоро иду домой.",
+     "en": "No, I am going home soon.",
+     "page": 172
+    },
+    {
+     "ru": " Ты будешь смотреть фильм?",
+     "en": "Will you watch the film?",
+     "page": 172
+    },
+    {
+     "ru": " Нет, не буду. Уже поздно. Я иду спать.",
+     "en": "No, I won't. It's late. I am going to bed.",
+     "page": 172
+    },
+    {
+     "ru": " Ты сегодня был на работе?",
+     "en": "Have you been at work today?",
+     "page": 172
+    },
+    {
+     "ru": " Нет, сегодня я не ходил на работу.",
+     "en": "No, I haven't.",
+     "page": 172
+    },
+    {
+     "ru": " А завтра ты идёшь на работу?",
+     "en": "Will you go there tomorrow?",
+     "page": 172
+    },
+    {
+     "ru": " Нет, завтра я тоже не иду на работу.",
+     "en": "No, I won't. I am on holiday.",
+     "page": 172
+    },
+    {
+     "ru": " Ты куда?",
+     "en": "Where are you going?",
+     "page": 172
+    },
+    {
+     "ru": " В магазин. Скоро буду!",
+     "en": "To the shop. I will be back soon.",
+     "page": 172
+    },
+    {
+     "ru": "Дети, вы ещё долго будете смотреть",
+     "en": "Children, are you going to watch TV",
+     "page": 172
+    },
+    {
+     "ru": "телевизор?",
+     "en": "for a long time?",
+     "page": 172
+    },
+    {
+     "ru": "Нет, мы уже идём спать.",
+     "en": "No, we are going to bed.",
+     "page": 172
+    },
+    {
+     "ru": "Света, ты смотрела фильм «Люди Икс»?",
+     "en": "Sveta, have you seen the film “X-Men”?",
+     "page": 181
+    },
+    {
+     "ru": "о чём этот фильм.",
+     "en": "what this film is about.",
+     "page": 181
+    },
+    {
+     "ru": "Завтра вечером мы идём",
+     "en": "Tomorrow evening we will go",
+     "page": 181
+    },
+    {
+     "ru": "в клуб «Метро».",
+     "en": "to the club “Metro”.",
+     "page": 181
+    },
+    {
+     "ru": "Я тоже часто хожу в этот клуб.",
+     "en": "I often go to this club too.",
+     "page": 181
+    },
+    {
+     "ru": "когда покупала это платье?!",
+     "en": "when I was buying this dress?!",
+     "page": 181
+    }
+   ]
+  },
+  {
+   "id": "u9",
+   "title": "Урок 9",
+   "pages": [
+    184,
+    205
+   ],
+   "topics": [
+    {
+     "code": "9.1",
+     "title": "Russian adjectives",
+     "page": 184
+    },
+    {
+     "code": "9.2",
+     "title": "МОЧЬ and УМЕТЬ",
+     "page": 196
+    },
+    {
+     "code": "9.3",
+     "title": "Verbs of motion ЕЗДИТЬ / ЕХАТЬ",
+     "page": 200
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "молодые",
+     "en": "Soft",
+     "page": 184
+    },
+    {
+     "ru": "старый",
+     "en": "old",
+     "page": 185
+    },
+    {
+     "ru": "дешёвый",
+     "en": "cheap",
+     "page": 185
+    },
+    {
+     "ru": "новый",
+     "en": "new",
+     "page": 185
+    },
+    {
+     "ru": "красивый",
+     "en": "beautiful",
+     "page": 185
+    },
+    {
+     "ru": "молодо́й",
+     "en": "young",
+     "page": 185
+    },
+    {
+     "ru": "быстрый",
+     "en": "fast, quick",
+     "page": 185
+    },
+    {
+     "ru": "современный",
+     "en": "modern",
+     "page": 185
+    },
+    {
+     "ru": "медленный",
+     "en": "slow",
+     "page": 185
+    },
+    {
+     "ru": "интересный",
+     "en": "interesting",
+     "page": 185
+    },
+    {
+     "ru": "весёлый",
+     "en": "cheerful, funny",
+     "page": 185
+    },
+    {
+     "ru": "скучный",
+     "en": "boring",
+     "page": 185
+    },
+    {
+     "ru": "грустный",
+     "en": "sad",
+     "page": 185
+    },
+    {
+     "ru": "длинный",
+     "en": "long",
+     "page": 185
+    },
+    {
+     "ru": "приятный",
+     "en": "pleasant",
+     "page": 185
+    },
+    {
+     "ru": "тёмный",
+     "en": "dark",
+     "page": 185
+    },
+    {
+     "ru": "трудный",
+     "en": "difficult",
+     "page": 185
+    },
+    {
+     "ru": "светлый",
+     "en": "light",
+     "page": 185
+    },
+    {
+     "ru": "бедный",
+     "en": "poor",
+     "page": 185
+    },
+    {
+     "ru": "солёный",
+     "en": "salty",
+     "page": 185
+    },
+    {
+     "ru": "богатый",
+     "en": "rich",
+     "page": 185
+    },
+    {
+     "ru": "вкусный",
+     "en": "tasty",
+     "page": 185
+    },
+    {
+     "ru": "первый",
+     "en": "first",
+     "page": 185
+    },
+    {
+     "ru": "тёплый",
+     "en": "warm",
+     "page": 185
+    },
+    {
+     "ru": "последний",
+     "en": "last",
+     "page": 185
+    },
+    {
+     "ru": "холодный",
+     "en": "cold",
+     "page": 185
+    },
+    {
+     "ru": "домашний",
+     "en": "home",
+     "page": 185
+    },
+    {
+     "ru": "каждый",
+     "en": "each, every",
+     "page": 185
+    },
+    {
+     "ru": "синий",
+     "en": "blue",
+     "page": 185
+    },
+    {
+     "ru": "белый",
+     "en": "white",
+     "page": 185
+    },
+    {
+     "ru": "зимний",
+     "en": "winter",
+     "page": 185
+    },
+    {
+     "ru": "красный",
+     "en": "red",
+     "page": 185
+    },
+    {
+     "ru": "весенний",
+     "en": "spring",
+     "page": 185
+    },
+    {
+     "ru": "шумный",
+     "en": "bustling, noisy",
+     "page": 185
+    },
+    {
+     "ru": "летний",
+     "en": "summer",
+     "page": 185
+    },
+    {
+     "ru": "свободный",
+     "en": "free",
+     "page": 185
+    },
+    {
+     "ru": "осенний",
+     "en": "autumn",
+     "page": 185
+    },
+    {
+     "ru": "делово́й",
+     "en": "business",
+     "page": 185
+    },
+    {
+     "ru": "ранний",
+     "en": "early",
+     "page": 185
+    },
+    {
+     "ru": "выходно́й",
+     "en": "day off",
+     "page": 185
+    },
+    {
+     "ru": "поздний",
+     "en": "later",
+     "page": 185
+    },
+    {
+     "ru": "русский",
+     "en": "Russian",
+     "page": 186
+    },
+    {
+     "ru": "маленький",
+     "en": "small",
+     "page": 186
+    },
+    {
+     "ru": "плохо́й",
+     "en": "bad",
+     "page": 186
+    },
+    {
+     "ru": "английский",
+     "en": "English",
+     "page": 186
+    },
+    {
+     "ru": "лёгкий",
+     "en": "easy",
+     "page": 186
+    },
+    {
+     "ru": "друго́й",
+     "en": "other/ different /another",
+     "page": 186
+    },
+    {
+     "ru": "итальянский",
+     "en": "Italian",
+     "page": 186
+    },
+    {
+     "ru": "жаркий",
+     "en": "hot",
+     "page": 186
+    },
+    {
+     "ru": "дорого́й",
+     "en": "expensive",
+     "page": 186
+    },
+    {
+     "ru": "французский",
+     "en": "French",
+     "page": 186
+    },
+    {
+     "ru": "тихий",
+     "en": "quiet",
+     "page": 186
+    },
+    {
+     "ru": "сладкий",
+     "en": "sweet",
+     "page": 186
+    },
+    {
+     "ru": "немецкий",
+     "en": "German",
+     "page": 186
+    },
+    {
+     "ru": "громкий",
+     "en": "loud",
+     "page": 186
+    },
+    {
+     "ru": "горький",
+     "en": "bitter",
+     "page": 186
+    },
+    {
+     "ru": "сухо́й",
+     "en": "dry",
+     "page": 186
+    },
+    {
+     "ru": "экономический",
+     "en": "economic",
+     "page": 186
+    },
+    {
+     "ru": "европейский",
+     "en": "European",
+     "page": 186
+    },
+    {
+     "ru": "крепкий",
+     "en": "strong",
+     "page": 186
+    },
+    {
+     "ru": "короткий",
+     "en": "short",
+     "page": 186
+    },
+    {
+     "ru": "горячий",
+     "en": "hot",
+     "page": 187
+    },
+    {
+     "ru": "свежий",
+     "en": "fresh",
+     "page": 187
+    },
+    {
+     "ru": "следующий",
+     "en": "next",
+     "page": 187
+    },
+    {
+     "ru": "хороший",
+     "en": "good",
+     "page": 187
+    },
+    {
+     "ru": "старший",
+     "en": "older",
+     "page": 187
+    },
+    {
+     "ru": "рабочий",
+     "en": "working",
+     "page": 187
+    },
+    {
+     "ru": "младший",
+     "en": "younger",
+     "page": 187
+    },
+    {
+     "ru": "русские",
+     "en": "Soft",
+     "page": 189
+    },
+    {
+     "ru": "В следующий четверг мы",
+     "en": "Next Thursday we are going",
+     "page": 190
+    },
+    {
+     "ru": " Ты смотрел американский",
+     "en": "Have you seen an American film",
+     "page": 191
+    },
+    {
+     "ru": "Говорят, Европу ждёт очень",
+     "en": "There is talk, that Europe will have",
+     "page": 192
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "Какие?",
+     "en": "Hard",
+     "page": 184
+    },
+    {
+     "ru": "Париж – очень красивый город.",
+     "en": "Paris is a very beautiful city.",
+     "page": 190
+    },
+    {
+     "ru": "Вчера у меня был трудный день.",
+     "en": "Yesterday I had a hard day.",
+     "page": 190
+    },
+    {
+     "ru": "Сегодня на улице хорошая погода.",
+     "en": "Today the weather is nice.",
+     "page": 190
+    },
+    {
+     "ru": "Здесь строят новый торговый центр.",
+     "en": "A new shopping centre is being built here.",
+     "page": 190
+    },
+    {
+     "ru": "Почему ты не пьёшь чай?",
+     "en": "Why don’t you drink tea?",
+     "page": 190
+    },
+    {
+     "ru": "Он слишком горячий.",
+     "en": "It’s too hot.",
+     "page": 190
+    },
+    {
+     "ru": "Когда у тебя будет следующий экзамен?",
+     "en": "When will you have your next exam?",
+     "page": 190
+    },
+    {
+     "ru": "В субботу.",
+     "en": "On Saturday.",
+     "page": 190
+    },
+    {
+     "ru": "а в следующие выходные я",
+     "en": "the next weekend I will",
+     "page": 190
+    },
+    {
+     "ru": "буду отдыхать на даче.",
+     "en": "relax in my summer cottage.",
+     "page": 190
+    },
+    {
+     "ru": "идём в театр на премьеру.",
+     "en": "to the theatre to see a premiere.",
+     "page": 190
+    },
+    {
+     "ru": "У нас есть другое решение.",
+     "en": "We have a different decision.",
+     "page": 190
+    },
+    {
+     "ru": "Мама, я хочу другой телефон.",
+     "en": "Mum, I want to have a new phone.",
+     "page": 190
+    },
+    {
+     "ru": "В марте я был Пекине в командировке.",
+     "en": "In March I was in Beijing",
+     "page": 191
+    },
+    {
+     "ru": "Сначала было трудно. Другой язык!",
+     "en": "on a business trip. At the beginning",
+     "page": 191
+    },
+    {
+     "ru": "Другая культура! Другой менталитет!",
+     "en": "it was difficult. Different language!",
+     "page": 191
+    },
+    {
+     "ru": "Другие люди! Другой климат!",
+     "en": "Different culture! Different mentality!",
+     "page": 191
+    },
+    {
+     "ru": "«Извините, девушка, я хочу другой номер.",
+     "en": "“Excuse me, miss, I want another",
+     "page": 191
+    },
+    {
+     "ru": "не работает кондиционер».",
+     "en": "has a broken air-conditioner”.",
+     "page": 191
+    },
+    {
+     "ru": "У вас дома есть горячая вода?",
+     "en": "Do you have hot water at home?",
+     "page": 191
+    },
+    {
+     "ru": "Нет, только холодная.",
+     "en": "No, we have only cold water.",
+     "page": 191
+    },
+    {
+     "ru": "Сегодня жаркий день! +35С0!",
+     "en": "It’s a hot day today! +35С0!",
+     "page": 191
+    },
+    {
+     "ru": "фильм «Чужой»?",
+     "en": "“Alien”?",
+     "page": 191
+    },
+    {
+     "ru": " Нет. А о чём этот фильм?",
+     "en": "No, I haven’t. What is it about?",
+     "page": 191
+    },
+    {
+     "ru": " Это космическая фантастика.",
+     "en": "It’s a space fantasy. Other planets,",
+     "page": 191
+    },
+    {
+     "ru": "Другие планеты, ужасные монстры!",
+     "en": "terrible monsters!",
+     "page": 191
+    },
+    {
+     "ru": " Нет! Я точно не смотрела этот фильм.",
+     "en": "No! I definitely haven’t seen this",
+     "page": 191
+    },
+    {
+     "ru": "Я не очень люблю фантастику",
+     "en": "film. I don’t really like fantasy and",
+     "page": 191
+    },
+    {
+     "ru": "и триллеры.",
+     "en": "thrillers.",
+     "page": 191
+    },
+    {
+     "ru": "чёрный или зелёный?",
+     "en": "black or green?",
+     "page": 192
+    },
+    {
+     "ru": "Зелёный, пожалуйста.",
+     "en": "Green tea, please.",
+     "page": 192
+    },
+    {
+     "ru": "Какие иностранные языки Вы знаете?",
+     "en": "What foreign languages do you know?",
+     "page": 192
+    },
+    {
+     "ru": "Немецкий и испанский.",
+     "en": "German and Spanish.",
+     "page": 192
+    },
+    {
+     "ru": "сладкое или сухое?",
+     "en": "sweet or dry?",
+     "page": 192
+    },
+    {
+     "ru": "Я люблю сухое.",
+     "en": "I like dry wine.",
+     "page": 192
+    },
+    {
+     "ru": "Белое или красное?",
+     "en": "White or red?",
+     "page": 192
+    },
+    {
+     "ru": "Красное.",
+     "en": "Red.",
+     "page": 192
+    },
+    {
+     "ru": "Ты не знаешь, какая завтра",
+     "en": "Do you know what the weather",
+     "page": 192
+    },
+    {
+     "ru": "будет погода?",
+     "en": "will be like tomorrow?",
+     "page": 192
+    },
+    {
+     "ru": "Я смотрела в интернете, завтра",
+     "en": "I’ve surfed the Internet, tomorrow",
+     "page": 192
+    },
+    {
+     "ru": "будет очень хорошая погода!",
+     "en": "the weather should be very good!",
+     "page": 192
+    },
+    {
+     "ru": "тёмное или светлое?",
+     "en": "dark or light?",
+     "page": 192
+    },
+    {
+     "ru": "Тёмное. А ты?",
+     "en": "Dark. And you?",
+     "page": 192
+    },
+    {
+     "ru": "Светлое.",
+     "en": "Light.",
+     "page": 192
+    },
+    {
+     "ru": "У них скоро будет ребёнок.",
+     "en": "They will have a baby soon.",
+     "page": 192
+    },
+    {
+     "ru": "Это большое событие в их жизни.",
+     "en": "It's a great event in their life.",
+     "page": 192
+    },
+    {
+     "ru": "Они ждут девочку.",
+     "en": "They are expecting a girl.",
+     "page": 192
+    },
+    {
+     "ru": "Ты будешь ужинать?",
+     "en": "Are you going to have dinner?",
+     "page": 192
+    },
+    {
+     "ru": "Извини, нет. Я очень хочу спать.",
+     "en": "Sorry, I’m not. I’m too tired.",
+     "page": 192
+    },
+    {
+     "ru": "У меня сегодня был длинный",
+     "en": "I had a long and hard day today.",
+     "page": 192
+    },
+    {
+     "ru": "Я читала в интернете, что нас ждёт",
+     "en": "I read on the internet, that we have got",
+     "page": 192
+    },
+    {
+     "ru": "новый финансовый кризис.",
+     "en": "another financial crisis to come.",
+     "page": 192
+    },
+    {
+     "ru": "холодная зима.",
+     "en": "a very cold winter.",
+     "page": 192
+    },
+    {
+     "ru": "Вы её знаете?",
+     "en": "Do you know her?",
+     "page": 193
+    },
+    {
+     "ru": "Нет! Я первый раз её вижу!",
+     "en": "No, I see her for the first time!",
+     "page": 193
+    },
+    {
+     "ru": "Когда ты последний раз платил",
+     "en": "When did you pay for the internet",
+     "page": 193
+    },
+    {
+     "ru": "за интернет?",
+     "en": "last time?",
+     "page": 193
+    },
+    {
+     "ru": "Не помню.",
+     "en": "I don’t remember.",
+     "page": 193
+    },
+    {
+     "ru": "Это очень дорогой магазин. Я никогда",
+     "en": "It's a very expensive shop. I never",
+     "page": 193
+    },
+    {
+     "ru": "не покупаю здесь одежду и обувь.",
+     "en": "buy clothes and shoes here.",
+     "page": 193
+    },
+    {
+     "ru": "Когда у тебя будет",
+     "en": "When will you have",
+     "page": 193
+    },
+    {
+     "ru": "следующий выходной?",
+     "en": "your next day off?",
+     "page": 193
+    },
+    {
+     "ru": "В этот четверг.",
+     "en": "This Thursday.",
+     "page": 193
+    },
+    {
+     "ru": "А что сегодня?",
+     "en": "And what day is today?",
+     "page": 193
+    },
+    {
+     "ru": "Сегодня вторник.",
+     "en": "Today is Tuesday.",
+     "page": 193
+    },
+    {
+     "ru": "Дети ждут Новый год!",
+     "en": "The children are looking forward",
+     "page": 193
+    },
+    {
+     "ru": "Говорят, нас ждёт холодное лето.",
+     "en": "They say we will have a cold summer.",
+     "page": 193
+    },
+    {
+     "ru": "Какой журнал ты читаешь?",
+     "en": "What magazine are you reading?",
+     "page": 193
+    },
+    {
+     "ru": "Я читаю «Космополитен».",
+     "en": "I am reading “Cosmopolitan”.",
+     "page": 193
+    },
+    {
+     "ru": "У тебя есть часы?",
+     "en": "Do you have a watch?",
+     "page": 194
+    },
+    {
+     "ru": "Да, есть.",
+     "en": "Yes, I do.",
+     "page": 194
+    },
+    {
+     "ru": "Я вижу, у тебя новые часы?!",
+     "en": "I see, you have a new watch?!",
+     "page": 194
+    },
+    {
+     "ru": "Дорогие?",
+     "en": "Is it expensive?",
+     "page": 194
+    },
+    {
+     "ru": "У вас есть семья?",
+     "en": "Do you have a family?",
+     "page": 194
+    },
+    {
+     "ru": "Я вижу, у вас большая семья!",
+     "en": "I see, you have a big family!",
+     "page": 194
+    },
+    {
+     "ru": "У тебя есть телефон?",
+     "en": "Do you have a telephone?",
+     "page": 194
+    },
+    {
+     "ru": "Какой у тебя телефон?",
+     "en": "What phone do you have?",
+     "page": 194
+    },
+    {
+     "ru": "У тебя сегодня есть свободное время?",
+     "en": "Do you have free time today?",
+     "page": 194
+    },
+    {
+     "ru": "Да, есть. А что ты хочешь?",
+     "en": "Yes, I do. Do you want anything?",
+     "page": 194
+    },
+    {
+     "ru": "Ты идёшь в институт сегодня?",
+     "en": "Are you going to the institute today?",
+     "page": 194
+    },
+    {
+     "ru": "Нет. У меня сегодня свободный день.",
+     "en": "No. I have a day off.",
+     "page": 194
+    },
+    {
+     "ru": "Наташа очень красивая девушка.",
+     "en": "Natasha is a very beautiful girl.",
+     "page": 194
+    },
+    {
+     "ru": "У неё длинные тёмные волосы и",
+     "en": "She has long dark hair and",
+     "page": 194
+    },
+    {
+     "ru": "большие зелёные глаза.",
+     "en": "big green eyes.",
+     "page": 194
+    },
+    {
+     "ru": "Ты сегодня идёшь на работу?",
+     "en": "Are you going to work today?",
+     "page": 195
+    },
+    {
+     "ru": "Нет. У меня выходной день!",
+     "en": "No. I have a day off.",
+     "page": 195
+    },
+    {
+     "ru": "Извини, но у меня плохие новости для тебя.",
+     "en": "Sorry, but I have bad news for you.",
+     "page": 195
+    },
+    {
+     "ru": "Томас, ты ещё долго будешь",
+     "en": "Thomas, are staying in St. Petersburg",
+     "page": 195
+    },
+    {
+     "ru": "в Петербурге?",
+     "en": "for a long time?",
+     "page": 195
+    },
+    {
+     "ru": "Это твой телефон?",
+     "en": "Is it your phone?",
+     "page": 195
+    },
+    {
+     "ru": "Да.",
+     "en": "Yes.",
+     "page": 195
+    },
+    {
+     "ru": "У меня тоже «Nokia», но другая модель.",
+     "en": "I have Nokia too but of another model.",
+     "page": 195
+    },
+    {
+     "ru": "Мой сын уже умеет ходить.",
+     "en": "If he learned to speak, you will say in Russian:",
+     "page": 197
+    },
+    {
+     "ru": "Мой сын уже умеет говорить.",
+     "en": "If he learned to read, you will say in Russian:",
+     "page": 197
+    },
+    {
+     "ru": "Мой сын уже умеет читать.",
+     "en": "If you learned to drive a car, you will say in Russian:",
+     "page": 197
+    },
+    {
+     "ru": "Ты умеешь играть в бильярд?",
+     "en": "Can you play billiard?",
+     "page": 197
+    },
+    {
+     "ru": "Да, умею. Но играю не очень хорошо",
+     "en": "Yes, I can but I don’t play well..",
+     "page": 197
+    },
+    {
+     "ru": "Ты завтра идёшь играть в бильярд?",
+     "en": "Are you going to play billiard tomorrow?",
+     "page": 197
+    },
+    {
+     "ru": "Нет, я не могу. Завтра вечером",
+     "en": "No, I can’t. I am having",
+     "page": 197
+    },
+    {
+     "ru": "у меня будет встреча.",
+     "en": "a meeting tomorrow evening.",
+     "page": 197
+    },
+    {
+     "ru": "когда работает телевизор!",
+     "en": "to sleep when the TV is switched on.",
+     "page": 197
+    },
+    {
+     "ru": "Антон и Вера были вчера на экскурсии?",
+     "en": "Were they at the excursion yesterday?",
+     "page": 197
+    },
+    {
+     "ru": "Нет, вчера они не могли.",
+     "en": "No, they couldn’t yesterday.",
+     "page": 197
+    },
+    {
+     "ru": "У них вчера был экзамен.",
+     "en": "Yesterday they had an exam.",
+     "page": 197
+    },
+    {
+     "ru": "а сейчас готовит хорошо.",
+     "en": "but now she cooks well.",
+     "page": 197
+    },
+    {
+     "ru": "Виктор, ты умеешь водить машину?",
+     "en": "Victor, can you drive?",
+     "page": 197
+    },
+    {
+     "ru": "Да, умею.",
+     "en": "Yes, I can.",
+     "page": 197
+    },
+    {
+     "ru": "А права у тебя есть?",
+     "en": "Do you have a driving license?",
+     "page": 197
+    },
+    {
+     "ru": "Нет, но скоро будут.",
+     "en": "No, I don’t but I will have soon.",
+     "page": 197
+    },
+    {
+     "ru": "потому что утром пил пиво.",
+     "en": "I have drunk beer in the morning.",
+     "page": 198
+    },
+    {
+     "ru": "Не понимаю, как ты можешь",
+     "en": "I don’t understand how you manage to",
+     "page": 198
+    },
+    {
+     "ru": "это есть?!",
+     "en": "eat this?!",
+     "page": 198
+    },
+    {
+     "ru": "Не понимаю, как он может",
+     "en": "I don’t understand how he can play",
+     "page": 198
+    },
+    {
+     "ru": "так долго играть на компьютере.",
+     "en": "the computer for such a long time.",
+     "page": 198
+    },
+    {
+     "ru": "и я плохо вижу.",
+     "en": "and don't see well.",
+     "page": 198
+    },
+    {
+     "ru": "Я никогда не сплю днём.",
+     "en": "I never sleep during a day.",
+     "page": 198
+    },
+    {
+     "ru": "Если я сплю днём, я не могу",
+     "en": "If I sleep during a day, I can't",
+     "page": 198
+    },
+    {
+     "ru": "спать ночью.",
+     "en": "sleep at night.",
+     "page": 198
+    },
+    {
+     "ru": "в командировки.",
+     "en": "(in the train)",
+     "page": 200
+    },
+    {
+     "ru": "Мы часто ездим в отпуск в Италию.",
+     "en": "a talk in the street",
+     "page": 201
+    },
+    {
+     "ru": "Мы идём в театр на оперу.",
+     "en": "a talk in the transport, e.g. train",
+     "page": 201
+    }
+   ]
+  },
+  {
+   "id": "u10",
+   "title": "Урок 10",
+   "pages": [
+    206,
+    230
+   ],
+   "topics": [
+    {
+     "code": "10.1",
+     "title": "Structure of the Russian sentence",
+     "page": 206
+    },
+    {
+     "code": "10.2",
+     "title": "Prepositional and accusative: functions",
+     "page": 210
+    },
+    {
+     "code": "10.3",
+     "title": "«У меня есть» and «У меня» without есть",
+     "page": 216
+    },
+    {
+     "code": "10.4",
+     "title": "Russian way to say «How are you?»",
+     "page": 221
+    }
+   ],
+   "vocab": [
+    {
+     "ru": "(Кто? Что?)",
+     "en": "Verb",
+     "page": 206
+    },
+    {
+     "ru": "Говорят, что завтра будет",
+     "en": "They say the weather will be",
+     "page": 207
+    },
+    {
+     "ru": "(ОНИ)",
+     "en": "Verb",
+     "page": 207
+    },
+    {
+     "ru": "Мой друг художник. Раньше",
+     "en": "My friend is a painter. At the",
+     "page": 208
+    },
+    {
+     "ru": "Мой брат театральный критик",
+     "en": "My brother is a theatre critic..",
+     "page": 208
+    },
+    {
+     "ru": "на гитаре",
+     "en": "guitar",
+     "page": 211
+    },
+    {
+     "ru": "на скрипке",
+     "en": "violin",
+     "page": 211
+    },
+    {
+     "ru": "на флейте",
+     "en": "flute",
+     "page": 211
+    },
+    {
+     "ru": "на виолончели",
+     "en": "cello",
+     "page": 211
+    },
+    {
+     "ru": "на рояле",
+     "en": "piano",
+     "page": 211
+    },
+    {
+     "ru": "на машине",
+     "en": "car",
+     "page": 211
+    },
+    {
+     "ru": "на автобусе",
+     "en": "bus",
+     "page": 211
+    },
+    {
+     "ru": "на велосипеде",
+     "en": "bike",
+     "page": 211
+    },
+    {
+     "ru": "на мотоцикле",
+     "en": "motorcycle",
+     "page": 211
+    },
+    {
+     "ru": "на трамвае",
+     "en": "tram",
+     "page": 211
+    },
+    {
+     "ru": "на троллейбусе",
+     "en": "trolleybus",
+     "page": 211
+    },
+    {
+     "ru": "на поезде",
+     "en": "train",
+     "page": 211
+    },
+    {
+     "ru": "на электричке",
+     "en": "electric train",
+     "page": 211
+    },
+    {
+     "ru": "Отлично",
+     "en": "I am perfect",
+     "page": 221
+    }
+   ],
+   "phrases": [
+    {
+     "ru": "Что здесь будет? – Здесь будут торговый центр и аквапарк.",
+     "en": "In indefinite-personal sentences a subject is not mentioned but its “invisible” presence",
+     "page": 207
+    },
+    {
+     "ru": "хорошая погода.",
+     "en": "good tomorrow.",
+     "page": 207
+    },
+    {
+     "ru": "Я часто хожу в этот ресторан.",
+     "en": "I often go to this restaurant.",
+     "page": 207
+    },
+    {
+     "ru": "Здесь вкусно готовят.",
+     "en": "They cook well here.",
+     "page": 207
+    },
+    {
+     "ru": "Меня зовут Иван.",
+     "en": "They call me Ivan.",
+     "page": 207
+    },
+    {
+     "ru": "меня звали Мариша.",
+     "en": "was called Marisha.",
+     "page": 208
+    },
+    {
+     "ru": "Скоро здесь будут строить новый",
+     "en": "A new modern stadium",
+     "page": 208
+    },
+    {
+     "ru": "современный стадион.",
+     "en": "will be soon built here.",
+     "page": 208
+    },
+    {
+     "ru": "за его картины платили мало.",
+     "en": "Beginning his paintings didn’t cost",
+     "page": 208
+    },
+    {
+     "ru": "А сейчас его картины стоят",
+     "en": "much. But now his paintings are",
+     "page": 208
+    },
+    {
+     "ru": "очень дорого.",
+     "en": "expensive.",
+     "page": 208
+    },
+    {
+     "ru": "У нас в районе строят новый",
+     "en": "A new shopping centre is being",
+     "page": 208
+    },
+    {
+     "ru": "торговый центр.",
+     "en": "built in our region.",
+     "page": 208
+    },
+    {
+     "ru": "Извините, но у нас в ресторане не курят!",
+     "en": "Sorry, smoking is not allowed",
+     "page": 208
+    },
+    {
+     "ru": "что за это хорошо платят.",
+     "en": "what he got paid for.",
+     "page": 208
+    },
+    {
+     "ru": "Мы ходили в клуб. Там было весело.",
+     "en": "Subject = Nom.",
+     "page": 208
+    },
+    {
+     "ru": "Мы играем в «Монополию».",
+     "en": "When speaking about a musical instrument you should use a construction «НА + prep.»,",
+     "page": 210
+    },
+    {
+     "ru": "Я не умею ездить на велосипеде.",
+     "en": "I can’t ride a bicycle.",
+     "page": 211
+    },
+    {
+     "ru": "на поезде или на машине?",
+     "en": "train or car?",
+     "page": 211
+    },
+    {
+     "ru": "На машине.",
+     "en": "By car.",
+     "page": 211
+    },
+    {
+     "ru": "У тебя сегодня есть урок?",
+     "en": "Do you have a lesson today?",
+     "page": 216
+    },
+    {
+     "ru": "Да, есть.",
+     "en": "Yes, I do.",
+     "page": 216
+    },
+    {
+     "ru": "Извини, я не могу сейчас говорить.",
+     "en": "Sorry, I can’t speak now.",
+     "page": 216
+    },
+    {
+     "ru": "У меня урок.",
+     "en": "I am having a lesson.",
+     "page": 216
+    },
+    {
+     "ru": "А где Николай?",
+     "en": "Where is Nicholas?",
+     "page": 217
+    },
+    {
+     "ru": "Он отдыхает на даче.",
+     "en": "He has rest in his summer cottage.",
+     "page": 217
+    },
+    {
+     "ru": "Ты не видел Марину?",
+     "en": "Have you seen Marina?",
+     "page": 217
+    },
+    {
+     "ru": "Скоро будет.",
+     "en": "She will be back soon.",
+     "page": 217
+    },
+    {
+     "ru": "Извините! У нас перерыв15.",
+     "en": "Sorry! We are having a (lunch) break.",
+     "page": 217
+    },
+    {
+     "ru": "У нас в магазине сегодня скидки.",
+     "en": "We have discounts in our shop today.",
+     "page": 217
+    },
+    {
+     "ru": "Ты идёшь вечером в клуб?",
+     "en": "Are you going to the club in the evening?",
+     "page": 217
+    },
+    {
+     "ru": "Наташа идёт в кафе?",
+     "en": "Is Natasha going to the café?",
+     "page": 217
+    },
+    {
+     "ru": "Нет, она не может. У неё бассейн.",
+     "en": "No, she can’t. She is going to",
+     "page": 217
+    },
+    {
+     "ru": "Директор на месте?",
+     "en": "Is the director in his office?",
+     "page": 217
+    },
+    {
+     "ru": "Да. Но у него клиенты.",
+     "en": "Yes, he is. But he has clients now (=the",
+     "page": 217
+    },
+    {
+     "ru": "Извини, не могу говорить.",
+     "en": "Sorry, I can’t speak now.",
+     "page": 217
+    },
+    {
+     "ru": "У меня друзья.",
+     "en": "I have friends now (=I am busy, my friends",
+     "page": 217
+    },
+    {
+     "ru": "Света, ты будешь смотреть фильм?",
+     "en": "Sveta, are you going to watch the film?",
+     "page": 218
+    },
+    {
+     "ru": "Нет, не могу. У меня дела.",
+     "en": "No, I can’t. I’m busy today. / I still have got",
+     "page": 218
+    },
+    {
+     "ru": "У меня (сейчас) сестра.",
+     "en": "I am with my sister (=I am busy, my sister",
+     "page": 218
+    },
+    {
+     "ru": "У нас проблемы.",
+     "en": "I am having problems (some problems, that I",
+     "page": 218
+    },
+    {
+     "ru": "У меня клиенты.",
+     "en": "I am with my clients.",
+     "page": 218
+    },
+    {
+     "ru": "Ты сегодня ходил на тренировку?",
+     "en": "Have you been training today?",
+     "page": 218
+    },
+    {
+     "ru": "Нет. Сегодня утром у меня",
+     "en": "No. I’ve been with my clients",
+     "page": 218
+    },
+    {
+     "ru": "были клиенты.",
+     "en": "in the morning.",
+     "page": 218
+    },
+    {
+     "ru": "Ты завтра утром идёшь",
+     "en": "Are you going to the training",
+     "page": 218
+    },
+    {
+     "ru": "на тренировку?",
+     "en": "tomorrow morning?",
+     "page": 218
+    },
+    {
+     "ru": "Нет, не могу. Завтра утором",
+     "en": "No, I can’t. I am meeting",
+     "page": 218
+    },
+    {
+     "ru": "у меня (будут)16 клиенты.",
+     "en": "my clients tomorrow morning.",
+     "page": 218
+    },
+    {
+     "ru": "Всё хорошо.",
+     "en": "I am fine",
+     "page": 221
+    },
+    {
+     "ru": "Нормально.",
+     "en": "I am OK",
+     "page": 221
+    },
+    {
+     "ru": "Ничего.",
+     "en": "Not bad.",
+     "page": 221
+    },
+    {
+     "ru": "Так себе.",
+     "en": "So so.",
+     "page": 221
+    },
+    {
+     "ru": "Не очень.",
+     "en": "Not really well.",
+     "page": 221
+    },
+    {
+     "ru": "Всё плохо.",
+     "en": "Everything is bad.",
+     "page": 221
+    },
+    {
+     "ru": "Ужасно.",
+     "en": "Terrible.",
+     "page": 221
+    },
+    {
+     "ru": "Как у тебя дела на работе?",
+     "en": "How is your work?",
+     "page": 221
+    },
+    {
+     "ru": "Не плохо.",
+     "en": "Not bad.",
+     "page": 221
+    },
+    {
+     "ru": "Вчера в клубе я видел Наташу.",
+     "en": "Yesterday in the club I saw Natasha.",
+     "page": 221
+    },
+    {
+     "ru": "Как у неё дела?",
+     "en": "How is she?",
+     "page": 221
+    },
+    {
+     "ru": "Говорит, что у неё всё хорошо.",
+     "en": "She said that she was fine.",
+     "page": 221
+    },
+    {
+     "ru": "Дети, как у вас дела в школе?",
+     "en": "Children, how are things going at school?",
+     "page": 221
+    },
+    {
+     "ru": "Когда последний раз ты видел Свету?",
+     "en": "When did you see Sveta last time?",
+     "page": 221
+    },
+    {
+     "ru": "Не знаешь, как у неё дела?",
+     "en": "Do you know by chance, how she is?",
+     "page": 221
+    },
+    {
+     "ru": "Сегодня звонили твои родители.",
+     "en": "Today your parents called.",
+     "page": 222
+    },
+    {
+     "ru": "Как у них дела?",
+     "en": "How are they?",
+     "page": 222
+    },
+    {
+     "ru": "как у тебя дела на работе.",
+     "en": "They asked, how things are going",
+     "page": 222
+    },
+    {
+     "ru": "Где сейчас твой брат?",
+     "en": "Where is your brother now?",
+     "page": 222
+    },
+    {
+     "ru": "Как у него дела?",
+     "en": "How is he?",
+     "page": 222
+    },
+    {
+     "ru": "говорит, что у него всё хорошо.",
+     "en": "he called and said, that",
+     "page": 222
+    },
+    {
+     "ru": "августе.",
+     "en": "garden",
+     "page": 226
+    },
+    {
+     "ru": "и ночные клубы.",
+     "en": "St. Petersburg is a big and beautiful city. I",
+     "page": 227
+    },
+    {
+     "ru": "актёры. Но я не смотрела этот фильм.",
+     "en": "What did you do yesterday evening?",
+     "page": 227
+    },
+    {
+     "ru": "Конец, конечно, очень грустный.",
+     "en": "No, I think, it’s an old film.",
+     "page": 228
+    }
+   ]
+  }
+ ]
+}

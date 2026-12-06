@@ -1,0 +1,234 @@
+{
+ "id": "tolstoy-22",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 28,
+ "titleRu": "Ба́ба и ку́рица",
+ "titleEn": "The Woman and the Hen",
+ "level": 2,
+ "summaryEn": "A hen lays one egg every day. Her owner decides to feed her more so she will lay two a day, but the hen grows fat and stops laying altogether.",
+ "moral": "Greed and too much meddling can ruin what is already good. If you try to get more than you should, you may lose everything.",
+ "culture": [
+  {
+   "title": "Ба́ба",
+   "text": "In Tolstoy's time ба́ба meant a peasant woman, often a married one, and the word was not offensive. Today it is informal and can sound rude or dismissive, so learners should avoid it. In the story the owner is called хозя́йка, which is the neutral word for the woman of the house."
+  },
+  {
+   "title": "Hens in the village",
+   "text": "Most Russian peasant families kept a few hens, and the eggs were a valuable part of the household. Tolstoy wrote short fables like this one for his village school and for his reading primer, the «Но́вая а́збука». They are simple, but each one ends in a clear lesson."
+  },
+  {
+   "title": "A Russian saying",
+   "text": "The moral of this fable matches a well-known Russian proverb: «Лу́чшее — враг хоро́шего» (The best is the enemy of the good). English speakers might say \"Let well alone\" or \"Don't kill the goose that lays the golden egg.\""
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Одна́ ку́рица несла́ ка́ждый день по яи́чку.",
+   "en": "One hen laid an egg every day.",
+   "literal": "One hen was-laying every day by egg-little.",
+   "note": "Одна́ here works like English \"a certain\" or \"one\", and Russian has no word for \"a\". По + dative (по я́ичку) means \"one each\": one egg per day. Несла́ is the past tense of нести́ (to carry), which is used for laying eggs.",
+   "tokens": [
+    {
+     "t": "Одна́",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral, fem., nominative"
+    },
+    {
+     "t": "ку́рица",
+     "lemma": "ку́рица",
+     "gloss": "hen",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "несла́",
+     "lemma": "нести́",
+     "gloss": "was laying (carrying)",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "ка́ждый",
+     "lemma": "ка́ждый",
+     "gloss": "every",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "день",
+     "lemma": "день",
+     "gloss": "day",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "(one) each, per",
+     "gram": "preposition + dative (distributive)"
+    },
+    {
+     "t": "яи́чку",
+     "lemma": "я́ичко",
+     "gloss": "little egg, an egg",
+     "gram": "noun, neut., dative sg, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "Хозя́йка поду́мала, что е́сли бо́льше дава́ть ко́рму, ку́рица вдво́е бу́дет нести́сь.",
+   "en": "The owner thought that if she gave the hen more feed, it would lay twice as much.",
+   "literal": "The-mistress thought, that if more to-give feed, the-hen twice will lay.",
+   "note": "Russian uses a comma before что and keeps the thought in the present or future (\"will lay\"), where English says \"would lay\". The \"if\" clause uses an infinitive, дава́ть (\"to give\"), instead of a full verb with a subject. The form ко́рму is a partitive genitive meaning \"some feed\". Нести́сь is the reflexive form of нести́, meaning \"to lay eggs\".",
+   "tokens": [
+    {
+     "t": "Хозя́йка",
+     "lemma": "хозя́йка",
+     "gloss": "mistress of the house, owner",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "поду́мала",
+     "lemma": "поду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "бо́льше",
+     "lemma": "бо́льше",
+     "gloss": "more",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "дава́ть",
+     "lemma": "дава́ть",
+     "gloss": "to give",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "ко́рму",
+     "lemma": "корм",
+     "gloss": "feed, fodder",
+     "gram": "noun, masc., genitive sg (partitive -у)"
+    },
+    {
+     "t": "ку́рица",
+     "lemma": "ку́рица",
+     "gloss": "hen",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "вдво́е",
+     "lemma": "вдво́е",
+     "gloss": "twice as much, double",
+     "gram": "adverb"
+    },
+    {
+     "t": "бу́дет",
+     "lemma": "быть",
+     "gloss": "will",
+     "gram": "verb, future of быть, 3rd sg"
+    },
+    {
+     "t": "нести́сь",
+     "lemma": "нести́сь",
+     "gloss": "to lay eggs",
+     "gram": "verb, infinitive, reflexive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Так и сде́лала.",
+   "en": "And so she did.",
+   "literal": "So and did.",
+   "note": "The subject (the owner) and the object (\"it\") are left out because the context makes them clear. The particle и adds emphasis, meaning \"indeed\" or \"just so\".",
+   "tokens": [
+    {
+     "t": "Так",
+     "lemma": "так",
+     "gloss": "so, thus",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and, indeed",
+     "gram": "particle"
+    },
+    {
+     "t": "сде́лала",
+     "lemma": "сде́лать",
+     "gloss": "did",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "А ку́рица зажире́ла и во́все переста́ла нести́сь.",
+   "en": "But the hen got fat and stopped laying altogether.",
+   "literal": "But the-hen grew-fat and entirely stopped to-lay.",
+   "note": "Перестать (to stop) is followed by an imperfective infinitive, here нести́сь. Во́все with a positive verb means \"completely\" or \"altogether\". Зажире́ла is perfective, so it describes a change: she became fat.",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ку́рица",
+     "lemma": "ку́рица",
+     "gloss": "hen",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "зажире́ла",
+     "lemma": "зажире́ть",
+     "gloss": "grew fat",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "во́все",
+     "lemma": "во́все",
+     "gloss": "altogether, completely",
+     "gram": "adverb"
+    },
+    {
+     "t": "переста́ла",
+     "lemma": "перестать",
+     "gloss": "stopped",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "нести́сь",
+     "lemma": "нести́сь",
+     "gloss": "to lay eggs",
+     "gram": "verb, infinitive, reflexive, imperfective"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense of verbs (несла, подумала, сделала, перестала)",
+  "Future tense with будет + infinitive (будет нестись)",
+  "Accusative of nouns (каждый день)",
+  "Adverbs (больше, вдвое, вовсе)"
+ ]
+}

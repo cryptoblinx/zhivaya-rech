@@ -1,0 +1,252 @@
+{
+ "id": "tolstoy-40",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 33,
+ "titleRu": "Ку́рица и золоты́е яйца́",
+ "titleEn": "The Hen and the Golden Eggs",
+ "level": 2,
+ "summaryEn": "A man's hen lays golden eggs. He wants more gold at once, so he kills the hen, thinking she is full of gold. She turns out to be an ordinary hen.",
+ "moral": "Greed makes people destroy what they already have. Whoever wants too much too quickly can lose everything.",
+ "culture": [
+  {
+   "title": "The basnya (fable)",
+   "text": "A басня is a short story in which the characters often stand for human types, and it ends with a clear moral. In Russia the genre is most closely linked with Ivan Krylov (1769–1844), whose fables are learned in school. Many of his lines have become everyday proverbs. Tolstoy's fable here retells an old story that goes back to Aesop."
+  },
+  {
+   "title": "Keeping hens in the Russian village",
+   "text": "In the 1870s most of Tolstoy's young readers lived in villages, where almost every family kept a few hens for eggs and meat. A hen was a modest but steady source of food and income. That is why killing a hen that gives eggs every day would seem foolish to them. The idea of a «курица, несущая золотые яйца» (a hen that lays golden eggs) is still used in Russian for a reliable source of profit."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У одного́ хозя́ина ку́рица несла́ золоты́е я́йца.",
+   "en": "A certain man had a hen that laid golden eggs.",
+   "literal": "At one owner hen laid golden eggs.",
+   "note": "Russian says possession with «у + genitive»: «У хозяина курица…» means 'the owner has a hen'. There is no verb 'to have' in the sentence. «Одного» here means 'a certain', not just the number 'one'. The verb «нести» ('to carry') is also used for a hen laying eggs.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by (here: 'has')",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "одного́",
+     "lemma": "оди́н",
+     "gloss": "one, a certain",
+     "gram": "numeral/adjective, masc., genitive sg"
+    },
+    {
+     "t": "хозя́ина",
+     "lemma": "хозя́ин",
+     "gloss": "owner, master",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "ку́рица",
+     "lemma": "ку́рица",
+     "gloss": "hen, chicken",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "несла́",
+     "lemma": "нести́",
+     "gloss": "laid (eggs); literally 'carried'",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "золоты́е",
+     "lemma": "золото́й",
+     "gloss": "golden",
+     "gram": "adjective, accusative pl"
+    },
+    {
+     "t": "я́йца",
+     "lemma": "яйцо́",
+     "gloss": "eggs",
+     "gram": "noun, neut., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Ему́ захоте́лось сра́зу побо́льше зо́лота, и он уби́л ку́рицу (он ду́мал, что внутри́ её большо́й ком зо́лота);",
+   "en": "He suddenly wanted a lot more gold all at once, so he killed the hen (he thought there was a big lump of gold inside her);",
+   "literal": "To him wanted-itself at once a-bit-more of-gold, and he killed hen (he thought, that inside of-her big lump of-gold);",
+   "note": "«Ему захотелось» is an impersonal construction: the person is in the dative («ему»), and the verb is neuter («захотелось»). It means 'he felt a sudden wish'. «Побольше» means 'a bit more', and «золота» is genitive because it names the amount wanted. «Внутри её» has no verb 'is': Russian leaves out 'to be' in the present, so it reads 'inside her (is) a big lump of gold'. The words in brackets give the man's thoughts.",
+   "tokens": [
+    {
+     "t": "Ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "захоте́лось",
+     "lemma": "захоте́ться",
+     "gloss": "felt like, suddenly wanted",
+     "gram": "verb, past, neuter (impersonal), perfective, reflexive"
+    },
+    {
+     "t": "сра́зу",
+     "lemma": "сра́зу",
+     "gloss": "at once, right away",
+     "gram": "adverb"
+    },
+    {
+     "t": "побо́льше",
+     "lemma": "побо́льше",
+     "gloss": "a bit more, rather more",
+     "gram": "adverb/comparative"
+    },
+    {
+     "t": "зо́лота",
+     "lemma": "зо́лото",
+     "gloss": "of gold, gold",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and, so",
+     "gram": null
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "уби́л",
+     "lemma": "уби́ть",
+     "gloss": "killed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ку́рицу",
+     "lemma": "ку́рица",
+     "gloss": "the hen",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ду́мал",
+     "lemma": "ду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "внутри́",
+     "lemma": "вну́три",
+     "gloss": "inside",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "большо́й",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "ком",
+     "lemma": "ком",
+     "gloss": "lump, clod",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "зо́лота",
+     "lemma": "зо́лото",
+     "gloss": "of gold",
+     "gram": "noun, neut., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "а она́ была́ така́я же, как и все ку́рицы.",
+   "en": "but she was just the same as all hens.",
+   "literal": "but she was such same, as and all hens.",
+   "note": "«такая же, как…» means 'the same kind as…'. «И» after «как» only adds emphasis, as in 'just like'. «Все курицы» means 'all hens', and «все» is the plural of «весь».",
+   "tokens": [
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, whereas",
+     "gram": "conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she (the hen)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "така́я",
+     "lemma": "тако́й",
+     "gloss": "such, of the kind",
+     "gram": "pronoun/adjective, fem., nominative sg"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "the very, same (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "as, like",
+     "gram": "conjunction"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "also, just (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "ку́рицы",
+     "lemma": "ку́рица",
+     "gloss": "hens",
+     "gram": "noun, fem., nominative pl"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (masculine, feminine, plural)",
+  "Accusative of nouns (ку́рицу, я́йца)",
+  "Genitive of nouns after quantity words (побо́льше зо́лота, ком зо́лота)",
+  "Ему́ захоте́лось: dative with a verb of feeling"
+ ]
+}

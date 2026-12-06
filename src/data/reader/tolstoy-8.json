@@ -1,0 +1,208 @@
+{
+ "id": "tolstoy-8",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 27,
+ "titleRu": "Хорёк",
+ "titleEn": "The Polecat",
+ "level": 2,
+ "summaryEn": "A polecat goes into a coppersmith's workshop and starts licking a file. Blood runs from its tongue, but it thinks the blood is coming from the iron and keeps licking until it has ruined its tongue.",
+ "moral": "Tolstoy states no moral. The point is that people can mistake their own self-destruction for gain, and keep chasing a pleasure or profit that is really costing them dearly.",
+ "culture": [
+  {
+   "title": "Хорёк: polecat or ferret?",
+   "text": "In Russian, хорёк is the wild polecat, a small predator known for raiding hen houses and killing poultry, so it is not a cute pet. English 'ferret' is the domesticated form. Russian readers would see the polecat here as a greedy, sly creature who is outwitted by his own stupidity."
+  },
+  {
+   "title": "Медник and the village workshop",
+   "text": "A медник is a coppersmith, a craftsman who made and mended pots, kettles and samovars from copper. Such tradesmen were common in Russian villages and towns in Tolstoy's day. The word is now old-fashioned, and today a metalworker would be called by a more specific name. Подпилок is an old word for a small file, and the modern word is напильник."
+  },
+  {
+   "title": "Tolstoy's fables for children",
+   "text": "Tolstoy wrote short fables and stories for peasant children and collected them in his «Азбука» (ABC Book, 1872) and «Новая азбука». The fables are very short, close to folk tales, and often end without an explicit moral. The reader is expected to work out the lesson."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Хорёк зашёл к ме́днику и стал лизать подпи́лок.",
+   "en": "The polecat went into the coppersmith's and began to lick a file.",
+   "literal": "Polecat dropped-in to coppersmith and began to-lick file.",
+   "note": "К + dative means 'to someone's place', so «к ме́днику» is 'to the coppersmith's (workshop)'. «Стал» + infinitive means 'began to'. Russian has no articles, so 'the' and 'a' are added in English.",
+   "tokens": [
+    {
+     "t": "Хорёк",
+     "lemma": "хорёк",
+     "gloss": "polecat",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "зашёл",
+     "lemma": "зайти́",
+     "gloss": "went in, dropped in",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to (someone's place)",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ме́днику",
+     "lemma": "ме́дник",
+     "gloss": "coppersmith",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "стал",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "лизать",
+     "lemma": "лиза́ть",
+     "gloss": "to lick",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "подпи́лок",
+     "lemma": "подпи́лок",
+     "gloss": "small file (tool)",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Из языка́ пошла́ кровь, а хорёк ра́довался, лиза́л, — ду́мал, что из желе́за кровь идёт, и погуби́л весь язы́к.",
+   "en": "Blood came from his tongue, but the polecat was delighted and kept licking, thinking the blood was coming from the iron, and so he ruined his whole tongue.",
+   "literal": "From tongue went blood, but polecat rejoiced, licked, — thought that from iron blood goes, and ruined whole tongue.",
+   "note": "«Пошла́ кровь»: the verb comes before its subject and agrees with it (кровь is feminine, so пошла́). «Идёт» is present tense inside the reported thought, where English would say 'was coming'. The word язы́к means both 'tongue' and 'language'. Here «из» + genitive means 'out of / from'.",
+   "tokens": [
+    {
+     "t": "Из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "языка́",
+     "lemma": "язы́к",
+     "gloss": "tongue",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "пошла́",
+     "lemma": "пойти́",
+     "gloss": "started to flow, went",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "кровь",
+     "lemma": "кровь",
+     "gloss": "blood",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, while",
+     "gram": null
+    },
+    {
+     "t": "хорёк",
+     "lemma": "хорёк",
+     "gloss": "polecat",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ра́довался",
+     "lemma": "ра́доваться",
+     "gloss": "rejoiced, was glad",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "лиза́л",
+     "lemma": "лиза́ть",
+     "gloss": "licked, kept licking",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "ду́мал",
+     "lemma": "ду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "желе́за",
+     "lemma": "желе́зо",
+     "gloss": "iron",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "кровь",
+     "lemma": "кровь",
+     "gloss": "blood",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "идёт",
+     "lemma": "идти́",
+     "gloss": "is coming, is flowing",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "погуби́л",
+     "lemma": "погуби́ть",
+     "gloss": "ruined, destroyed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "весь",
+     "lemma": "весь",
+     "gloss": "whole, all of",
+     "gram": "pronoun/adjective, masc., accusative sg"
+    },
+    {
+     "t": "язы́к",
+     "lemma": "язы́к",
+     "gloss": "tongue",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense (зашёл, стал, пошла, лизал, думал, погубил)",
+  "Genitive after из (из языка, из железа)",
+  "Dative after к (к медни́ку)",
+  "Present of идти in reported speech (кровь идёт)"
+ ]
+}

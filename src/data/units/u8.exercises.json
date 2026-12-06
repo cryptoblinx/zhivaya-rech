@@ -1,0 +1,1961 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 163,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Я ча́сто ___ (ви́деть) ___ (Све́та) у нас в клу́бе.",
+     "answers": [
+      "ви́жу / Све́ту"
+     ],
+     "en": "I often see Sveta at our club."
+    },
+    {
+     "prompt": "Анто́н, ты ча́сто ___ (ви́деть) ___ (Мари́на)? – Сейча́с я ре́дко ___ (ви́деть) ___ (она́).",
+     "answers": [
+      "ви́дишь / Мари́ну / ви́жу / её"
+     ],
+     "en": "Anton, do you often see Marina? – Now I rarely see her."
+    },
+    {
+     "prompt": "Андре́й, ты не ___ (ви́деть) ___ (мой слова́рь)? – Да, ___ (ви́деть). Он у тебя́ в ко́мнате на столе́.",
+     "answers": [
+      "ви́дел / мой слова́рь / ви́дел"
+     ],
+     "en": "Andrey, have you seen my dictionary? – Yes, I have. It's in your room on the table."
+    },
+    {
+     "prompt": "Де́ти ре́дко ___ (ви́деть) ___ (па́па), потому́ что он мно́го рабо́тает.",
+     "answers": [
+      "ви́дят / па́пу"
+     ],
+     "en": "The children rarely see their dad, because he works a lot."
+    },
+    {
+     "prompt": "Вчера́ в клу́бе мы ___ (ви́деть) ___ (Ната́ша).",
+     "answers": [
+      "ви́дели / Ната́шу"
+     ],
+     "en": "Yesterday we saw Natasha at the club."
+    },
+    {
+     "prompt": "Я ре́дко ___ (сиде́ть) ___ (дом) ___ (выходны́е).",
+     "answers": [
+      "сижу́ / до́ма / в выходны́е"
+     ],
+     "en": "I rarely stay at home on weekends."
+    },
+    {
+     "prompt": "Ты опя́ть ___ (сиде́ть) ___ (интерне́т)!",
+     "answers": [
+      "сиди́шь / в интерне́те"
+     ],
+     "en": "You are surfing the Internet again!"
+    },
+    {
+     "prompt": "Де́ти, почему́ вы ___ (сиде́ть) ___ (дом)?",
+     "answers": [
+      "сиди́те / до́ма"
+     ],
+     "en": "Children, why are you sitting at home?"
+    },
+    {
+     "prompt": "Ско́лько ты обы́чно ___ (плати́ть) ___ (кварти́ра)? – Я ___ (плати́ть) 500 е́вро.",
+     "answers": [
+      "пла́тишь / за кварти́ру / плачу́"
+     ],
+     "en": "How much do you usually pay for the apartment? – I pay 500 euros."
+    },
+    {
+     "prompt": "Ско́лько Вы обы́чно ___ (плати́ть) ___ (электри́чество и вода́)?",
+     "answers": [
+      "пла́тите / за электри́чество и во́ду"
+     ],
+     "en": "How much do you usually pay for electricity and water?"
+    },
+    {
+     "prompt": "Ты не зна́ешь, ско́лько они́ ___ (плати́ть) ___ (гости́ница)? – Не зна́ю. Я не спра́шивал.",
+     "answers": [
+      "пла́тят / за гости́ницу"
+     ],
+     "en": "Do you know how much they pay for the hotel? – I don't know. I didn't ask."
+    },
+    {
+     "prompt": "Де́ти ра́ньше никогда́ не ___ (ви́деть) океа́н.",
+     "answers": [
+      "ви́дели"
+     ],
+     "en": "The children had never seen the ocean before."
+    },
+    {
+     "prompt": "Ната́ша, ты уже́ ___ (плати́ть) ___ (интерне́т)? – Нет, ещё не ___ (плати́ть).",
+     "answers": [
+      "пла́тила / за интерне́т / пла́тила"
+     ],
+     "en": "Natasha, have you already paid for the Internet? – No, I haven't paid yet."
+    },
+    {
+     "prompt": "Извини́те, но э́то моё ме́сто. Здесь обы́чно ___ (сиде́ть) я.",
+     "answers": [
+      "сижу́"
+     ],
+     "en": "Sorry, but this is my place. I usually sit here."
+    },
+    {
+     "prompt": "Моя́ жена́ опя́ть ___ (сиде́ть) ___ (дие́та).",
+     "answers": [
+      "сиди́т / на дие́те"
+     ],
+     "en": "My wife is on a diet again."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 167,
+   "instruction": "Choose the correct question word: Где or Куда.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "___ рабо́тает твой брат? – В институ́те.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where does your brother work? – At the institute."
+    },
+    {
+     "prompt": "___ сейча́с отдыха́ют твои́ друзья́? – В Испа́нии на мо́ре.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where are your friends vacationing now? – In Spain at the seaside."
+    },
+    {
+     "prompt": "___ ты хо́чешь? – Я хочу́ в Испа́нию на мо́ре.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Where do you want to go? – I want to go to Spain to the seaside."
+    },
+    {
+     "prompt": "___ ма́ма опа́здывает? – Ма́ма опа́здывает на рабо́ту.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Where is Mom late to? – Mom is late for work."
+    },
+    {
+     "prompt": "___ сейча́с ма́ма? – Она́ на рабо́те.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where is Mom now? – She is at work."
+    },
+    {
+     "prompt": "___ ты звони́л? – Я звони́л в Москву́.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Where did you call? – I called Moscow."
+    },
+    {
+     "prompt": "___ живёт ва́ша сестра́? – Она́ живёт в Москве́.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where does your sister live? – She lives in Moscow."
+    },
+    {
+     "prompt": "___ вы опа́здываете? – Мы опа́здываем в теа́тр на о́перу.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Where are you late to? – We are late for the opera at the theatre."
+    },
+    {
+     "prompt": "___ вы бы́ли вчера́? – В теа́тре на о́пере.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where were you yesterday? – At the theatre at the opera."
+    },
+    {
+     "prompt": "___ ты хо́чешь? – Я хочу́ в теа́тр на премье́ру.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Where do you want to go? – I want to go to the theatre for the premiere."
+    },
+    {
+     "prompt": "У тебя́ есть биле́ты? А ___? – У меня́ есть биле́ты в цирк.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Do you have tickets? And to where? – I have tickets to the circus."
+    },
+    {
+     "prompt": "___ ты покупа́л биле́ты в цирк? – В интерне́те.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where did you buy tickets to the circus? – On the Internet."
+    },
+    {
+     "prompt": "___ звони́т Ива́н? – Он звони́т на рабо́ту.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Where is Ivan calling? – He is calling his work."
+    },
+    {
+     "prompt": "___ вы обы́чно за́втракаете? – До́ма.",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Где"
+     ],
+     "en": "Where do you usually have breakfast? – At home."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 167,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "У меня́ есть биле́ты ___.",
+     "options": [
+      "в теа́тр на о́перу",
+      "в теа́тре на о́пере"
+     ],
+     "answers": [
+      "в теа́тр на о́перу"
+     ],
+     "en": "I have tickets to the opera at the theatre."
+    },
+    {
+     "prompt": "Вчера́ мы бы́ли ___.",
+     "options": [
+      "в теа́тр на о́перу",
+      "в теа́тре на о́пере"
+     ],
+     "answers": [
+      "в теа́тре на о́пере"
+     ],
+     "en": "Yesterday we were at the opera at the theatre."
+    },
+    {
+     "prompt": "Ива́н опа́здывает ___.",
+     "options": [
+      "на встре́че",
+      "на встре́чу"
+     ],
+     "answers": [
+      "на встре́чу"
+     ],
+     "en": "Ivan is late for the meeting."
+    },
+    {
+     "prompt": "Ри́чард живёт ___.",
+     "options": [
+      "в Герма́нии в Берли́не",
+      "в Герма́нию в Берли́н"
+     ],
+     "answers": [
+      "в Герма́нии в Берли́не"
+     ],
+     "en": "Richard lives in Germany in Berlin."
+    },
+    {
+     "prompt": "Ка́тя ча́сто звони́т ___.",
+     "options": [
+      "в Герма́нии в Берли́не",
+      "в Герма́нию в Берли́н"
+     ],
+     "answers": [
+      "в Герма́нию в Берли́н"
+     ],
+     "en": "Katya often calls Germany, Berlin."
+    },
+    {
+     "prompt": "Дире́ктор сейча́с ___.",
+     "options": [
+      "на встре́че",
+      "на встре́чу"
+     ],
+     "answers": [
+      "на встре́че"
+     ],
+     "en": "The director is at a meeting now."
+    },
+    {
+     "prompt": "Мои́ друзья́ сейча́с отдыха́ют ___.",
+     "options": [
+      "в Ита́лии в Вене́ции",
+      "в Ита́лию в Вене́цию"
+     ],
+     "answers": [
+      "в Ита́лии в Вене́ции"
+     ],
+     "en": "My friends are vacationing in Italy in Venice now."
+    },
+    {
+     "prompt": "Я о́чень хочу́ ___.",
+     "options": [
+      "в Ита́лии в Вене́ции",
+      "в Ита́лию в Вене́цию"
+     ],
+     "answers": [
+      "в Ита́лию в Вене́цию"
+     ],
+     "en": "I really want to go to Italy, to Venice."
+    },
+    {
+     "prompt": "У вас есть биле́ты ___?",
+     "options": [
+      "в ци́рке",
+      "в цирк"
+     ],
+     "answers": [
+      "в цирк"
+     ],
+     "en": "Do you have tickets to the circus?"
+    },
+    {
+     "prompt": "Де́ти бы́ли ___.",
+     "options": [
+      "в ци́рке",
+      "в цирк"
+     ],
+     "answers": [
+      "в ци́рке"
+     ],
+     "en": "The children were at the circus."
+    },
+    {
+     "prompt": "Окса́на рабо́тает ___.",
+     "options": [
+      "в музе́е",
+      "в музе́й"
+     ],
+     "answers": [
+      "в музе́е"
+     ],
+     "en": "Oksana works in a museum."
+    },
+    {
+     "prompt": "Де́ти хотя́т ___.",
+     "options": [
+      "в музе́е на вы́ставке",
+      "в музе́й на вы́ставку"
+     ],
+     "answers": [
+      "в музе́й на вы́ставку"
+     ],
+     "en": "The children want to go to the museum to an exhibition."
+    },
+    {
+     "prompt": "Вчера́ мы бы́ли ___.",
+     "options": [
+      "в Эрмита́же на экску́рсии",
+      "в Эрмита́ж на экску́рсию"
+     ],
+     "answers": [
+      "в Эрмита́же на экску́рсии"
+     ],
+     "en": "Yesterday we were at the Hermitage on a tour."
+    },
+    {
+     "prompt": "Мы опа́здываем ___.",
+     "options": [
+      "в Эрмита́же на экску́рсии",
+      "в Эрмита́ж на экску́рсию"
+     ],
+     "answers": [
+      "в Эрмита́ж на экску́рсию"
+     ],
+     "en": "We are late for the tour at the Hermitage."
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 168,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets (в/на + prepositional for ГДЕ, в/на + accusative for КУДА).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Моя́ сестра́ живёт ___ (Англия) ___ (Ло́ндон), и я ча́сто звоню́ ___ (Англия) ___ (Ло́ндон).",
+     "answers": [
+      "в Англии / в Ло́ндоне / в Англию / в Ло́ндон"
+     ],
+     "en": "My sister lives in England in London, and I often call England, London."
+    },
+    {
+     "prompt": "Ты бу́дешь за́втракать? – Спаси́бо, не бу́ду. Я опа́здываю ___ (рабо́та) ___ (о́фис).",
+     "answers": [
+      "на рабо́ту / в о́фис"
+     ],
+     "en": "Will you have breakfast? – Thanks, I won't. I'm late for work at the office."
+    },
+    {
+     "prompt": "Анто́н до́ма? – Нет. Он сейча́с ___ (о́фис) ___ (рабо́та).",
+     "answers": [
+      "в о́фисе / на рабо́те"
+     ],
+     "en": "Is Anton at home? – No. He is at the office at work now."
+    },
+    {
+     "prompt": "У меня́ есть биле́ты ___ (филармо́ния) ___ (конце́рт).",
+     "answers": [
+      "в филармо́нию / на конце́рт"
+     ],
+     "en": "I have tickets to the philharmonic hall for a concert."
+    },
+    {
+     "prompt": "Вчера́ мы бы́ли ___ (филармо́ния) ___ (конце́рт).",
+     "answers": [
+      "в филармо́нии / на конце́рте"
+     ],
+     "en": "Yesterday we were at the philharmonic hall at a concert."
+    },
+    {
+     "prompt": "Мои́ друзья́ сейча́с отдыха́ют ___ (мо́ре) ___ (Гре́ция), я то́же хочу́ ___ (мо́ре) ___ (Гре́ция).",
+     "answers": [
+      "на мо́ре / в Гре́ции / на мо́ре / в Гре́цию"
+     ],
+     "en": "My friends are on a seaside holiday in Greece now, I also want to go to the sea in Greece."
+    },
+    {
+     "prompt": "Я не хочу́ за́втра ___ (рабо́та)!",
+     "answers": [
+      "на рабо́ту"
+     ],
+     "en": "I don't want to go to work tomorrow!"
+    },
+    {
+     "prompt": "Где Ви́ктор? – Он ___ (рабо́та).",
+     "answers": [
+      "на рабо́те"
+     ],
+     "en": "Where is Viktor? – He is at work."
+    },
+    {
+     "prompt": "А где па́па? – Он сейча́с ___ (дом). – Ма́ма, я то́же хочу́ ___ (дом)!",
+     "answers": [
+      "до́ма / домо́й"
+     ],
+     "en": "And where is Dad? – He is at home now. – Mom, I want to go home too!"
+    },
+    {
+     "prompt": "Мои́ ма́ма и па́па живу́т ___ (Аме́рика) ___ (Вашингто́н), и я ча́сто звоню́ ___ (Аме́рика) ___ (Вашингто́н).",
+     "answers": [
+      "в Аме́рике / в Вашингто́не / в Аме́рику / в Вашингто́н"
+     ],
+     "en": "My mom and dad live in America in Washington, and I often call America, Washington."
+    },
+    {
+     "prompt": "Све́та бу́дет за́втракать? – Нет, не бу́дет. Она́ опа́здывает ___ (институ́т) ___ (ле́кция).",
+     "answers": [
+      "в институ́т / на ле́кцию"
+     ],
+     "en": "Will Sveta have breakfast? – No, she won't. She is late for a lecture at the institute."
+    },
+    {
+     "prompt": "Све́та, где ты была́? – Я была́ ___ (институ́т) ___ (ле́кция).",
+     "answers": [
+      "в институ́те / на ле́кции"
+     ],
+     "en": "Sveta, where were you? – I was at the institute at a lecture."
+    },
+    {
+     "prompt": "Ты ещё до́лго бу́дешь пить ко́фе? Мы опа́здываем ___ (теа́тр).",
+     "answers": [
+      "в теа́тр"
+     ],
+     "en": "Will you be drinking coffee for long? We are late for the theatre."
+    },
+    {
+     "prompt": "Мы хоти́м ___ (музе́й) ___ (вы́ставка)!",
+     "answers": [
+      "в музе́й / на вы́ставку"
+     ],
+     "en": "We want to go to the museum to an exhibition!"
+    },
+    {
+     "prompt": "У тебя́ уже́ есть ви́за ___ (Герма́ния)?",
+     "answers": [
+      "в Герма́нию"
+     ],
+     "en": "Do you already have a visa to Germany?"
+    },
+    {
+     "prompt": "Студе́нты бы́ли ___ (музе́й) ___ (вы́ставка).",
+     "answers": [
+      "в музе́е / на вы́ставке"
+     ],
+     "en": "The students were at the museum at an exhibition."
+    },
+    {
+     "prompt": "Здра́вствуйте! У вас есть биле́ты ___ (теа́тр) ___ (о́пера «Карме́н»)?",
+     "answers": [
+      "в теа́тр / на о́перу «Карме́н»"
+     ],
+     "en": "Hello! Do you have tickets to the theatre for the opera \"Carmen\"?"
+    },
+    {
+     "prompt": "Где Никола́й? – Он в ко́мнате, звони́т ___ (банк).",
+     "answers": [
+      "в банк"
+     ],
+     "en": "Where is Nikolay? – He is in the room, calling the bank."
+    },
+    {
+     "prompt": "Мы пи́шем письмо́ ___ (газе́та) ___ (Москва́).",
+     "answers": [
+      "в газе́ту / в Москву́"
+     ],
+     "en": "We are writing a letter to a newspaper in Moscow."
+    },
+    {
+     "prompt": "В а́вгусте моя́ сестра́ отдыха́ла ___ (Вене́ция). Я то́же мечта́ю ___ (пое́здка) ___ (Ита́лия).",
+     "answers": [
+      "в Вене́ции / о пое́здке / в Ита́лию"
+     ],
+     "en": "In August my sister vacationed in Venice. I also dream of a trip to Italy."
+    },
+    {
+     "prompt": "Извини́, я не бу́ду тебя́ ждать! Я опа́здываю ___ (встре́ча).",
+     "answers": [
+      "на встре́чу"
+     ],
+     "en": "Sorry, I won't wait for you! I'm late for a meeting."
+    },
+    {
+     "prompt": "Где вы бы́ли? – Мы бы́ли ___ (презента́ция).",
+     "answers": [
+      "на презента́ции"
+     ],
+     "en": "Where were you? – We were at a presentation."
+    },
+    {
+     "prompt": "Ско́лько сейча́с вре́мени? – Сейча́с 12.30. – Ой! Я опа́здываю ___ (презента́ция)!",
+     "answers": [
+      "на презента́цию"
+     ],
+     "en": "What time is it now? – It's 12:30. – Oh! I'm late for the presentation!"
+    },
+    {
+     "prompt": "Что ты де́лаешь? – Я пишу́ письмо́ ___ (дом) ___ (Швейца́рия).",
+     "answers": [
+      "домо́й / в Швейца́рию"
+     ],
+     "en": "What are you doing? – I am writing a letter home to Switzerland."
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 169,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Анто́н лю́бит ___.",
+     "options": [
+      "Москва́",
+      "Москву́",
+      "в Москву́"
+     ],
+     "answers": [
+      "Москву́"
+     ],
+     "en": "Anton loves Moscow."
+    },
+    {
+     "prompt": "За́втра мы бу́дем ___.",
+     "options": [
+      "Петербу́рг",
+      "в Петербу́рге",
+      "в Петербу́рг"
+     ],
+     "answers": [
+      "в Петербу́рге"
+     ],
+     "en": "Tomorrow we will be in Petersburg."
+    },
+    {
+     "prompt": "У тебя́ сего́дня есть ___?",
+     "options": [
+      "встре́ча",
+      "на встре́че",
+      "на встре́чу"
+     ],
+     "answers": [
+      "встре́ча"
+     ],
+     "en": "Do you have a meeting today?"
+    },
+    {
+     "prompt": "Я опа́здываю ___.",
+     "options": [
+      "встре́ча",
+      "на встре́че",
+      "на встре́чу"
+     ],
+     "answers": [
+      "на встре́чу"
+     ],
+     "en": "I'm late for a meeting."
+    },
+    {
+     "prompt": "Дире́ктор звони́т ___.",
+     "options": [
+      "Ита́лию",
+      "в Ита́лию",
+      "в Ита́лии"
+     ],
+     "answers": [
+      "в Ита́лию"
+     ],
+     "en": "The director is calling Italy."
+    },
+    {
+     "prompt": "Ива́н не лю́бит ___.",
+     "options": [
+      "о́пера",
+      "о́перу",
+      "на о́перу"
+     ],
+     "answers": [
+      "о́перу"
+     ],
+     "en": "Ivan doesn't like opera."
+    },
+    {
+     "prompt": "Мы бы́ли ___.",
+     "options": [
+      "конце́рт",
+      "на конце́рт",
+      "на конце́рте"
+     ],
+     "answers": [
+      "на конце́рте"
+     ],
+     "en": "We were at a concert."
+    },
+    {
+     "prompt": "У меня́ есть биле́ты ___.",
+     "options": [
+      "рок-конце́рт",
+      "на рок-конце́рт",
+      "на рок-конце́рте"
+     ],
+     "answers": [
+      "на рок-конце́рт"
+     ],
+     "en": "I have tickets to a rock concert."
+    },
+    {
+     "prompt": "Ско́лько сто́ит ___ в Москву́?",
+     "options": [
+      "пое́здка",
+      "о пое́здке",
+      "пое́здку"
+     ],
+     "answers": [
+      "пое́здка"
+     ],
+     "en": "How much does a trip to Moscow cost?"
+    },
+    {
+     "prompt": "Я хочу́ ___.",
+     "options": [
+      "Вене́ция",
+      "в Вене́ции",
+      "в Вене́цию"
+     ],
+     "answers": [
+      "в Вене́цию"
+     ],
+     "en": "I want to go to Venice."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 172,
+   "instruction": "Choose the correct form of ходить / идти.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Мы ча́сто ___ в теа́тр.",
+     "options": [
+      "хо́дим",
+      "идём"
+     ],
+     "answers": [
+      "хо́дим"
+     ],
+     "en": "We often go to the theatre."
+    },
+    {
+     "prompt": "Приве́т! Куда́ ты ___? – В клуб.",
+     "options": [
+      "хо́дишь",
+      "идёшь"
+     ],
+     "answers": [
+      "идёшь"
+     ],
+     "en": "Hi! Where are you going? – To the club."
+    },
+    {
+     "prompt": "Ты куда́? – Я ___ кури́ть.",
+     "options": [
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "иду́"
+     ],
+     "en": "Where are you going? – I'm going to smoke."
+    },
+    {
+     "prompt": "Па́па и ма́ма ре́дко ___ в рестора́н.",
+     "options": [
+      "хо́дят",
+      "иду́т"
+     ],
+     "answers": [
+      "хо́дят"
+     ],
+     "en": "Dad and Mom rarely go to a restaurant."
+    },
+    {
+     "prompt": "Мой па́па никогда́ не ___ в магази́н покупа́ть проду́кты.",
+     "options": [
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "хо́дит"
+     ],
+     "en": "My dad never goes to the store to buy groceries."
+    },
+    {
+     "prompt": "Де́ти ча́сто ___ в аквапа́рк.",
+     "options": [
+      "хо́дят",
+      "иду́т"
+     ],
+     "answers": [
+      "хо́дят"
+     ],
+     "en": "The children often go to the water park."
+    },
+    {
+     "prompt": "Приве́т! Вы куда́? – Мы ___ в Эрмита́ж на вы́ставку.",
+     "options": [
+      "хо́дим",
+      "идём"
+     ],
+     "answers": [
+      "идём"
+     ],
+     "en": "Hi! Where are you going? – We are going to the Hermitage to an exhibition."
+    },
+    {
+     "prompt": "Вы ча́сто ___ в спортклу́б?",
+     "options": [
+      "хо́дите",
+      "идёте"
+     ],
+     "answers": [
+      "хо́дите"
+     ],
+     "en": "Do you often go to the sports club?"
+    },
+    {
+     "prompt": "Фёдор мно́го рабо́тает и ре́дко ___ в клуб.",
+     "options": [
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "хо́дит"
+     ],
+     "en": "Fyodor works a lot and rarely goes to the club."
+    },
+    {
+     "prompt": "Никола́й сейча́с ___ в о́фис на рабо́ту.",
+     "options": [
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "идёт"
+     ],
+     "en": "Nikolay is going to the office to work now."
+    },
+    {
+     "prompt": "Куда́ сейча́с ___ ва́ши студе́нты? – На экску́рсию в Эрмита́ж.",
+     "options": [
+      "хо́дят",
+      "иду́т"
+     ],
+     "answers": [
+      "иду́т"
+     ],
+     "en": "Where are your students going now? – On a tour to the Hermitage."
+    },
+    {
+     "prompt": "Я люблю́ му́зыку, но ре́дко ___ в филармо́нию.",
+     "options": [
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "хожу́"
+     ],
+     "en": "I love music, but I rarely go to the philharmonic hall."
+    },
+    {
+     "prompt": "Кири́лл ча́сто ___ у́жинать в рестора́н.",
+     "options": [
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "хо́дит"
+     ],
+     "en": "Kirill often goes to a restaurant for dinner."
+    },
+    {
+     "prompt": "Приве́т! Ты куда́? – Я ___ домо́й.",
+     "options": [
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "иду́"
+     ],
+     "en": "Hi! Where are you going? – I'm going home."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 173,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Вчера́ мы ___ в рестора́н.",
+     "options": [
+      "хо́дили",
+      "хо́дим",
+      "идём"
+     ],
+     "answers": [
+      "хо́дили"
+     ],
+     "en": "Yesterday we went to a restaurant."
+    },
+    {
+     "prompt": "За́втра Све́та ___ в теа́тр.",
+     "options": [
+      "хо́дила",
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "идёт"
+     ],
+     "en": "Tomorrow Sveta is going to the theatre."
+    },
+    {
+     "prompt": "Приве́т! Вы куда́ ___? – В теа́тр.",
+     "options": [
+      "хо́дили",
+      "хо́дите",
+      "идёте"
+     ],
+     "answers": [
+      "идёте"
+     ],
+     "en": "Hi! Where are you going? – To the theatre."
+    },
+    {
+     "prompt": "Где вы бы́ли вчера́? – Мы ___ в клуб на дискоте́ку.",
+     "options": [
+      "хо́дили",
+      "хо́дим",
+      "идём"
+     ],
+     "answers": [
+      "хо́дили"
+     ],
+     "en": "Where were you yesterday? – We went to a club to a disco."
+    },
+    {
+     "prompt": "Ты ча́сто ___ в клуб «Метро́»?",
+     "options": [
+      "хо́дил",
+      "хо́дишь",
+      "идёшь"
+     ],
+     "answers": [
+      "хо́дишь"
+     ],
+     "en": "Do you often go to the club \"Metro\"?"
+    },
+    {
+     "prompt": "Что ты бу́дешь де́лать за́втра? – За́втра я ___ в музе́й на вы́ставку.",
+     "options": [
+      "хо́дил",
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "иду́"
+     ],
+     "en": "What will you do tomorrow? – Tomorrow I'm going to the museum to an exhibition."
+    },
+    {
+     "prompt": "Сейча́с моя́ подру́га ча́сто ___ в фи́тнес-клу́б.",
+     "options": [
+      "хо́дила",
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "хо́дит"
+     ],
+     "en": "Now my friend often goes to the fitness club."
+    },
+    {
+     "prompt": "Маша, приве́т! Ты куда́? – Я ___ в магази́н.",
+     "options": [
+      "хо́дила",
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "иду́"
+     ],
+     "en": "Masha, hi! Where are you going? – I'm going to the store."
+    },
+    {
+     "prompt": "Анто́н за́втра бу́дет на встре́че? – Нет, он не ___ на встре́чу.",
+     "options": [
+      "хо́дил",
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "идёт"
+     ],
+     "en": "Will Anton be at the meeting tomorrow? – No, he is not going to the meeting."
+    },
+    {
+     "prompt": "Где ты была́ в суббо́ту днём? – Я ___ гуля́ть в парк.",
+     "options": [
+      "хо́дила",
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "хо́дила"
+     ],
+     "en": "Where were you on Saturday afternoon? – I went for a walk in the park."
+    },
+    {
+     "prompt": "И́горь сейча́с мно́го рабо́тает и ре́дко ___ в клуб.",
+     "options": [
+      "хо́дил",
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "хо́дит"
+     ],
+     "en": "Igor works a lot now and rarely goes to the club."
+    },
+    {
+     "prompt": "Сего́дня де́ти отдыха́ют, а за́втра они́ ___ в шко́лу.",
+     "options": [
+      "хо́дили",
+      "хо́дят",
+      "иду́т"
+     ],
+     "answers": [
+      "иду́т"
+     ],
+     "en": "Today the children are resting, and tomorrow they are going to school."
+    },
+    {
+     "prompt": "Я люблю́ му́зыку, но ре́дко ___ в филармо́нию.",
+     "options": [
+      "хо́дил",
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "хожу́"
+     ],
+     "en": "I love music, but I rarely go to the philharmonic hall."
+    },
+    {
+     "prompt": "Где вы бы́ли? – Мы ___ обе́дать.",
+     "options": [
+      "хо́дили",
+      "хо́дим",
+      "идём"
+     ],
+     "answers": [
+      "хо́дили"
+     ],
+     "en": "Where were you? – We went to have lunch."
+    },
+    {
+     "prompt": "Анто́н вчера́ был на экску́рсии? – Нет, он не ___ на экску́рсию.",
+     "options": [
+      "хо́дил",
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "хо́дил"
+     ],
+     "en": "Was Anton on the tour yesterday? – No, he didn't go on the tour."
+    },
+    {
+     "prompt": "Па́па, а ты за́втра ___ на рабо́ту?",
+     "options": [
+      "хо́дил",
+      "хо́дишь",
+      "идёшь"
+     ],
+     "answers": [
+      "идёшь"
+     ],
+     "en": "Dad, are you going to work tomorrow?"
+    },
+    {
+     "prompt": "Вчера́ Серге́й ___ в институ́т? – Да.",
+     "options": [
+      "хо́дил",
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "хо́дил"
+     ],
+     "en": "Did Sergey go to the institute yesterday? – Yes."
+    },
+    {
+     "prompt": "А за́втра? – Нет, за́втра он не ___ в институ́т.",
+     "options": [
+      "хо́дил",
+      "хо́дит",
+      "идёт"
+     ],
+     "answers": [
+      "идёт"
+     ],
+     "en": "And tomorrow? – No, tomorrow he is not going to the institute."
+    },
+    {
+     "prompt": "Приве́т, Ли́за! Ты куда́ ___? – В банк.",
+     "options": [
+      "хо́дила",
+      "хо́дишь",
+      "идёшь"
+     ],
+     "answers": [
+      "идёшь"
+     ],
+     "en": "Hi, Liza! Where are you going? – To the bank."
+    },
+    {
+     "prompt": "Я никогда́ не ___ за́втракать в кафе́. Я всегда́ за́втракаю до́ма.",
+     "options": [
+      "хо́дил",
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "хожу́"
+     ],
+     "en": "I never go to a cafe for breakfast. I always have breakfast at home."
+    },
+    {
+     "prompt": "Таня, ты уже́ была́ на вы́ставке в Эрмита́же? – Да, я ___ в Эрмита́ж в сре́ду.",
+     "options": [
+      "хо́дила",
+      "хожу́",
+      "иду́"
+     ],
+     "answers": [
+      "хо́дила"
+     ],
+     "en": "Tanya, have you already been to the exhibition at the Hermitage? – Yes, I went to the Hermitage on Wednesday."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 175,
+   "instruction": "Fill in the gaps with the verbs ХОДИТЬ or ИДТИ in the correct form.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Диало́г 1\n– Приве́т! Куда́ ты сейча́с ___?\n– Я ___ в библиоте́ку. А ты?\n– Я сейча́с то́же ___ в библиоте́ку. Ты ча́сто ___ в библиоте́ку?\n– Да, я ча́сто ___ туда́.",
+     "answers": [
+      "идёшь / иду́ / иду́ / хо́дишь / хожу́"
+     ],
+     "en": "Hi! Where are you going now? – I'm going to the library. And you? – I'm also going to the library now. Do you often go to the library? – Yes, I often go there."
+    },
+    {
+     "prompt": "Диало́г 2\n– Приве́т! Куда́ вы ___?\n– Приве́т! Мы ___ на экску́рсию в Эрмита́ж. А ты?\n– Я ___ в парк. Я люблю́ там гуля́ть и ча́сто ___ туда́, е́сли на у́лице тепло́.",
+     "answers": [
+      "идёте / идём / иду́ / хожу́"
+     ],
+     "en": "Hi! Where are you going? – Hi! We are going on a tour to the Hermitage. And you? – I'm going to the park. I like to walk there and often go there if it's warm outside."
+    },
+    {
+     "prompt": "Диало́г 3\n– Что ты бу́дешь де́лать ве́чером?\n– Я ___ в клуб «Сноб».\n– А мы ___ туда́ вчера́.",
+     "answers": [
+      "иду́ / хо́дили"
+     ],
+     "en": "What will you do in the evening? – I'm going to the club \"Snob\". – And we went there yesterday."
+    },
+    {
+     "prompt": "Диало́г 4\n– Ла́риса, где ты была́ вчера́ ве́чером?\n– Вчера́ ве́чером я ___ в теа́тр на премье́ру.\n– А мы ___ в теа́тр сего́дня.\n– Вы ча́сто ___ в теа́тр?\n– Нет, ре́дко.",
+     "answers": [
+      "хо́дила / идём / хо́дите"
+     ],
+     "en": "Larisa, where were you yesterday evening? – Yesterday evening I went to the theatre for a premiere. – And we are going to the theatre today. – Do you often go to the theatre? – No, rarely."
+    },
+    {
+     "prompt": "Диало́г 5\n– Маша, ты была́ вчера́ на рабо́те?\n– Нет, я не ___ на рабо́ту.",
+     "answers": [
+      "хо́дила"
+     ],
+     "en": "Masha, were you at work yesterday? – No, I didn't go to work."
+    },
+    {
+     "prompt": "Диало́г 6\n– Что ты бу́дешь де́лать ве́чером?\n– Ещё не зна́ю. А что?\n– Я сего́дня ве́чером ___ на рок-конце́рт. У меня́ есть ещё оди́н биле́т. Ты хо́чешь?\n– Нет, спаси́бо. Я не люблю́ рок и никогда́ не ___ на рок-конце́рты.",
+     "answers": [
+      "иду́ / хожу́"
+     ],
+     "en": "What will you do this evening? – I don't know yet. Why? – I'm going to a rock concert this evening. I have one more ticket. Do you want it? – No, thanks. I don't like rock and never go to rock concerts."
+    },
+    {
+     "prompt": "Диало́г 7\n– Ты куда́ ___?\n– Я ___ домо́й. А ты?\n– А я ___ в Эрмита́ж. Там сейча́с вы́ставка Фаберже́.\n– Да, зна́ю. Я уже́ ви́дел её.\n– А когда́ ты был там?\n– Я ___ туда́ в выходны́е.",
+     "answers": [
+      "идёшь / иду́ / иду́ / ходи́л"
+     ],
+     "en": "Where are you going? – I'm going home. And you? – I'm going to the Hermitage. There is a Fabergé exhibition there now. – Yes, I know. I have already seen it. – When were you there? – I went there on the weekend."
+    },
+    {
+     "prompt": "Диало́г 8\n– Приве́т! Ты куда́ ___?\n– Приве́т! Я ___ в интерне́т-кафе́. А вы куда́ ___?\n– Мы ___ в магази́н «Дом Кни́ги».",
+     "answers": [
+      "идёшь / иду́ / идёте / идём"
+     ],
+     "en": "Hi! Where are you going? – Hi! I'm going to an Internet cafe. And where are you going? – We are going to the \"House of Books\" store."
+    },
+    {
+     "prompt": "Диало́г 9\n– Мари́на, где ты была́ вчера́?\n– Вчера́ я ___ в теа́тр на премье́ру. А ты где был?\n– Днём я ___ в Эрмита́ж на вы́ставку. Пото́м гуля́л в па́рке. А ве́чером я ___ в филармо́нию на конце́рт.",
+     "answers": [
+      "хо́дила / ходи́л / ходи́л"
+     ],
+     "en": "Marina, where were you yesterday? – Yesterday I went to the theatre for a premiere. And where were you? – In the daytime I went to the Hermitage to an exhibition. Then I walked in the park. And in the evening I went to the philharmonic hall for a concert."
+    },
+    {
+     "prompt": "Диало́г 10\n– Ты до́лго ещё бу́дешь здесь? Когда́ ты ___ домо́й?\n– Я уже́ ско́ро ___ домо́й.",
+     "answers": [
+      "идёшь / иду́"
+     ],
+     "en": "Will you be here for long? When are you going home? – I'm going home soon."
+    },
+    {
+     "prompt": "Диало́г 11\n– Ива́н, ты был вчера́ в ба́ре «Да́ча»?\n– Нет, вчера́ я не ___ туда́. Вчера́ я ___ в клуб на дискоте́ку. А ты был в ба́ре?\n– Я то́же не ___ в бар. Но сего́дня ве́чером я ___ туда́.",
+     "answers": [
+      "ходи́л / ходи́л / ходи́л / иду́"
+     ],
+     "en": "Ivan, were you at the bar \"Dacha\" yesterday? – No, I didn't go there yesterday. Yesterday I went to a club to a disco. And were you at the bar? – I didn't go to the bar either. But this evening I'm going there."
+    },
+    {
+     "prompt": "Диало́г 12\n– Что бу́дешь де́лать за́втра?\n– За́втра днём я ___ на футбо́л, а ве́чером я и моя́ подру́га ___ в теа́тр на премье́ру.\n– А я не о́чень люблю́ теа́тр и ре́дко ___ туда́.",
+     "answers": [
+      "иду́ / идём / хожу́"
+     ],
+     "en": "What will you do tomorrow? – Tomorrow in the daytime I'm going to a football match, and in the evening my girlfriend and I are going to the theatre for a premiere. – I don't really like theatre and rarely go there."
+    },
+    {
+     "prompt": "Диало́г 13\n– Сейча́с переры́в. Ты ___ кури́ть?\n– Нет. Я сейча́с ___ в буфе́т пить ко́фе.",
+     "answers": [
+      "идёшь / иду́"
+     ],
+     "en": "It's a break now. Are you going to smoke? – No. I'm going to the buffet to drink coffee now."
+    },
+    {
+     "prompt": "Диало́г 14\n– Ната́ша, ты где была́?\n– Я ___ плати́ть за интерне́т. А ты куда́?\n– Я сейча́с ___ на трениро́вку.",
+     "answers": [
+      "ходи́ла / иду́"
+     ],
+     "en": "Natasha, where were you? – I went to pay for the Internet. And where are you going? – I'm going to training now."
+    },
+    {
+     "prompt": "Диало́г 15\n– Вчера́ мы ___ на стади́он смотре́ть футбо́л. А ты, Макси́м?\n– Я то́же вчера́ ___ туда́.\n– А твоя́ подру́га?\n– Она́ не лю́бит футбо́л и никогда́ не ___ на футбо́льные ма́тчи.",
+     "answers": [
+      "ходи́ли / ходи́л / хо́дит"
+     ],
+     "en": "Yesterday we went to the stadium to watch football. And you, Maksim? – I also went there yesterday. – And your girlfriend? – She doesn't like football and never goes to football matches."
+    },
+    {
+     "prompt": "Диало́г 16\n– Приве́т! Ты куда́ ___?\n– Приве́т! Я ___ обе́дать в бар.\n– Там есть би́знес-ланч?\n– Да, коне́чно. Вку́сно и недорого́. Я ча́сто ___ обе́дать туда́.",
+     "answers": [
+      "идёшь / иду́ / хожу́"
+     ],
+     "en": "Hi! Where are you going? – Hi! I'm going to have lunch at a bar. – Is there a business lunch there? – Yes, of course. Tasty and inexpensive. I often go there for lunch."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 178,
+   "instruction": "Choose the correct form: быть or ходить.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Вчера́ мы ___ в рестора́не.",
+     "options": [
+      "бы́ли",
+      "хо́дили"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Yesterday we were in a restaurant."
+    },
+    {
+     "prompt": "В сре́ду ве́чером мы ___ в теа́тр на балет.",
+     "options": [
+      "бы́ли",
+      "хо́дили"
+     ],
+     "answers": [
+      "хо́дили"
+     ],
+     "en": "On Wednesday evening we went to the theatre for a ballet."
+    },
+    {
+     "prompt": "В суббо́ту Све́та ___ на экску́рсии в Эрмита́же.",
+     "options": [
+      "была́",
+      "хо́дила"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "On Saturday Sveta was on a tour at the Hermitage."
+    },
+    {
+     "prompt": "Вчера́ ве́чером Ива́н ___ в клу́бе на дискоте́ке.",
+     "options": [
+      "был",
+      "ходи́л"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "Yesterday evening Ivan was at a club at a disco."
+    },
+    {
+     "prompt": "Анто́н вчера́ не ___ на рабо́ту.",
+     "options": [
+      "был",
+      "ходи́л"
+     ],
+     "answers": [
+      "ходи́л"
+     ],
+     "en": "Anton didn't go to work yesterday."
+    },
+    {
+     "prompt": "Где вы ___ вчера́ ве́чером?",
+     "options": [
+      "бы́ли",
+      "хо́дили"
+     ],
+     "answers": [
+      "бы́ли"
+     ],
+     "en": "Where were you yesterday evening?"
+    },
+    {
+     "prompt": "В суббо́ту днём И́горь и Та́ня ___ гуля́ть в парк.",
+     "options": [
+      "бы́ли",
+      "хо́дили"
+     ],
+     "answers": [
+      "хо́дили"
+     ],
+     "en": "On Saturday afternoon Igor and Tanya went for a walk in the park."
+    },
+    {
+     "prompt": "Куда́ вы вчера́ ___?",
+     "options": [
+      "бы́ли",
+      "хо́дили"
+     ],
+     "answers": [
+      "хо́дили"
+     ],
+     "en": "Where did you go yesterday?"
+    },
+    {
+     "prompt": "Серге́й днём ___ в банк.",
+     "options": [
+      "был",
+      "ходи́л"
+     ],
+     "answers": [
+      "ходи́л"
+     ],
+     "en": "Sergey went to the bank in the daytime."
+    },
+    {
+     "prompt": "Дире́ктор у́тром ___ на встре́че.",
+     "options": [
+      "был",
+      "ходи́л"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "The director was at a meeting in the morning."
+    },
+    {
+     "prompt": "Ла́риса ___ в институ́т на ле́кцию.",
+     "options": [
+      "была́",
+      "хо́дила"
+     ],
+     "answers": [
+      "хо́дила"
+     ],
+     "en": "Larisa went to the institute for a lecture."
+    },
+    {
+     "prompt": "В четве́рг ве́чером Андре́й ___ на премье́ре.",
+     "options": [
+      "был",
+      "ходи́л"
+     ],
+     "answers": [
+      "был"
+     ],
+     "en": "On Thursday evening Andrey was at a premiere."
+    },
+    {
+     "prompt": "Ната́ша вчера́ ___ на дискоте́ку в клуб.",
+     "options": [
+      "была́",
+      "хо́дила"
+     ],
+     "answers": [
+      "хо́дила"
+     ],
+     "en": "Natasha went to a disco at a club yesterday."
+    },
+    {
+     "prompt": "Мари́на ___ в филармо́нии на конце́рте.",
+     "options": [
+      "была́",
+      "хо́дила"
+     ],
+     "answers": [
+      "была́"
+     ],
+     "en": "Marina was at the philharmonic hall at a concert."
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 179,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "___ вы за́втра идёте?",
+     "options": [
+      "Где",
+      "Куда́"
+     ],
+     "answers": [
+      "Куда́"
+     ],
+     "en": "Where are you going tomorrow?"
+    },
+    {
+     "prompt": "Ты была́ в суббо́ту ___?",
+     "options": [
+      "в филармо́нии",
+      "в филармо́нию"
+     ],
+     "answers": [
+      "в филармо́нии"
+     ],
+     "en": "Were you at the philharmonic hall on Saturday?"
+    },
+    {
+     "prompt": "Де́ти за́втра иду́т ___?",
+     "options": [
+      "в шко́ле",
+      "в шко́лу"
+     ],
+     "answers": [
+      "в шко́лу"
+     ],
+     "en": "Are the children going to school tomorrow?"
+    },
+    {
+     "prompt": "Ты бу́дешь у́жинать? – Нет, спаси́бо. Я опа́здываю ___.",
+     "options": [
+      "в теа́тре",
+      "в теа́тр"
+     ],
+     "answers": [
+      "в теа́тр"
+     ],
+     "en": "Will you have dinner? – No, thanks. I'm late for the theatre."
+    },
+    {
+     "prompt": "Серге́й и Ната́ша отдыха́ли ___.",
+     "options": [
+      "на мо́ре в Ита́лии",
+      "на мо́ре в Ита́лию"
+     ],
+     "answers": [
+      "на мо́ре в Ита́лии"
+     ],
+     "en": "Sergey and Natasha vacationed at the seaside in Italy."
+    },
+    {
+     "prompt": "Никола́й рабо́тает ___.",
+     "options": [
+      "в поли́ции",
+      "в поли́цию"
+     ],
+     "answers": [
+      "в поли́ции"
+     ],
+     "en": "Nikolay works in the police."
+    },
+    {
+     "prompt": "В сре́ду мы ходи́ли ___.",
+     "options": [
+      "в фи́тнес-клу́бе",
+      "в фи́тнес-клу́б"
+     ],
+     "answers": [
+      "в фи́тнес-клу́б"
+     ],
+     "en": "On Wednesday we went to the fitness club."
+    },
+    {
+     "prompt": "В выходны́е мы бы́ли ___.",
+     "options": [
+      "в Москве́",
+      "в Москву́"
+     ],
+     "answers": [
+      "в Москве́"
+     ],
+     "en": "On the weekend we were in Moscow."
+    },
+    {
+     "prompt": "Ты была́ в Вене́ции? – Нет, но я о́чень хочу́ ___.",
+     "options": [
+      "там",
+      "туда́"
+     ],
+     "answers": [
+      "туда́"
+     ],
+     "en": "Have you been to Venice? – No, but I really want to go there."
+    },
+    {
+     "prompt": "Вы уже́ бы́ли в Испа́нии? – Да. Мы отдыха́ли ___ в а́вгусте.",
+     "options": [
+      "там",
+      "туда́"
+     ],
+     "answers": [
+      "там"
+     ],
+     "en": "Have you already been to Spain? – Yes. We vacationed there in August."
+    },
+    {
+     "prompt": "Мои́ друзья́ живу́т ___.",
+     "options": [
+      "в Австра́лии",
+      "в Австра́лию"
+     ],
+     "answers": [
+      "в Австра́лии"
+     ],
+     "en": "My friends live in Australia."
+    },
+    {
+     "prompt": "Ты за́втра рабо́таешь? – Да, за́втра я иду́ ___.",
+     "options": [
+      "на рабо́те",
+      "на рабо́ту"
+     ],
+     "answers": [
+      "на рабо́ту"
+     ],
+     "en": "Are you working tomorrow? – Yes, tomorrow I'm going to work."
+    },
+    {
+     "prompt": "У меня́ есть биле́ты ___.",
+     "options": [
+      "в ци́рке",
+      "в цирк"
+     ],
+     "answers": [
+      "в цирк"
+     ],
+     "en": "I have tickets to the circus."
+    },
+    {
+     "prompt": "Ты куда́ идёшь? – Я иду́ ___.",
+     "options": [
+      "до́ма",
+      "домо́й"
+     ],
+     "answers": [
+      "домо́й"
+     ],
+     "en": "Where are you going? – I'm going home."
+    },
+    {
+     "prompt": "Вчера́ днём де́ти бы́ли ___.",
+     "options": [
+      "до́ма",
+      "домо́й"
+     ],
+     "answers": [
+      "до́ма"
+     ],
+     "en": "Yesterday afternoon the children were at home."
+    },
+    {
+     "prompt": "Я хочу́ ___.",
+     "options": [
+      "в о́тпуске",
+      "в о́тпуск"
+     ],
+     "answers": [
+      "в о́тпуск"
+     ],
+     "en": "I want to go on vacation."
+    },
+    {
+     "prompt": "Све́та была́ ___.",
+     "options": [
+      "в о́тпуске в Ту́рции",
+      "в о́тпуск в Ту́рцию"
+     ],
+     "answers": [
+      "в о́тпуске в Ту́рции"
+     ],
+     "en": "Sveta was on vacation in Turkey."
+    },
+    {
+     "prompt": "В ноябре́ Анто́н был ___.",
+     "options": [
+      "в командиро́вке в Ло́ндоне",
+      "в командиро́вку в Ло́ндон"
+     ],
+     "answers": [
+      "в командиро́вке в Ло́ндоне"
+     ],
+     "en": "In November Anton was on a business trip in London."
+    },
+    {
+     "prompt": "Ты был в клу́бе «Метро́»? – Нет, я ещё не был ___.",
+     "options": [
+      "там",
+      "туда́"
+     ],
+     "answers": [
+      "там"
+     ],
+     "en": "Have you been to the club \"Metro\"? – No, I haven't been there yet."
+    },
+    {
+     "prompt": "Мы бы́ли ___.",
+     "options": [
+      "на экску́рсии в Эрмита́же",
+      "на экску́рсию в Эрмита́ж"
+     ],
+     "answers": [
+      "на экску́рсии в Эрмита́же"
+     ],
+     "en": "We were on a tour at the Hermitage."
+    },
+    {
+     "prompt": "Ты уже́ была́ на вы́ставке? – Нет. Я за́втра иду́ ___.",
+     "options": [
+      "там",
+      "туда́"
+     ],
+     "answers": [
+      "туда́"
+     ],
+     "en": "Have you already been to the exhibition? – No. I'm going there tomorrow."
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "page": 181,
+   "instruction": "Choose the correct form of the demonstrative pronoun (этот / эта / это / эти).",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ско́лько сто́ит ___ вино́? – Оно́ сто́ит 770.50",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́то"
+     ],
+     "en": "How much does this wine cost? – It costs 770.50."
+    },
+    {
+     "prompt": "Ско́лько сто́ит ___ ру́чка? – Она́ сто́ит 13.50.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́та"
+     ],
+     "en": "How much does this pen cost? – It costs 13.50."
+    },
+    {
+     "prompt": "Ско́лько сто́ит ___ слова́рь? – Он сто́ит 540.90",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́тот"
+     ],
+     "en": "How much does this dictionary cost? – It costs 540.90."
+    },
+    {
+     "prompt": "У вас есть кни́га «Анто́н Че́хов. Жизнь и тво́рчество»? – Да, у нас есть ___ кни́га.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́та"
+     ],
+     "en": "Do you have the book \"Anton Chekhov. Life and Work\"? – Yes, we have this book."
+    },
+    {
+     "prompt": "У вас есть пи́во «Ба́лтика»? – Да, ___ пи́во у нас есть.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́то"
+     ],
+     "en": "Do you have \"Baltika\" beer? – Yes, we have this beer."
+    },
+    {
+     "prompt": "Ты хорошо́ зна́ешь Пари́ж? – Да, я хорошо́ зна́ю и люблю́ ___ го́род.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́тот"
+     ],
+     "en": "Do you know Paris well? – Yes, I know and love this city."
+    },
+    {
+     "prompt": "Что здесь де́лают ___ лю́ди?",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́ти"
+     ],
+     "en": "What are these people doing here?"
+    },
+    {
+     "prompt": "Вчера́ мы смотре́ли фильм «Гравита́ция». А ты уже́ смотре́л ___ фильм?",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́тот"
+     ],
+     "en": "Yesterday we watched the film \"Gravity\". Have you already seen this film?"
+    },
+    {
+     "prompt": "В ___ выходны́е дни я бу́ду рабо́тать.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́ти"
+     ],
+     "en": "On these days off I will be working."
+    },
+    {
+     "prompt": "В ___ воскресе́нье мы идём в теа́тр.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́то"
+     ],
+     "en": "This Sunday we are going to the theatre."
+    },
+    {
+     "prompt": "В ___ четве́рг Анто́н не ходи́л на трениро́вку.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́тот"
+     ],
+     "en": "This Thursday Anton didn't go to training."
+    },
+    {
+     "prompt": "Ско́лько сто́ят ___ часы́? – Они́ сто́ят 250 е́вро.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́ти"
+     ],
+     "en": "How much does this watch cost? – It costs 250 euros."
+    },
+    {
+     "prompt": "Вчера́ мы ходи́ли на спекта́кль «Дя́дя Ва́ня». – А я сего́дня иду́ на ___ спекта́кль.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́тот"
+     ],
+     "en": "Yesterday we went to the play \"Uncle Vanya\". – And I'm going to this play today."
+    },
+    {
+     "prompt": "Мы ча́сто хо́дим в ___ клуб.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́тот"
+     ],
+     "en": "We often go to this club."
+    },
+    {
+     "prompt": "Я пло́хо по́мню, о чём ___ статья́.",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́та"
+     ],
+     "en": "I don't remember well what this article is about."
+    },
+    {
+     "prompt": "О чём я то́лько ду́мала, когда́ покупа́ла ___ пла́тье?!",
+     "options": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ],
+     "answers": [
+      "э́то"
+     ],
+     "en": "What was I thinking when I was buying this dress?!"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "page": 183,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ (Май) мы бы́ли ___ (Япо́ния) ___ (Фо́рмула 1).",
+     "answers": [
+      "В ма́е / в Япо́нии / на Фо́рмуле 1"
+     ],
+     "en": "In May we were in Japan at Formula 1."
+    },
+    {
+     "prompt": "Мы ча́сто ___ (ходи́ть/идти́) ___ (э́тот клуб).",
+     "answers": [
+      "хо́дим / в э́тот клуб"
+     ],
+     "en": "We often go to this club."
+    },
+    {
+     "prompt": "___ (Суббо́та) Мари́на была́ ___ (музе́й) ___ (экску́рсия).",
+     "answers": [
+      "В суббо́ту / в музе́е / на экску́рсии"
+     ],
+     "en": "On Saturday Marina was at the museum on a tour."
+    },
+    {
+     "prompt": "___ (Где / Куда́) вы бы́ли? – Мы ___ (ходи́ть/идти́) ___ (теа́тр) ___ (о́пера).",
+     "answers": [
+      "Где / хо́дили / в теа́тр / на о́перу"
+     ],
+     "en": "Where were you? – We went to the theatre to the opera."
+    },
+    {
+     "prompt": "___ (Э́тот четве́рг) Анто́н был ___ (би́знес-тре́нинг) ___ (центр «Прогре́сс»).",
+     "answers": [
+      "В э́тот четве́рг / на би́знес-тре́нинге / в це́нтре «Прогре́сс»"
+     ],
+     "en": "This Thursday Anton was at a business training at the \"Progress\" center."
+    },
+    {
+     "prompt": "Приве́т! Ты ___ (где / куда́) ___ (ходи́ть/идти́)? – ___ (Рабо́та). А ты? – А я ___ (фи́тнес-клу́б).",
+     "answers": [
+      "куда́ / идёшь / На рабо́ту / в фи́тнес-клу́б"
+     ],
+     "en": "Hi! Where are you going? – To work. And you? – And I'm going to the fitness club."
+    },
+    {
+     "prompt": "___ (Э́ти выходны́е) мы бы́ли ___ (да́ча): ___ (ходи́ть/идти́) ___ (лес), отдыха́ли ___ (о́зеро).",
+     "answers": [
+      "В э́ти выходны́е / на да́че / хо́дили / в лес / на о́зере"
+     ],
+     "en": "This weekend we were at the dacha: we went to the forest and relaxed at the lake."
+    }
+   ]
+  }
+ ]
+}

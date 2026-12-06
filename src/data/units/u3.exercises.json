@@ -1,0 +1,2463 @@
+{
+ "exercises": [
+  {
+   "n": 1,
+   "page": 60,
+   "instruction": "Give the plural of these nouns.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "фи́рма → ___",
+     "answers": [
+      "фи́рмы"
+     ],
+     "en": "firms"
+    },
+    {
+     "prompt": "проспе́кт → ___",
+     "answers": [
+      "проспе́кты"
+     ],
+     "en": "avenues"
+    },
+    {
+     "prompt": "сло́во → ___",
+     "answers": [
+      "слова́"
+     ],
+     "en": "words"
+    },
+    {
+     "prompt": "журна́л → ___",
+     "answers": [
+      "журна́лы"
+     ],
+     "en": "magazines"
+    },
+    {
+     "prompt": "ко́мната → ___",
+     "answers": [
+      "ко́мнаты"
+     ],
+     "en": "rooms"
+    },
+    {
+     "prompt": "семья́ → ___",
+     "answers": [
+      "се́мьи"
+     ],
+     "en": "families"
+    },
+    {
+     "prompt": "окно́ → ___",
+     "answers": [
+      "о́кна"
+     ],
+     "en": "windows"
+    },
+    {
+     "prompt": "газе́та → ___",
+     "answers": [
+      "газе́ты"
+     ],
+     "en": "newspapers"
+    },
+    {
+     "prompt": "музе́й → ___",
+     "answers": [
+      "музе́и"
+     ],
+     "en": "museums"
+    },
+    {
+     "prompt": "слова́рь → ___",
+     "answers": [
+      "словари́"
+     ],
+     "en": "dictionaries"
+    },
+    {
+     "prompt": "теа́тр → ___",
+     "answers": [
+      "теа́тры"
+     ],
+     "en": "theatres"
+    },
+    {
+     "prompt": "компа́ния → ___",
+     "answers": [
+      "компа́нии"
+     ],
+     "en": "companies"
+    },
+    {
+     "prompt": "мо́ре → ___",
+     "answers": [
+      "моря́"
+     ],
+     "en": "seas"
+    },
+    {
+     "prompt": "гость → ___",
+     "answers": [
+      "го́сти"
+     ],
+     "en": "guests"
+    },
+    {
+     "prompt": "вопро́с → ___",
+     "answers": [
+      "вопро́сы"
+     ],
+     "en": "questions"
+    },
+    {
+     "prompt": "пра́вило → ___",
+     "answers": [
+      "пра́вила"
+     ],
+     "en": "rules"
+    },
+    {
+     "prompt": "трамва́й → ___",
+     "answers": [
+      "трамва́и"
+     ],
+     "en": "trams"
+    },
+    {
+     "prompt": "зада́ние → ___",
+     "answers": [
+      "зада́ния"
+     ],
+     "en": "tasks"
+    },
+    {
+     "prompt": "неде́ля → ___",
+     "answers": [
+      "неде́ли"
+     ],
+     "en": "weeks"
+    },
+    {
+     "prompt": "секрета́рь → ___",
+     "answers": [
+      "секретари́"
+     ],
+     "en": "secretaries"
+    },
+    {
+     "prompt": "проду́кт → ___",
+     "answers": [
+      "проду́кты"
+     ],
+     "en": "products"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "page": 61,
+   "instruction": "Give the plural of these nouns (remember: Ы is never written after к, г, х, ж, ш, ч, щ).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "су́мка → ___",
+     "answers": [
+      "су́мки"
+     ],
+     "en": "bags"
+    },
+    {
+     "prompt": "трениро́вка → ___",
+     "answers": [
+      "трениро́вки"
+     ],
+     "en": "training sessions"
+    },
+    {
+     "prompt": "подру́га → ___",
+     "answers": [
+      "подру́ги"
+     ],
+     "en": "girlfriends"
+    },
+    {
+     "prompt": "вопро́с → ___",
+     "answers": [
+      "вопро́сы"
+     ],
+     "en": "questions"
+    },
+    {
+     "prompt": "встре́ча → ___",
+     "answers": [
+      "встре́чи"
+     ],
+     "en": "meetings"
+    },
+    {
+     "prompt": "ко́шка → ___",
+     "answers": [
+      "ко́шки"
+     ],
+     "en": "cats"
+    },
+    {
+     "prompt": "институ́т → ___",
+     "answers": [
+      "институ́ты"
+     ],
+     "en": "institutes"
+    },
+    {
+     "prompt": "ру́чка → ___",
+     "answers": [
+      "ру́чки"
+     ],
+     "en": "pens"
+    },
+    {
+     "prompt": "да́ча → ___",
+     "answers": [
+      "да́чи"
+     ],
+     "en": "summer cottages"
+    },
+    {
+     "prompt": "час → ___",
+     "answers": [
+      "часы́"
+     ],
+     "en": "hours"
+    },
+    {
+     "prompt": "рестора́н → ___",
+     "answers": [
+      "рестора́ны"
+     ],
+     "en": "restaurants"
+    },
+    {
+     "prompt": "эта́ж → ___",
+     "answers": [
+      "этажи́"
+     ],
+     "en": "floors"
+    },
+    {
+     "prompt": "соба́ка → ___",
+     "answers": [
+      "соба́ки"
+     ],
+     "en": "dogs"
+    },
+    {
+     "prompt": "колле́га → ___",
+     "answers": [
+      "колле́ги"
+     ],
+     "en": "colleagues"
+    },
+    {
+     "prompt": "врач → ___",
+     "answers": [
+      "врачи́"
+     ],
+     "en": "doctors"
+    },
+    {
+     "prompt": "пробле́ма → ___",
+     "answers": [
+      "пробле́мы"
+     ],
+     "en": "problems"
+    },
+    {
+     "prompt": "у́лица → ___",
+     "answers": [
+      "у́лицы"
+     ],
+     "en": "streets"
+    },
+    {
+     "prompt": "газе́та → ___",
+     "answers": [
+      "газе́ты"
+     ],
+     "en": "newspapers"
+    },
+    {
+     "prompt": "уро́к → ___",
+     "answers": [
+      "уро́ки"
+     ],
+     "en": "lessons"
+    },
+    {
+     "prompt": "кни́га → ___",
+     "answers": [
+      "кни́ги"
+     ],
+     "en": "books"
+    },
+    {
+     "prompt": "откры́тка → ___",
+     "answers": [
+      "откры́тки"
+     ],
+     "en": "postcards"
+    },
+    {
+     "prompt": "парк → ___",
+     "answers": [
+      "па́рки"
+     ],
+     "en": "parks"
+    },
+    {
+     "prompt": "магази́н → ___",
+     "answers": [
+      "магази́ны"
+     ],
+     "en": "shops"
+    },
+    {
+     "prompt": "банк → ___",
+     "answers": [
+      "ба́нки"
+     ],
+     "en": "banks"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "page": 62,
+   "instruction": "Give the plural of these nouns (including the special cases).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "сло́во → ___",
+     "answers": [
+      "слова́"
+     ],
+     "en": "words"
+    },
+    {
+     "prompt": "челове́к → ___",
+     "answers": [
+      "лю́ди"
+     ],
+     "en": "people"
+    },
+    {
+     "prompt": "бар → ___",
+     "answers": [
+      "бары́"
+     ],
+     "en": "bars"
+    },
+    {
+     "prompt": "ры́нок → ___",
+     "answers": [
+      "ры́нки"
+     ],
+     "en": "markets"
+    },
+    {
+     "prompt": "де́ло → ___",
+     "answers": [
+      "дела́"
+     ],
+     "en": "matters, affairs"
+    },
+    {
+     "prompt": "реше́ние → ___",
+     "answers": [
+      "реше́ния"
+     ],
+     "en": "decisions"
+    },
+    {
+     "prompt": "шко́ла → ___",
+     "answers": [
+      "шко́лы"
+     ],
+     "en": "schools"
+    },
+    {
+     "prompt": "карандаш → ___",
+     "answers": [
+      "карандаши́"
+     ],
+     "en": "pencils"
+    },
+    {
+     "prompt": "да́ча → ___",
+     "answers": [
+      "да́чи"
+     ],
+     "en": "summer cottages"
+    },
+    {
+     "prompt": "рубль → ___",
+     "answers": [
+      "рубли́"
+     ],
+     "en": "roubles"
+    },
+    {
+     "prompt": "пло́щадь → ___",
+     "answers": [
+      "пло́щади"
+     ],
+     "en": "squares"
+    },
+    {
+     "prompt": "статья́ → ___",
+     "answers": [
+      "статьи́"
+     ],
+     "en": "articles"
+    },
+    {
+     "prompt": "собы́тие → ___",
+     "answers": [
+      "собы́тия"
+     ],
+     "en": "events"
+    },
+    {
+     "prompt": "друг → ___",
+     "answers": [
+      "друзья́"
+     ],
+     "en": "friends"
+    },
+    {
+     "prompt": "подру́га → ___",
+     "answers": [
+      "подру́ги"
+     ],
+     "en": "girlfriends"
+    },
+    {
+     "prompt": "день → ___",
+     "answers": [
+      "дни"
+     ],
+     "en": "days"
+    },
+    {
+     "prompt": "фильм → ___",
+     "answers": [
+      "фи́льмы"
+     ],
+     "en": "films"
+    },
+    {
+     "prompt": "брат → ___",
+     "answers": [
+      "бра́тья"
+     ],
+     "en": "brothers"
+    },
+    {
+     "prompt": "у́лица → ___",
+     "answers": [
+      "у́лицы"
+     ],
+     "en": "streets"
+    },
+    {
+     "prompt": "ме́сто → ___",
+     "answers": [
+      "места́"
+     ],
+     "en": "places"
+    },
+    {
+     "prompt": "командиро́вка → ___",
+     "answers": [
+      "командиро́вки"
+     ],
+     "en": "business trips"
+    },
+    {
+     "prompt": "су́мка → ___",
+     "answers": [
+      "су́мки"
+     ],
+     "en": "bags"
+    },
+    {
+     "prompt": "но́вость → ___",
+     "answers": [
+      "но́вости"
+     ],
+     "en": "news items"
+    },
+    {
+     "prompt": "музе́й → ___",
+     "answers": [
+      "музе́и"
+     ],
+     "en": "museums"
+    },
+    {
+     "prompt": "маши́на → ___",
+     "answers": [
+      "маши́ны"
+     ],
+     "en": "cars"
+    },
+    {
+     "prompt": "пра́вило → ___",
+     "answers": [
+      "пра́вила"
+     ],
+     "en": "rules"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "page": 63,
+   "instruction": "ОН, ОНА, ОНО или ОНИ? Choose the pronoun that replaces each noun.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "музе́и",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "museums – they"
+    },
+    {
+     "prompt": "слова́",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "words – they"
+    },
+    {
+     "prompt": "ры́нок",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "market – he/it"
+    },
+    {
+     "prompt": "да́ча",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "она"
+     ],
+     "en": "summer cottage – she/it"
+    },
+    {
+     "prompt": "друг",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "friend – he"
+    },
+    {
+     "prompt": "друзья́",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "friends – they"
+    },
+    {
+     "prompt": "дела́",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "affairs – they"
+    },
+    {
+     "prompt": "мужчи́на",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "man – he"
+    },
+    {
+     "prompt": "де́ло",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "оно"
+     ],
+     "en": "matter – it"
+    },
+    {
+     "prompt": "Москва́",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "она"
+     ],
+     "en": "Moscow – it (feminine)"
+    },
+    {
+     "prompt": "Ло́ндон",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "London – it (masculine)"
+    },
+    {
+     "prompt": "шофёр",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "driver – he"
+    },
+    {
+     "prompt": "зада́ния",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "tasks – they"
+    },
+    {
+     "prompt": "но́вость",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "она"
+     ],
+     "en": "news item – it (feminine)"
+    },
+    {
+     "prompt": "права́",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "driving licence – they"
+    },
+    {
+     "prompt": "чай",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "tea – it (masculine)"
+    },
+    {
+     "prompt": "о́бувь",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "она"
+     ],
+     "en": "shoes – it (feminine)"
+    },
+    {
+     "prompt": "оде́жда",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "она"
+     ],
+     "en": "clothing – it (feminine)"
+    },
+    {
+     "prompt": "де́ти",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "children – they"
+    },
+    {
+     "prompt": "пра́во",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "оно"
+     ],
+     "en": "right – it (neuter)"
+    },
+    {
+     "prompt": "ба́бушка",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "она"
+     ],
+     "en": "grandmother – she"
+    },
+    {
+     "prompt": "де́душка",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "grandfather – he"
+    },
+    {
+     "prompt": "вре́мя",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "оно"
+     ],
+     "en": "time – it (neuter)"
+    },
+    {
+     "prompt": "день",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "day – it (masculine)"
+    },
+    {
+     "prompt": "часы́",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "watch – they"
+    },
+    {
+     "prompt": "ме́сто",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "оно"
+     ],
+     "en": "place – it (neuter)"
+    },
+    {
+     "prompt": "бра́тья",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "brothers – they"
+    },
+    {
+     "prompt": "дождь",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "он"
+     ],
+     "en": "rain – it (masculine)"
+    },
+    {
+     "prompt": "дни",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "days – they"
+    },
+    {
+     "prompt": "очки́",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "они"
+     ],
+     "en": "glasses – they"
+    },
+    {
+     "prompt": "у́тро",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "оно"
+     ],
+     "en": "morning – it (neuter)"
+    },
+    {
+     "prompt": "ночь",
+     "options": [
+      "он",
+      "она",
+      "оно",
+      "они"
+     ],
+     "answers": [
+      "она"
+     ],
+     "en": "night – it (feminine)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "page": 63,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Как ___ (Вы) зову́т? – ___ (Я) зову́т Никола́й. А ___ (Вы)? – Ири́на.",
+     "answers": [
+      "Вас / Меня́ / Вас"
+     ],
+     "en": "What is your name? – My name is Nikolai. And yours? – Irina."
+    },
+    {
+     "prompt": "Света́, почему́ ты ___ (я) не слу́шаешь?",
+     "answers": [
+      "меня́"
+     ],
+     "en": "Sveta, why aren't you listening to me?"
+    },
+    {
+     "prompt": "Где Мари́на? – Не зна́ю. А что? – ___ (Она́) спра́шивает дире́ктор.",
+     "answers": [
+      "Её"
+     ],
+     "en": "Where is Marina? – I don't know. Why? – The director is asking for her."
+    },
+    {
+     "prompt": "Кто вы? – Мы студе́нты. – Как ___ (вы) зову́т? – ___ (Я) зову́т То́мас, а ___ (он) зову́т Ри́чард.",
+     "answers": [
+      "вас / Меня́ / его́"
+     ],
+     "en": "Who are you? – We are students. – What are your names? – My name is Thomas and his name is Richard."
+    },
+    {
+     "prompt": "Э́то секрета́рь. ___ (Она́) зову́т Ви́ка.",
+     "answers": [
+      "Её"
+     ],
+     "en": "This is the secretary. Her name is Vika."
+    },
+    {
+     "prompt": "Ты ___ (он) зна́ешь? – Да, зна́ю. ___ (Он) зову́т Ива́н. Он шофёр.",
+     "answers": [
+      "его́ / Его́"
+     ],
+     "en": "Do you know him? – Yes, I do. His name is Ivan. He is a driver."
+    },
+    {
+     "prompt": "Она́ ___ (мы) не понима́ет.",
+     "answers": [
+      "нас"
+     ],
+     "en": "She doesn't understand us."
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "page": 65,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets (У + pronoun).",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "___ (Я) есть семья́.",
+     "answers": [
+      "У меня́"
+     ],
+     "en": "I have a family."
+    },
+    {
+     "prompt": "___ (Вы) есть да́ча? – Да, есть.",
+     "answers": [
+      "У вас",
+      "У Вас"
+     ],
+     "en": "Do you have a summer cottage? – Yes, I do."
+    },
+    {
+     "prompt": "___ (Он) есть кварти́ра.",
+     "answers": [
+      "У него́"
+     ],
+     "en": "He has an apartment."
+    },
+    {
+     "prompt": "___ (Она́) есть муж.",
+     "answers": [
+      "У неё"
+     ],
+     "en": "She has a husband."
+    },
+    {
+     "prompt": "___ (Мы) есть соба́ка.",
+     "answers": [
+      "У нас"
+     ],
+     "en": "We have a dog."
+    },
+    {
+     "prompt": "___ (Они́) есть маши́на.",
+     "answers": [
+      "У них"
+     ],
+     "en": "They have a car."
+    },
+    {
+     "prompt": "___ (Вы) есть пробле́ма, а ___ (мы) есть реше́ние.",
+     "answers": [
+      "У Вас / у нас",
+      "У вас / у нас"
+     ],
+     "en": "You have a problem, and we have a solution."
+    },
+    {
+     "prompt": "___ (Ты) сего́дня есть трениро́вка? – Да, есть.",
+     "answers": [
+      "У тебя́"
+     ],
+     "en": "Do you have a training session today? – Yes, I do."
+    },
+    {
+     "prompt": "___ (Он) есть жена́.",
+     "answers": [
+      "У него́"
+     ],
+     "en": "He has a wife."
+    },
+    {
+     "prompt": "___ (Ты) есть права́? – Да, есть.",
+     "answers": [
+      "У тебя́"
+     ],
+     "en": "Do you have a driving licence? – Yes, I do."
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "page": 65,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "___ студе́нт?",
+     "options": [
+      "Ты",
+      "У тебя́",
+      "Тебя́"
+     ],
+     "answers": [
+      "Ты"
+     ],
+     "en": "Are you a student?"
+    },
+    {
+     "prompt": "Как ___ зову́т?",
+     "options": [
+      "ты",
+      "у тебя́",
+      "тебя́"
+     ],
+     "answers": [
+      "тебя́"
+     ],
+     "en": "What is your name?"
+    },
+    {
+     "prompt": "___ есть ко́шка?",
+     "options": [
+      "Тебя́",
+      "У тебя́",
+      "Ты"
+     ],
+     "answers": [
+      "У тебя́"
+     ],
+     "en": "Do you have a cat?"
+    },
+    {
+     "prompt": "___ есть кварти́ра.",
+     "options": [
+      "Он",
+      "У него́",
+      "Его́"
+     ],
+     "answers": [
+      "У него́"
+     ],
+     "en": "He has an apartment."
+    },
+    {
+     "prompt": "Ты ___ зна́ешь?",
+     "options": [
+      "у неё",
+      "она́",
+      "её"
+     ],
+     "answers": [
+      "её"
+     ],
+     "en": "Do you know her?"
+    },
+    {
+     "prompt": "Кто ___?",
+     "options": [
+      "Её",
+      "Она́",
+      "У неё"
+     ],
+     "answers": [
+      "Она́"
+     ],
+     "en": "Who is she?"
+    },
+    {
+     "prompt": "___ есть рабо́та? – Да, есть.",
+     "options": [
+      "У Вас",
+      "Вы",
+      "Вас"
+     ],
+     "answers": [
+      "У Вас"
+     ],
+     "en": "Do you have a job? – Yes, I do."
+    },
+    {
+     "prompt": "Извини́те, я ___ не понима́ю.",
+     "options": [
+      "у Вас",
+      "Вас",
+      "Вы"
+     ],
+     "answers": [
+      "Вас"
+     ],
+     "en": "Excuse me, I don't understand you."
+    },
+    {
+     "prompt": "___ изуча́ем ру́сский.",
+     "options": [
+      "Мы",
+      "Нас",
+      "У нас"
+     ],
+     "answers": [
+      "Мы"
+     ],
+     "en": "We are studying Russian."
+    },
+    {
+     "prompt": "___ есть вопро́с.",
+     "options": [
+      "Нас",
+      "У нас",
+      "Мы"
+     ],
+     "answers": [
+      "У нас"
+     ],
+     "en": "We have a question."
+    },
+    {
+     "prompt": "Ты ___ зна́ешь? – Нет.",
+     "options": [
+      "у них",
+      "они́",
+      "их"
+     ],
+     "answers": [
+      "их"
+     ],
+     "en": "Do you know them? – No."
+    },
+    {
+     "prompt": "___ есть де́ти? – Да, есть.",
+     "options": [
+      "Они́",
+      "У них",
+      "Их"
+     ],
+     "answers": [
+      "У них"
+     ],
+     "en": "Do they have children? – Yes, they do."
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "page": 67,
+   "instruction": "Choose the correct form (кто / кого / у кого).",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Извини́те, ___ есть карандаш? – У меня́.",
+     "options": [
+      "кто",
+      "кого́",
+      "у кого́"
+     ],
+     "answers": [
+      "у кого́"
+     ],
+     "en": "Excuse me, who has a pencil? – I do."
+    },
+    {
+     "prompt": "___ ты здесь зна́ешь? – То́лько тебя́.",
+     "options": [
+      "Кто",
+      "Кого́",
+      "У кого́"
+     ],
+     "answers": [
+      "Кого́"
+     ],
+     "en": "Whom do you know here? – Only you."
+    },
+    {
+     "prompt": "___ меня́ спра́шивает? – Клие́нт.",
+     "options": [
+      "Кто",
+      "Кого́",
+      "У кого́"
+     ],
+     "answers": [
+      "Кто"
+     ],
+     "en": "Who is asking for me? – A client."
+    },
+    {
+     "prompt": "___ она́ спра́шивает? – Вас.",
+     "options": [
+      "Кто",
+      "Кого́",
+      "У кого́"
+     ],
+     "answers": [
+      "Кого́"
+     ],
+     "en": "Whom is she asking for? – You."
+    },
+    {
+     "prompt": "Ты не зна́ешь, ___ э́то? – Э́то секрета́рь.",
+     "options": [
+      "кто",
+      "кого́",
+      "у кого́"
+     ],
+     "answers": [
+      "кто"
+     ],
+     "en": "Do you know who this is? – This is the secretary."
+    },
+    {
+     "prompt": "___ есть вопро́сы? – У нас.",
+     "options": [
+      "кто",
+      "кого́",
+      "у кого́"
+     ],
+     "answers": [
+      "у кого́"
+     ],
+     "en": "Who has questions? – We do."
+    },
+    {
+     "prompt": "___ есть слова́рь? – У меня́.",
+     "options": [
+      "кто",
+      "кого́",
+      "у кого́"
+     ],
+     "answers": [
+      "у кого́"
+     ],
+     "en": "Who has a dictionary? – I do."
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "page": 69,
+   "instruction": "Complete the task according to the model: repeat the pronoun form from the first question in the short question А …?",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Как тебя́ зову́т? – Меня́ зову́т Ли́за, а ___ ?",
+     "answers": [
+      "тебя́"
+     ],
+     "en": "What's your name? – My name is Liza, and yours?"
+    },
+    {
+     "prompt": "У тебя́ есть маши́на? – Да, есть. А ___ ?",
+     "answers": [
+      "у тебя́"
+     ],
+     "en": "Do you have a car? – Yes. And you?"
+    },
+    {
+     "prompt": "Ната́ша, кто Вы? – Я перево́дчик. А ___ ?",
+     "answers": [
+      "Вы"
+     ],
+     "en": "Natasha, who are you? – I'm a translator. And you?"
+    },
+    {
+     "prompt": "Ты его́ зна́ешь? – Нет, не зна́ю. А ___ ?",
+     "answers": [
+      "ты"
+     ],
+     "en": "Do you know him? – No, I don't. And you?"
+    },
+    {
+     "prompt": "У Вас есть права́? – У меня́ нет. А ___ ?",
+     "answers": [
+      "у Вас",
+      "у вас"
+     ],
+     "en": "Do you have a driving licence? – I don't. And you?"
+    },
+    {
+     "prompt": "Здра́вствуйте! Меня́ зову́т Андре́й, а ___ ?",
+     "answers": [
+      "Вас",
+      "вас"
+     ],
+     "en": "Hello! My name is Andrei, and yours?"
+    },
+    {
+     "prompt": "Ты сего́дня рабо́таешь? – Да, рабо́таю. А ___ ?",
+     "answers": [
+      "ты"
+     ],
+     "en": "Are you working today? – Yes. And you?"
+    },
+    {
+     "prompt": "У тебя́ есть да́ча? – Нет. А ___ ?",
+     "answers": [
+      "у тебя́"
+     ],
+     "en": "Do you have a summer cottage? – No. And you?"
+    },
+    {
+     "prompt": "Ты игра́ешь в билья́рд? – Да, игра́ю. А ___ ?",
+     "answers": [
+      "ты"
+     ],
+     "en": "Do you play billiards? – Yes. And you?"
+    },
+    {
+     "prompt": "Как Вас зову́т? – Макси́м. А ___ ?",
+     "answers": [
+      "Вас",
+      "вас"
+     ],
+     "en": "What's your name? – Maxim. And yours?"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "page": 71,
+   "instruction": "Put the verbs into the Present tense.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "говори́ть: я ___",
+     "answers": [
+      "говорю́"
+     ],
+     "en": "I speak"
+    },
+    {
+     "prompt": "говори́ть: ты ___",
+     "answers": [
+      "говори́шь"
+     ],
+     "en": "you speak"
+    },
+    {
+     "prompt": "говори́ть: он / она́ ___",
+     "answers": [
+      "говори́т"
+     ],
+     "en": "he / she speaks"
+    },
+    {
+     "prompt": "говори́ть: мы ___",
+     "answers": [
+      "говори́м"
+     ],
+     "en": "we speak"
+    },
+    {
+     "prompt": "говори́ть: вы ___",
+     "answers": [
+      "говори́те"
+     ],
+     "en": "you speak (plural/formal)"
+    },
+    {
+     "prompt": "говори́ть: они́ ___",
+     "answers": [
+      "говоря́т"
+     ],
+     "en": "they speak"
+    },
+    {
+     "prompt": "кури́ть: я ___",
+     "answers": [
+      "курю́"
+     ],
+     "en": "I smoke"
+    },
+    {
+     "prompt": "кури́ть: ты ___",
+     "answers": [
+      "ку́ришь"
+     ],
+     "en": "you smoke"
+    },
+    {
+     "prompt": "кури́ть: он / она́ ___",
+     "answers": [
+      "ку́рит"
+     ],
+     "en": "he / she smokes"
+    },
+    {
+     "prompt": "кури́ть: мы ___",
+     "answers": [
+      "ку́рим"
+     ],
+     "en": "we smoke"
+    },
+    {
+     "prompt": "кури́ть: вы ___",
+     "answers": [
+      "ку́рите"
+     ],
+     "en": "you smoke (plural/formal)"
+    },
+    {
+     "prompt": "кури́ть: они́ ___",
+     "answers": [
+      "ку́рят"
+     ],
+     "en": "they smoke"
+    },
+    {
+     "prompt": "смотре́ть: мы ___",
+     "answers": [
+      "смо́трим"
+     ],
+     "en": "we watch"
+    },
+    {
+     "prompt": "смотре́ть: вы ___",
+     "answers": [
+      "смо́трите"
+     ],
+     "en": "you watch (plural/formal)"
+    },
+    {
+     "prompt": "смотре́ть: она́ ___",
+     "answers": [
+      "смо́трит"
+     ],
+     "en": "she watches"
+    },
+    {
+     "prompt": "смотре́ть: я ___",
+     "answers": [
+      "смотрю́"
+     ],
+     "en": "I watch"
+    },
+    {
+     "prompt": "смотре́ть: они́ ___",
+     "answers": [
+      "смо́трят"
+     ],
+     "en": "they watch"
+    },
+    {
+     "prompt": "смотре́ть: ты ___",
+     "answers": [
+      "смо́тришь"
+     ],
+     "en": "you watch"
+    },
+    {
+     "prompt": "смотре́ть: он ___",
+     "answers": [
+      "смо́трит"
+     ],
+     "en": "he watches"
+    },
+    {
+     "prompt": "по́мнить: они́ ___",
+     "answers": [
+      "по́мнят"
+     ],
+     "en": "they remember"
+    },
+    {
+     "prompt": "по́мнить: я ___",
+     "answers": [
+      "по́мню"
+     ],
+     "en": "I remember"
+    },
+    {
+     "prompt": "по́мнить: мы ___",
+     "answers": [
+      "по́мним"
+     ],
+     "en": "we remember"
+    },
+    {
+     "prompt": "по́мнить: ты ___",
+     "answers": [
+      "по́мнишь"
+     ],
+     "en": "you remember"
+    },
+    {
+     "prompt": "по́мнить: вы ___",
+     "answers": [
+      "по́мните"
+     ],
+     "en": "you remember (plural/formal)"
+    },
+    {
+     "prompt": "по́мнить: он ___",
+     "answers": [
+      "по́мнит"
+     ],
+     "en": "he remembers"
+    },
+    {
+     "prompt": "по́мнить: она́ ___",
+     "answers": [
+      "по́мнит"
+     ],
+     "en": "she remembers"
+    },
+    {
+     "prompt": "де́лать: я ___",
+     "answers": [
+      "де́лаю"
+     ],
+     "en": "I do"
+    },
+    {
+     "prompt": "де́лать: он ___",
+     "answers": [
+      "де́лает"
+     ],
+     "en": "he does"
+    },
+    {
+     "prompt": "де́лать: они́ ___",
+     "answers": [
+      "де́лают"
+     ],
+     "en": "they do"
+    },
+    {
+     "prompt": "стро́ить: я ___",
+     "answers": [
+      "стро́ю"
+     ],
+     "en": "I build"
+    },
+    {
+     "prompt": "стро́ить: он ___",
+     "answers": [
+      "стро́ит"
+     ],
+     "en": "he builds"
+    },
+    {
+     "prompt": "стро́ить: они́ ___",
+     "answers": [
+      "стро́ят"
+     ],
+     "en": "they build"
+    },
+    {
+     "prompt": "чита́ть: я ___",
+     "answers": [
+      "чита́ю"
+     ],
+     "en": "I read"
+    },
+    {
+     "prompt": "чита́ть: он ___",
+     "answers": [
+      "чита́ет"
+     ],
+     "en": "he reads"
+    },
+    {
+     "prompt": "чита́ть: они́ ___",
+     "answers": [
+      "чита́ют"
+     ],
+     "en": "they read"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "page": 72,
+   "instruction": "Choose the correct verb ending.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "Ты говор___ по-ру́сски?",
+     "options": [
+      "-ишь",
+      "-ите",
+      "-им"
+     ],
+     "answers": [
+      "-ишь"
+     ],
+     "en": "Do you speak Russian?"
+    },
+    {
+     "prompt": "Вы кур___ ?",
+     "options": [
+      "-им",
+      "-ишь",
+      "-ите"
+     ],
+     "answers": [
+      "-ите"
+     ],
+     "en": "Do you smoke?"
+    },
+    {
+     "prompt": "Ната́ша смотр___ фильм.",
+     "options": [
+      "-ит",
+      "-ят",
+      "-ите"
+     ],
+     "answers": [
+      "-ит"
+     ],
+     "en": "Natasha is watching a film."
+    },
+    {
+     "prompt": "Вы помн___ меня́?",
+     "options": [
+      "-ишь",
+      "-ит",
+      "-ите"
+     ],
+     "answers": [
+      "-ите"
+     ],
+     "en": "Do you remember me?"
+    },
+    {
+     "prompt": "Я не кур___, а ты?",
+     "options": [
+      "-ят",
+      "-ю",
+      "-ишь"
+     ],
+     "answers": [
+      "-ю"
+     ],
+     "en": "I don't smoke, and you?"
+    },
+    {
+     "prompt": "Они́ не говор___ по-англи́йски.",
+     "options": [
+      "-ят",
+      "-им",
+      "-ю"
+     ],
+     "answers": [
+      "-ят"
+     ],
+     "en": "They don't speak English."
+    },
+    {
+     "prompt": "Мы смотр___ телеви́зор.",
+     "options": [
+      "-им",
+      "-ите",
+      "-ит"
+     ],
+     "answers": [
+      "-им"
+     ],
+     "en": "We are watching TV."
+    },
+    {
+     "prompt": "Ты говор___ по-ру́сски?",
+     "options": [
+      "-ит",
+      "-ешь",
+      "-ишь"
+     ],
+     "answers": [
+      "-ишь"
+     ],
+     "en": "Do you speak Russian?"
+    },
+    {
+     "prompt": "Макси́м покупа___ ди́ски.",
+     "options": [
+      "-ет",
+      "-ит",
+      "-ят"
+     ],
+     "answers": [
+      "-ет"
+     ],
+     "en": "Maxim is buying discs."
+    },
+    {
+     "prompt": "Вы зна___, кто э́то?",
+     "options": [
+      "-ите",
+      "-ют",
+      "-ете"
+     ],
+     "answers": [
+      "-ете"
+     ],
+     "en": "Do you know who this is?"
+    },
+    {
+     "prompt": "Мы игра___ в футбо́л.",
+     "options": [
+      "-ем",
+      "-им",
+      "-ют"
+     ],
+     "answers": [
+      "-ем"
+     ],
+     "en": "We are playing football."
+    },
+    {
+     "prompt": "Михаи́л и Татья́на завтрака___ .",
+     "options": [
+      "-ю",
+      "-ят",
+      "-ют"
+     ],
+     "answers": [
+      "-ют"
+     ],
+     "en": "Mikhail and Tatyana are having breakfast."
+    },
+    {
+     "prompt": "Она́ смотр___ фильм.",
+     "options": [
+      "-ю",
+      "-ем",
+      "-ит"
+     ],
+     "answers": [
+      "-ит"
+     ],
+     "en": "She is watching a film."
+    },
+    {
+     "prompt": "Что ты дела___ ?",
+     "options": [
+      "-ете",
+      "-ешь",
+      "-ишь"
+     ],
+     "answers": [
+      "-ешь"
+     ],
+     "en": "What are you doing?"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "page": 73,
+   "instruction": "Fill in the blanks with the correct form of the verbs in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Что ___ (де́лать) Анто́н? – Он ___ (кури́ть).",
+     "answers": [
+      "де́лает / ку́рит"
+     ],
+     "en": "What is Anton doing? – He is smoking."
+    },
+    {
+     "prompt": "Света́ и О́ля ___ (гуля́ть).",
+     "answers": [
+      "гуля́ют"
+     ],
+     "en": "Sveta and Olya are walking."
+    },
+    {
+     "prompt": "Мы ___ (смотре́ть) телеви́зор.",
+     "answers": [
+      "смо́трим"
+     ],
+     "en": "We are watching TV."
+    },
+    {
+     "prompt": "Джон ___ (говори́ть) по-ру́сски?",
+     "answers": [
+      "говори́т"
+     ],
+     "en": "Does John speak Russian?"
+    },
+    {
+     "prompt": "Сейча́с переры́в. Мы ___ (отдыха́ть). То́мас ___ (кури́ть). Джон и Ла́риса ___ (говори́ть).",
+     "answers": [
+      "отдыха́ем / ку́рит / говоря́т"
+     ],
+     "en": "It's a break now. We are resting. Thomas is smoking. John and Larisa are talking."
+    },
+    {
+     "prompt": "Ты ___ (кури́ть)? – Нет, я не ___ (кури́ть).",
+     "answers": [
+      "ку́ришь / курю́"
+     ],
+     "en": "Do you smoke? – No, I don't smoke."
+    },
+    {
+     "prompt": "Ба́бушка ___ (слу́шать) ра́дио.",
+     "answers": [
+      "слу́шает"
+     ],
+     "en": "Grandmother is listening to the radio."
+    },
+    {
+     "prompt": "Вы меня́ не ___ (по́мнить)? – Извини́те, не ___ (по́мнить).",
+     "answers": [
+      "по́мните / по́мню"
+     ],
+     "en": "Don't you remember me? – Sorry, I don't."
+    },
+    {
+     "prompt": "Извини́те, я вас не ___ (понима́ть). Я не ___ (говори́ть) по-ру́сски.",
+     "answers": [
+      "понима́ю / говорю́"
+     ],
+     "en": "Excuse me, I don't understand you. I don't speak Russian."
+    },
+    {
+     "prompt": "Что здесь ___ (стро́ить)? – Здесь ___ (стро́ить) стадио́н.",
+     "answers": [
+      "стро́ят / стро́ят"
+     ],
+     "en": "What is being built here? – A stadium is being built here."
+    },
+    {
+     "prompt": "Извини́те, но здесь не ___ (кури́ть)!",
+     "answers": [
+      "ку́рят"
+     ],
+     "en": "Excuse me, but no smoking here!"
+    },
+    {
+     "prompt": "Кто э́то? – Э́то Ната́ша. Ты не ___ (по́мнить) её?",
+     "answers": [
+      "по́мнишь"
+     ],
+     "en": "Who is this? – This is Natasha. Don't you remember her?"
+    },
+    {
+     "prompt": "Что ты ___ (чита́ть)? – Я ___ (чита́ть) рома́н.",
+     "answers": [
+      "чита́ешь / чита́ю"
+     ],
+     "en": "What are you reading? – I am reading a novel."
+    },
+    {
+     "prompt": "Что ты ___ (де́лать)? – Я ___ (смотре́ть) сериа́л «Касл».",
+     "answers": [
+      "де́лаешь / смотрю́"
+     ],
+     "en": "What are you doing? – I am watching the series «Castle»."
+    },
+    {
+     "prompt": "Вы ___ (кури́ть)? – Нет, я не ___ (кури́ть).",
+     "answers": [
+      "ку́рите / курю́"
+     ],
+     "en": "Do you smoke? – No, I don't smoke."
+    },
+    {
+     "prompt": "Что ___ (де́лать) Мари́на и Ната́ша? – Они́ ___ (смотре́ть) фотоальбо́м.",
+     "answers": [
+      "де́лают / смо́трят"
+     ],
+     "en": "What are Marina and Natasha doing? – They are looking at a photo album."
+    },
+    {
+     "prompt": "Извини́те, я не ___ (по́мнить), как вас зову́т.",
+     "answers": [
+      "по́мню"
+     ],
+     "en": "Excuse me, I don't remember your name."
+    },
+    {
+     "prompt": "Де́ти, что вы ___ (де́лать)? – Мы ___ (игра́ть) в «Ле́го». Я ___ (стро́ить) гара́ж, а Ма́ша ___ (стро́ить) дом.",
+     "answers": [
+      "де́лаете / игра́ем / стро́ю / стро́ит"
+     ],
+     "en": "Children, what are you doing? – We are playing Lego. I am building a garage and Masha is building a house."
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "page": 76,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Здесь гро́мко ___ (игра́ть) му́зыка.",
+     "answers": [
+      "игра́ет"
+     ],
+     "en": "Music is playing loudly here."
+    },
+    {
+     "prompt": "То́мас хорошо́ ___ (говори́ть) по-ру́сски.",
+     "answers": [
+      "говори́т"
+     ],
+     "en": "Thomas speaks Russian well."
+    },
+    {
+     "prompt": "Как ты э́то ___ (де́лать)? Э́то тру́дно? – Нет, э́то о́чень легко́.",
+     "answers": [
+      "де́лаешь"
+     ],
+     "en": "How do you do this? Is it difficult? – No, it's very easy."
+    },
+    {
+     "prompt": "Извини́те, Вы сли́шком бы́стро ___ (говори́ть). Я ___ (Вы) пло́хо ___ (понима́ть).",
+     "answers": [
+      "говори́те / Вас / понима́ю"
+     ],
+     "en": "Excuse me, you speak too fast. I understand you badly."
+    },
+    {
+     "prompt": "Анто́н сли́шком мно́го ___ (кури́ть).",
+     "answers": [
+      "ку́рит"
+     ],
+     "en": "Anton smokes too much."
+    },
+    {
+     "prompt": "Ты не зна́ешь, почему́ сего́дня интерне́т ___ (рабо́тать) так ме́дленно?",
+     "answers": [
+      "рабо́тает"
+     ],
+     "en": "Do you know why the internet is working so slowly today?"
+    },
+    {
+     "prompt": "Почему́ де́ти не ___ (гуля́ть)? – Потому́ что сего́дня хо́лодно.",
+     "answers": [
+      "гуля́ют"
+     ],
+     "en": "Why aren't the children walking? – Because it's cold today."
+    },
+    {
+     "prompt": "Почему́ ты ___ (говори́ть) так ти́хо?",
+     "answers": [
+      "говори́шь"
+     ],
+     "en": "Why do you speak so quietly?"
+    },
+    {
+     "prompt": "Ты ___ (игра́ть) в билья́рд? – Да, ___ (игра́ть), но о́чень пло́хо.",
+     "answers": [
+      "игра́ешь / игра́ю"
+     ],
+     "en": "Do you play billiards? – Yes, but very badly."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то Ива́н. Я ___ (он) хорошо́ ___ (знать). Мы вме́сте ___ (рабо́тать).",
+     "answers": [
+      "его́ / зна́ю / рабо́таем"
+     ],
+     "en": "Who is this? – This is Ivan. I know him well. We work together."
+    },
+    {
+     "prompt": "Почему́ здесь так жа́рко? – Потому́ что здесь не ___ (рабо́тать) кондицио́нер.",
+     "answers": [
+      "рабо́тает"
+     ],
+     "en": "Why is it so hot here? – Because the air-conditioner isn't working."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то секрета́рь. ___ (Она́) зову́т Мари́на. Мы вме́сте рабо́таем, но я пло́хо ___ (она́) ___ (знать).",
+     "answers": [
+      "Её / её / зна́ю"
+     ],
+     "en": "Who is this? – This is the secretary. Her name is Marina. We work together but I don't know her well."
+    },
+    {
+     "prompt": "Э́то не так тру́дно, как ты ___ (ду́мать).",
+     "answers": [
+      "ду́маешь"
+     ],
+     "en": "It's not as difficult as you think."
+    },
+    {
+     "prompt": "Я ___ (ты) о́чень хорошо́ ___ (понима́ть)!",
+     "answers": [
+      "тебя́ / понима́ю"
+     ],
+     "en": "I understand you very well!"
+    },
+    {
+     "prompt": "Ты ___ (я) внима́тельно ___ (слу́шать)?",
+     "answers": [
+      "меня́ / слу́шаешь"
+     ],
+     "en": "Are you listening to me carefully?"
+    },
+    {
+     "prompt": "Ты ___ (по́мнить) ___ (они́)? – Да, но о́чень пло́хо.",
+     "answers": [
+      "по́мнишь / их"
+     ],
+     "en": "Do you remember them? – Yes, but very badly."
+    },
+    {
+     "prompt": "Там гро́мко ___ (игра́ть) му́зыка.",
+     "answers": [
+      "игра́ет"
+     ],
+     "en": "Music is playing loudly there."
+    },
+    {
+     "prompt": "Сейча́с де́ти сли́шком мно́го ___ (смотре́ть) телеви́зор и сли́шком ма́ло ___ (чита́ть) кни́ги. Э́то о́чень пло́хо.",
+     "answers": [
+      "смо́трят / чита́ют"
+     ],
+     "en": "Nowadays children watch too much TV and read too few books. It's very bad."
+    },
+    {
+     "prompt": "Мы сейча́с ___ (покупа́ть) дом. – Э́то до́рого? – Нет, не о́чень до́рого.",
+     "answers": [
+      "покупа́ем"
+     ],
+     "en": "We are buying a house now. – Is it expensive? – No, not very."
+    },
+    {
+     "prompt": "Что ты ___ (смотре́ть)? – Фильм «Тури́ст». – И как? – О́чень интере́сно. Там ___ (игра́ть) Джо́нни Депп и Андже́лина Джо́ли.",
+     "answers": [
+      "смо́тришь / игра́ют"
+     ],
+     "en": "What are you watching? – The film «The Tourist». – And how is it? – Very interesting. Johnny Depp and Angelina Jolie act in it."
+    },
+    {
+     "prompt": "Ната́ша пло́хо ___ (игра́ть) в ша́хматы.",
+     "answers": [
+      "игра́ет"
+     ],
+     "en": "Natasha plays chess badly."
+    },
+    {
+     "prompt": "И́горь бизнесме́н. Он мно́го ___ (рабо́тать) и ма́ло ___ (отдыха́ть).",
+     "answers": [
+      "рабо́тает / отдыха́ет"
+     ],
+     "en": "Igor is a businessman. He works a lot and rests little."
+    },
+    {
+     "prompt": "Ты пло́хо ___ (понима́ть), потому́ что невнима́тельно ___ (слу́шать).",
+     "answers": [
+      "понима́ешь / слу́шаешь"
+     ],
+     "en": "You understand badly because you don't listen carefully."
+    },
+    {
+     "prompt": "Ты ___ (игра́ть) в префера́нс? – Да, ___ (игра́ть), но пло́хо ___ (по́мнить) пра́вила.",
+     "answers": [
+      "игра́ешь / игра́ю / по́мню"
+     ],
+     "en": "Do you play preference? – Yes, but I remember the rules badly."
+    },
+    {
+     "prompt": "Ты не ___ (по́мнить), как по-ру́сски «Who do…»? – «Кого́…». – Спаси́бо!",
+     "answers": [
+      "по́мнишь"
+     ],
+     "en": "Don't you remember how to say «Who do…» in Russian? – «Кого…». – Thanks!"
+    },
+    {
+     "prompt": "Ты ___ (я) ___ (понима́ть)? – Если ты ___ (говори́ть) ме́дленно, я ___ (понима́ть).",
+     "answers": [
+      "меня́ / понима́ешь / говори́шь / понима́ю"
+     ],
+     "en": "Do you understand me? – If you speak slowly, I understand."
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "page": 78,
+   "instruction": "Choose the correct form.",
+   "type": "choice",
+   "items": [
+    {
+     "prompt": "То́мас хорошо́ говори́т ___ .",
+     "options": [
+      "ру́сский",
+      "по-ру́сски"
+     ],
+     "answers": [
+      "по-ру́сски"
+     ],
+     "en": "Thomas speaks Russian well."
+    },
+    {
+     "prompt": "Я немно́го чита́ю ___ .",
+     "options": [
+      "францу́зский",
+      "по-францу́зски"
+     ],
+     "answers": [
+      "по-францу́зски"
+     ],
+     "en": "I read a little French."
+    },
+    {
+     "prompt": "Никола́й изуча́ет ___ .",
+     "options": [
+      "англи́йский",
+      "по-англи́йски"
+     ],
+     "answers": [
+      "англи́йский"
+     ],
+     "en": "Nikolai is studying English."
+    },
+    {
+     "prompt": "Извини́те, я не понима́ю ___ .",
+     "options": [
+      "кита́йский",
+      "по-кита́йски"
+     ],
+     "answers": [
+      "по-кита́йски"
+     ],
+     "en": "Excuse me, I don't understand Chinese."
+    },
+    {
+     "prompt": "Вы говори́те ___ ? – Нет, не говорю́, но немно́го понима́ю.",
+     "options": [
+      "неме́цкий",
+      "по-неме́цки"
+     ],
+     "answers": [
+      "по-неме́цки"
+     ],
+     "en": "Do you speak German? – No, but I understand a little."
+    },
+    {
+     "prompt": "Он хорошо́ зна́ет ___ .",
+     "options": [
+      "англи́йский",
+      "по-англи́йски"
+     ],
+     "answers": [
+      "англи́йский"
+     ],
+     "en": "He knows English well."
+    },
+    {
+     "prompt": "Джон чита́ет ___ .",
+     "options": [
+      "ру́сский",
+      "по-ру́сски"
+     ],
+     "answers": [
+      "по-ру́сски"
+     ],
+     "en": "John reads Russian."
+    },
+    {
+     "prompt": "Мы изуча́ем ___ .",
+     "options": [
+      "япо́нский",
+      "по-япо́нски"
+     ],
+     "answers": [
+      "япо́нский"
+     ],
+     "en": "We are studying Japanese."
+    },
+    {
+     "prompt": "Он не зна́ет ___ .",
+     "options": [
+      "неме́цкий",
+      "по-неме́цки"
+     ],
+     "answers": [
+      "неме́цкий"
+     ],
+     "en": "He doesn't know German."
+    },
+    {
+     "prompt": "Ната́ша пло́хо понима́ет ___ .",
+     "options": [
+      "францу́зский",
+      "по-францу́зски"
+     ],
+     "answers": [
+      "по-францу́зски"
+     ],
+     "en": "Natasha understands French badly."
+    },
+    {
+     "prompt": "Ты ___ по-испа́нски?",
+     "options": [
+      "говори́шь",
+      "зна́ешь"
+     ],
+     "answers": [
+      "говори́шь"
+     ],
+     "en": "Do you speak Spanish?"
+    },
+    {
+     "prompt": "Он ___ неме́цкий.",
+     "options": [
+      "понима́ет",
+      "изуча́ет"
+     ],
+     "answers": [
+      "изуча́ет"
+     ],
+     "en": "He is studying German."
+    },
+    {
+     "prompt": "Мари́на хорошо́ ___ францу́зский.",
+     "options": [
+      "зна́ет",
+      "говори́т"
+     ],
+     "answers": [
+      "зна́ет"
+     ],
+     "en": "Marina knows French well."
+    },
+    {
+     "prompt": "Он не ___ по-кита́йски.",
+     "options": [
+      "понима́ет",
+      "изуча́ет"
+     ],
+     "answers": [
+      "понима́ет"
+     ],
+     "en": "He doesn't understand Chinese."
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "page": 79,
+   "instruction": "Fill in the blanks with the correct form of the words in the brackets.",
+   "type": "fill",
+   "items": [
+    {
+     "prompt": "Ната́ша, ___ (ты) сего́дня есть трениро́вка? – Да, есть.",
+     "answers": [
+      "у тебя́"
+     ],
+     "en": "Natasha, do you have a training session today? – Yes, I do."
+    },
+    {
+     "prompt": "Э́то Ви́ктор. ___ (Он) есть жена́. ___ (Она́) зову́т Мари́на.",
+     "answers": [
+      "У него́ / Её"
+     ],
+     "en": "This is Viktor. He has a wife. Her name is Marina."
+    },
+    {
+     "prompt": "Извини́те, Вы сли́шком бы́стро ___ (говори́ть). Я пло́хо ___ (Вы) ___ (понима́ть).",
+     "answers": [
+      "говори́те / Вас / понима́ю"
+     ],
+     "en": "Excuse me, you speak too fast. I understand you badly."
+    },
+    {
+     "prompt": "Э́то Никола́й и Окса́на. Они́ муж и жена́. – ___ (Они́) есть де́ти? – Да, есть. Сын и до́чка. ___ (Они́) зову́т Андре́й и Ма́ша.",
+     "answers": [
+      "У них / Их"
+     ],
+     "en": "This is Nikolai and Oksana. They are husband and wife. – Do they have children? – Yes, a son and a daughter. Their names are Andrei and Masha."
+    },
+    {
+     "prompt": "___ (Я) есть маши́на. А ___ (Вы)?",
+     "answers": [
+      "У меня́ / у Вас",
+      "У меня́ / у вас"
+     ],
+     "en": "I have a car. And you?"
+    },
+    {
+     "prompt": "Ната́ша сейча́с ___ (изуча́ть) ___ (испа́нский / по-испа́нски).",
+     "answers": [
+      "изуча́ет / испа́нский"
+     ],
+     "en": "Natasha is studying Spanish now."
+    },
+    {
+     "prompt": "Я ___ (понима́ть), но пло́хо ___ (говори́ть) ___ (англи́йский / по-англи́йски).",
+     "answers": [
+      "понима́ю / говорю́ / по-англи́йски"
+     ],
+     "en": "I understand, but speak English badly."
+    },
+    {
+     "prompt": "___ (Мы) сего́дня есть экску́рсия? – Да, есть.",
+     "answers": [
+      "У нас"
+     ],
+     "en": "Do we have an excursion today? – Yes, we do."
+    },
+    {
+     "prompt": "Э́то Ната́ша. Она́ студе́нтка. ___ (Она́) есть сестра́. ___ (Она́) зову́т Ви́ка. Ви́ка то́же студе́нтка.",
+     "answers": [
+      "У неё / Её"
+     ],
+     "en": "This is Natasha. She is a student. She has a sister. Her name is Vika. Vika is a student too."
+    },
+    {
+     "prompt": "Пётр Ива́нович! ___ (Мы) есть вопро́с! Как по-англи́йски «Сего́дня жа́рко»? – «It's hot today». – Спаси́бо!",
+     "answers": [
+      "У нас"
+     ],
+     "en": "Pyotr Ivanovich! We have a question! How do you say «Сегодня жарко» in English?"
+    },
+    {
+     "prompt": "___ (Я) есть попуга́й. ___ (Он) зову́т Ке́ша. – Он ___ (говори́ть)? – Да! – И ты ___ (он) ___ (понима́ть)? – Да, ___ (понима́ть).",
+     "answers": [
+      "У меня́ / Его́ / говори́т / его́ / понима́ешь / понима́ю"
+     ],
+     "en": "I have a parrot. His name is Kesha. – Does he talk? – Yes! – And do you understand him? – Yes, I do."
+    },
+    {
+     "prompt": "Кто э́то? – Э́то Ната́ша. Ты ___ (она́) не ___ (по́мнить)? – Нет, не ___ (по́мнить).",
+     "answers": [
+      "её / по́мнишь / по́мню",
+      "Её / по́мнишь / по́мню"
+     ],
+     "en": "Who is this? – This is Natasha. Don't you remember her? – No, I don't."
+    },
+    {
+     "prompt": "___ (Я) зову́т Никола́й. А ___ (Вы)?",
+     "answers": [
+      "Меня́ / Вас"
+     ],
+     "en": "My name is Nikolai. And yours?"
+    },
+    {
+     "prompt": "Извини́те, ___ (кто) есть ру́чка? – ___ (Я). Вот, пожа́луйста.",
+     "answers": [
+      "у кого́ / У меня́"
+     ],
+     "en": "Excuse me, who has a pen? – I do. Here you are."
+    },
+    {
+     "prompt": "Что ты ___ (де́лать)? – Я ___ (чита́ть) рома́н «А́нна Каре́нина». – Ты ___ (чита́ть) ___ (ру́сский / по-ру́сски)? – Нет, ___ (англи́йский / по-англи́йски).",
+     "answers": [
+      "де́лаешь / чита́ю / чита́ешь / по-ру́сски / по-англи́йски"
+     ],
+     "en": "What are you doing? – I am reading the novel «Anna Karenina». – Do you read in Russian? – No, in English."
+    },
+    {
+     "prompt": "Вы ___ (они́) ___ (по́мнить)? – Нет. А кто э́то?",
+     "answers": [
+      "Их / по́мните"
+     ],
+     "en": "Do you remember them? – No. And who are they?"
+    },
+    {
+     "prompt": "___ (Кто) ты здесь зна́ешь? – То́лько ___ (ты).",
+     "answers": [
+      "Кого́ / тебя́"
+     ],
+     "en": "Whom do you know here? – Only you."
+    },
+    {
+     "prompt": "___ (Вы) есть пробле́ма, а ___ (мы) есть реше́ние!",
+     "answers": [
+      "У вас / у нас",
+      "У Вас / у нас"
+     ],
+     "en": "You have a problem, and we have a solution!"
+    }
+   ]
+  }
+ ]
+}

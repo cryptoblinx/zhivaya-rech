@@ -1,0 +1,1158 @@
+{
+ "id": "tolstoy-23",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 169,
+ "titleRu": "Ста́рый дед и вну́чек",
+ "titleEn": "The Old Grandfather and His Grandson",
+ "level": 3,
+ "summaryEn": "An old man becomes so frail that his son and daughter-in-law make him eat apart from the family, out of a wooden trough. Then their little boy starts making a trough of his own, for when his parents grow old.",
+ "moral": "Treat your elders as you hope to be treated yourself. Children copy what they see, and shame can bring people back to kindness.",
+ "culture": [
+  {
+   "title": "The stove and the table",
+   "text": "In a traditional Russian peasant house, the big brick stove (пе́чь) was the heart of the home. It gave heat and cooked the food, and the elderly often slept on or near it. The family sat together at the table, so being sent to eat «за пе́чкой» means being pushed out of the family circle. The story shows this cruelty very clearly."
+  },
+  {
+   "title": "Вы and ба́тюшка",
+   "text": "Miša says «вы» to his parents and calls them «ба́тюшка» and «ма́тушка». In old peasant families children addressed parents formally and respectfully, much as English once used «Father» and «Mother». Today Russian children say «ты» to their parents and use «па́па» and «ма́ма»."
+  },
+  {
+   "title": "Tolstoy's primer",
+   "text": "Tolstoy wrote this tale for his «Но́вая а́збука» (New Primer), a reading book for village children that he made in the early 1870s. Similar stories about a cruel family and a wooden trough exist in many European folk traditions, including one collected by the Brothers Grimm. Tolstoy kept the plot simple and the language plain."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Стал дед о́чень стар.",
+   "en": "The grandfather became very old.",
+   "literal": "Became grandfather very old.",
+   "note": "The verb comes first, which is common in storytelling. «Стать» + a short adjective means «to become». The short form «стар» is used as a predicate.",
+   "tokens": [
+    {
+     "t": "Стал",
+     "lemma": "стать",
+     "gloss": "became",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "дед",
+     "lemma": "дед",
+     "gloss": "grandfather, old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "о́чень",
+     "lemma": "о́чень",
+     "gloss": "very",
+     "gram": "adverb"
+    },
+    {
+     "t": "стар",
+     "lemma": "ста́рый",
+     "gloss": "old",
+     "gram": "short adjective, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Но́ги у него́ не ходи́ли, глаза́ не ви́дели, у́ши не слы́шали, зубо́в не бы́ло.",
+   "en": "His legs would not walk, his eyes could not see, his ears could not hear, and he had no teeth.",
+   "literal": "Legs at him not walked, eyes not saw, ears not heard, of-teeth not was.",
+   "note": "«У него» + noun is the «у меня есть» pattern: the legs, eyes and ears «are at him». «Зубо́в не бы́ло» uses the genitive after a negated «to be»: «there were no teeth».",
+   "tokens": [
+    {
+     "t": "Но́ги",
+     "lemma": "нога́",
+     "gloss": "legs",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by (here: he has)",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ходи́ли",
+     "lemma": "ходи́ть",
+     "gloss": "walked",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "глаза́",
+     "lemma": "глаз",
+     "gloss": "eyes",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ви́дели",
+     "lemma": "ви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "у́ши",
+     "lemma": "у́хо",
+     "gloss": "ears",
+     "gram": "noun, neut., nominative pl"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "слы́шали",
+     "lemma": "слы́шать",
+     "gloss": "heard",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "зубо́в",
+     "lemma": "зуб",
+     "gloss": "teeth",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was (there were)",
+     "gram": "verb, past, neut."
+    }
+   ]
+  },
+  {
+   "ru": "И когда́ он ел, у него́ текло́ наза́д и́зо рта.",
+   "en": "And when he ate, food ran back out of his mouth.",
+   "literal": "And when he ate, at him flowed back out-of mouth.",
+   "note": "«Те́кло» is an impersonal-style neuter verb: something (the food) «flowed». The word is not stated, and English adds «food».",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ел",
+     "lemma": "есть",
+     "gloss": "ate",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "текло́",
+     "lemma": "течь",
+     "gloss": "flowed, ran",
+     "gram": "verb, past, neut."
+    },
+    {
+     "t": "наза́д",
+     "lemma": "наза́д",
+     "gloss": "back",
+     "gram": "adverb"
+    },
+    {
+     "t": "и́зо",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive (form of «из»)"
+    },
+    {
+     "t": "рта",
+     "lemma": "рот",
+     "gloss": "mouth",
+     "gram": "noun, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Сын и неве́стка переста́ли его́ за стол сажа́ть, а дава́ли ему́ обе́дать за пе́чкой.",
+   "en": "His son and daughter-in-law stopped seating him at the table, and let him eat his dinner behind the stove.",
+   "literal": "Son and daughter-in-law stopped him at table to-seat, but gave to-him to-dine behind stove.",
+   "note": "«Перестать» is followed by an imperfective infinitive (сажа́ть). «Дава́ть + dative + infinitive» means «to let someone do something». «За + accusative» means «to» or «at» the table (movement), and «за + instrumental» means «behind».",
+   "tokens": [
+    {
+     "t": "Сын",
+     "lemma": "сын",
+     "gloss": "son",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "неве́стка",
+     "lemma": "неве́стка",
+     "gloss": "daughter-in-law",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "переста́ли",
+     "lemma": "переста́ть",
+     "gloss": "stopped",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "at, to (the table)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "стол",
+     "lemma": "стол",
+     "gloss": "table",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "сажа́ть",
+     "lemma": "сажа́ть",
+     "gloss": "to seat",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": null
+    },
+    {
+     "t": "дава́ли",
+     "lemma": "дава́ть",
+     "gloss": "gave, let",
+     "gram": "verb, past, plural"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "him, to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "обе́дать",
+     "lemma": "обе́дать",
+     "gloss": "to have dinner",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "behind",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "пе́чкой",
+     "lemma": "пе́чка",
+     "gloss": "stove (big peasant stove)",
+     "gram": "noun, fem., instrumental sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Снесли́ ему́ раз обе́дать в ча́шке.",
+   "en": "Once they brought him his dinner in a bowl.",
+   "literal": "Carried to-him once to-dine in bowl.",
+   "note": "There is no subject: the plural verb means «they» or «someone». «Раз» here means «once, one time». «В ча́шке» is the prepositional case: «in a bowl».",
+   "tokens": [
+    {
+     "t": "Снесли́",
+     "lemma": "снести́",
+     "gloss": "carried (over), brought",
+     "gram": "verb, past, plural, perfective",
+     "old": true
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "once, one time",
+     "gram": "noun used as adverb"
+    },
+    {
+     "t": "обе́дать",
+     "lemma": "обе́дать",
+     "gloss": "to dine (his dinner)",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ча́шке",
+     "lemma": "ча́шка",
+     "gloss": "bowl, cup",
+     "gram": "noun, fem., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он хоте́л её подви́нуть, да урони́л и разби́л.",
+   "en": "He wanted to move it, but he dropped it and broke it.",
+   "literal": "He wanted it to-move, but dropped and broke.",
+   "note": "Here «да» is an old colloquial «but, and». «Подви́нуть», «урони́ть» and «разби́ть» are perfective verbs, which describe single, completed actions. The original text spells «её» as «ее».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "хоте́л",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "it (the bowl)",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "подви́нуть",
+     "lemma": "подви́нуть",
+     "gloss": "to move, to push",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "but, and",
+     "gram": "conjunction (colloquial)",
+     "old": true
+    },
+    {
+     "t": "урони́л",
+     "lemma": "урони́ть",
+     "gloss": "dropped",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "разби́л",
+     "lemma": "разби́ть",
+     "gloss": "broke",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Неве́стка ста́ла брани́ть старика́ за то, что он им всё в до́ме по́ртит и ча́шки бьёт, и сказа́ла, что тепе́рь она́ ему́ бу́дет дава́ть обе́дать в лоха́нке.",
+   "en": "The daughter-in-law began to scold the old man for spoiling everything in the house and breaking their bowls, and said that from now on she would give him his dinner in a trough.",
+   "literal": "Daughter-in-law began to-scold old-man for that, that he to-them everything in house spoils and bowls breaks, and said, that now she to-him will give to-dine in trough.",
+   "note": "«За то, что» means «for the fact that». The present tense «по́ртит… бьёт» reports what she said, as it would be in direct speech. «Бу́дет дава́ть» is the imperfective future: «will be giving». The original spells «всё» as «все» and «бьёт» as «бьет».",
+   "tokens": [
+    {
+     "t": "Неве́стка",
+     "lemma": "неве́стка",
+     "gloss": "daughter-in-law",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "брани́ть",
+     "lemma": "брани́ть",
+     "gloss": "to scold",
+     "gram": "verb, infinitive, imperfective",
+     "old": true
+    },
+    {
+     "t": "старика́",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that (the fact)",
+     "gram": "pronoun, accusative neut."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "им",
+     "lemma": "они́",
+     "gloss": "to them, for them",
+     "gram": "pronoun, dative pl"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "everything",
+     "gram": "pronoun, accusative neut."
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "до́ме",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "по́ртит",
+     "lemma": "по́ртить",
+     "gloss": "spoils, ruins",
+     "gram": "verb, present, 3rd sg, 2nd conj."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ча́шки",
+     "lemma": "ча́шка",
+     "gloss": "bowls, cups",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "бьёт",
+     "lemma": "бить",
+     "gloss": "breaks (lit. hits)",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now, from now on",
+     "gram": "adverb"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "him, to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бу́дет",
+     "lemma": "быть",
+     "gloss": "will",
+     "gram": "verb, future, 3rd sg (auxiliary)"
+    },
+    {
+     "t": "дава́ть",
+     "lemma": "дава́ть",
+     "gloss": "to give",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "обе́дать",
+     "lemma": "обе́дать",
+     "gloss": "to dine (his dinner)",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "лоха́нке",
+     "lemma": "лоха́нка",
+     "gloss": "trough, wooden tub",
+     "gram": "noun, fem., prepositional sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Стари́к то́лько вздохну́л и ничего́ не сказа́л.",
+   "en": "The old man only sighed and said nothing.",
+   "literal": "Old-man only sighed and nothing not said.",
+   "note": "Russian uses a double negative: «ничего́ не сказа́л» is literally «nothing not said». «Ничего́» is genitive after the negated verb.",
+   "tokens": [
+    {
+     "t": "Стари́к",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only, just",
+     "gram": "particle"
+    },
+    {
+     "t": "вздохну́л",
+     "lemma": "вздохну́ть",
+     "gloss": "sighed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничто́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive (after negation)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Сидя́т раз муж с жено́й до́ма и смо́трят — сыни́шка их на полу́ доще́чками игра́ет — что́-то сла́живает.",
+   "en": "One day the husband and wife are sitting at home, watching their little son playing on the floor with some bits of board, putting something together.",
+   "literal": "Sit once husband with wife at-home and look — little-son their on floor little-boards plays — something fits-together.",
+   "note": "The present tense makes the scene vivid. «Муж с жено́й» means «husband and wife». «Игра́ть» + instrumental means «play with». «На полу́» is a special prepositional ending in -у.",
+   "tokens": [
+    {
+     "t": "Сидя́т",
+     "lemma": "сиде́ть",
+     "gloss": "are sitting",
+     "gram": "verb, present, 3rd pl, 2nd conj."
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "once, one day",
+     "gram": "noun used as adverb"
+    },
+    {
+     "t": "муж",
+     "lemma": "муж",
+     "gloss": "husband",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "жено́й",
+     "lemma": "жена́",
+     "gloss": "wife",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "до́ма",
+     "lemma": "до́ма",
+     "gloss": "at home",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "смо́трят",
+     "lemma": "смотре́ть",
+     "gloss": "look, watch",
+     "gram": "verb, present, 3rd pl, 2nd conj."
+    },
+    {
+     "t": "сыни́шка",
+     "lemma": "сыни́шка",
+     "gloss": "little son",
+     "gram": "noun, masc., nominative sg (colloquial diminutive)"
+    },
+    {
+     "t": "их",
+     "lemma": "их",
+     "gloss": "their",
+     "gram": "possessive"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "полу́",
+     "lemma": "пол",
+     "gloss": "floor",
+     "gram": "noun, masc., prepositional sg (ending -у)"
+    },
+    {
+     "t": "доще́чками",
+     "lemma": "доще́чка",
+     "gloss": "little boards, bits of plank",
+     "gram": "noun, fem., instrumental pl"
+    },
+    {
+     "t": "игра́ет",
+     "lemma": "игра́ть",
+     "gloss": "plays",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "сла́живает",
+     "lemma": "сла́живать",
+     "gloss": "fits together, assembles",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц и спроси́л: «Что ты э́то де́лаешь, Ми́ша?»",
+   "en": "The father asked: “What are you doing there, Misha?”",
+   "literal": "Father and asked: “What you this do, Misha?”",
+   "note": "In this storytelling style «и» is a filler that links events, and it is not translated. «Э́то» adds emphasis: «what is it that you're doing?». Миша is a pet form of Михаил.",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and (filler)",
+     "gram": "particle"
+    },
+    {
+     "t": "спроси́л",
+     "lemma": "спроси́ть",
+     "gloss": "asked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative sg"
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́то",
+     "gloss": "this, there (emphasis)",
+     "gram": "particle"
+    },
+    {
+     "t": "де́лаешь",
+     "lemma": "де́лать",
+     "gloss": "are doing",
+     "gram": "verb, present, 2nd sg, 1st conj."
+    },
+    {
+     "t": "Ми́ша",
+     "lemma": "Ми́ша",
+     "gloss": "Misha",
+     "gram": "name (nominative, used as address)"
+    }
+   ]
+  },
+  {
+   "ru": "А Ми́ша и говори́т: «Э́то я, ба́тюшка, лоха́нку де́лаю.",
+   "en": "And Misha says: “I'm making a trough, Papa.",
+   "literal": "And Misha and says: “This I, father, trough make.",
+   "note": "«Ба́тюшка» is an old, affectionate word for «father», used here to address him. «Э́то я… де́лаю» means «it's me who is making…».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "Ми́ша",
+     "lemma": "Ми́ша",
+     "gloss": "Misha",
+     "gram": "name, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and (filler)",
+     "gram": "particle"
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg, 2nd conj."
+    },
+    {
+     "t": "Э́то",
+     "lemma": "э́то",
+     "gloss": "this (it is)",
+     "gram": "particle"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ба́тюшка",
+     "lemma": "ба́тюшка",
+     "gloss": "father, Papa (address)",
+     "gram": "noun, masc., used as address",
+     "old": true
+    },
+    {
+     "t": "лоха́нку",
+     "lemma": "лоха́нка",
+     "gloss": "trough, wooden tub",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "де́лаю",
+     "lemma": "де́лать",
+     "gloss": "make, am making",
+     "gram": "verb, present, 1st sg, 1st conj."
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ вы с ма́тушкой ста́ры бу́дете, что́бы вас из э́той лоха́нки корми́ть».",
+   "en": "When you and Mother are old, so that I can feed you from this trough.”",
+   "literal": "When you with mother old will-be, so-that you out-of this trough to-feed.”",
+   "note": "«Вы с ма́тушкой» means «you and Mother». «Стары́ бу́дете» uses the short form of the adjective in the future. «Что́бы» + infinitive means «in order to», and the one who feeds is left unstated (Misha).",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "вы",
+     "lemma": "вы",
+     "gloss": "you (pl./formal)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ма́тушкой",
+     "lemma": "ма́тушка",
+     "gloss": "Mother, Mama",
+     "gram": "noun, fem., instrumental sg",
+     "old": true
+    },
+    {
+     "t": "ста́ры",
+     "lemma": "стар",
+     "gloss": "old",
+     "gram": "short adjective, plural",
+     "old": true
+    },
+    {
+     "t": "бу́дете",
+     "lemma": "быть",
+     "gloss": "will be",
+     "gram": "verb, future, 2nd pl"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that, in order to",
+     "gram": "conjunction"
+    },
+    {
+     "t": "вас",
+     "lemma": "вы",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "э́той",
+     "lemma": "э́тот",
+     "gloss": "this",
+     "gram": "demonstrative, fem., genitive sg"
+    },
+    {
+     "t": "лоха́нки",
+     "lemma": "лоха́нка",
+     "gloss": "trough",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "корми́ть",
+     "lemma": "корми́ть",
+     "gloss": "to feed",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Муж с жено́й погляде́ли друг на дру́га и запла́кали.",
+   "en": "The husband and wife looked at each other and burst into tears.",
+   "literal": "Husband with wife looked friend at friend and wept.",
+   "note": "«Муж с жено́й» takes a plural verb because two people are meant. «Друг на дру́га» is a fixed phrase meaning «at each other». «Запла́кать» means «to start crying».",
+   "tokens": [
+    {
+     "t": "Муж",
+     "lemma": "муж",
+     "gloss": "husband",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "жено́й",
+     "lemma": "жена́",
+     "gloss": "wife",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "погляде́ли",
+     "lemma": "погляде́ть",
+     "gloss": "looked",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "друг",
+     "lemma": "друг",
+     "gloss": "each (other)",
+     "gram": "reciprocal phrase «друг на друга»"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "дру́га",
+     "lemma": "друг",
+     "gloss": "(each) other",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "запла́кали",
+     "lemma": "запла́кать",
+     "gloss": "burst into tears",
+     "gram": "verb, past, plural, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Им ста́ло сты́дно за то, что они́ так обижа́ли старика́; и ста́ли с тех пор сажа́ть его́ за стол и уха́живать за ни́м.",
+   "en": "They felt ashamed that they had treated the old man so badly; and from then on they began to seat him at the table and to take care of him.",
+   "literal": "To-them became shameful for that, that they so offended old-man; and began from those times to-seat him at table and to-look-after behind him.",
+   "note": "«Им ста́ло сты́дно» is a dative construction: «to them it became shameful», with no subject and no «to be». «С тех пор» means «since then». «Уха́живать за» + instrumental means «to look after». After «за» the pronoun gets an н-: «за ни́м».",
+   "tokens": [
+    {
+     "t": "Им",
+     "lemma": "они́",
+     "gloss": "to them",
+     "gram": "pronoun, dative pl"
+    },
+    {
+     "t": "ста́ло",
+     "lemma": "стать",
+     "gloss": "became",
+     "gram": "verb, past, neut. (impersonal)"
+    },
+    {
+     "t": "сты́дно",
+     "lemma": "сты́дно",
+     "gloss": "ashamed",
+     "gram": "predicative adverb"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that (the fact)",
+     "gram": "pronoun, accusative neut."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so, in such a way",
+     "gram": "adverb"
+    },
+    {
+     "t": "обижа́ли",
+     "lemma": "оби́жать",
+     "gloss": "mistreated, hurt",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "старика́",
+     "lemma": "стари́к",
+     "gloss": "old man",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, since",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "those",
+     "gram": "pronoun, genitive pl"
+    },
+    {
+     "t": "пор",
+     "lemma": "пора́",
+     "gloss": "times",
+     "gram": "noun, fem., genitive pl (in «с тех пор»)"
+    },
+    {
+     "t": "сажа́ть",
+     "lemma": "сажа́ть",
+     "gloss": "to seat",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "at, to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "стол",
+     "lemma": "стол",
+     "gloss": "table",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "уха́живать",
+     "lemma": "уха́живать",
+     "gloss": "to look after, take care",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "after (look after)",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ни́м",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, instrumental (after preposition)"
+    }
+   ]
+  }
+ ],
+ "unit": 6,
+ "grammar": [
+  "Past tense (masculine, feminine, plural)",
+  "Accusative of nouns",
+  "Future tense (будете, буду)"
+ ]
+}

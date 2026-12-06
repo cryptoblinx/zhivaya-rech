@@ -1,0 +1,575 @@
+{
+ "id": "tolstoy-12",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 79,
+ "titleRu": "Лев и мышь",
+ "titleEn": "The Lion and the Mouse",
+ "level": 2,
+ "summaryEn": "A mouse wakes a sleeping lion, who catches her but lets her go after she promises to repay him. Later hunters tie the lion to a tree, and the mouse gnaws through the rope to free him.",
+ "moral": "Even the weak and small can help the strong, so never look down on anyone's promise of kindness.",
+ "culture": [
+  {
+   "title": "Tolstoy's reading books",
+   "text": "Tolstoy wrote this story for his «Азбука» (ABC Book, 1872), a set of reading primers for peasant children. He wanted simple, clear Russian and short stories with a point. Many Russians still meet his tales in early childhood or at school."
+  },
+  {
+   "title": "The fable (басня) in Russia",
+   "text": "The fable is a well-loved genre in Russia, and every schoolchild learns fables by heart. Ivan Krylov (1769–1844) is the most famous fabulist, and he adapted many of Aesop's plots, as Tolstoy does here. The animals are types: the lion is the strong king of beasts, and the mouse is the small, weak creature."
+  },
+  {
+   "title": "Lions in a Russian story",
+   "text": "Lions never lived in the wild in Russia, so they appear only in fables, fairy tales and zoos, as symbols of power. The same goes for the “king of beasts” idea, which came to Russian literature from Aesop and Western tradition. In Russian folk tales the bear usually plays that role."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Лев спал.",
+   "en": "The lion was sleeping.",
+   "literal": "Lion slept.",
+   "note": "Russian has no articles (a/the), so «лев» can be “a lion” or “the lion”. The past tense of «спать» (to sleep) is «спал» for a masculine subject.",
+   "tokens": [
+    {
+     "t": "Лев",
+     "lemma": "лев",
+     "gloss": "lion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "спал",
+     "lemma": "спать",
+     "gloss": "slept, was sleeping",
+     "gram": "verb, past, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Мышь пробежа́ла ему́ по те́лу.",
+   "en": "A mouse ran across his body.",
+   "literal": "Mouse ran-across to-him along body.",
+   "note": "Russian often uses a dative pronoun («ему́», “to him”) to show whose body it is, where English says “his”. «По» + dative means “along, over”: «по те́лу» is “over the body”. The verb «пробежа́ть» is perfective, a single completed run.",
+   "tokens": [
+    {
+     "t": "Мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "пробежа́ла",
+     "lemma": "пробежа́ть",
+     "gloss": "ran (across)",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him, his",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along, over",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "те́лу",
+     "lemma": "те́ло",
+     "gloss": "body",
+     "gram": "noun, neut., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он просну́лся и пойма́л её.",
+   "en": "He woke up and caught her.",
+   "literal": "He woke-up and caught her.",
+   "note": "«Её» is the accusative of «она́», “her”. The verbs «просну́лся» and «пойма́л» are perfective: each is a single completed action.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "просну́лся",
+     "lemma": "просну́ться",
+     "gloss": "woke up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пойма́л",
+     "lemma": "пойма́ть",
+     "gloss": "caught",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Мышь ста́ла проси́ть, что́бы он пусти́л её.",
+   "en": "The mouse began to beg him to let her go.",
+   "literal": "Mouse became to-ask, so-that he let her.",
+   "note": "«Ста́ть» + infinitive means “to begin to”. «Что́бы» + past tense expresses a wish or request: “asked that he should let (her) go”. The past tense here is not about past time, it is part of the «чтобы» construction.",
+   "tokens": [
+    {
+     "t": "Мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "ста́ла",
+     "lemma": "ста́ть",
+     "gloss": "began",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "проси́ть",
+     "lemma": "проси́ть",
+     "gloss": "to ask, to beg",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "so that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пусти́л",
+     "lemma": "пусти́ть",
+     "gloss": "let go",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ сказа́ла: «Е́сли ты меня́ пу́стишь, и я тебе́ добро́ сде́лаю».",
+   "en": "She said: “If you let me go, I will do you a good turn too.”",
+   "literal": "She said: “If you me let-go, also I to-you good will-do.”",
+   "note": "Here «и» means “also, in return”. «Пу́стишь» and «сде́лаю» are perfective verbs in the future tense. «Добро́» is a noun meaning “good, kindness”, and «сде́лать добро́» means “to do a kindness”.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "пу́стишь",
+     "lemma": "пусти́ть",
+     "gloss": "let go",
+     "gram": "verb, future, 2nd sg, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "also, too",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "добро́",
+     "lemma": "добро́",
+     "gloss": "good, kindness",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "сде́лаю",
+     "lemma": "сде́лать",
+     "gloss": "will do",
+     "gram": "verb, future, 1st sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Лев засмея́лся, что мышь обеща́ет ему́ добро́ сде́лать, и пусти́л её.",
+   "en": "The lion laughed that a mouse was promising to do him a good turn, and he let her go.",
+   "literal": "Lion laughed-out that mouse promises to-him good to-do, and let her.",
+   "note": "«Засмея́ться, что…» means “to laugh at the fact that…”. Russian keeps the present tense («обеща́ет») in reported speech, where English shifts to “was promising”. «Засмея́лся» is perfective, “burst out laughing”.",
+   "tokens": [
+    {
+     "t": "Лев",
+     "lemma": "лев",
+     "gloss": "lion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "засмея́лся",
+     "lemma": "засмея́ться",
+     "gloss": "laughed, burst out laughing",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "обеща́ет",
+     "lemma": "обеща́ть",
+     "gloss": "promises",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "добро́",
+     "lemma": "добро́",
+     "gloss": "good, kindness",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "сде́лать",
+     "lemma": "сде́лать",
+     "gloss": "to do",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пусти́л",
+     "lemma": "пусти́ть",
+     "gloss": "let go",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Пото́м охо́тники пойма́ли льва́ и привяза́ли верёвкой к де́реву.",
+   "en": "Later, hunters caught the lion and tied him to a tree with a rope.",
+   "literal": "Then hunters caught lion and tied rope to tree.",
+   "note": "«Льва́» is the accusative of «лев». For masculine animate nouns the accusative looks like the genitive. «Верёвкой» is the instrumental case, “by means of a rope”, which you haven't learned yet. «К де́реву» is «к» + dative, “to the tree”. The object “him” is left out after «привяза́ли», as it is obvious.",
+   "tokens": [
+    {
+     "t": "Пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, later",
+     "gram": "adverb"
+    },
+    {
+     "t": "охо́тники",
+     "lemma": "охо́тник",
+     "gloss": "hunters",
+     "gram": "noun, masc., nominative pl"
+    },
+    {
+     "t": "пойма́ли",
+     "lemma": "пойма́ть",
+     "gloss": "caught",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "льва́",
+     "lemma": "лев",
+     "gloss": "lion",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "привяза́ли",
+     "lemma": "привяза́ть",
+     "gloss": "tied",
+     "gram": "verb, past, pl., perfective"
+    },
+    {
+     "t": "верёвкой",
+     "lemma": "верёвка",
+     "gloss": "with a rope",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "де́реву",
+     "lemma": "де́рево",
+     "gloss": "tree",
+     "gram": "noun, neut., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мышь услыха́ла льви́ный рёв, прибежа́ла, перегры́зла верёвку и сказа́ла:",
+   "en": "The mouse heard the lion's roar, came running, gnawed through the rope and said:",
+   "literal": "Mouse heard lion's roar, ran-up, gnawed-through rope and said:",
+   "note": "Three perfective verbs in a row show a quick chain of completed actions. «Льви́ный» is an adjective meaning “lion's”, made from «лев». The prefixes tell the story: «при-» means arrival (прибежа́ть, “run to”), and «пере-» means “through” (перегры́зть, “gnaw through”).",
+   "tokens": [
+    {
+     "t": "Мышь",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "услыха́ла",
+     "lemma": "услыха́ть",
+     "gloss": "heard",
+     "gram": "verb, past, fem., perfective",
+     "old": true
+    },
+    {
+     "t": "льви́ный",
+     "lemma": "льви́ный",
+     "gloss": "lion's",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "рёв",
+     "lemma": "рёв",
+     "gloss": "roar",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "прибежа́ла",
+     "lemma": "прибежа́ть",
+     "gloss": "came running",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "перегры́зла",
+     "lemma": "перегры́зть",
+     "gloss": "gnawed through",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "верёвку",
+     "lemma": "верёвка",
+     "gloss": "rope",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "«По́мнишь, ты смея́лся, не ду́мал, что́бы я могла́ тебе́ добро́ сде́лать, а тепе́рь ви́дишь, — быва́ет и от мы́ши добро́».",
+   "en": "“Remember, you laughed, you didn't think I could do you a good turn, but now you see: kindness can come even from a mouse.”",
+   "literal": "“Remember, you laughed, not thought so-that I could to-you good to-do, but now you-see — happens even from mouse good.”",
+   "note": "«Не ду́мал, что́бы я могла́…» means “you didn't think that I could…”. After a negative «думать», «чтобы» + past tense expresses doubt. «Быва́ет» means “it happens, there is”. «От мыши́» is «от» + genitive, “from a mouse”. Here «и» means “even”, and the word order puts «добро́» last for emphasis.",
+   "tokens": [
+    {
+     "t": "По́мнишь",
+     "lemma": "по́мнить",
+     "gloss": "you remember",
+     "gram": "verb, present, 2nd sg"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "смея́лся",
+     "lemma": "смея́ться",
+     "gloss": "laughed",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ду́мал",
+     "lemma": "ду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что́бы",
+     "lemma": "что́бы",
+     "gloss": "that (+ doubt/possibility)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "могла́",
+     "lemma": "мочь",
+     "gloss": "could, was able",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "тебе́",
+     "lemma": "ты",
+     "gloss": "to you",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "добро́",
+     "lemma": "добро́",
+     "gloss": "good, kindness",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "сде́лать",
+     "lemma": "сде́лать",
+     "gloss": "to do",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "but, and",
+     "gram": null
+    },
+    {
+     "t": "тепе́рь",
+     "lemma": "тепе́рь",
+     "gloss": "now",
+     "gram": "adverb"
+    },
+    {
+     "t": "ви́дишь",
+     "lemma": "ви́деть",
+     "gloss": "you see",
+     "gram": "verb, present, 2nd sg"
+    },
+    {
+     "t": "быва́ет",
+     "lemma": "быва́ть",
+     "gloss": "happens, there is",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even",
+     "gram": null
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "мы́ши",
+     "lemma": "мышь",
+     "gloss": "mouse",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "добро́",
+     "lemma": "добро́",
+     "gloss": "good, kindness",
+     "gram": "noun, neut., nominative sg"
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense of perfective and imperfective verbs",
+  "Object forms of personal pronouns (её, меня, тебя)",
+  "Accusative of nouns (льва, верёвку, добро)",
+  "Future tense of perfective verbs (сделаю, пустишь)"
+ ]
+}

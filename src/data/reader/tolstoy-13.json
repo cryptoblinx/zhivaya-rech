@@ -1,0 +1,1205 @@
+{
+ "id": "tolstoy-13",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 186,
+ "titleRu": "Пожа́рные соба́ки",
+ "titleEn": "The Fire Dogs",
+ "level": 2,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "prefixed verbs of motion",
+  "accusative",
+  "subordinate clauses with что / когда"
+ ],
+ "summaryEn": "In London, dogs are trained to rescue children from burning houses. One dog, Bob, saves a little girl, then rushes back into the fire and comes out carrying a big doll.",
+ "moral": "Trained dogs bravely save lives. Bob was so thorough and so eager to finish his job that he even rescued a doll, which makes everyone laugh.",
+ "culture": [
+  {
+   "title": "Быль: a true story",
+   "text": "Tolstoy labels this text «быль», a word related to быть (to be). It means a story told as true, in contrast to a сказка (fairy tale). Tolstoy used the label for short factual accounts in his readers for children."
+  },
+  {
+   "title": "Tolstoy explains London",
+   "text": "In his own note Tolstoy explains that London is «the chief city of the English». He assumed that peasant children in the 1870s knew little about foreign countries, and this shows who he was writing for. The explanation is part of the original text."
+  },
+  {
+   "title": "Fires in wooden villages",
+   "text": "Fire was a constant danger in Russia, where houses in villages and many towns were built of wood. Whole streets could burn down in one night, so stories about fires and rescues were familiar and serious. Today the firefighters are called пожа́рные or пожа́рная охра́на, and the emergency number is 112."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Быва́ет ча́сто, что в города́х на пожа́рах остаю́тся де́ти в дома́х и их нельзя́ вы́тащить, потому́ что они́ от испу́га спря́чутся и молча́т, а от ды́ма нельзя́ их рассмотре́ть.",
+   "en": "It often happens that during fires in cities, children are left in the houses and cannot be pulled out, because in their fear they hide and stay silent, and because of the smoke you cannot see them.",
+   "literal": "Happens often, that in cities at fires remain children in houses and them impossible to pull out, because they from fear will hide and are silent, and from smoke impossible them to make out.",
+   "note": "Нельзя́ + infinitive is impersonal: it is impossible (or not allowed) to do something. Спря́чутся is perfective future, used here for something that typically happens.",
+   "tokens": [
+    {
+     "t": "Быва́ет",
+     "lemma": "быва́ть",
+     "gloss": "it happens",
+     "gram": "verb, present, 3rd sg., imperfective"
+    },
+    {
+     "t": "ча́сто",
+     "lemma": "часто́",
+     "gloss": "often",
+     "gram": "adverb"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "города́х",
+     "lemma": "го́род",
+     "gloss": "cities",
+     "gram": "noun, masc., prepositional pl"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "at, during",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "пожа́рах",
+     "lemma": "пожа́р",
+     "gloss": "fires",
+     "gram": "noun, masc., prepositional pl"
+    },
+    {
+     "t": "остаю́тся",
+     "lemma": "остава́ться",
+     "gloss": "remain, are left",
+     "gram": "verb, present, 3rd pl., imperfective"
+    },
+    {
+     "t": "де́ти",
+     "lemma": "де́ти",
+     "gloss": "children",
+     "gram": "noun, plural only, nominative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "дома́х",
+     "lemma": "дом",
+     "gloss": "houses",
+     "gram": "noun, masc., prepositional pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "нельзя́",
+     "lemma": "нельзя́",
+     "gloss": "it is impossible, one cannot",
+     "gram": "predicate word, impersonal"
+    },
+    {
+     "t": "вы́тащить",
+     "lemma": "вы́тащить",
+     "gloss": "to pull out",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "потому́",
+     "lemma": "потому́",
+     "gloss": "for that reason",
+     "gram": "adverb, part of потому́ что"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that (потому́ что = because)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "испу́га",
+     "lemma": "испу́г",
+     "gloss": "fright",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "спря́чутся",
+     "lemma": "спря́таться",
+     "gloss": "will hide",
+     "gram": "verb, future, 3rd pl., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "молча́т",
+     "lemma": "молча́ть",
+     "gloss": "are silent",
+     "gram": "verb, present, 3rd pl., 2nd conjugation"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "because of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ды́ма",
+     "lemma": "дым",
+     "gloss": "smoke",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "нельзя́",
+     "lemma": "нельзя́",
+     "gloss": "it is impossible",
+     "gram": "predicate word, impersonal"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "рассмотре́ть",
+     "lemma": "рассмотре́ть",
+     "gloss": "to make out, to see clearly",
+     "gram": "verb, infinitive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Для э́того в Ло́ндоне приу́чены соба́ки.",
+   "en": "For this purpose, dogs are trained in London.",
+   "literal": "For this in London are trained dogs.",
+   "note": "Приу́чены is a short passive participle: are trained. The Russian original has Tolstoy's own footnote here, explaining that London is the chief city of the English.",
+   "tokens": [
+    {
+     "t": "Для",
+     "lemma": "для",
+     "gloss": "for",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "э́того",
+     "lemma": "э́то",
+     "gloss": "this",
+     "gram": "pronoun, neuter, genitive sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "Ло́ндоне",
+     "lemma": "Ло́ндон",
+     "gloss": "London",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "приу́чены",
+     "lemma": "приу́ченный",
+     "gloss": "are trained",
+     "gram": "short passive participle, plural"
+    },
+    {
+     "t": "соба́ки",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Соба́ки э́ти живу́т с пожа́рными, и когда́ загори́тся дом, то пожа́рные посыла́ют соба́к выта́скивать дете́й.",
+   "en": "These dogs live with the firefighters, and when a house catches fire, the firefighters send the dogs to drag the children out.",
+   "literal": "Dogs these live with firefighters, and when catches fire house, then firefighters send dogs to drag out children.",
+   "note": "Загори́тся is perfective future used for a general rule (whenever a house catches fire). The word то after the когда-clause means then and is often added in Russian. Пожа́рные is an adjective used as a noun.",
+   "tokens": [
+    {
+     "t": "Соба́ки",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "э́ти",
+     "lemma": "э́тот",
+     "gloss": "these",
+     "gram": "demonstrative, plural"
+    },
+    {
+     "t": "живу́т",
+     "lemma": "жить",
+     "gloss": "live",
+     "gram": "verb, present, 3rd pl., 1st conjugation"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "пожа́рными",
+     "lemma": "пожа́рные",
+     "gloss": "firefighters",
+     "gram": "noun (adj. form), instrumental pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "загори́тся",
+     "lemma": "загоре́ться",
+     "gloss": "catches fire",
+     "gram": "verb, future, 3rd sg., perfective, reflexive"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "then",
+     "gram": "particle, answers когда́"
+    },
+    {
+     "t": "пожа́рные",
+     "lemma": "пожа́рные",
+     "gloss": "firefighters",
+     "gram": "noun (adj. form), nominative pl"
+    },
+    {
+     "t": "посыла́ют",
+     "lemma": "посыла́ть",
+     "gloss": "send",
+     "gram": "verb, present, 3rd pl., imperfective"
+    },
+    {
+     "t": "соба́к",
+     "lemma": "соба́ка",
+     "gloss": "dogs",
+     "gram": "noun, fem., accusative pl (animate)"
+    },
+    {
+     "t": "выта́скивать",
+     "lemma": "вы́таскивать",
+     "gloss": "to drag out",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "ребёнок",
+     "gloss": "children",
+     "gram": "noun, accusative pl (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Одна́ така́я соба́ка в Ло́ндоне спасла́ двена́дцать дете́й; её зва́ли Боб.",
+   "en": "One such dog in London saved twelve children; its name was Bob.",
+   "literal": "One such dog in London saved twelve children; her called Bob.",
+   "note": "Её зва́ли Боб is an impersonal «they» construction: literally they called her Bob, meaning her name was Bob. Соба́ка is feminine, so её is used for the dog. After двена́дцать the noun is in the genitive plural.",
+   "tokens": [
+    {
+     "t": "Одна́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, fem., nominative"
+    },
+    {
+     "t": "така́я",
+     "lemma": "тако́й",
+     "gloss": "such",
+     "gram": "adjective, fem., nominative"
+    },
+    {
+     "t": "соба́ка",
+     "lemma": "соба́ка",
+     "gloss": "dog",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "Ло́ндоне",
+     "lemma": "Ло́ндон",
+     "gloss": "London",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "спасла́",
+     "lemma": "спасти́",
+     "gloss": "saved",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "двена́дцать",
+     "lemma": "двена́дцать",
+     "gloss": "twelve",
+     "gram": "numeral"
+    },
+    {
+     "t": "дете́й",
+     "lemma": "ребёнок",
+     "gloss": "children",
+     "gram": "noun, genitive pl (after numeral)"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "зва́ли",
+     "lemma": "звать",
+     "gloss": "called",
+     "gram": "verb, past, plural (impersonal)"
+    },
+    {
+     "t": "Боб",
+     "lemma": "Боб",
+     "gloss": "Bob",
+     "gram": "name, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н раз загоре́лся дом.",
+   "en": "Once a house caught fire.",
+   "literal": "One time caught fire house.",
+   "note": "The verb comes before the subject (загоре́лся дом). This is common when something new appears in a story.",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "numeral, masc., accusative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time, occasion",
+     "gram": "noun, masc."
+    },
+    {
+     "t": "загоре́лся",
+     "lemma": "загоре́ться",
+     "gloss": "caught fire",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "И когда́ пожа́рные прие́хали к до́му, к ним вы́бежала же́нщина.",
+   "en": "And when the firefighters arrived at the house, a woman ran out to them.",
+   "literal": "And when firefighters arrived to house, to them ran out woman.",
+   "note": "The prefixes show direction: при- means arrival and вы- means going out. К + dative means toward a person or place.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "пожа́рные",
+     "lemma": "пожа́рные",
+     "gloss": "firefighters",
+     "gram": "noun (adj. form), nominative pl"
+    },
+    {
+     "t": "прие́хали",
+     "lemma": "прие́хать",
+     "gloss": "arrived (by vehicle)",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "до́му",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ним",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, dative (after preposition)"
+    },
+    {
+     "t": "вы́бежала",
+     "lemma": "вы́бежать",
+     "gloss": "ran out",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "же́нщина",
+     "lemma": "же́нщина",
+     "gloss": "woman",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Она́ пла́кала и говори́ла, что в до́ме оста́лась двухле́тняя де́вочка.",
+   "en": "She was crying and saying that a two-year-old girl had been left in the house.",
+   "literal": "She cried and said, that in house remained two-year-old girl.",
+   "note": "Russian keeps the past tense in reported speech, so оста́лась is literally remained but is translated as had been left. Пла́кала and говори́ла are imperfective: continuing actions.",
+   "tokens": [
+    {
+     "t": "Она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "пла́кала",
+     "lemma": "пла́кать",
+     "gloss": "was crying",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́ла",
+     "lemma": "говори́ть",
+     "gloss": "was saying",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "до́ме",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "оста́лась",
+     "lemma": "оста́ться",
+     "gloss": "remained, was left",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "двухле́тняя",
+     "lemma": "двухле́тний",
+     "gloss": "two-year-old",
+     "gram": "adjective, fem., nominative"
+    },
+    {
+     "t": "де́вочка",
+     "lemma": "де́вочка",
+     "gloss": "little girl",
+     "gram": "noun, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Пожа́рные посла́ли Бо́ба.",
+   "en": "The firefighters sent Bob.",
+   "literal": "Firefighters sent Bob.",
+   "note": "Бо́ба is accusative of an animate masculine noun, which looks like the genitive (Боб becomes Бо́ба).",
+   "tokens": [
+    {
+     "t": "Пожа́рные",
+     "lemma": "пожа́рные",
+     "gloss": "firefighters",
+     "gram": "noun (adj. form), nominative pl"
+    },
+    {
+     "t": "посла́ли",
+     "lemma": "посла́ть",
+     "gloss": "sent",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "Бо́ба",
+     "lemma": "Боб",
+     "gloss": "Bob",
+     "gram": "name, masc., accusative (animate)"
+    }
+   ]
+  },
+  {
+   "ru": "Боб побежа́л по ле́стнице и скры́лся в ды́ме.",
+   "en": "Bob ran up the stairs and disappeared into the smoke.",
+   "literal": "Bob ran off along stairs and hid himself in smoke.",
+   "note": "По ле́стнице uses по + dative for movement along a surface (up the stairs). The preposition в takes the prepositional (в ды́ме) when it means in the smoke, which gives the sense that he vanished within the smoke.",
+   "tokens": [
+    {
+     "t": "Боб",
+     "lemma": "Боб",
+     "gloss": "Bob",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "побежа́л",
+     "lemma": "побежа́ть",
+     "gloss": "ran off, started running",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "along, up",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ле́стнице",
+     "lemma": "ле́стница",
+     "gloss": "stairs",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "скры́лся",
+     "lemma": "скры́ться",
+     "gloss": "disappeared, hid",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "ды́ме",
+     "lemma": "дым",
+     "gloss": "smoke",
+     "gram": "noun, masc., prepositional sg"
+    }
+   ]
+  },
+  {
+   "ru": "Че́рез пять мину́т он вы́бежал из до́ма и в зуба́х за рубашо́нку нёс де́вочку.",
+   "en": "Five minutes later he ran out of the house, carrying the girl by her little shirt in his teeth.",
+   "literal": "Through five minutes he ran out from house and in teeth by little shirt carried girl.",
+   "note": "Че́рез + accusative here means after a period of time (five minutes later). За рубашо́нку means by the shirt: за + accusative shows what you hold something by. Пять is followed by the genitive plural мину́т.",
+   "tokens": [
+    {
+     "t": "Че́рез",
+     "lemma": "че́рез",
+     "gloss": "after, in (time)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "пять",
+     "lemma": "пять",
+     "gloss": "five",
+     "gram": "numeral"
+    },
+    {
+     "t": "мину́т",
+     "lemma": "мину́та",
+     "gloss": "minutes",
+     "gram": "noun, fem., genitive pl (after numeral)"
+    },
+    {
+     "t": "он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вы́бежал",
+     "lemma": "вы́бежать",
+     "gloss": "ran out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "до́ма",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "зуба́х",
+     "lemma": "зуб",
+     "gloss": "teeth",
+     "gram": "noun, masc., prepositional pl"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "by (holding)",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "рубашо́нку",
+     "lemma": "рубашо́нка",
+     "gloss": "little shirt, shift",
+     "gram": "noun, fem., accusative sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "нёс",
+     "lemma": "нести́",
+     "gloss": "was carrying",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "де́вочку",
+     "lemma": "де́вочка",
+     "gloss": "little girl",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Мать бро́силась к до́чери и пла́кала от ра́дости, что дочь была́ жива́.",
+   "en": "The mother rushed to her daughter and cried with joy that her daughter was alive.",
+   "literal": "Mother threw herself to daughter and cried from joy, that daughter was alive.",
+   "note": "Бро́силась is literally threw herself and means rushed. In the past tense Russian uses была́ with жива́ (alive), but in the present it would simply be дочь жива́. Жива́ is the feminine short form of the adjective.",
+   "tokens": [
+    {
+     "t": "Мать",
+     "lemma": "мать",
+     "gloss": "mother",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "бро́силась",
+     "lemma": "бро́ситься",
+     "gloss": "rushed",
+     "gram": "verb, past, fem., perfective, reflexive"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, toward",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "до́чери",
+     "lemma": "дочь",
+     "gloss": "daughter",
+     "gram": "noun, fem., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пла́кала",
+     "lemma": "пла́кать",
+     "gloss": "cried",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, with",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ра́дости",
+     "lemma": "ра́дость",
+     "gloss": "joy",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "дочь",
+     "lemma": "дочь",
+     "gloss": "daughter",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "жива́",
+     "lemma": "жив",
+     "gloss": "alive",
+     "gram": "short adjective, fem."
+    }
+   ]
+  },
+  {
+   "ru": "Пожа́рные ласка́ли соба́ку и осма́тривали её — не обгоре́ла ли она́; но Боб рва́лся опя́ть в дом.",
+   "en": "The firefighters petted the dog and examined her to see whether she had been burned, but Bob was straining to go back into the house.",
+   "literal": "Firefighters petted dog and examined her — not got burnt whether she; but Bob tore himself again into house.",
+   "note": "Не обгоре́ла ли она́ is an indirect yes/no question with ли: whether she had been burned. Рва́лся (from рва́ться) means was straining or struggling to go, here toward the house. В дом is accusative because it shows motion into.",
+   "tokens": [
+    {
+     "t": "Пожа́рные",
+     "lemma": "пожа́рные",
+     "gloss": "firefighters",
+     "gram": "noun (adj. form), nominative pl"
+    },
+    {
+     "t": "ласка́ли",
+     "lemma": "ла́скать",
+     "gloss": "petted, stroked",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "соба́ку",
+     "lemma": "соба́ка",
+     "gloss": "dog",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "осма́тривали",
+     "lemma": "осма́тривать",
+     "gloss": "examined",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "её",
+     "lemma": "она́",
+     "gloss": "her",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "обгоре́ла",
+     "lemma": "обгоре́ть",
+     "gloss": "got burnt",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "ли",
+     "lemma": "ли",
+     "gloss": "whether",
+     "gram": "particle, indirect question"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": "conjunction"
+    },
+    {
+     "t": "Боб",
+     "lemma": "Боб",
+     "gloss": "Bob",
+     "gram": "name, masc., nominative"
+    },
+    {
+     "t": "рва́лся",
+     "lemma": "рва́ться",
+     "gloss": "was straining, struggling",
+     "gram": "verb, past, masc., imperfective, reflexive"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Пожа́рные поду́мали, что в до́ме есть ещё что́-нибудь живо́е, и пусти́ли его́.",
+   "en": "The firefighters thought that there was still something alive in the house, and let him go.",
+   "literal": "Firefighters thought, that in house is still something living, and let him.",
+   "note": "В до́ме есть … means there is … in the house. Что́-нибудь means something or anything (unspecified). Живо́е is a neuter adjective, meaning something living.",
+   "tokens": [
+    {
+     "t": "Пожа́рные",
+     "lemma": "пожа́рные",
+     "gloss": "firefighters",
+     "gram": "noun (adj. form), nominative pl"
+    },
+    {
+     "t": "поду́мали",
+     "lemma": "поду́мать",
+     "gloss": "thought",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "до́ме",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "есть",
+     "lemma": "быть",
+     "gloss": "there is",
+     "gram": "verb, present of быть"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "still, more",
+     "gram": "adverb"
+    },
+    {
+     "t": "что́-нибудь",
+     "lemma": "что́-нибудь",
+     "gloss": "something, anything",
+     "gram": "indefinite pronoun"
+    },
+    {
+     "t": "живо́е",
+     "lemma": "живо́й",
+     "gloss": "alive, living",
+     "gram": "adjective, neuter, nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пусти́ли",
+     "lemma": "пусти́ть",
+     "gloss": "let go, let in",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Соба́ка побежа́ла в дом и ско́ро вы́бежала с чем-то в зуба́х.",
+   "en": "The dog ran into the house and soon ran out with something in its teeth.",
+   "literal": "Dog ran off into house and soon ran out with something in teeth.",
+   "note": "С чем-то is instrumental (with something). Побежа́ла and вы́бежала are both perfective: single, completed actions in a story.",
+   "tokens": [
+    {
+     "t": "Соба́ка",
+     "lemma": "соба́ка",
+     "gloss": "dog",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "побежа́ла",
+     "lemma": "побежа́ть",
+     "gloss": "ran off",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "дом",
+     "lemma": "дом",
+     "gloss": "house",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ско́ро",
+     "lemma": "ско́ро",
+     "gloss": "soon",
+     "gram": "adverb"
+    },
+    {
+     "t": "вы́бежала",
+     "lemma": "вы́бежать",
+     "gloss": "ran out",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "че́м-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "indefinite pronoun, instrumental"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "зуба́х",
+     "lemma": "зуб",
+     "gloss": "teeth",
+     "gram": "noun, masc., prepositional pl"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ наро́д рассмотре́л то, что она́ несла́, то все расхохота́лись: она́ несла́ большу́ю ку́клу.",
+   "en": "When the crowd made out what she was carrying, everyone burst out laughing: she was carrying a big doll.",
+   "literal": "When people made out that, what she carried, then all burst out laughing: she carried big doll.",
+   "note": "То, что means that which, so what. The second то is the same helper word as before, meaning then. Расхохота́лись is perfective: burst out laughing. Наро́д is singular but means a crowd of people.",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "наро́д",
+     "lemma": "наро́д",
+     "gloss": "people, the crowd",
+     "gram": "noun, masc., nominative sg (collective)"
+    },
+    {
+     "t": "рассмотре́л",
+     "lemma": "рассмотре́ть",
+     "gloss": "made out, saw clearly",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "that",
+     "gram": "pronoun, neuter, accusative"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "which, what",
+     "gram": "pronoun/conjunction"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "несла́",
+     "lemma": "нести́",
+     "gloss": "was carrying",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "то",
+     "lemma": "то",
+     "gloss": "then",
+     "gram": "particle, answers когда́"
+    },
+    {
+     "t": "все",
+     "lemma": "все",
+     "gloss": "everyone",
+     "gram": "pronoun, plural, nominative"
+    },
+    {
+     "t": "расхохота́лись",
+     "lemma": "расхохота́ться",
+     "gloss": "burst out laughing",
+     "gram": "verb, past, plural, perfective, reflexive"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "she",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "несла́",
+     "lemma": "нести́",
+     "gloss": "was carrying",
+     "gram": "verb, past, fem., imperfective"
+    },
+    {
+     "t": "большу́ю",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, fem., accusative"
+    },
+    {
+     "t": "ку́клу",
+     "lemma": "ку́кла",
+     "gloss": "doll",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  }
+ ]
+}

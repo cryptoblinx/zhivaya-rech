@@ -1,0 +1,282 @@
+{
+ "id": "tolstoy-26",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 36,
+ "titleRu": "Лев, медве́дь и лиси́ца",
+ "titleEn": "The Lion, the Bear and the Fox",
+ "level": 2,
+ "summaryEn": "A lion and a bear find some meat and fight over it until both are too weak to move. A fox then slips in, grabs the meat and runs away.",
+ "moral": "Not stated in the text, but implied: when two sides exhaust themselves quarrelling over a prize, a third party walks off with it.",
+ "culture": [
+  {
+   "title": "The cunning fox",
+   "text": "In Russian folk tales the fox (лиса́) is the classic trickster. She is clever, sly and often gets what she wants by wit rather than strength. She is often called by the polite name Лиса́ Патрике́евна. Here she needs no tricks, because the other two animals have done the work for her."
+  },
+  {
+   "title": "A Russian proverb with the same idea",
+   "text": "Russians say «Двое дерутся — третий радуется»: 'Two fight, the third rejoices'. It is close to the English 'when thieves fall out, honest men come by their own', but it is more general, and the third party is simply the one who benefits."
+  },
+  {
+   "title": "Tolstoy's fables for children",
+   "text": "Tolstoy wrote many short animal fables (ба́сни) and stories for his «Азбука» (ABC book, 1872) and later «Но́вая а́збука». He used simple, plain language so that village children could learn to read from them. Lions do not live in Russia, but they appear in fables as 'kings of the beasts', a tradition that goes back to Aesop."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Лев и медве́дь добы́ли мя́са и ста́ли за него́ дра́ться.",
+   "en": "The lion and the bear got some meat and began to fight over it.",
+   "literal": "Lion and bear obtained of-meat and began for it to-fight.",
+   "note": "Мя́са is genitive, used here to mean 'some meat' (a partitive use). «Ста́ли + infinitive» means 'began to…'. «За него́» means 'over it'. Него́ is the accusative of оно́ (мя́со is neuter), and it takes н- after a preposition.",
+   "tokens": [
+    {
+     "t": "Лев",
+     "lemma": "лев",
+     "gloss": "lion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "медве́дь",
+     "lemma": "медве́дь",
+     "gloss": "bear",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "добы́ли",
+     "lemma": "добы́ть",
+     "gloss": "got, obtained",
+     "gram": "verb, perfective, past, plural"
+    },
+    {
+     "t": "мя́са",
+     "lemma": "мя́со",
+     "gloss": "some meat",
+     "gram": "noun, neut., genitive sg (partitive)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ста́ли",
+     "lemma": "стать",
+     "gloss": "began",
+     "gram": "verb, perfective, past, plural"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "over, for",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "него́",
+     "lemma": "оно́",
+     "gloss": "it",
+     "gram": "pronoun, neut., accusative (after preposition)"
+    },
+    {
+     "t": "дра́ться",
+     "lemma": "дра́ться",
+     "gloss": "to fight",
+     "gram": "verb, imperfective, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Медве́дь не хоте́л уступи́ть, и лев не уступа́л.",
+   "en": "The bear did not want to give in, and the lion did not give in either.",
+   "literal": "Bear not wanted to-yield, and lion not yielded.",
+   "note": "Уступи́ть is perfective ('to give in, once and for all'), while уступа́л is imperfective ('was yielding, was giving way'). This pair shows aspect. The past tense is formed with -л (masculine).",
+   "tokens": [
+    {
+     "t": "Медве́дь",
+     "lemma": "медве́дь",
+     "gloss": "bear",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "хоте́л",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "уступи́ть",
+     "lemma": "уступи́ть",
+     "gloss": "to give in",
+     "gram": "verb, perfective, infinitive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "лев",
+     "lemma": "лев",
+     "gloss": "lion",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "уступа́л",
+     "lemma": "уступа́ть",
+     "gloss": "gave way",
+     "gram": "verb, imperfective, past, masc."
+    }
+   ]
+  },
+  {
+   "ru": "Они́ так до́лго би́лись, что ослабе́ли о́ба и легли́.",
+   "en": "They fought for so long that they both grew weak and lay down.",
+   "literal": "They so long fought, that weakened both and lay-down.",
+   "note": "Би́лись is the past plural of би́ться ('to fight'). О́ба means 'both' with masculine nouns. The verbs ослабе́ли and легли́ are perfective, since they describe results.",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative plural"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "до́лго",
+     "lemma": "до́лго",
+     "gloss": "for a long time",
+     "gram": "adverb"
+    },
+    {
+     "t": "би́лись",
+     "lemma": "би́ться",
+     "gloss": "fought",
+     "gram": "verb, imperfective, past, plural"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ослабе́ли",
+     "lemma": "ослабе́ть",
+     "gloss": "grew weak",
+     "gram": "verb, perfective, past, plural"
+    },
+    {
+     "t": "о́ба",
+     "lemma": "о́ба",
+     "gloss": "both",
+     "gram": "numeral, masc., nominative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "легли́",
+     "lemma": "лечь",
+     "gloss": "lay down",
+     "gram": "verb, perfective, past, plural"
+    }
+   ]
+  },
+  {
+   "ru": "Лиса́ увида́ла проме́ж них мя́со, подхвати́ла его́ и убежа́ла.",
+   "en": "The fox saw the meat between them, snatched it up and ran away.",
+   "literal": "Fox saw between them meat, snatched-up it and ran-away.",
+   "note": "Проме́ж is an old-fashioned or dialect word for ме́жду ('between'). It takes the genitive, and них is the genitive of они́ with н- after the preposition. The fox is feminine, so all three past verbs end in -ла. Prefixes such as у- and под- make the verbs perfective: a quick sequence of completed actions.",
+   "tokens": [
+    {
+     "t": "Лиса́",
+     "lemma": "лиса́",
+     "gloss": "fox",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "увида́ла",
+     "lemma": "увида́ть",
+     "gloss": "saw, caught sight of",
+     "gram": "verb, perfective, past, fem."
+    },
+    {
+     "t": "проме́ж",
+     "lemma": "проме́ж",
+     "gloss": "between",
+     "gram": "preposition + genitive",
+     "old": true
+    },
+    {
+     "t": "них",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive plural (after preposition)"
+    },
+    {
+     "t": "мя́со",
+     "lemma": "мя́со",
+     "gloss": "meat",
+     "gram": "noun, neut., accusative sg"
+    },
+    {
+     "t": "подхвати́ла",
+     "lemma": "подхвати́ть",
+     "gloss": "snatched up",
+     "gram": "verb, perfective, past, fem."
+    },
+    {
+     "t": "его́",
+     "lemma": "он / оно́",
+     "gloss": "it",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "убежа́ла",
+     "lemma": "убежа́ть",
+     "gloss": "ran away",
+     "gram": "verb, perfective, past, fem."
+    }
+   ]
+  }
+ ],
+ "unit": 5,
+ "grammar": [
+  "Past tense (masculine, feminine and plural forms)",
+  "Reflexive verbs with -ся (драться, биться)",
+  "Object pronouns after prepositions (за него, между них)"
+ ]
+}

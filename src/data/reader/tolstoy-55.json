@@ -1,0 +1,2601 @@
+{
+ "id": "tolstoy-55",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Рассказ барина",
+ "words": 374,
+ "titleRu": "Как я в пе́рвый раз уби́л за́йца",
+ "titleEn": "How I Killed a Hare for the First Time",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "past tense",
+  "verbs of motion (идти / ехать)",
+  "accusative",
+  "prepositional"
+ ],
+ "summaryEn": "As a boy, the narrator secretly follows his father and his uncle on a hare hunt, hiding on the back of the carriage. While the two men miss, he fires from behind and kills the hare. From then on he is allowed to hunt.",
+ "moral": "Skill and daring earn trust and respect. The boy's secret practice pays off, and the adults who were unaware of it now accept him as a hunter.",
+ "culture": [
+  {
+   "title": "Именины: the name day",
+   "text": "Именины is the feast day of the saint a person is named after. In Tolstoy's time it was often celebrated more than a birthday, with a big dinner and guests. Here the whole household is waiting for the uncle to arrive for the mother's именины. Today the custom is much less common, but some people still mark it."
+  },
+  {
+   "title": "Hunting and country-estate life",
+   "text": "Landowning families like Tolstoy's hunted as a regular pastime, often with guns, horses and dogs. A русак is the brown hare, which lives in open fields. It is bigger than the white mountain hare, the беляк. A коляска is a light horse-drawn carriage with a driver (кучер), and the запятки are the standing board at the back where a servant would ride."
+  },
+  {
+   "title": "Family names and affectionate forms",
+   "text": "Russian has many diminutive and affectionate forms: маменька (mummy), дядюшка (dear uncle), ружьецо (little gun), бурьянчик (little patch of weeds). They give the story a warm, old-fashioned family tone. Иван Андреич is a short spoken form of Иван Андреевич, a first name plus patronymic. English has nothing like this level of politeness and closeness in names."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "У меня́ был дя́дька Ива́н Андре́ич.",
+   "en": "I had an uncle, Ivan Andreich.",
+   "literal": "At me was uncle Ivan Andreich.",
+   "note": "Russian says «I have» as «У меня + был/есть + thing»: literally «at me was». Дядька here is an older word for an uncle or male guardian-tutor. Андреич is the spoken short form of Андреевич.",
+   "tokens": [
+    {
+     "t": "У",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "дя́дька",
+     "lemma": "дя́дька",
+     "gloss": "uncle (male guardian)",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "Ива́н",
+     "lemma": "Ива́н",
+     "gloss": "Ivan",
+     "gram": "name, nominative"
+    },
+    {
+     "t": "Андре́ич",
+     "lemma": "Андре́ич",
+     "gloss": "Andreich (short for Andreevich)",
+     "gram": "patronymic, colloquial"
+    }
+   ]
+  },
+  {
+   "ru": "Он вы́учил меня́ стреля́ть, когда́ мне бы́ло ещё 13 лет.",
+   "en": "He taught me to shoot when I was only 13 years old.",
+   "literal": "He taught me to shoot, when to me was still 13 years.",
+   "note": "Age is expressed with the dative: «мне было 13 лет» (to me was 13 years). The number 13 is followed by the genitive plural лет.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вы́учил",
+     "lemma": "вы́учить",
+     "gloss": "taught",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "стреля́ть",
+     "lemma": "стреля́ть",
+     "gloss": "to shoot",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "still, only",
+     "gram": "adverb"
+    },
+    {
+     "t": "13",
+     "lemma": "13",
+     "gloss": "thirteen",
+     "gram": "number"
+    },
+    {
+     "t": "лет",
+     "lemma": "год",
+     "gloss": "years",
+     "gram": "noun, genitive pl. (irregular)"
+    }
+   ]
+  },
+  {
+   "ru": "Он доста́л ма́ленькое ружьецо́ и дава́л мне из него́ стреля́ть, когда́ мы ходи́ли гуля́ть.",
+   "en": "He got a small gun and let me shoot from it when we went out for walks.",
+   "literal": "He got small little-gun and gave me from it to shoot, when we walked to stroll.",
+   "note": "The diminutive ружьецо (from ружьё, gun) is old-fashioned and affectionate. Ходи́ли is the multi-directional verb of motion: going out and about, back and forth. Дава́ть + dative + infinitive means «to let someone do something».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "доста́л",
+     "lemma": "доста́ть",
+     "gloss": "got, obtained",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ма́ленькое",
+     "lemma": "ма́ленький",
+     "gloss": "small",
+     "gram": "adjective, neuter, accusative sg"
+    },
+    {
+     "t": "ружьецо́",
+     "lemma": "ружьецо́",
+     "gloss": "little gun",
+     "gram": "noun, neuter, accusative sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дава́л",
+     "lemma": "дава́ть",
+     "gloss": "gave, let",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me, to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "него́",
+     "lemma": "он",
+     "gloss": "it",
+     "gram": "pronoun, genitive (after preposition)"
+    },
+    {
+     "t": "стреля́ть",
+     "lemma": "стреля́ть",
+     "gloss": "to shoot",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ходи́ли",
+     "lemma": "ходи́ть",
+     "gloss": "went, walked",
+     "gram": "verb of motion, past, plural"
+    },
+    {
+     "t": "гуля́ть",
+     "lemma": "гуля́ть",
+     "gloss": "to stroll, to walk",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "И я уби́л раз га́лку и друго́й раз соро́ку.",
+   "en": "And once I killed a jackdaw and another time a magpie.",
+   "literal": "And I killed time jackdaw and other time magpie.",
+   "note": "Раз means «a time, once». «Раз … и другой раз …» means «once … and another time …».",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "уби́л",
+     "lemma": "уби́ть",
+     "gloss": "killed",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "once, one time",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "га́лку",
+     "lemma": "га́лка",
+     "gloss": "jackdaw",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "друго́й",
+     "lemma": "друго́й",
+     "gloss": "another",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "соро́ку",
+     "lemma": "сорока́",
+     "gloss": "magpie",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Но оте́ц не знал, что я уме́ю стреля́ть.",
+   "en": "But my father did not know that I could shoot.",
+   "literal": "But father not knew, that I can to shoot.",
+   "note": "Уметь means «to know how to» (a learned skill). Russian keeps the present tense «умею» in the reported clause, where English shifts to «could».",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "знал",
+     "lemma": "знать",
+     "gloss": "knew",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "уме́ю",
+     "lemma": "уме́ть",
+     "gloss": "can, know how to",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "стреля́ть",
+     "lemma": "стреля́ть",
+     "gloss": "to shoot",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Оди́н раз, э́то бы́ло о́сенью, в ма́менькины имени́ны, и мы ожида́ли дя́дюшку к обе́ду, и я сиде́л на окне́ и смотре́л в ту сто́рону, отку́да ему́ на́до бы́ло прие́хать, а оте́ц ходи́л по ко́мнате.",
+   "en": "One day, in autumn, on my mother's name day, we were expecting my uncle for dinner. I was sitting on the window sill and looking in the direction from which he was due to arrive, while my father walked around the room.",
+   "literal": "One time, it was in autumn, on mummy's name-days, and we expected uncle to dinner, and I sat on window and looked in that direction, from-where to-him necessary was to arrive, and father walked about room.",
+   "note": "Осенью (instrumental) means «in autumn». Ему надо было приехать uses the dative: «it was necessary for him to arrive», meaning «he had to / was due to arrive». Ходил по комнате means «was walking around the room».",
+   "tokens": [
+    {
+     "t": "Оди́н",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "number, masc., nominative"
+    },
+    {
+     "t": "раз",
+     "lemma": "раз",
+     "gloss": "time",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "э́то",
+     "lemma": "э́то",
+     "gloss": "it, this",
+     "gram": "demonstrative pronoun"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "о́сенью",
+     "lemma": "о́сень",
+     "gloss": "in autumn",
+     "gram": "noun, fem., instrumental sg (time)"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "on, in",
+     "gram": "preposition"
+    },
+    {
+     "t": "ма́менькины",
+     "lemma": "ма́менькин",
+     "gloss": "mother's, mummy's",
+     "gram": "possessive adjective, plural, accusative",
+     "old": true
+    },
+    {
+     "t": "имени́ны",
+     "lemma": "именины́",
+     "gloss": "name day",
+     "gram": "noun, plural, accusative",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "мы",
+     "lemma": "мы",
+     "gloss": "we",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "ожида́ли",
+     "lemma": "ожида́ть",
+     "gloss": "were expecting",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "дя́дюшку",
+     "lemma": "дя́дюшка",
+     "gloss": "uncle (affectionate)",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to, for",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "обе́ду",
+     "lemma": "обе́д",
+     "gloss": "dinner",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "сиде́л",
+     "lemma": "сиде́ть",
+     "gloss": "was sitting",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition"
+    },
+    {
+     "t": "окне́",
+     "lemma": "окно́",
+     "gloss": "window, window sill",
+     "gram": "noun, neuter, prepositional sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "смотре́л",
+     "lemma": "смотре́ть",
+     "gloss": "was looking",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in, into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ту",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, fem., accusative sg"
+    },
+    {
+     "t": "сто́рону",
+     "lemma": "сторона́",
+     "gloss": "direction, side",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "отку́да",
+     "lemma": "отку́да",
+     "gloss": "from where",
+     "gram": "adverb"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "for him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "на́до",
+     "lemma": "на́до",
+     "gloss": "necessary, must",
+     "gram": "predicative word"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "прие́хать",
+     "lemma": "прие́хать",
+     "gloss": "to arrive (by vehicle)",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "while, and",
+     "gram": "conjunction (contrast)"
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ходи́л",
+     "lemma": "ходи́ть",
+     "gloss": "walked about",
+     "gram": "verb of motion, past, masc."
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "around, about",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "ко́мнате",
+     "lemma": "ко́мната",
+     "gloss": "room",
+     "gram": "noun, fem., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Я уви́дел из-за ро́щи четверню́ се́рых и коля́ску и закрича́л: «Е́дет! е́дет!..»",
+   "en": "From behind the grove I saw a team of four grey horses and a carriage, and I shouted: «He's coming! He's coming!..»",
+   "literal": "I saw from-behind grove four-team of-grays and carriage and shouted: «Is-riding! is-riding!..»",
+   "note": "Четверня is a team of four horses, and се́рых (grey ones) is a genitive plural used as a noun. Е́дет is the one-direction verb ехать, «is travelling (by vehicle)». The subject is left out, so «he» is implied.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "уви́дел",
+     "lemma": "уви́деть",
+     "gloss": "saw, caught sight of",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "из-за",
+     "lemma": "из-за",
+     "gloss": "from behind",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ро́щи",
+     "lemma": "ро́ща",
+     "gloss": "grove",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "четверню́",
+     "lemma": "четверня́",
+     "gloss": "team of four horses",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "се́рых",
+     "lemma": "се́рый",
+     "gloss": "of grey ones",
+     "gram": "adjective used as noun, genitive pl."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "коля́ску",
+     "lemma": "коля́ска",
+     "gloss": "carriage",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "shouted",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Е́дет",
+     "lemma": "е́хать",
+     "gloss": "is coming, is riding",
+     "gram": "verb of motion, present, 3rd sg"
+    },
+    {
+     "t": "е́дет",
+     "lemma": "е́хать",
+     "gloss": "is coming, is riding",
+     "gram": "verb of motion, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц погляде́л в окно́, увида́л коля́ску, взял карту́з и пошёл на крыльцо́ встреча́ть.",
+   "en": "Father looked out of the window, saw the carriage, took his cap and went to the porch to meet him.",
+   "literal": "Father glanced into window, saw carriage, took cap and went onto porch to-meet.",
+   "note": "Погляде́л в окно́ (into the window) means «looked out of the window». Пошёл is the one-time past of идти (set off on foot). The infinitive встреча́ть expresses purpose: «in order to meet».",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "погляде́л",
+     "lemma": "погляде́ть",
+     "gloss": "looked, glanced",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into, out of",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "окно́",
+     "lemma": "окно́",
+     "gloss": "window",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "увида́л",
+     "lemma": "уви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "коля́ску",
+     "lemma": "коля́ска",
+     "gloss": "carriage",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "карту́з",
+     "lemma": "карту́з",
+     "gloss": "peaked cap",
+     "gram": "noun, masc., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb of motion, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto, to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "крыльцо́",
+     "lemma": "крыльцо́",
+     "gloss": "porch, front steps",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "встреча́ть",
+     "lemma": "встреча́ть",
+     "gloss": "to meet, to greet",
+     "gram": "verb, infinitive, imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Я побежа́л за ним.",
+   "en": "I ran after him.",
+   "literal": "I ran-off behind him.",
+   "note": "За + instrumental (за ним) with a motion verb means «after / behind someone». The prefix по- in побежа́л means «set off running».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "побежа́л",
+     "lemma": "побежа́ть",
+     "gloss": "ran, set off running",
+     "gram": "verb of motion, past, masc., perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "after, behind",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ним",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, instrumental (after preposition)"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц поздоро́вался с дя́дей и сказа́л: «Выходи́ же».",
+   "en": "Father greeted my uncle and said: «Well, get out.»",
+   "literal": "Father greeted with uncle and said: «Exit then.»",
+   "note": "Поздороваться takes с + instrumental («greet with»). The particle же adds a friendly urging tone, like «come on, then».",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "поздоро́вался",
+     "lemma": "поздоро́ваться",
+     "gloss": "greeted",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "дя́дей",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Выходи́",
+     "lemma": "выходи́ть",
+     "gloss": "get out, come out",
+     "gram": "verb of motion, imperative"
+    },
+    {
+     "t": "же",
+     "lemma": "же",
+     "gloss": "then, do (emphasis)",
+     "gram": "particle"
+    }
+   ]
+  },
+  {
+   "ru": "Но дя́дя сказа́л: «Нет, возьми́ лу́чше ружьё, да пое́дем со мной.",
+   "en": "But my uncle said: «No, better take your gun and come with me.",
+   "literal": "But uncle said: «No, take better gun, and let's-go with me.",
+   "note": "Да here is an old-fashioned or colloquial «and». Пое́дем is the perfective «we will go (by vehicle)», used here as a suggestion: «let's go». Лу́чше is a comparative adverb, «better».",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "дя́дя",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    },
+    {
+     "t": "возьми́",
+     "lemma": "взять",
+     "gloss": "take",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "лу́чше",
+     "lemma": "лу́чше",
+     "gloss": "better, rather",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "ружьё",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and",
+     "gram": "conjunction, colloquial"
+    },
+    {
+     "t": "пое́дем",
+     "lemma": "пое́хать",
+     "gloss": "let's go, we will go (by vehicle)",
+     "gram": "verb of motion, 1st pl., perfective"
+    },
+    {
+     "t": "со",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "мной",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, instrumental"
+    }
+   ]
+  },
+  {
+   "ru": "Вон там, сейча́с за ро́щей, руса́к лежи́т в зеленя́х.",
+   "en": "Over there, just beyond the grove, a hare is lying in the winter crops.",
+   "literal": "There over-there, right behind grove, hare lies in winter-crops.",
+   "note": "Лежи́т means «is lying (there)» and is used for a hare hiding in a field. Зеленя́ are young winter grain shoots in a field. They are always plural. За ро́щей (instrumental) answers «where?», so it means «behind the grove».",
+   "tokens": [
+    {
+     "t": "Вон",
+     "lemma": "вон",
+     "gloss": "over there",
+     "gram": "particle (pointing)"
+    },
+    {
+     "t": "там",
+     "lemma": "там",
+     "gloss": "there",
+     "gram": "adverb"
+    },
+    {
+     "t": "сейча́с",
+     "lemma": "сейча́с",
+     "gloss": "right (here/there), just",
+     "gram": "adverb"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "behind",
+     "gram": "preposition + instrumental (where)"
+    },
+    {
+     "t": "ро́щей",
+     "lemma": "ро́ща",
+     "gloss": "grove",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "руса́к",
+     "lemma": "руса́к",
+     "gloss": "brown hare",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "лежи́т",
+     "lemma": "лежа́ть",
+     "gloss": "is lying",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "зеленя́х",
+     "lemma": "зеленя́",
+     "gloss": "winter crops, green shoots",
+     "gram": "noun, plural, prepositional",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Возьми́ ружьё, пое́дем убьём».",
+   "en": "Take your gun, let's go and kill it.»",
+   "literal": "Take gun, let's-go we'll-kill.»",
+   "note": "Two verbs placed side by side, «пое́дем убьём», mean «let's go (and) kill». The second verb is perfective future, and Russian simply leaves out the «and».",
+   "tokens": [
+    {
+     "t": "Возьми́",
+     "lemma": "взять",
+     "gloss": "take",
+     "gram": "verb, imperative, perfective"
+    },
+    {
+     "t": "ружьё",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "пое́дем",
+     "lemma": "пое́хать",
+     "gloss": "let's go (by vehicle)",
+     "gram": "verb of motion, 1st pl., perfective"
+    },
+    {
+     "t": "убьём",
+     "lemma": "уби́ть",
+     "gloss": "we'll kill",
+     "gram": "verb, future, 1st pl., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц веле́л себе́ пода́ть шу́бку и ружьё, а я побежа́л к себе́, наве́рх, наде́л ша́пку и взял своё ружьё.",
+   "en": "Father ordered his coat and gun to be brought to him, while I ran to my room upstairs, put on my hat and took my own gun.",
+   "literal": "Father ordered to-himself to-give fur-coat and gun, and I ran to myself, upstairs, put-on hat and took my gun.",
+   "note": "Веле́ть + dative/infinitive means «to order». Себе́ is the reflexive «to himself», and к себе́ means «to my own place» (my room). Своё means «my own», referring back to the subject.",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "веле́л",
+     "lemma": "веле́ть",
+     "gloss": "ordered",
+     "gram": "verb, past, masc.",
+     "old": true
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "to himself",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "пода́ть",
+     "lemma": "пода́ть",
+     "gloss": "to bring, to hand over",
+     "gram": "verb, infinitive, perfective"
+    },
+    {
+     "t": "шу́бку",
+     "lemma": "шу́бка",
+     "gloss": "short fur coat",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ружьё",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "while, and",
+     "gram": "conjunction (contrast)"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "побежа́л",
+     "lemma": "побежа́ть",
+     "gloss": "ran",
+     "gram": "verb of motion, past, masc., perfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "себе́",
+     "lemma": "себя́",
+     "gloss": "myself (to my own room)",
+     "gram": "reflexive pronoun, dative"
+    },
+    {
+     "t": "наве́рх",
+     "lemma": "наве́рх",
+     "gloss": "upstairs, up",
+     "gram": "adverb (direction)"
+    },
+    {
+     "t": "наде́л",
+     "lemma": "наде́ть",
+     "gloss": "put on",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "ша́пку",
+     "lemma": "ша́пка",
+     "gloss": "hat",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "своё",
+     "lemma": "свой",
+     "gloss": "my own",
+     "gram": "possessive, neuter, accusative sg"
+    },
+    {
+     "t": "ружьё",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ оте́ц сел с дя́дей в коля́ску, я приснасти́лся с ружьём сза́ди на запя́тки, так что никто́ не вида́л меня́.",
+   "en": "When Father got into the carriage with my uncle, I hung on behind with my gun, on the back step, so that nobody saw me.",
+   "literal": "When father sat with uncle into carriage, I clung with gun behind onto back-steps, so that nobody not saw me.",
+   "note": "Приснастился is a dialect or colloquial word, meaning roughly «clung on / perched». Никто не видал has a double negative, as is normal in Russian. Сел в коляску means «got in (and sat down)».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": null
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сел",
+     "lemma": "сесть",
+     "gloss": "got in, sat down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "дя́дей",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "коля́ску",
+     "lemma": "коля́ска",
+     "gloss": "carriage",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "приснасти́лся",
+     "lemma": "приснасти́ться",
+     "gloss": "clung on, perched",
+     "gram": "verb, past, masc., reflexive",
+     "old": true
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "ружьём",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, instrumental sg"
+    },
+    {
+     "t": "сза́ди",
+     "lemma": "сза́ди",
+     "gloss": "behind, at the back",
+     "gram": "adverb"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "запя́тки",
+     "lemma": "запя́тки",
+     "gloss": "back footboard of a carriage",
+     "gram": "noun, plural, accusative",
+     "old": true
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "so",
+     "gram": "adverb"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "никто́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "вида́л",
+     "lemma": "вида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., colloquial"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "То́лько что вы́ехали за ро́щу, дя́дя веле́л ку́черу останови́ться, поднялся́ и говори́т: «Ви́дишь, вон в той меже́ сере́ется?",
+   "en": "They had only just driven past the grove when my uncle told the coachman to stop. He stood up and said: «Do you see, over there in that boundary strip, something greyish?",
+   "literal": "Only that drove-out behind grove, uncle ordered coachman to-stop, rose and says: «See, there in that boundary shows-grey?",
+   "note": "Только что means «just now, as soon as». Говори́т is present tense used for vividness («says»), in a narration in the past. Межа́ is a strip of unploughed land between fields. Сере́ется means «shows up grey».",
+   "tokens": [
+    {
+     "t": "То́лько",
+     "lemma": "то́лько",
+     "gloss": "only, just",
+     "gram": null
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "(only) just",
+     "gram": "particle (in то́лько что)"
+    },
+    {
+     "t": "вы́ехали",
+     "lemma": "вы́ехать",
+     "gloss": "drove out",
+     "gram": "verb of motion, past, plural, perfective"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "beyond, past",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "ро́щу",
+     "lemma": "ро́ща",
+     "gloss": "grove",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "дя́дя",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "веле́л",
+     "lemma": "веле́ть",
+     "gloss": "ordered, told",
+     "gram": "verb, past, masc.",
+     "old": true
+    },
+    {
+     "t": "ку́черу",
+     "lemma": "ку́чер",
+     "gloss": "coachman",
+     "gram": "noun, masc., dative sg",
+     "old": true
+    },
+    {
+     "t": "останови́ться",
+     "lemma": "останови́ться",
+     "gloss": "to stop",
+     "gram": "verb, infinitive, reflexive, perfective"
+    },
+    {
+     "t": "поднялся́",
+     "lemma": "подня́ться",
+     "gloss": "stood up",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "говори́т",
+     "lemma": "говори́ть",
+     "gloss": "says",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "Ви́дишь",
+     "lemma": "ви́деть",
+     "gloss": "do you see",
+     "gram": "verb, present, 2nd sg"
+    },
+    {
+     "t": "вон",
+     "lemma": "вон",
+     "gloss": "over there",
+     "gram": "particle (pointing)"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition"
+    },
+    {
+     "t": "той",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "demonstrative, fem., prepositional sg"
+    },
+    {
+     "t": "меже́",
+     "lemma": "межа́",
+     "gloss": "boundary strip between fields",
+     "gram": "noun, fem., prepositional sg",
+     "old": true
+    },
+    {
+     "t": "сере́ется",
+     "lemma": "сере́ться",
+     "gloss": "shows grey, can be seen as grey",
+     "gram": "verb, present, 3rd sg, reflexive",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Спра́ва бурья́нчик, а вле́во, шаго́в на пять — ви́дишь?»",
+   "en": "On the right there's a little clump of weeds, and to the left, about five paces away — do you see it?»",
+   "literal": "On-right weed-clump, and to-left, of-paces to five — see?»",
+   "note": "Шаго́в на пять means «about five paces». The preposition on a number shows an approximation, and шаго́в is the genitive plural of шаг. No verb is needed for «there is» here.",
+   "tokens": [
+    {
+     "t": "Спра́ва",
+     "lemma": "спра́ва",
+     "gloss": "on the right",
+     "gram": "adverb"
+    },
+    {
+     "t": "бурья́нчик",
+     "lemma": "бурья́нчик",
+     "gloss": "little clump of weeds",
+     "gram": "noun, masc., nominative sg, diminutive",
+     "old": true
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "вле́во",
+     "lemma": "вле́во",
+     "gloss": "to the left",
+     "gram": "adverb"
+    },
+    {
+     "t": "шаго́в",
+     "lemma": "шаг",
+     "gloss": "paces, steps",
+     "gram": "noun, masc., genitive pl."
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "about, approximately",
+     "gram": "preposition (with number)"
+    },
+    {
+     "t": "пять",
+     "lemma": "пять",
+     "gloss": "five",
+     "gram": "number"
+    },
+    {
+     "t": "ви́дишь",
+     "lemma": "ви́деть",
+     "gloss": "do you see",
+     "gram": "verb, present, 2nd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц до́лго смотре́л и всё ничего́ не вида́л.",
+   "en": "Father looked for a long time and still saw nothing.",
+   "literal": "Father long looked and all nothing not saw.",
+   "note": "Всё ничего не видал means «still saw nothing». Ничего́ не is a double negative, which Russian requires. Все (всё) here works as «still / all the time».",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "до́лго",
+     "lemma": "до́лго",
+     "gloss": "for a long time",
+     "gram": "adverb"
+    },
+    {
+     "t": "смотре́л",
+     "lemma": "смотре́ть",
+     "gloss": "looked",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "still, all the while",
+     "gram": "adverb (colloquial)"
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничего́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive (negation)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "вида́л",
+     "lemma": "вида́ть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., colloquial"
+    }
+   ]
+  },
+  {
+   "ru": "А мне сни́зу и во́все не ви́дно бы́ло.",
+   "en": "And from down below I couldn't see anything at all.",
+   "literal": "And to-me from-below and at-all not visible was.",
+   "note": "Мне не видно было is an impersonal construction: «it was not visible to me». That is the Russian way to say «I couldn't see». Вовсе не means «not at all».",
+   "tokens": [
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "and, as for",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me, for me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "сни́зу",
+     "lemma": "сни́зу",
+     "gloss": "from below",
+     "gram": "adverb"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "even, at all",
+     "gram": "particle (emphasis)"
+    },
+    {
+     "t": "во́все",
+     "lemma": "во́все",
+     "gloss": "at all, entirely",
+     "gram": "adverb"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ви́дно",
+     "lemma": "ви́дно",
+     "gloss": "visible",
+     "gram": "predicative word"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    }
+   ]
+  },
+  {
+   "ru": "Наконе́ц, оте́ц увида́л, и они́ с дя́дей пошли́ по по́лю.",
+   "en": "At last Father saw it, and he and my uncle set off across the field.",
+   "literal": "At-last, father saw, and they with uncle went along field.",
+   "note": "Они с дядей means «he and my uncle», literally «they with uncle». Русский often uses this pattern for two people. По + dative (по полю) means «across / along the field».",
+   "tokens": [
+    {
+     "t": "Наконе́ц",
+     "lemma": "наконе́ц",
+     "gloss": "at last",
+     "gram": "adverb"
+    },
+    {
+     "t": "оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "увида́л",
+     "lemma": "уви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "дя́дей",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "пошли́",
+     "lemma": "пойти́",
+     "gloss": "went, set off",
+     "gram": "verb of motion, past, plural, perfective"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "across, along",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "по́лю",
+     "lemma": "по́ле",
+     "gloss": "field",
+     "gram": "noun, neuter, dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц нёс ружьё нагото́ве, а дя́дя ему́ ука́зывал.",
+   "en": "Father carried his gun at the ready, and my uncle pointed things out to him.",
+   "literal": "Father carried gun at-ready, and uncle to-him pointed.",
+   "note": "Нёс is the past of нести (to carry on foot, one direction). Нагото́ве means «at the ready». Ука́зывать is imperfective, so it shows continuing action: «kept pointing».",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "нёс",
+     "lemma": "нести́",
+     "gloss": "carried",
+     "gram": "verb of motion, past, masc."
+    },
+    {
+     "t": "ружьё",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "нагото́ве",
+     "lemma": "нагото́ве",
+     "gloss": "at the ready",
+     "gram": "adverb"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "дя́дя",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "ему́",
+     "lemma": "он",
+     "gloss": "to him",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ука́зывал",
+     "lemma": "ука́зывать",
+     "gloss": "pointed out, kept pointing",
+     "gram": "verb, past, masc., imperfective"
+    }
+   ]
+  },
+  {
+   "ru": "Я шёл сза́ди с свои́м ружьём и ничего́ не мог ви́деть.",
+   "en": "I walked behind with my gun and could see nothing.",
+   "literal": "I walked behind with my own gun and nothing not could see.",
+   "note": "С свои́м is an older form; modern Russian would say со своим. Мог is the past of мочь, «could, was able to».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "шёл",
+     "lemma": "идти́",
+     "gloss": "walked, was walking",
+     "gram": "verb of motion, past, masc."
+    },
+    {
+     "t": "сза́ди",
+     "lemma": "сза́ди",
+     "gloss": "behind",
+     "gram": "adverb"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "свои́м",
+     "lemma": "свой",
+     "gloss": "my own",
+     "gram": "possessive, neuter, instrumental sg"
+    },
+    {
+     "t": "ружьём",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ничего́",
+     "lemma": "ничего́",
+     "gloss": "nothing",
+     "gram": "pronoun, genitive (negation)"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "мог",
+     "lemma": "мочь",
+     "gloss": "could, was able",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "ви́деть",
+     "lemma": "ви́деть",
+     "gloss": "to see",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Но я рад был, что меня́ не заме́тили.",
+   "en": "But I was glad that they had not noticed me.",
+   "literal": "But I glad was, that me not noticed.",
+   "note": "Рад is a short-form adjective, «glad», and it has no case ending. In «меня не заметили» the subject is left out: «they did not notice me», literally just «noticed (plural)».",
+   "tokens": [
+    {
+     "t": "Но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "рад",
+     "lemma": "рад",
+     "gloss": "glad",
+     "gram": "short adjective, masc."
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "заме́тили",
+     "lemma": "заме́тить",
+     "gloss": "noticed",
+     "gram": "verb, past, plural, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Прошли́ так шаго́в 100.",
+   "en": "We walked about 100 paces like that.",
+   "literal": "Passed so of-paces 100.",
+   "note": "Шагов placed after a number-like word (here the number comes after) means «roughly 100 paces». The inverted order «шагов 100» shows an approximation. The subject is left out and understood as «they / we».",
+   "tokens": [
+    {
+     "t": "Прошли́",
+     "lemma": "пройти́",
+     "gloss": "walked, covered (distance)",
+     "gram": "verb of motion, past, plural, perfective"
+    },
+    {
+     "t": "так",
+     "lemma": "так",
+     "gloss": "like that, thus",
+     "gram": "adverb"
+    },
+    {
+     "t": "шаго́в",
+     "lemma": "шаг",
+     "gloss": "paces",
+     "gram": "noun, masc., genitive pl."
+    },
+    {
+     "t": "100",
+     "lemma": "100",
+     "gloss": "one hundred",
+     "gram": "number"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц останови́лся, хоте́л прикла́дываться, но дя́дя останови́л его́: «Нет, далеко́, ещё подойдём.",
+   "en": "Father stopped and wanted to raise his gun to aim, but my uncle stopped him: «No, it's too far, we'll get closer.",
+   "literal": "Father stopped, wanted to-aim, but uncle stopped him: «No, far, still we'll-approach.",
+   "note": "Прикла́дываться means «to raise the gun to the shoulder to aim». Останови́лся (reflexive) is «stopped (himself)», and останови́л его́ is «stopped him» (someone else). Ещё подойдём here means «we'll come a bit nearer».",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "останови́лся",
+     "lemma": "останови́ться",
+     "gloss": "stopped",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "хоте́л",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "прикла́дываться",
+     "lemma": "прикла́дываться",
+     "gloss": "to raise the gun to aim",
+     "gram": "verb, infinitive, reflexive"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "дя́дя",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "останови́л",
+     "lemma": "останови́ть",
+     "gloss": "stopped (someone)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "Нет",
+     "lemma": "нет",
+     "gloss": "no",
+     "gram": null
+    },
+    {
+     "t": "далеко́",
+     "lemma": "далеко́",
+     "gloss": "far, too far",
+     "gram": "adverb"
+    },
+    {
+     "t": "ещё",
+     "lemma": "ещё",
+     "gloss": "still, some more",
+     "gram": "adverb"
+    },
+    {
+     "t": "подойдём",
+     "lemma": "подойти́",
+     "gloss": "we'll come closer",
+     "gram": "verb of motion, future, 1st pl., perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Он подпу́стит».",
+   "en": "He'll let us come close.»",
+   "literal": "He will-let-approach.»",
+   "note": "Подпустить means «to let someone come close without running off». The hare is understood as the subject, because Russian does not need the noun again.",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he (the hare)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "подпу́стит",
+     "lemma": "подпусти́ть",
+     "gloss": "will let (us) come close",
+     "gram": "verb, future, 3rd sg, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц послу́шался, но то́лько они́ прошли́ немно́го, руса́к вскочи́л, и тут я то́лько увида́л его́.",
+   "en": "Father obeyed, but they had hardly gone a little way when the hare leapt up, and only then did I see it.",
+   "literal": "Father obeyed, but only they walked a-little, hare jumped-up, and here I only saw him.",
+   "note": "То́лько can mean «only» and «as soon as»: «но только они прошли немного» = «but as soon as they had gone a bit». In «я только увидал» it means «only (then)». The hare is руса́к (masculine), so it is «его» (him) and not «it».",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "послу́шался",
+     "lemma": "послу́шаться",
+     "gloss": "obeyed, listened",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "но",
+     "lemma": "но",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "as soon as, hardly",
+     "gram": "conjunction/adverb"
+    },
+    {
+     "t": "они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "прошли́",
+     "lemma": "пройти́",
+     "gloss": "went, walked",
+     "gram": "verb of motion, past, plural, perfective"
+    },
+    {
+     "t": "немно́го",
+     "lemma": "немно́го",
+     "gloss": "a little",
+     "gram": "adverb"
+    },
+    {
+     "t": "руса́к",
+     "lemma": "руса́к",
+     "gloss": "brown hare",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "вскочи́л",
+     "lemma": "вскочи́ть",
+     "gloss": "leapt up, jumped up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "тут",
+     "lemma": "тут",
+     "gloss": "then, here",
+     "gram": "adverb"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": "adverb"
+    },
+    {
+     "t": "увида́л",
+     "lemma": "уви́деть",
+     "gloss": "saw",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "его́",
+     "lemma": "он",
+     "gloss": "him (the hare)",
+     "gram": "pronoun, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Руса́к был большо́й, почти́ бе́лый, то́лько спи́нка сере́бряная.",
+   "en": "The hare was big and almost white, only its back was silvery.",
+   "literal": "Hare was big, almost white, only little-back silvery.",
+   "note": "Adjectives agree in gender: руса́к (masc.) goes with большо́й, бе́лый, and спи́нка (fem.) goes with серебря́ная. The sentence has no verb in the second part, and «was» is understood.",
+   "tokens": [
+    {
+     "t": "Руса́к",
+     "lemma": "руса́к",
+     "gloss": "brown hare",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "большо́й",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "почти́",
+     "lemma": "почти́",
+     "gloss": "almost",
+     "gram": "adverb"
+    },
+    {
+     "t": "бе́лый",
+     "lemma": "бе́лый",
+     "gloss": "white",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "то́лько",
+     "lemma": "то́лько",
+     "gloss": "only",
+     "gram": null
+    },
+    {
+     "t": "спи́нка",
+     "lemma": "спи́нка",
+     "gloss": "back (of an animal)",
+     "gram": "noun, fem., nominative sg, diminutive"
+    },
+    {
+     "t": "сере́бряная",
+     "lemma": "серебря́ный",
+     "gloss": "silvery",
+     "gram": "adjective, fem., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Он вскочи́л, подня́л одно́ у́хо и слегка́ запры́гал от нас.",
+   "en": "He jumped up, raised one ear and began to hop lightly away from us.",
+   "literal": "He jumped-up, raised one ear and slightly began-to-hop from us.",
+   "note": "Запры́гал has the prefix за-, which means «began to jump». От нас (от + genitive) means «away from us».",
+   "tokens": [
+    {
+     "t": "Он",
+     "lemma": "он",
+     "gloss": "he (the hare)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "вскочи́л",
+     "lemma": "вскочи́ть",
+     "gloss": "jumped up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "подня́л",
+     "lemma": "подня́ть",
+     "gloss": "raised",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "одно́",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "number, neuter, accusative"
+    },
+    {
+     "t": "у́хо",
+     "lemma": "у́хо",
+     "gloss": "ear",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "слегка́",
+     "lemma": "слегка́",
+     "gloss": "slightly, lightly",
+     "gram": "adverb"
+    },
+    {
+     "t": "запры́гал",
+     "lemma": "запры́гать",
+     "gloss": "began to hop",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, away from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "нас",
+     "lemma": "мы",
+     "gloss": "us",
+     "gram": "pronoun, genitive"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц прице́лился — хлоп!",
+   "en": "Father took aim — bang!",
+   "literal": "Father aimed — bang!",
+   "note": "Хлоп is a sound word (an onomatopoeic interjection) for the shot. Russian often puts it in the narration without a verb.",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "прице́лился",
+     "lemma": "прице́литься",
+     "gloss": "took aim",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "хлоп",
+     "lemma": "хлоп",
+     "gloss": "bang",
+     "gram": "interjection"
+    }
+   ]
+  },
+  {
+   "ru": "Руса́к бежи́т.",
+   "en": "The hare runs on.",
+   "literal": "Hare runs.",
+   "note": "The present tense бежи́т is used for vividness in a past narrative, as if the scene were happening right now.",
+   "tokens": [
+    {
+     "t": "Руса́к",
+     "lemma": "руса́к",
+     "gloss": "brown hare",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "бежи́т",
+     "lemma": "бежа́ть",
+     "gloss": "runs, is running",
+     "gram": "verb of motion, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц из друго́го ствола́.",
+   "en": "Father fired the other barrel.",
+   "literal": "Father from other barrel.",
+   "note": "The verb «fired» is left out, and the meaning is only from context. A double-barrelled gun has two стволы́ (barrels).",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "друго́го",
+     "lemma": "друго́й",
+     "gloss": "other",
+     "gram": "adjective, masc., genitive sg"
+    },
+    {
+     "t": "ствола́",
+     "lemma": "ствол",
+     "gloss": "barrel (of a gun)",
+     "gram": "noun, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Руса́к бежи́т.",
+   "en": "The hare runs on.",
+   "literal": "Hare runs.",
+   "note": "Repeated for effect: the second shot misses too.",
+   "tokens": [
+    {
+     "t": "Руса́к",
+     "lemma": "руса́к",
+     "gloss": "brown hare",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "бежи́т",
+     "lemma": "бежа́ть",
+     "gloss": "runs, is running",
+     "gram": "verb of motion, present, 3rd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Я уж забы́л и про отца́ и про всё.",
+   "en": "I had already forgotten both my father and everything else.",
+   "literal": "I already forgot and about father and about all.",
+   "note": "Про + accusative means «about». Забы́ть про… means «to forget about…». The word уж is a colloquial short form of уже («already»).",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "уж",
+     "lemma": "уж",
+     "gloss": "already (colloquial)",
+     "gram": "adverb"
+    },
+    {
+     "t": "забы́л",
+     "lemma": "забы́ть",
+     "gloss": "forgot",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "both, and",
+     "gram": null
+    },
+    {
+     "t": "про",
+     "lemma": "про",
+     "gloss": "about",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "отца́",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., accusative sg (animate)"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "про",
+     "lemma": "про",
+     "gloss": "about",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "everything",
+     "gram": "pronoun, neuter, accusative"
+    }
+   ]
+  },
+  {
+   "ru": "Прице́лился сза́ди их — хлоп!",
+   "en": "I took aim from behind them — bang!",
+   "literal": "Aimed behind them — bang!",
+   "note": "The subject я is left out, because the past-tense ending shows it is masculine «I». Их here is the genitive «of them», used after сзади.",
+   "tokens": [
+    {
+     "t": "Прице́лился",
+     "lemma": "прице́литься",
+     "gloss": "took aim",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "сза́ди",
+     "lemma": "сза́ди",
+     "gloss": "behind",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "их",
+     "lemma": "они́",
+     "gloss": "them",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "хлоп",
+     "lemma": "хлоп",
+     "gloss": "bang",
+     "gram": "interjection"
+    }
+   ]
+  },
+  {
+   "ru": "Смотрю́ и сам глаза́м не ве́рю — руса́к переверну́лся че́рез го́лову, лежи́т и одно́й за́дней ного́й брыка́ет.",
+   "en": "I look, and can hardly believe my own eyes: the hare has turned a somersault over its head and is lying there, kicking with one hind leg.",
+   "literal": "Look and myself to-eyes not believe — hare turned-over through head, lies and with-one hind leg kicks.",
+   "note": "Верить takes the dative: глаза́м не верю means «I don't believe my eyes». Again the present tense is used for vividness. Бры́кать means «to kick (with the hind legs)», and one-leg + instrumental shows the instrument.",
+   "tokens": [
+    {
+     "t": "Смотрю́",
+     "lemma": "смотре́ть",
+     "gloss": "I look",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "сам",
+     "lemma": "сам",
+     "gloss": "myself",
+     "gram": "pronoun, masc., nominative"
+    },
+    {
+     "t": "глаза́м",
+     "lemma": "глаз",
+     "gloss": "eyes",
+     "gram": "noun, masc., dative pl."
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "ве́рю",
+     "lemma": "ве́рить",
+     "gloss": "I believe",
+     "gram": "verb, present, 1st sg (+ dative)"
+    },
+    {
+     "t": "руса́к",
+     "lemma": "руса́к",
+     "gloss": "brown hare",
+     "gram": "noun, masc., nominative sg",
+     "old": true
+    },
+    {
+     "t": "переверну́лся",
+     "lemma": "переверну́ться",
+     "gloss": "turned over, did a somersault",
+     "gram": "verb, past, masc., reflexive, perfective"
+    },
+    {
+     "t": "че́рез",
+     "lemma": "че́рез",
+     "gloss": "over, across",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "го́лову",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "лежи́т",
+     "lemma": "лежа́ть",
+     "gloss": "lies",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "одно́й",
+     "lemma": "оди́н",
+     "gloss": "one",
+     "gram": "number, fem., instrumental sg"
+    },
+    {
+     "t": "за́дней",
+     "lemma": "за́дний",
+     "gloss": "hind, back",
+     "gram": "adjective, fem., instrumental sg"
+    },
+    {
+     "t": "ного́й",
+     "lemma": "нога́",
+     "gloss": "leg",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "брыка́ет",
+     "lemma": "бры́кать",
+     "gloss": "kicks",
+     "gram": "verb, present, 3rd sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Оте́ц и дя́дя огляну́лись.",
+   "en": "Father and my uncle looked round.",
+   "literal": "Father and uncle looked-back.",
+   "note": "Оглянуться is reflexive and means «to look back, to turn one's head».",
+   "tokens": [
+    {
+     "t": "Оте́ц",
+     "lemma": "оте́ц",
+     "gloss": "father",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "дя́дя",
+     "lemma": "дя́дя",
+     "gloss": "uncle",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "огляну́лись",
+     "lemma": "огляну́ться",
+     "gloss": "looked round",
+     "gram": "verb, past, plural, reflexive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "«Ты отку́да взя́лся!",
+   "en": "«Where did you come from!",
+   "literal": "«You from-where took-yourself!",
+   "note": "Взя́лся is the reflexive of взять, so «ты откуда взялся?» is a colloquial idiom: «where did you spring from?». It expresses surprise.",
+   "tokens": [
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "отку́да",
+     "lemma": "отку́да",
+     "gloss": "from where",
+     "gram": "adverb"
+    },
+    {
+     "t": "взя́лся",
+     "lemma": "взя́ться",
+     "gloss": "turned up, appeared",
+     "gram": "verb, past, masc., reflexive, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Ну, молоде́ц».",
+   "en": "Well, well done!»",
+   "literal": "Well, fine-fellow.»",
+   "note": "Молоде́ц is a masculine noun meaning «fine fellow, well done». It is used as praise for anyone, and for a girl people say «молодец» too.",
+   "tokens": [
+    {
+     "t": "Ну",
+     "lemma": "ну",
+     "gloss": "well",
+     "gram": "particle"
+    },
+    {
+     "t": "молоде́ц",
+     "lemma": "молоде́ц",
+     "gloss": "well done, good lad",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "И с тех пор мне да́ли ружьё и позво́лили стреля́ть.",
+   "en": "And from then on they gave me a gun and allowed me to shoot.",
+   "literal": "And from those times to-me gave gun and allowed to shoot.",
+   "note": "С тех пор means «since then, from that time on». Да́ли and позво́лили are plural past forms with no subject, which gives an impersonal sense: «they gave». Позволить takes the dative (мне) and an infinitive.",
+   "tokens": [
+    {
+     "t": "И",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from, since",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "those",
+     "gram": "demonstrative, genitive pl."
+    },
+    {
+     "t": "пор",
+     "lemma": "пора́",
+     "gloss": "times",
+     "gram": "noun, fem., genitive pl. (in с тех пор)"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "да́ли",
+     "lemma": "дать",
+     "gloss": "gave",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "ружьё",
+     "lemma": "ружьё",
+     "gloss": "gun",
+     "gram": "noun, neuter, accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "позво́лили",
+     "lemma": "позво́лить",
+     "gloss": "allowed",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "стреля́ть",
+     "lemma": "стреля́ть",
+     "gloss": "to shoot",
+     "gram": "verb, infinitive"
+    }
+   ]
+  }
+ ]
+}

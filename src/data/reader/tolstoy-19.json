@@ -1,0 +1,1216 @@
+{
+ "id": "tolstoy-19",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Быль",
+ "words": 171,
+ "titleRu": "Как ма́льчик расска́зывал про то, как его́ в лесу́ заста́ла гроза́",
+ "titleEn": "How a Boy Told the Story of Being Caught in a Thunderstorm in the Forest",
+ "level": 3,
+ "unit": 8,
+ "grammar": [
+  "past tense",
+  "accusative",
+  "verbs of motion",
+  "impersonal sentences"
+ ],
+ "summaryEn": "A boy goes to the forest for mushrooms and is knocked down by lightning under an oak tree. He wakes up, runs home, falls asleep on the stove, and wakes to find his family frying his mushrooms without him.",
+ "moral": "No stated moral. The point is the funny contrast between a frightening event and an ordinary, cosy ending: even after a lightning strike, life (and dinner) goes on.",
+ "culture": [
+  {
+   "title": "Быль: a true story",
+   "text": "The word быль means a story that really happened, as opposed to сказка (a fairy tale) or басня (a fable). Tolstoy put short stories like this in the reading primers he wrote for village children in the 1870s. They are told in simple, plain language, as if by a child or a neighbour."
+  },
+  {
+   "title": "Печка: the Russian stove",
+   "text": "A traditional peasant house (изба) had a huge brick stove in the middle. It was used for cooking, heating and baking bread, and the flat top was the warmest place to sleep, especially for children and old people. That is why the boy climbs «на печку» to sleep after his adventure."
+  },
+  {
+   "title": "Mushroom picking",
+   "text": "Going to the forest «за грибами» is a beloved Russian activity, both in Tolstoy's time and today. Families spend whole days in the forest and then fry, pickle or dry what they find. Sending a child alone to pick mushrooms was normal in a village, and many Russians still know which mushrooms are edible from childhood."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Когда́ я был ма́ленький, меня́ посла́ли в лес за гриба́ми.",
+   "en": "When I was little, I was sent to the forest for mushrooms.",
+   "literal": "When I was little, me they-sent into forest for mushrooms.",
+   "note": "«Посла́ли» is plural with no subject: «they sent me», which English renders as a passive. За + instrumental means «to fetch, in search of».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "был",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "ма́ленький",
+     "lemma": "ма́ленький",
+     "gloss": "small, little (as a child)",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "посла́ли",
+     "lemma": "посла́ть",
+     "gloss": "sent",
+     "gram": "verb, past, plural (impersonal: they sent)"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into, to",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "лес",
+     "lemma": "лес",
+     "gloss": "forest",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "за",
+     "lemma": "за",
+     "gloss": "for (to fetch)",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "гриба́ми",
+     "lemma": "гриб",
+     "gloss": "mushrooms",
+     "gram": "noun, masc., instrumental pl"
+    }
+   ]
+  },
+  {
+   "ru": "Я дошёл до ле́су, набра́л грибо́в и хоте́л идти́ домо́й.",
+   "en": "I reached the forest, gathered some mushrooms and wanted to go home.",
+   "literal": "I reached to forest, gathered of-mushrooms and wanted to-go home.",
+   "note": "«До ле́су» uses an old, colloquial genitive ending -у; today it is «до ле́са». «Грибо́в» is genitive plural, used for «some mushrooms» after набра́л.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "дошёл",
+     "lemma": "дойти́",
+     "gloss": "reached, got as far as",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "as far as, up to",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ле́су",
+     "lemma": "лес",
+     "gloss": "forest",
+     "gram": "noun, masc., genitive sg (old/colloquial -у ending)",
+     "old": true
+    },
+    {
+     "t": "набра́л",
+     "lemma": "набра́ть",
+     "gloss": "gathered, picked",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "грибо́в",
+     "lemma": "гриб",
+     "gloss": "mushrooms (some)",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "хоте́л",
+     "lemma": "хоте́ть",
+     "gloss": "wanted",
+     "gram": "verb, past, masc."
+    },
+    {
+     "t": "идти́",
+     "lemma": "идти́",
+     "gloss": "to go (on foot)",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Вдруг ста́ло темно́, пошёл дождь и загреме́ло.",
+   "en": "Suddenly it got dark, rain began to fall and thunder rumbled.",
+   "literal": "Suddenly became dark, went rain and thundered.",
+   "note": "«Ста́ло темно́» and «загреме́ло» are impersonal (neuter, no subject), like English «it got dark». «Пошёл дождь» literally «rain went» means «it started raining».",
+   "tokens": [
+    {
+     "t": "Вдруг",
+     "lemma": "вдруг",
+     "gloss": "suddenly",
+     "gram": "adverb"
+    },
+    {
+     "t": "ста́ло",
+     "lemma": "стать",
+     "gloss": "became, got",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "темно́",
+     "lemma": "темно́",
+     "gloss": "dark",
+     "gram": "adverb / predicate word"
+    },
+    {
+     "t": "пошёл",
+     "lemma": "пойти́",
+     "gloss": "started (to fall)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "дождь",
+     "lemma": "дождь",
+     "gloss": "rain",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "загреме́ло",
+     "lemma": "загреме́ть",
+     "gloss": "thundered, began to rumble",
+     "gram": "verb, past, neuter, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "Я испуга́лся и сел под большо́й дуб.",
+   "en": "I got scared and sat down under a big oak.",
+   "literal": "I got-frightened and sat under big oak.",
+   "note": "«Под» + accusative shows movement to a place (I went and sat under); with the instrumental it would mean just «being under».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "испуга́лся",
+     "lemma": "испуга́ться",
+     "gloss": "got scared",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "сел",
+     "lemma": "сесть",
+     "gloss": "sat down",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "под",
+     "lemma": "под",
+     "gloss": "under",
+     "gram": "preposition + accusative (motion)"
+    },
+    {
+     "t": "большо́й",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., accusative sg"
+    },
+    {
+     "t": "дуб",
+     "lemma": "дуб",
+     "gloss": "oak tree",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Блесну́ла мо́лния така́я све́тлая, что мне глаза́м бо́льно ста́ло, и я зажму́рился.",
+   "en": "A lightning flash so bright that my eyes hurt flashed, and I squeezed my eyes shut.",
+   "literal": "Flashed lightning such bright that to-me to-eyes painful became, and I screwed-up-my-eyes.",
+   "note": "«Мне глаза́м бо́льно ста́ло» is a dative construction, literally «to me, to my eyes, it became painful». It means «my eyes started to hurt». The verb comes before its subject («Блесну́ла мо́лния»), which is common in storytelling.",
+   "tokens": [
+    {
+     "t": "Блесну́ла",
+     "lemma": "блесну́ть",
+     "gloss": "flashed",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "мо́лния",
+     "lemma": "мо́лния",
+     "gloss": "lightning",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "така́я",
+     "lemma": "тако́й",
+     "gloss": "such",
+     "gram": "pronoun, fem., nominative sg"
+    },
+    {
+     "t": "све́тлая",
+     "lemma": "све́тлый",
+     "gloss": "bright",
+     "gram": "adjective, fem., nominative sg"
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that (so ... that)",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "to me",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "глаза́м",
+     "lemma": "глаз",
+     "gloss": "to (my) eyes",
+     "gram": "noun, masc., dative pl"
+    },
+    {
+     "t": "бо́льно",
+     "lemma": "бо́льно",
+     "gloss": "painful, it hurts",
+     "gram": "adverb / predicate word"
+    },
+    {
+     "t": "ста́ло",
+     "lemma": "стать",
+     "gloss": "became",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "зажму́рился",
+     "lemma": "зажму́риться",
+     "gloss": "squeezed my eyes shut",
+     "gram": "verb, past, masc., perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Над мое́й голово́й что́-то затреща́ло и загреме́ло;",
+   "en": "Above my head something crackled and thundered;",
+   "literal": "Over my head something crackled and thundered;",
+   "note": "«Над» takes the instrumental case here: «над мое́й голово́й» is «over my head». Both verbs are neuter because «что́-то» (something) is neuter.",
+   "tokens": [
+    {
+     "t": "Над",
+     "lemma": "над",
+     "gloss": "above, over",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "мое́й",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, fem., instrumental sg"
+    },
+    {
+     "t": "голово́й",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun"
+    },
+    {
+     "t": "затреща́ло",
+     "lemma": "затреща́ть",
+     "gloss": "crackled, began to crack",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "загреме́ло",
+     "lemma": "загреме́ть",
+     "gloss": "thundered",
+     "gram": "verb, past, neuter, perfective"
+    }
+   ]
+  },
+  {
+   "ru": "пото́м что́-то уда́рило меня́ в го́лову.",
+   "en": "then something hit me on the head.",
+   "literal": "then something struck me in head.",
+   "note": "The original text had a stray comma after «в». «В го́лову» (accusative, into the head) shows the target of the blow.",
+   "tokens": [
+    {
+     "t": "пото́м",
+     "lemma": "пото́м",
+     "gloss": "then, afterwards",
+     "gram": "adverb"
+    },
+    {
+     "t": "что́-то",
+     "lemma": "что́-то",
+     "gloss": "something",
+     "gram": "pronoun, neuter, nominative"
+    },
+    {
+     "t": "уда́рило",
+     "lemma": "уда́рить",
+     "gloss": "hit, struck",
+     "gram": "verb, past, neuter, perfective"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in, on",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "го́лову",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Я упа́л и лежа́л до тех пор, пока́ переста́л дождь.",
+   "en": "I fell down and lay there until the rain stopped.",
+   "literal": "I fell and lay until those times, while stopped rain.",
+   "note": "«До тех пор, пока́» is a set phrase meaning «until». Russian uses a plain affirmative verb after it, with no «not».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "упа́л",
+     "lemma": "упа́сть",
+     "gloss": "fell",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "лежа́л",
+     "lemma": "лежа́ть",
+     "gloss": "lay, was lying",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "до",
+     "lemma": "до",
+     "gloss": "until",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "те",
+     "gloss": "those",
+     "gram": "pronoun, genitive pl"
+    },
+    {
+     "t": "пор",
+     "lemma": "пора́",
+     "gloss": "times (до тех пор = until then)",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "пока́",
+     "lemma": "пока́",
+     "gloss": "until, while",
+     "gram": "conjunction"
+    },
+    {
+     "t": "переста́л",
+     "lemma": "переста́ть",
+     "gloss": "stopped",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "дождь",
+     "lemma": "дождь",
+     "gloss": "rain",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ я очну́лся, по всему́ ле́су ка́пало с дере́вьев, пе́ли пти́цы и игра́ло со́лнышко.",
+   "en": "When I came to, water was dripping from the trees all over the forest, birds were singing and the sun was playing.",
+   "literal": "When I came-to, over all forest dripped from trees, sang birds and played little-sun.",
+   "note": "«Ка́пало» is impersonal (neuter, no subject): «it was dripping». «Игра́ло со́лнышко» is a poetic image: the sunlight «plays» as it shines through the leaves. «Со́лнышко» is an affectionate diminutive of «со́лнце».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "очну́лся",
+     "lemma": "очну́ться",
+     "gloss": "came to, regained consciousness",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "all over, throughout",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "всему́",
+     "lemma": "весь",
+     "gloss": "whole, all",
+     "gram": "pronoun, masc., dative sg"
+    },
+    {
+     "t": "ле́су",
+     "lemma": "лес",
+     "gloss": "forest",
+     "gram": "noun, masc., dative sg"
+    },
+    {
+     "t": "ка́пало",
+     "lemma": "ка́пать",
+     "gloss": "was dripping",
+     "gram": "verb, past, neuter, imperfective (impersonal)"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "дере́вьев",
+     "lemma": "дерево́",
+     "gloss": "trees",
+     "gram": "noun, neuter, genitive pl"
+    },
+    {
+     "t": "пе́ли",
+     "lemma": "петь",
+     "gloss": "sang, were singing",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "пти́цы",
+     "lemma": "пти́ца",
+     "gloss": "birds",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "игра́ло",
+     "lemma": "игра́ть",
+     "gloss": "played, was playing",
+     "gram": "verb, past, neuter, imperfective"
+    },
+    {
+     "t": "со́лнышко",
+     "lemma": "со́лнышко",
+     "gloss": "little sun, sunshine",
+     "gram": "noun, neuter, nominative sg, diminutive"
+    }
+   ]
+  },
+  {
+   "ru": "Большо́й дуб слома́лся, и из пня шёл дым.",
+   "en": "The big oak was broken, and smoke was coming out of the stump.",
+   "literal": "Big oak broke, and from stump went smoke.",
+   "note": "«Шёл дым» literally «smoke went»: Russian uses идти́ for smoke, rain, snow and similar things that «go» or «come».",
+   "tokens": [
+    {
+     "t": "Большо́й",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "дуб",
+     "lemma": "дуб",
+     "gloss": "oak tree",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "слома́лся",
+     "lemma": "слома́ться",
+     "gloss": "broke, snapped",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "out of, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "пня",
+     "lemma": "пень",
+     "gloss": "stump",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "шёл",
+     "lemma": "идти́",
+     "gloss": "went, was coming",
+     "gram": "verb, past, masc., imperfective"
+    },
+    {
+     "t": "дым",
+     "lemma": "дым",
+     "gloss": "smoke",
+     "gram": "noun, masc., nominative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Вокру́г меня́ лежа́ли секре́тки от ду́ба.",
+   "en": "Around me lay bits of the oak.",
+   "literal": "Around me lay secretki from oak.",
+   "note": "«Секре́тки» is not a standard Russian word. It is probably a typo or misreading in the source text for «ще́пки» (splinters, chips of wood), which fits the scene.",
+   "tokens": [
+    {
+     "t": "Вокру́г",
+     "lemma": "вокру́г",
+     "gloss": "around",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "лежа́ли",
+     "lemma": "лежа́ть",
+     "gloss": "lay, were lying",
+     "gram": "verb, past, plural, imperfective"
+    },
+    {
+     "t": "секре́тки",
+     "lemma": "секре́тки",
+     "gloss": "splinters? (unclear word, probably a typo for щепки)",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "от",
+     "lemma": "от",
+     "gloss": "from, of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ду́ба",
+     "lemma": "дуб",
+     "gloss": "oak",
+     "gram": "noun, masc., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Пла́тье на мне бы́ло всё мо́крое и ли́пло к те́лу;",
+   "en": "My clothes were all wet and stuck to my body;",
+   "literal": "Clothing on me was all wet and stuck to body;",
+   "note": "«Пла́тье» here means «clothes» in general, an older meaning. Today it usually means «a dress». «На мне» (on me) is how Russian says «what I was wearing».",
+   "tokens": [
+    {
+     "t": "Пла́тье",
+     "lemma": "пла́тье",
+     "gloss": "clothes (old sense; today: dress)",
+     "gram": "noun, neuter, nominative sg",
+     "old": true
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, prepositional"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "всё",
+     "lemma": "всё",
+     "gloss": "completely, all",
+     "gram": "adverb / pronoun"
+    },
+    {
+     "t": "мо́крое",
+     "lemma": "мо́крый",
+     "gloss": "wet",
+     "gram": "adjective, neuter, nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "ли́пло",
+     "lemma": "ли́пнуть",
+     "gloss": "stuck, clung",
+     "gram": "verb, past, neuter, imperfective"
+    },
+    {
+     "t": "к",
+     "lemma": "к",
+     "gloss": "to",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "те́лу",
+     "lemma": "те́ло",
+     "gloss": "body",
+     "gram": "noun, neuter, dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "на голове́ была́ ши́шка, и бы́ло немно́жко бо́льно.",
+   "en": "there was a bump on my head, and it hurt a little.",
+   "literal": "on head was bump, and was a-little painful.",
+   "note": "In the past tense Russian says «there was» with the form of «быть» (была́, agreeing with ши́шка), not with «есть». «Бы́ло бо́льно» is impersonal: «it hurt».",
+   "tokens": [
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "on",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "голове́",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., prepositional sg"
+    },
+    {
+     "t": "была́",
+     "lemma": "быть",
+     "gloss": "was (there was)",
+     "gram": "verb, past, fem."
+    },
+    {
+     "t": "ши́шка",
+     "lemma": "ши́шка",
+     "gloss": "bump, lump",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "немно́жко",
+     "lemma": "немно́жко",
+     "gloss": "a little",
+     "gram": "adverb"
+    },
+    {
+     "t": "бо́льно",
+     "lemma": "бо́льно",
+     "gloss": "painful",
+     "gram": "adverb / predicate word"
+    }
+   ]
+  },
+  {
+   "ru": "Я нашёл свою́ ша́пку, взял грибы́ и побежа́л домо́й.",
+   "en": "I found my hat, took the mushrooms and ran home.",
+   "literal": "I found my-own hat, took mushrooms and ran-off home.",
+   "note": "«Свою́» is the reflexive possessive «my own»: it refers back to the subject of the sentence. «Побежа́л» (по- + бежа́ть) means «set off running».",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "нашёл",
+     "lemma": "найти́",
+     "gloss": "found",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "свою́",
+     "lemma": "свой",
+     "gloss": "my own",
+     "gram": "possessive, fem., accusative sg"
+    },
+    {
+     "t": "ша́пку",
+     "lemma": "ша́пка",
+     "gloss": "hat, cap",
+     "gram": "noun, fem., accusative sg"
+    },
+    {
+     "t": "взял",
+     "lemma": "взять",
+     "gloss": "took",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "грибы́",
+     "lemma": "гриб",
+     "gloss": "mushrooms",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "побежа́л",
+     "lemma": "побежа́ть",
+     "gloss": "ran off, set off running",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "домо́й",
+     "lemma": "домо́й",
+     "gloss": "home (direction)",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "До́ма никого́ не бы́ло, я доста́л в столе́ хле́ба и влез на пе́чку.",
+   "en": "There was nobody at home; I took some bread from the table drawer and climbed onto the stove.",
+   "literal": "At-home nobody not was, I got in table of-bread and climbed onto stove.",
+   "note": "«Никого́ не бы́ло» is a double negative with the genitive: «there was nobody». «В столе́» (in the table) means in its drawer, since old peasant tables had a drawer for bread. «Хле́ба» is genitive: «some bread».",
+   "tokens": [
+    {
+     "t": "До́ма",
+     "lemma": "до́ма",
+     "gloss": "at home",
+     "gram": "adverb"
+    },
+    {
+     "t": "никого́",
+     "lemma": "никто́",
+     "gloss": "nobody",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": "particle"
+    },
+    {
+     "t": "бы́ло",
+     "lemma": "быть",
+     "gloss": "was",
+     "gram": "verb, past, neuter"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "доста́л",
+     "lemma": "доста́ть",
+     "gloss": "got, took out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "столе́",
+     "lemma": "стол",
+     "gloss": "table (its drawer)",
+     "gram": "noun, masc., prepositional sg"
+    },
+    {
+     "t": "хле́ба",
+     "lemma": "хлеб",
+     "gloss": "(some) bread",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "влез",
+     "lemma": "влезть",
+     "gloss": "climbed up",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "пе́чку",
+     "lemma": "пе́чка",
+     "gloss": "stove (the big peasant stove with a sleeping place on top)",
+     "gram": "noun, fem., accusative sg",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Когда́ я просну́лся, я увида́л с пе́чки, что грибы́ мои́ изжа́рили, поста́вили на стол и уже́ хотя́т есть.",
+   "en": "When I woke up, I saw from the stove that my mushrooms had been fried, put on the table, and that they were already about to eat.",
+   "literal": "When I woke-up, I saw from stove that mushrooms my they-fried, they-put on table and already they-want to-eat.",
+   "note": "«Изжа́рили, поста́вили» are plural verbs with no subject: «they fried, they put». «Уви́дал» is a colloquial form of «уви́дел». «Мои́» after the noun is just emphasis on «my».",
+   "tokens": [
+    {
+     "t": "Когда́",
+     "lemma": "когда́",
+     "gloss": "when",
+     "gram": "conjunction"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "просну́лся",
+     "lemma": "просну́ться",
+     "gloss": "woke up",
+     "gram": "verb, past, masc., perfective, reflexive"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "увида́л",
+     "lemma": "уви́деть",
+     "gloss": "saw (colloquial)",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "пе́чки",
+     "lemma": "пе́чка",
+     "gloss": "stove",
+     "gram": "noun, fem., genitive sg",
+     "old": true
+    },
+    {
+     "t": "что",
+     "lemma": "что",
+     "gloss": "that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "грибы́",
+     "lemma": "гриб",
+     "gloss": "mushrooms",
+     "gram": "noun, masc., accusative pl (object of изжа́рили)"
+    },
+    {
+     "t": "мои́",
+     "lemma": "мой",
+     "gloss": "my",
+     "gram": "possessive, plural, accusative"
+    },
+    {
+     "t": "изжа́рили",
+     "lemma": "изжа́рить",
+     "gloss": "fried",
+     "gram": "verb, past, plural (they fried), perfective"
+    },
+    {
+     "t": "поста́вили",
+     "lemma": "поста́вить",
+     "gloss": "put, placed",
+     "gram": "verb, past, plural, perfective"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "стол",
+     "lemma": "стол",
+     "gloss": "table",
+     "gram": "noun, masc., accusative sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": "conjunction"
+    },
+    {
+     "t": "уже́",
+     "lemma": "уже́",
+     "gloss": "already",
+     "gram": "adverb"
+    },
+    {
+     "t": "хотя́т",
+     "lemma": "хоте́ть",
+     "gloss": "want",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "есть",
+     "lemma": "есть",
+     "gloss": "to eat",
+     "gram": "verb, infinitive"
+    }
+   ]
+  },
+  {
+   "ru": "Я закрича́л: «Что вы без меня́ еди́те?»",
+   "en": "I shouted: «What are you eating without me?»",
+   "literal": "I shouted: «What you without me eat?»",
+   "note": "«Еди́те» is the «you» (plural or polite) form of the irregular verb «есть» (to eat): я ем, ты ешь, он ест, мы еди́м, вы еди́те, они́ едя́т. «Без» takes the genitive.",
+   "tokens": [
+    {
+     "t": "Я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "закрича́л",
+     "lemma": "закрича́ть",
+     "gloss": "shouted, cried out",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "what",
+     "gram": "question word, accusative"
+    },
+    {
+     "t": "вы",
+     "lemma": "вы",
+     "gloss": "you (plural)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "без",
+     "lemma": "без",
+     "gloss": "without",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "меня́",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "еди́те",
+     "lemma": "есть",
+     "gloss": "(you) eat",
+     "gram": "verb, present, 2nd pl, irregular"
+    }
+   ]
+  },
+  {
+   "ru": "Они́ говоря́т: «Что ж ты спи́шь?",
+   "en": "They say: «Why are you sleeping?",
+   "literal": "They say: «What then you sleep?",
+   "note": "«Что ж» (что же) here means «why, what are you doing...?»: a friendly, slightly teasing question. Note that the story switches to the present tense («говоря́т») for the family's reply, making the scene livelier.",
+   "tokens": [
+    {
+     "t": "Они́",
+     "lemma": "они́",
+     "gloss": "they",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "говоря́т",
+     "lemma": "говори́ть",
+     "gloss": "say",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "Что",
+     "lemma": "что",
+     "gloss": "why, what (for)",
+     "gram": "question word"
+    },
+    {
+     "t": "ж",
+     "lemma": "же",
+     "gloss": "then (emphatic particle)",
+     "gram": "particle"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you (informal)",
+     "gram": "pronoun, nominative"
+    },
+    {
+     "t": "спи́шь",
+     "lemma": "спать",
+     "gloss": "sleep",
+     "gram": "verb, present, 2nd sg"
+    }
+   ]
+  },
+  {
+   "ru": "Иди́ скоре́й, ешь».",
+   "en": "Come quickly, eat!»",
+   "literal": "Go quickly, eat!»",
+   "note": "Both verbs are imperatives. «Иди́» (from идти́) is used here as «come», and «ешь» is the imperative of «есть» (to eat). «Скоре́й» is the colloquial form of «скоре́е».",
+   "tokens": [
+    {
+     "t": "Иди́",
+     "lemma": "идти́",
+     "gloss": "come, go",
+     "gram": "verb, imperative, 2nd sg"
+    },
+    {
+     "t": "скоре́й",
+     "lemma": "скоре́е",
+     "gloss": "quickly, faster",
+     "gram": "adverb, comparative (colloquial)"
+    },
+    {
+     "t": "ешь",
+     "lemma": "есть",
+     "gloss": "eat!",
+     "gram": "verb, imperative, 2nd sg"
+    }
+   ]
+  }
+ ]
+}

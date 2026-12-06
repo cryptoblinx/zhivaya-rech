@@ -1,0 +1,10 @@
+name = "zhivaya-rech"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-05"
+
+# Progress backup (functions/api/sync.js). Create your own namespace with
+#   npx wrangler kv namespace create zr-sync
+# and paste its id below. Secrets (APP_PASSWORD, ANTHROPIC_API_KEY) are set with `wrangler pages secret put`.
+[[kv_namespaces]]
+binding = "SYNC"
+id = "YOUR_KV_NAMESPACE_ID"

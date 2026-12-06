@@ -1,0 +1,775 @@
+{
+ "id": "tolstoy-25",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Рассуждение",
+ "words": 110,
+ "titleRu": "Куда́ де́вается вода́ из мо́ря?",
+ "titleEn": "Where Does the Water from the Sea Go?",
+ "level": 2,
+ "unit": 6,
+ "grammar": [
+  "из + genitive (glossed)",
+  "в + accusative: direction into",
+  "reflexive verbs (-ся)",
+  "instrumental of means (ветром, туманом)"
+ ],
+ "summaryEn": "Tolstoy explains the water cycle: water flows from springs to streams, rivers and the sea, then rises as fog, becomes clouds, and falls back to earth as rain.",
+ "moral": "Nothing is lost in nature: the sea never overflows because its water constantly rises, travels and returns in an endless cycle.",
+ "culture": [
+  {
+   "title": "Tolstoy the teacher",
+   "text": "In the 1870s Tolstoy ran a school for peasant children at his estate, Yásnaya Polyána. He wrote his «Азбука» (ABC book) and «Новая азбука» with short readings on science, nature and morals. This text is a simple explanation of the water cycle, written in plain words for children who had little formal schooling."
+  },
+  {
+   "title": "Springs and streams in Russian life",
+   "text": "Russian has many words for small bodies of water: родни́к and ключ (spring), руче́й (stream), ре́чка (little river). Village life often depended on a nearby spring, and springs were considered pure and sometimes holy. The diminutive ре́чка is very common in speech and gives a friendly, small-scale feel."
+  },
+  {
+   "title": "Biblical language: «мир сотворён»",
+   "text": "The phrase «с тех пор, как мир сотворён» («since the world was created») comes from a religious worldview that was natural for Tolstoy's readers. Today people would more often say «с начала мира» or «с тех пор, как существует мир». The word сотворён is now mostly used in church or poetic language."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Из роднико́в, ключе́й и боло́т вода́ течёт в ручьи́, из ручьёв в ре́чки, из ре́чек в больши́е ре́ки, а из больши́х рек течёт в моря́.",
+   "en": "From springs, wells and marshes the water flows into streams, from streams into little rivers, from little rivers into big rivers, and from big rivers it flows into the seas.",
+   "literal": "From springs, springs and marshes water flows into streams, from streams into little-rivers, from little-rivers into big rivers, and from big rivers flows into seas.",
+   "note": "Из + genitive means «from (out of)», and в + accusative means «into». The verb течёт is repeated but not the subject, so the second half has no word for «water». Here ключе́й means «springs», not «keys».",
+   "tokens": [
+    {
+     "t": "Из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "роднико́в",
+     "lemma": "родни́к",
+     "gloss": "springs",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "ключе́й",
+     "lemma": "ключ",
+     "gloss": "springs (water sources)",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "боло́т",
+     "lemma": "боло́то",
+     "gloss": "marshes, swamps",
+     "gram": "noun, neut., genitive pl"
+    },
+    {
+     "t": "вода́",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "течёт",
+     "lemma": "течь",
+     "gloss": "flows",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "ручьи́",
+     "lemma": "руче́й",
+     "gloss": "streams",
+     "gram": "noun, masc., accusative pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ручьёв",
+     "lemma": "руче́й",
+     "gloss": "streams",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ре́чки",
+     "lemma": "ре́чка",
+     "gloss": "little rivers",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ре́чек",
+     "lemma": "ре́чка",
+     "gloss": "little rivers",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "больши́е",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, accusative pl"
+    },
+    {
+     "t": "ре́ки",
+     "lemma": "река́",
+     "gloss": "rivers",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "а",
+     "lemma": "а",
+     "gloss": "and, while",
+     "gram": "conjunction (mild contrast)"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "больши́х",
+     "lemma": "большо́й",
+     "gloss": "big",
+     "gram": "adjective, genitive pl"
+    },
+    {
+     "t": "рек",
+     "lemma": "река́",
+     "gloss": "rivers",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "течёт",
+     "lemma": "течь",
+     "gloss": "flows",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "моря́",
+     "lemma": "мо́ре",
+     "gloss": "seas",
+     "gram": "noun, neut., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "С други́х сторо́н в моря́ теку́т други́е ре́ки, и все ре́ки теку́т в моря́ с тех пор, как мир сотворён.",
+   "en": "From other sides other rivers flow into the seas, and all rivers have been flowing into the seas since the world was created.",
+   "literal": "From other sides into seas flow other rivers, and all rivers flow into seas from those times, as world created.",
+   "note": "Russian uses the present tense (теку́т) for something that has been going on for a long time, where English says «have been flowing». The phrase с тех пор, как means «ever since». Сотворён is a short passive form: «is/was created».",
+   "tokens": [
+    {
+     "t": "С",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "други́х",
+     "lemma": "друго́й",
+     "gloss": "other",
+     "gram": "adjective, genitive pl"
+    },
+    {
+     "t": "сторо́н",
+     "lemma": "сторона́",
+     "gloss": "sides",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "моря́",
+     "lemma": "мо́ре",
+     "gloss": "seas",
+     "gram": "noun, neut., accusative pl"
+    },
+    {
+     "t": "теку́т",
+     "lemma": "течь",
+     "gloss": "flow",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "други́е",
+     "lemma": "друго́й",
+     "gloss": "other",
+     "gram": "adjective, nominative pl"
+    },
+    {
+     "t": "ре́ки",
+     "lemma": "река́",
+     "gloss": "rivers",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "все",
+     "lemma": "весь",
+     "gloss": "all",
+     "gram": "pronoun, nominative pl"
+    },
+    {
+     "t": "ре́ки",
+     "lemma": "река́",
+     "gloss": "rivers",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "теку́т",
+     "lemma": "течь",
+     "gloss": "flow",
+     "gram": "verb, present, 3rd pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "моря́",
+     "lemma": "мо́ре",
+     "gloss": "seas",
+     "gram": "noun, neut., accusative pl"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "since, from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тех",
+     "lemma": "тот",
+     "gloss": "those",
+     "gram": "pronoun, genitive pl"
+    },
+    {
+     "t": "пор",
+     "lemma": "пора́",
+     "gloss": "times",
+     "gram": "noun, fem., genitive pl (set phrase с тех пор = since then)"
+    },
+    {
+     "t": "как",
+     "lemma": "как",
+     "gloss": "as, that",
+     "gram": "conjunction"
+    },
+    {
+     "t": "мир",
+     "lemma": "мир",
+     "gloss": "world",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сотворён",
+     "lemma": "сотвори́ть",
+     "gloss": "created",
+     "gram": "short passive participle, masc.",
+     "old": true
+    }
+   ]
+  },
+  {
+   "ru": "Куда́ де́вается вода́ из мо́ря?",
+   "en": "Where does the water from the sea go?",
+   "literal": "Where-to gets-to water from sea?",
+   "note": "Куда девается? is an idiom: «where does it end up / where does it vanish to?». It is a reflexive verb (-ся). Куда́ asks about the direction of movement.",
+   "tokens": [
+    {
+     "t": "Куда́",
+     "lemma": "куда́",
+     "gloss": "where to",
+     "gram": "adverb, question (direction)"
+    },
+    {
+     "t": "де́вается",
+     "lemma": "дева́ться",
+     "gloss": "goes, ends up, disappears to",
+     "gram": "verb, reflexive, present, 3rd sg"
+    },
+    {
+     "t": "вода́",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "мо́ря",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., genitive sg"
+    }
+   ]
+  },
+  {
+   "ru": "Отчего́ она́ не течёт че́рез край?",
+   "en": "Why doesn't it flow over the edge?",
+   "literal": "Why it not flows across edge?",
+   "note": "Она́ means «she», but here it refers to вода́, which is feminine in Russian, so English says «it». Че́рез край means «over the edge (of the sea)».",
+   "tokens": [
+    {
+     "t": "Отчего́",
+     "lemma": "отчего́",
+     "gloss": "why",
+     "gram": "adverb, question"
+    },
+    {
+     "t": "она́",
+     "lemma": "она́",
+     "gloss": "it (the water)",
+     "gram": "pronoun, fem., nominative"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "течёт",
+     "lemma": "течь",
+     "gloss": "flows",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "че́рез",
+     "lemma": "че́рез",
+     "gloss": "across, over",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "край",
+     "lemma": "край",
+     "gloss": "edge",
+     "gram": "noun, masc., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Вода́ из мо́ря поднима́ется тума́ном; тума́н поднима́ется вы́ше, и из тума́на де́лаются ту́чи.",
+   "en": "Water rises from the sea as fog; the fog rises higher, and clouds form out of the fog.",
+   "literal": "Water from sea rises [by] fog; fog rises higher, and from fog become clouds.",
+   "note": "The instrumental тума́ном shows the form or means: «in the form of fog». Де́лаются ту́чи literally means «clouds make themselves», i.e. clouds form. Вы́ше is the comparative of высо́ко: «higher».",
+   "tokens": [
+    {
+     "t": "Вода́",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "мо́ря",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "поднима́ется",
+     "lemma": "поднима́ться",
+     "gloss": "rises",
+     "gram": "verb, reflexive, present, 3rd sg"
+    },
+    {
+     "t": "тума́ном",
+     "lemma": "тума́н",
+     "gloss": "as fog, in the form of fog",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "тума́н",
+     "lemma": "тума́н",
+     "gloss": "fog",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "поднима́ется",
+     "lemma": "поднима́ться",
+     "gloss": "rises",
+     "gram": "verb, reflexive, present, 3rd sg"
+    },
+    {
+     "t": "вы́ше",
+     "lemma": "вы́ше",
+     "gloss": "higher",
+     "gram": "adverb, comparative"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тума́на",
+     "lemma": "тума́н",
+     "gloss": "fog",
+     "gram": "noun, masc., genitive sg"
+    },
+    {
+     "t": "де́лаются",
+     "lemma": "дела́ться",
+     "gloss": "are made, form, become",
+     "gram": "verb, reflexive, present, 3rd pl"
+    },
+    {
+     "t": "ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds (rain clouds)",
+     "gram": "noun, fem., nominative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Ту́чи го́нит ве́тром и разно́сит по земле́.",
+   "en": "The wind drives the clouds and carries them around over the earth.",
+   "literal": "Clouds drives [by] wind and carries-about over earth.",
+   "note": "There is no subject: го́нит and разно́сит are 3rd person singular and the doer is the instrumental ве́тром («by the wind»). Ту́чи comes first for emphasis and is the object (accusative plural, same as nominative). Word-for-word it is «clouds are driven by wind».",
+   "tokens": [
+    {
+     "t": "Ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "го́нит",
+     "lemma": "гнать",
+     "gloss": "drives",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "ве́тром",
+     "lemma": "ве́тер",
+     "gloss": "by the wind",
+     "gram": "noun, masc., instrumental sg"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "разно́сит",
+     "lemma": "разноси́ть",
+     "gloss": "carries around, spreads",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "over, around",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "земле́",
+     "lemma": "земля́",
+     "gloss": "earth, land",
+     "gram": "noun, fem., dative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Из туч вода́ па́дает на зе́млю.",
+   "en": "From the clouds the water falls onto the ground.",
+   "literal": "From clouds water falls onto earth.",
+   "note": "На + accusative (зе́млю) shows direction: «onto the ground».",
+   "tokens": [
+    {
+     "t": "Из",
+     "lemma": "из",
+     "gloss": "from, out of",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "туч",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "вода́",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "па́дает",
+     "lemma": "па́дать",
+     "gloss": "falls",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "на",
+     "lemma": "на",
+     "gloss": "onto",
+     "gram": "preposition + accusative (direction)"
+    },
+    {
+     "t": "зе́млю",
+     "lemma": "земля́",
+     "gloss": "ground, earth",
+     "gram": "noun, fem., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "С земли́ стека́ет в болота́ и ручьи́.",
+   "en": "From the land it runs down into the marshes and streams.",
+   "literal": "From earth runs-down into marshes and streams.",
+   "note": "The subject (вода́, «water») is left out because it is clear from the previous sentence. Russian often drops a subject like this.",
+   "tokens": [
+    {
+     "t": "С",
+     "lemma": "с",
+     "gloss": "from, off",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "земли́",
+     "lemma": "земля́",
+     "gloss": "land, earth",
+     "gram": "noun, fem., genitive sg"
+    },
+    {
+     "t": "стека́ет",
+     "lemma": "стека́ть",
+     "gloss": "runs down, drains",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "болота́",
+     "lemma": "боло́то",
+     "gloss": "marshes",
+     "gram": "noun, neut., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ручьи́",
+     "lemma": "руче́й",
+     "gloss": "streams",
+     "gram": "noun, masc., accusative pl"
+    }
+   ]
+  },
+  {
+   "ru": "Из ручьёв течёт в ре́ки; из рек в мо́ре.",
+   "en": "From the streams it flows into the rivers; from the rivers into the sea.",
+   "literal": "From streams flows into rivers; from rivers into sea.",
+   "note": "In the second part течёт is left out: из рек [течёт] в мо́ре. Russian often drops a repeated verb.",
+   "tokens": [
+    {
+     "t": "Из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ручьёв",
+     "lemma": "руче́й",
+     "gloss": "streams",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "течёт",
+     "lemma": "течь",
+     "gloss": "flows",
+     "gram": "verb, present, 3rd sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ре́ки",
+     "lemma": "река́",
+     "gloss": "rivers",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "рек",
+     "lemma": "река́",
+     "gloss": "rivers",
+     "gram": "noun, fem., genitive pl"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "мо́ре",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., accusative sg"
+    }
+   ]
+  },
+  {
+   "ru": "Из мо́ря опя́ть вода́ поднима́ется в ту́чи, и ту́чи разно́сятся по земле́…",
+   "en": "From the sea the water rises again into clouds, and the clouds are carried across the earth…",
+   "literal": "From sea again water rises into clouds, and clouds are-carried-about over earth…",
+   "note": "Разно́сятся is a reflexive form with a passive meaning: «are carried about». The story ends with an ellipsis (…) because the cycle never ends.",
+   "tokens": [
+    {
+     "t": "Из",
+     "lemma": "из",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "мо́ря",
+     "lemma": "мо́ре",
+     "gloss": "sea",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "опя́ть",
+     "lemma": "опя́ть",
+     "gloss": "again",
+     "gram": "adverb"
+    },
+    {
+     "t": "вода́",
+     "lemma": "вода́",
+     "gloss": "water",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "поднима́ется",
+     "lemma": "поднима́ться",
+     "gloss": "rises",
+     "gram": "verb, reflexive, present, 3rd sg"
+    },
+    {
+     "t": "в",
+     "lemma": "в",
+     "gloss": "into",
+     "gram": "preposition + accusative"
+    },
+    {
+     "t": "ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., accusative pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "ту́чи",
+     "lemma": "ту́ча",
+     "gloss": "clouds",
+     "gram": "noun, fem., nominative pl"
+    },
+    {
+     "t": "разно́сятся",
+     "lemma": "разноси́ться",
+     "gloss": "are carried about, spread",
+     "gram": "verb, reflexive (passive sense), present, 3rd pl"
+    },
+    {
+     "t": "по",
+     "lemma": "по",
+     "gloss": "over, around",
+     "gram": "preposition + dative"
+    },
+    {
+     "t": "земле́",
+     "lemma": "земля́",
+     "gloss": "earth, land",
+     "gram": "noun, fem., dative sg"
+    }
+   ]
+  }
+ ]
+}

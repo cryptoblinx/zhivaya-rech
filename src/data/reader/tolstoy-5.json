@@ -1,0 +1,332 @@
+{
+ "id": "tolstoy-5",
+ "source": "Л. Н. Толстой, «Первая русская книга для чтения» (1875)",
+ "genre": "Басня",
+ "words": 68,
+ "titleRu": "Голова́ и хвост змеи́",
+ "titleEn": "The Head and the Tail of the Snake",
+ "level": 3,
+ "unit": 9,
+ "grammar": [
+  "past tense",
+  "perfective verbs",
+  "мочь",
+  "genitive and instrumental (glossed)"
+ ],
+ "summaryEn": "A snake's tail argues with the head about which of them should go in front. When the tail finally gets its way and crawls ahead, it falls into a crack.",
+ "moral": "Strength alone is not enough to lead. Without eyes and ears, which means without sight and judgment, the tail ends in disaster. The parts of a whole need each other, and the part that can see should guide.",
+ "culture": [
+  {
+   "title": "Fables and Tolstoy's primers",
+   "text": "Short moral animal stories (басни) are a very old tradition in Russia, from Aesop's translations to Ivan Krylov's famous fables. Tolstoy wrote many such tales for his “Azbuka” (ABC book) and readers for village children. Their language is plain and direct, so children could learn to read from them."
+  },
+  {
+   "title": "Spoken-style Russian",
+   "text": "Tolstoy writes a folksy, spoken Russian. For example, да between verbs means “and” or “then”, and с места не тронешься is an idiom for “you won't budge from the spot”. Such phrases give the fable the sound of a tale told aloud."
+  }
+ ],
+ "sentences": [
+  {
+   "ru": "Змеи́ный хвост заспо́рил с змеи́ной голово́й о том, кому́ ходи́ть впереди́?",
+   "en": "The snake's tail started arguing with the snake's head about which of them should go in front.",
+   "literal": "Snake's tail argued with snake's head about that, to-whom to-walk in-front?",
+   "note": "Кому ходить впереди? is dative plus infinitive: literally «to whom to walk in front», meaning who is to go first. Modern Russian would write со змеиной, and the question mark at the end is Tolstoy's own.",
+   "tokens": [
+    {
+     "t": "Змеи́ный",
+     "lemma": "змеи́ный",
+     "gloss": "snake's",
+     "gram": "adjective, masc., nominative sg"
+    },
+    {
+     "t": "хвост",
+     "lemma": "хвост",
+     "gloss": "tail",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "заспо́рил",
+     "lemma": "заспо́рить",
+     "gloss": "started to argue",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "with",
+     "gram": "preposition + instrumental"
+    },
+    {
+     "t": "змеи́ной",
+     "lemma": "змеи́ный",
+     "gloss": "snake's",
+     "gram": "adjective, fem., instrumental sg"
+    },
+    {
+     "t": "голово́й",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., instrumental sg"
+    },
+    {
+     "t": "о",
+     "lemma": "о",
+     "gloss": "about",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "том",
+     "lemma": "тот",
+     "gloss": "that",
+     "gram": "pronoun, neut., prepositional sg"
+    },
+    {
+     "t": "кому́",
+     "lemma": "кто",
+     "gloss": "who (to whom)",
+     "gram": "pronoun, dative"
+    },
+    {
+     "t": "ходи́ть",
+     "lemma": "ходи́ть",
+     "gloss": "to walk, to go",
+     "gram": "verb, infinitive, imperfective"
+    },
+    {
+     "t": "впереди́",
+     "lemma": "впереди́",
+     "gloss": "in front, ahead",
+     "gram": "adverb"
+    }
+   ]
+  },
+  {
+   "ru": "Голова́ сказа́ла: «Ты не мо́жешь ходи́ть спе́реди, у тебя́ нет глаз и уше́й».",
+   "en": "The head said: «You can't go in front, you have no eyes or ears.»",
+   "literal": "Head said: «You not can to-walk in-front, at you there-is-no of-eyes and of-ears.»",
+   "note": "«У тебя нет» plus the genitive means «you don't have». The nouns глаз and ушей are genitive plural.",
+   "tokens": [
+    {
+     "t": "Голова́",
+     "lemma": "голова́",
+     "gloss": "head",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "сказа́ла",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, fem., perfective"
+    },
+    {
+     "t": "Ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, 2nd sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "мо́жешь",
+     "lemma": "мочь",
+     "gloss": "can, are able",
+     "gram": "verb, present, 2nd sg"
+    },
+    {
+     "t": "ходи́ть",
+     "lemma": "ходи́ть",
+     "gloss": "to walk, to go",
+     "gram": "verb, infinitive"
+    },
+    {
+     "t": "спе́реди",
+     "lemma": "спе́реди",
+     "gloss": "in front",
+     "gram": "adverb"
+    },
+    {
+     "t": "у",
+     "lemma": "у",
+     "gloss": "at, by",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, genitive"
+    },
+    {
+     "t": "нет",
+     "lemma": "нет",
+     "gloss": "there is no",
+     "gram": "negative of есть, takes genitive"
+    },
+    {
+     "t": "глаз",
+     "lemma": "глаз",
+     "gloss": "eyes",
+     "gram": "noun, masc., genitive pl"
+    },
+    {
+     "t": "и",
+     "lemma": "и",
+     "gloss": "and",
+     "gram": null
+    },
+    {
+     "t": "уше́й",
+     "lemma": "у́хо",
+     "gloss": "ears",
+     "gram": "noun, neut., genitive pl"
+    }
+   ]
+  },
+  {
+   "ru": "Хвост сказа́л: «А зато́ во мне си́ла, я тебя́ дви́гаю; е́сли захочу́ да оберну́сь вокру́г де́рева, ты с ме́ста не тро́нешься».",
+   "en": "The tail said: «But then I have strength, I'm the one who moves you; if I want to and wind myself around a tree, you won't budge from the spot.»",
+   "literal": "Tail said: «But on-the-other-hand in me strength, I you move; if I-want and I-wind-myself around of-tree, you from place not will-move.»",
+   "note": "«Во мне сила» means «I have strength» (literally «in me is strength»). Here да is an old, folksy «and». Захочу and обернусь are perfective, so they are future «if I want and wind myself».",
+   "tokens": [
+    {
+     "t": "Хвост",
+     "lemma": "хвост",
+     "gloss": "tail",
+     "gram": "noun, masc., nominative sg"
+    },
+    {
+     "t": "сказа́л",
+     "lemma": "сказа́ть",
+     "gloss": "said",
+     "gram": "verb, past, masc., perfective"
+    },
+    {
+     "t": "А",
+     "lemma": "а",
+     "gloss": "but",
+     "gram": null
+    },
+    {
+     "t": "зато́",
+     "lemma": "зато́",
+     "gloss": "but on the other hand",
+     "gram": "conjunction"
+    },
+    {
+     "t": "во",
+     "lemma": "в",
+     "gloss": "in",
+     "gram": "preposition + prepositional"
+    },
+    {
+     "t": "мне",
+     "lemma": "я",
+     "gloss": "me",
+     "gram": "pronoun, prepositional"
+    },
+    {
+     "t": "си́ла",
+     "lemma": "си́ла",
+     "gloss": "strength",
+     "gram": "noun, fem., nominative sg"
+    },
+    {
+     "t": "я",
+     "lemma": "я",
+     "gloss": "I",
+     "gram": "pronoun, 1st sg"
+    },
+    {
+     "t": "тебя́",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, accusative"
+    },
+    {
+     "t": "дви́гаю",
+     "lemma": "дви́гать",
+     "gloss": "move",
+     "gram": "verb, present, 1st sg"
+    },
+    {
+     "t": "е́сли",
+     "lemma": "е́сли",
+     "gloss": "if",
+     "gram": "conjunction"
+    },
+    {
+     "t": "захочу́",
+     "lemma": "захоте́ть",
+     "gloss": "I want, I feel like",
+     "gram": "verb, future, 1st sg, perfective"
+    },
+    {
+     "t": "да",
+     "lemma": "да",
+     "gloss": "and (folksy)",
+     "gram": "conjunction",
+     "old": true
+    },
+    {
+     "t": "оберну́сь",
+     "lemma": "оберну́ться",
+     "gloss": "I wind myself, wrap around",
+     "gram": "verb, future, 1st sg, perfective, reflexive"
+    },
+    {
+     "t": "вокру́г",
+     "lemma": "вокру́г",
+     "gloss": "around",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "де́рева",
+     "lemma": "де́рево",
+     "gloss": "tree",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "ты",
+     "lemma": "ты",
+     "gloss": "you",
+     "gram": "pronoun, 2nd sg"
+    },
+    {
+     "t": "с",
+     "lemma": "с",
+     "gloss": "from",
+     "gram": "preposition + genitive"
+    },
+    {
+     "t": "ме́ста",
+     "lemma": "ме́сто",
+     "gloss": "place, spot",
+     "gram": "noun, neut., genitive sg"
+    },
+    {
+     "t": "не",
+     "lemma": "не",
+     "gloss": "not",
+     "gram": null
+    },
+    {
+     "t": "тро́нешься",
+     "lemma": "тро́нуться",
+     "gloss": "you will move, budge",
+     "gram": "verb, future, 2nd sg, perfective, reflexive"
+    }
+   ]
+  },
+  {
+   "ru": "Голова́ сказа́ла: «Разойдёмся!»",
+   "en": "The head said: «Let's part ways!»",
+   "literal": "Head said: «Let-us-disperse!»",
+   "note": "Разойдёмся is the perfective «we",
+   "tokens": []
+  }
+ ]
+}
