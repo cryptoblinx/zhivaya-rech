@@ -1,4 +1,15 @@
-# Живая речь · Russian study app
+<h1 align="center">Welcome to Живая речь 👋</h1>
+<p>
+  <a href="https://github.com/cryptoblinx/zhivaya-rech/graphs/commit-activity" target="_blank">
+    <img alt="Maintenance" src="https://img.shields.io/badge/Maintained%3F-yes-green.svg" />
+  </a>
+  <a href="LICENSE" target="_blank">
+    <img alt="License: PolyForm Noncommercial 1.0.0" src="https://img.shields.io/github/license/cryptoblinx/zhivaya-rech" />
+  </a>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-PWA-blue.svg" />
+</p>
+
+> A personal Russian study app (A1 to A2) for the iPhone: spaced repetition, pronunciation practice and a book-grounded AI voice tutor.
 
 A personal Russian-learning app (A1 → A2) I built for myself, following the study plan of the textbook «Живая речь. A1». It's an installable PWA designed for the iPhone, with spaced repetition, the book's exercises, pronunciation practice with speech recognition, graded Tolstoy readers and an AI tutor you can talk to.
 
@@ -63,6 +74,23 @@ Optional: `CHAT_MODEL` overrides the tutor model.
 | `functions/` | Password gate, tutor endpoint, progress backup endpoint |
 | `scripts/` | One-off content pipeline: structuring units, generating audio and illustrations, annotating readers. They expect source material and API keys that are not part of this repo. |
 
-## License
+## Author
+
+👤 **cryptoblinx**
+
+* GitHub: [@cryptoblinx](https://github.com/cryptoblinx)
+
+## 🤝 Contributing
+
+Contributions, issues and feature requests are welcome!<br />Feel free to check the [issues page](https://github.com/cryptoblinx/zhivaya-rech/issues).
+
+## Show your support
+
+Give a ⭐️ if this project helped you!
+
+## 📝 License
 
 Source code: [PolyForm Noncommercial 1.0.0](LICENSE), © 2026 codingcatto. Textbook-derived material, memes and other third-party content are **not** covered; see [NOTICE.md](NOTICE.md).
+
+***
+_This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
